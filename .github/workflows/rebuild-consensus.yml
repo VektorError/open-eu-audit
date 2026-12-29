@@ -5,9 +5,17 @@ on:
     branches: ["main"]
     paths:
       - "data/cases/**"
+      - "data/plain_english_catalog.json"
       - "scripts/build_consensus.py"
       - "site/**"
+  workflow_run:
+    workflows: ["Automatic Bouncer (Validate & Auto-Merge Scorecards)"]
+    types: [completed]
   workflow_dispatch:
+
+concurrency:
+  group: rebuild-consensus-and-pages
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -17,16 +25,22 @@ permissions:
 jobs:
   rebuild:
     runs-on: ubuntu-latest
+    # For workflow_run, only run when the Bouncer actually succeeded
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    outputs:
+      pages_enabled: ${{ steps.check_pages.outputs.enabled }}
     steps:
-      - name: Checkout repository
+      - name: Checkout latest main branch
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      - name: Recompute tiered Community Notes consensus & site index
+      - name: Recompute tiered Community Notes consensus & Plain-English site data
         run: python3 scripts/build_consensus.py
 
       - name: Commit updated consensus & site data if changed
@@ -36,20 +50,29 @@ jobs:
           git add data/cases/*/consensus.json data/site-index.json site/data/
           if ! git diff --cached --quiet; then
             git commit -m "chore: rebuild consensus and site index"
-            git push
+            git push origin main
           else
             echo "No consensus changes to commit."
           fi
 
-      - name: Upload GitHub Pages artifact (active once repo is public or GitHub Pro)
-        if: github.event.repository.private == false
+      - name: Check whether GitHub Pages is enabled on this repository
+        id: check_pages
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          HAS_PAGES=$(gh api "repos/${{ github.repository }}" --jq '.has_pages' || echo "false")
+          echo "has_pages=$HAS_PAGES"
+          echo "enabled=$HAS_PAGES" >> "$GITHUB_OUTPUT"
+
+      - name: Upload GitHub Pages artifact (when Pages is enabled)
+        if: steps.check_pages.outputs.enabled == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: "site"
 
   deploy-pages:
     needs: rebuild
-    if: github.event.repository.private == false
+    if: needs.rebuild.outputs.pages_enabled == 'true'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
