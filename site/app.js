@@ -1,6 +1,6 @@
 (() => {
   let siteIndex = null;
-  let orgProfilesCache = null;
+  const orgShardCache = new Map();
   let activeFilter = "all";
   let readingMode = "plain"; // "plain" | "jargon"
   let chartMode = "countries"; // "countries" | "orgs"
@@ -742,12 +742,21 @@
     }
   }
 
-  async function loadOrgProfiles() {
-    if (orgProfilesCache) return orgProfilesCache;
-    const resp = await fetch("data/org_profiles.json");
-    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-    orgProfilesCache = await resp.json();
-    return orgProfilesCache;
+  function orgShardKey(orgId) {
+    let sum = 0;
+    const s = String(orgId || "");
+    for (let i = 0; i < s.length; i++) sum += s.charCodeAt(i);
+    return (sum % 16).toString(16);
+  }
+
+  async function loadOrgProfile(orgId) {
+    const skey = orgShardKey(orgId);
+    if (!orgShardCache.has(skey)) {
+      const resp = await fetch(`data/orgs/${skey}.json`);
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      orgShardCache.set(skey, await resp.json());
+    }
+    return orgShardCache.get(skey);
   }
 
   function closeOrgModal() {
@@ -767,7 +776,7 @@
     el("org-modal-body").innerHTML = `<p class="muted">Loading full Horizon Europe track record across all 24,628 grants...</p>`;
 
     try {
-      const store = await loadOrgProfiles();
+      const store = await loadOrgProfile(orgId);
       const org = store.organisations?.[orgId];
       if (!org) {
         el("org-modal-title").textContent = `Organisation #${orgId}`;

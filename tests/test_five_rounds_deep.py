@@ -276,10 +276,17 @@ class TestRound3DataIntegrityAndParsers(unittest.TestCase):
         self.assertIn("source_health_incidents_total", idx["summary"])
 
     def test_r3_org_profiles_integrity_and_horizon_totals(self) -> None:
-        org_store = json.loads((ROOT_DIR / "site" / "data" / "org_profiles.json").read_text(encoding="utf-8"))
-        orgs = org_store["organisations"]
+        orgs_dir = ROOT_DIR / "site" / "data" / "orgs"
+        shard_files = sorted(orgs_dir.glob("*.json"))
+        self.assertEqual(len(shard_files), 16, "Expected 16 sharded org profile files")
+        orgs: dict[str, Any] = {}
+        total_analyzed = 0
+        for sf in shard_files:
+            sd = json.loads(sf.read_text(encoding="utf-8"))
+            total_analyzed = sd["total_horizon_grants_analyzed"]
+            orgs.update(sd["organisations"])
         self.assertGreaterEqual(len(orgs), 1000)
-        self.assertEqual(org_store["total_horizon_grants_analyzed"], 24628)
+        self.assertEqual(total_analyzed, 24628)
 
         # Spot-check Fraunhofer (999984059) across all 24,628 grants
         fr = orgs["999984059"]

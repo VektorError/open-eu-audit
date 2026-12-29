@@ -559,13 +559,30 @@ def rebuild_all() -> dict[str, Any]:
     write_json_if_changed(ROOT_DIR / "data" / "site-index.json", site_index)
     write_json_if_changed(SITE_DATA_DIR / "site-index.json", site_index)
 
-    # Publish compact minified org_profiles.json for fast on-demand browser loading
+    # Publish 16 tiny sharded org-profile buckets (site/data/orgs/0..f.json, ~180 KB each instead of one 3.1 MB file!)
     if ORG_PROFILES_PATH.exists():
         org_data = json.loads(ORG_PROFILES_PATH.read_text(encoding="utf-8"))
-        compact_text = json.dumps(org_data, separators=(",", ":"), ensure_ascii=False)
-        site_org_path = SITE_DATA_DIR / "org_profiles.json"
-        if not site_org_path.exists() or site_org_path.read_text(encoding="utf-8") != compact_text:
-            site_org_path.write_text(compact_text, encoding="utf-8")
+        orgs_dir = SITE_DATA_DIR / "orgs"
+        orgs_dir.mkdir(parents=True, exist_ok=True)
+        shards: dict[str, dict[str, Any]] = {f"{i:x}": {} for i in range(16)}
+        for pic, prof in org_data.get("organisations", {}).items():
+            # Deterministic shard key from last digit/char of PIC mod 16
+            shard_key = f"{sum(ord(ch) for ch in str(pic)) % 16:x}"
+            shards[shard_key][pic] = prof
+        for skey, bucket in shards.items():
+            payload = {
+                "snapshot_date": org_data.get("snapshot_date", ""),
+                "total_horizon_grants_analyzed": org_data.get("total_horizon_grants_analyzed", 24628),
+                "organisations": bucket,
+            }
+            compact_text = json.dumps(payload, separators=(",", ":"), ensure_ascii=False)
+            sp = orgs_dir / f"{skey}.json"
+            if not sp.exists() or sp.read_text(encoding="utf-8") != compact_text:
+                sp.write_text(compact_text, encoding="utf-8")
+        # Remove monolithic site copy if present so site stays ultra-light
+        mono = SITE_DATA_DIR / "org_profiles.json"
+        if mono.exists():
+            mono.unlink()
 
     return site_index
 

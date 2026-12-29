@@ -33,9 +33,19 @@ def main() -> int:
     print("Rebuilding latest consensus and website data...")
     rebuild_all()
 
-    handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(SITE_DIR))
-    socketserver.TCPServer.allow_reuse_address = True
-    with socketserver.TCPServer(("127.0.0.1", args.port), handler) as httpd:
+    class QuietStaticHandler(http.server.SimpleHTTPRequestHandler):
+        def __init__(self, *h_args, **h_kwargs):
+            super().__init__(*h_args, directory=str(SITE_DIR), **h_kwargs)
+
+        def log_message(self, format: str, *args) -> None:
+            return  # keep local server fast under heavy concurrent traffic
+
+    class ThreadedHTTPServer(http.server.ThreadingHTTPServer):
+        allow_reuse_address = sys.platform != "win32"
+        daemon_threads = True
+        request_queue_size = 256
+
+    with ThreadedHTTPServer(("127.0.0.1", args.port), QuietStaticHandler) as httpd:
         url = f"http://127.0.0.1:{args.port}/"
         print(f"\nopen-eu-audit local preview running at: {url}")
         print("Press Ctrl+C to stop.\n")
