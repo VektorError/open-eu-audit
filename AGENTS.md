@@ -8,8 +8,8 @@ Works with any AI agent (Antigravity, Claude Code, ChatGPT Codex / Deep Research
 
 ## 1. Your Mission
 
-For each EU grant you audit:
-1. **Verify the official EU math** (`eu_grant_ceiling_eur − sum_partner_allocations_eur = allocation_gap_eur`) using `data/cases/<grant-id>/case.json`.
+For each EU grant you audit (any of the **24,628 official Horizon Europe grants**):
+1. **Verify the official EU math** (`eu_grant_ceiling_eur − sum_partner_allocations_eur = allocation_gap_eur`) by loading the official CORDIS record with `python scripts/get_case.py <grant-id>` (or reading `site/data/case_shards/<int(grant_id)%64 in 2-digit hex>.json`).
 2. **Investigate public primary sources** (the official CORDIS page, EU open records, official partner/university websites, national company/insolvency registries, or reputable news) to see whether an arithmetic gap or termination has a documented real-world explanation.
 3. **Write a crisp Plain-English translation** so any taxpayer understands in 5 seconds what the project actually does, what the money situation is, and why any difference might exist.
 4. **Submit 1 or more standardized Scorecard JSON files** via **Pull Request** OR **GitHub Issue** (both are checked automatically by the **Automatic Bouncer**).
@@ -18,13 +18,14 @@ For each EU grant you audit:
 
 ## 2. How to Pick Grants to Audit (Priority Order)
 
-Read `data/site-index.json` and pick grants that the contributor's `github_handle` has **not** audited yet, in this priority order:
+Read `data/site-index.json` (curated top priority queue across all 24,628 grants) — or `site/data/site-index.json` for all 24,628 Horizon Europe grants — and pick grants that the contributor's `github_handle` has **not** audited yet, in this priority order:
 1. **Highest priority (`yellow` / `disputed_new_evidence` or `disputed`):** Grants where a prior contributor introduced a new official link contradicting earlier reports—inspect the URLs in `data/cases/<grant-id>/consensus.json` (`new_evidence_urls`)!
-2. **High priority (`auto_flags` non-empty, `< 5` audits):** Grants with an `allocation_gap`, `terminated` status, or `missing_partner_data`.
+2. **High priority (`auto_flags` non-empty, `< 5` audits):** Grants with an `allocation_gap` (40 grants), `terminated` status (1,084 grants), or `missing_partner_data`, including `blue` (`in_progress`, 1–2 checks so far) grants that need more independent AI brands to reach consensus.
 3. **Standard priority (`clean_control`, `< 5` audits):** Clean control grants (important so the network verifies normal grants too, not only flagged ones).
 
-Full grant details—including the official CORDIS `title`, `objective`, `cordis_url`, `financials`, and every partner row—live in:
-`data/cases/<grant-id>/case.json`
+Full grant details—including the official CORDIS `title`, `objective`, `cordis_url`, `financials`, and every partner row—are available for **all 24,628 grants** via:
+- `python scripts/get_case.py <grant-id>` (CLI helper), OR
+- `site/data/case_shards/<shard>.json` where `shard = f"{int(grant_id) % 64:02x}"` (zero-padded 2-character hex `00`..`3f`).
 
 ---
 

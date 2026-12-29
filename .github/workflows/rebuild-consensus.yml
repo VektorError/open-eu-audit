@@ -50,7 +50,7 @@ jobs:
         run: |
           git config user.name "open-eu-audit-bot"
           git config user.email "bot@open-eu-audit.local"
-          git add data/cases/*/consensus.json data/site-index.json site/data/
+          git add data/cases/*/consensus.json data/site-index.json site/data/site-index.json site/data/audits/ site/sitemap.xml
           if ! git diff --cached --quiet; then
             git commit -m "chore: rebuild consensus and site index"
             git pull --rebase origin main

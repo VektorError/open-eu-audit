@@ -30,6 +30,7 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 CASES_DIR = ROOT_DIR / "data" / "cases"
 sys.path.insert(0, str(ROOT_DIR / "scripts"))
 
+from get_case import load_case  # noqa: E402
 from validate_scorecard import validate_scorecard_file  # noqa: E402
 from build_consensus import compute_case_consensus, rebuild_all  # noqa: E402
 from ingest_issue_submission import ingest_issue  # noqa: E402
@@ -108,7 +109,8 @@ def make_micro_bio_scorecard(
 class TestOpenEuAudit(unittest.TestCase):
     def setUp(self) -> None:
         self.test_files: list[Path] = []
-        self.micro_case = json.loads((CASES_DIR / "101083409" / "case.json").read_text(encoding="utf-8"))
+        self.micro_case = load_case("101083409")
+        assert self.micro_case is not None
 
     def tearDown(self) -> None:
         for f in self.test_files:
@@ -116,13 +118,16 @@ class TestOpenEuAudit(unittest.TestCase):
 
     def write_temp_audit(self, filename: str, payload: dict[str, Any]) -> Path:
         path = CASES_DIR / "101083409" / "audits" / filename
+        path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
         self.test_files.append(path)
         return path
 
-    def test_01_pilot_data_integrity(self) -> None:
-        case_files = list(CASES_DIR.glob("*/case.json"))
-        self.assertEqual(len(case_files), 100, "Pilot should contain 100 official Horizon Europe grants")
+    def test_01_full_horizon_catalog_integrity(self) -> None:
+        case_shards = sorted((ROOT_DIR / "site" / "data" / "case_shards").glob("*.json"))
+        self.assertEqual(len(case_shards), 64, "Expected 64 official Horizon Europe case shards")
+        total_grants = sum(len(json.loads(p.read_text(encoding="utf-8"))) for p in case_shards)
+        self.assertEqual(total_grants, 24628, "Full catalog should contain all 24,628 official Horizon Europe grants")
         fin = self.micro_case["financials"]
         self.assertAlmostEqual(fin["eu_grant_ceiling_eur"], 3924195.0, places=2)
         self.assertAlmostEqual(fin["sum_partner_allocations_eur"], 3373043.75, places=2)
@@ -178,14 +183,19 @@ class TestOpenEuAudit(unittest.TestCase):
         self.assertTrue(any("europa.eu" in e.lower() for e in errs), f"Expected europa.eu check, got: {errs}")
 
     def test_07_tiered_consensus_and_disputed_new_evidence(self) -> None:
-        # 5 bots all using SAME AI brand (openai) -> MUST stay Gray ("needs_checks")!
+        # 0 audits -> Gray ("unchecked")
+        c_zero = compute_case_consensus(self.micro_case, [], [])
+        self.assertEqual(c_zero["traffic_light"], "gray")
+        self.assertEqual(c_zero["consensus_level"], "unchecked")
+
+        # 5 bots all using SAME AI brand (openai) -> MUST stay Blue ("in_progress"), never consensus!
         same_brand_audits = [
             make_micro_bio_scorecard(f"bot-{i}", "openai", "gpt-4o-mini", submitted_at=f"2026-12-29T10:0{i}:00Z")
             for i in range(5)
         ]
         c_same = compute_case_consensus(self.micro_case, same_brand_audits, [])
-        self.assertEqual(c_same["traffic_light"], "gray")
-        self.assertEqual(c_same["consensus_level"], "needs_checks")
+        self.assertEqual(c_same["traffic_light"], "blue")
+        self.assertEqual(c_same["consensus_level"], "in_progress")
 
         # 3 different people across 2 AI brands -> Early Agreement (Red)
         early_audits = [
@@ -282,9 +292,9 @@ class TestOpenEuAudit(unittest.TestCase):
         # Clean up test file before rebuilding spotless site index
         accepted[0].unlink(missing_ok=True)
         idx = rebuild_all()
-        self.assertEqual(idx["summary"]["total_cases"], 100)
+        self.assertEqual(idx["summary"]["total_cases"], 24628)
         self.assertTrue((ROOT_DIR / "site" / "data" / "site-index.json").exists())
-        self.assertTrue((ROOT_DIR / "site" / "data" / "cases" / "101083409.json").exists())
+        self.assertTrue((ROOT_DIR / "site" / "data" / "audits" / "101083409.json").exists())
 
     def test_09_security_path_traversal_and_idempotent_rebuild(self) -> None:
         # Path traversal attempt in grant_id via GitHub Issue MUST be rejected cleanly

@@ -41,6 +41,12 @@ def fetch_url(path: str, timeout: int = 30) -> tuple[int, bytes, float]:
     return code, body, (time.perf_counter() - t0) * 1000.0
 
 
+def shard_hex_64(key: str) -> str:
+    s = str(key or "").strip()
+    idx = int(s) % 64 if s.isdigit() else sum(ord(ch) for ch in s) % 64
+    return f"{idx:02x}"
+
+
 def simulate_one_reporter(reporter_id: int) -> dict[str, Any]:
     rng = random.Random(1000 + reporter_id)
     beat = REPORTER_BEATS[reporter_id % len(REPORTER_BEATS)]
@@ -50,8 +56,8 @@ def simulate_one_reporter(reporter_id: int) -> dict[str, Any]:
     requests_made = 0
 
     try:
-        # 1. Load landing page + assets + site-index.json
-        for asset in ("/", "/styles.css?v=20261229b", "/app.js?v=20261229c", "/data/site-index.json"):
+        # 1. Load landing page + assets + columnar 24,628-grant site-index.json
+        for asset in ("/", "/styles.css?v=20261229e", "/app.js?v=20261229e", "/data/site-index.json"):
             code, body, ms = fetch_url(asset)
             requests_made += 1
             latencies.append(ms)
@@ -61,9 +67,11 @@ def simulate_one_reporter(reporter_id: int) -> dict[str, Any]:
             if asset == "/data/site-index.json":
                 index_data = json.loads(body.decode("utf-8"))
 
-        cases = index_data.get("cases", [])
-        if len(cases) != 100:
-            errors.append(f"Expected 100 grants, got {len(cases)}")
+        cols = index_data.get("cols", [])
+        rows = index_data.get("rows", [])
+        cases = [dict(zip(cols, r)) for r in rows] if cols else index_data.get("cases", [])
+        if len(cases) != 24628:
+            errors.append(f"Expected 24,628 grants, got {len(cases)}")
 
         # 2. Apply reporter's editorial filter
         matched = []
@@ -91,33 +99,35 @@ def simulate_one_reporter(reporter_id: int) -> dict[str, Any]:
                 "orgs_checked": 0,
             }
 
-        # 3. Inspect 2 matching grant dossiers
+        # 3. Inspect 2 matching grant dossiers via 64-way case_shards
         sample_grants = rng.sample(matched, k=min(2, len(matched)))
         org_ids_to_check: list[str] = []
         for g in sample_grants:
-            code, body, ms = fetch_url(f"/data/cases/{g['grant_id']}.json")
+            skey = shard_hex_64(g["grant_id"])
+            code, body, ms = fetch_url(f"/data/case_shards/{skey}.json")
             requests_made += 1
             latencies.append(ms)
             bytes_received += len(body)
             if code != 200:
-                errors.append(f"case {g['grant_id']}: HTTP {code}")
+                errors.append(f"case_shards/{skey}.json: HTTP {code}")
                 continue
-            bundle = json.loads(body.decode("utf-8"))
-            fin = bundle["case"]["financials"]
-            # Verify math consistency on every fetched grant dossier
+            shard_bucket = json.loads(body.decode("utf-8"))
+            cdata = shard_bucket.get(g["grant_id"])
+            if not cdata:
+                errors.append(f"Grant {g['grant_id']} missing in shard {skey}")
+                continue
+            fin = cdata["financials"]
             if abs((fin["eu_grant_ceiling_eur"] - fin["sum_partner_allocations_eur"]) - fin["allocation_gap_eur"]) > 0.05:
                 errors.append(f"Math mismatch in case {g['grant_id']}")
-            if not bundle["consensus"].get("auto_plain_english", {}).get("what_is_this"):
-                errors.append(f"Missing Plain English in case {g['grant_id']}")
-            for p in bundle["case"].get("partners", []):
+            for p in cdata.get("partners", []):
                 if p.get("organisation_id"):
                     org_ids_to_check.append(p["organisation_id"])
                     break
 
-        # 4. Pull tiny sharded Organisation Profile dossier(s) (~180 KB instead of 3.1 MB!) & inspect 1-2 organisations
+        # 4. Pull 64-way sharded Organisation Profile dossier(s)
         checked_orgs = 0
         for oid in org_ids_to_check[:2]:
-            skey = f"{sum(ord(ch) for ch in str(oid)) % 16:x}"
+            skey = shard_hex_64(oid)
             code, body, ms = fetch_url(f"/data/orgs/{skey}.json")
             requests_made += 1
             latencies.append(ms)

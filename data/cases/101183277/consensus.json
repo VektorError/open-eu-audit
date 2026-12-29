@@ -1,21 +1,23 @@
 {
   "grant_id": "101183277",
-  "updated_utc": "2026-12-29T19:44:32.156889Z",
-  "traffic_light": "gray",
-  "consensus_level": "needs_checks",
-  "label": "Needs Checks",
-  "reason": "No AI scorecards submitted yet.",
-  "leading_status": null,
-  "top_category": null,
-  "total_audits": 0,
-  "unique_contributors": 0,
-  "unique_ai_brands": 0,
-  "ai_brands_used": [],
+  "updated_utc": "2026-12-29T21:12:53.794876Z",
+  "traffic_light": "blue",
+  "consensus_level": "in_progress",
+  "label": "In Progress (1 AI check)",
+  "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+  "leading_status": "explained",
+  "top_category": "clean_match",
+  "total_audits": 1,
+  "unique_contributors": 1,
+  "unique_ai_brands": 1,
+  "ai_brands_used": [
+    "meta_llama"
+  ],
   "status_breakdown": {
     "explained": {
-      "count": 0,
-      "unique_contributors": 0,
-      "unique_ai_brands": 0
+      "count": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1
     },
     "unexplained_anomaly": {
       "count": 0,
@@ -41,6 +43,15 @@
     "whats_the_issue": "All €448.01M matches the listed partner amounts cleanly on the public EU spreadsheet.",
     "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
   },
-  "ai_plain_english": null,
+  "ai_plain_english": {
+    "source": "ai_scorecard",
+    "contributor": "qa-good-user",
+    "ai_brand": "meta_llama",
+    "ai_model": "llama-3.3-70b",
+    "status": "explained",
+    "what_is_this": "A European pilot factory developing ultra-advanced computer chips smaller than 2 nanometers.",
+    "whats_the_issue": "All €700.00M matches the listed partner shares cleanly with zero gap on the public EU spreadsheet.",
+    "why_might_that_happen": "Partner shares add up exactly to the maximum EU grant ceiling with no unexplained arithmetic difference."
+  },
   "disputed_plain_english": null
 }

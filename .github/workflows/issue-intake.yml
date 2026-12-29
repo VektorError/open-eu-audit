@@ -62,7 +62,7 @@ jobs:
           python3 scripts/build_consensus.py
           git config user.name "open-eu-audit-bot"
           git config user.email "bot@open-eu-audit.local"
-          git add data/cases/ data/site-index.json data/source_health_log.json site/data/
+          git add data/cases/ data/site-index.json data/source_health_log.json site/data/site-index.json site/data/audits/ site/sitemap.xml
           if ! git diff --cached --quiet; then
             if [ "$EXIT_CODE" = "0" ] || [ "$EXIT_CODE" = "1" ]; then
               git commit -m "audit: accept scorecard(s) from @${ISSUE_AUTHOR} (issue #${ISSUE_NUMBER})"

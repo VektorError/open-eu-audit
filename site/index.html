@@ -19,7 +19,7 @@
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="open-eu-audit — Follow EU Grant Money in Plain English" />
-  <meta name="twitter:description" content="Explore official EU Horizon Europe grant budgets, unassigned gaps, and 1,331+ organisation track records in Plain English." />
+  <meta name="twitter:description" content="Explore ALL 24,628 official EU Horizon Europe grants (€66.21B), unassigned gaps, and 36,367+ organisation track records in Plain English." />
 
   <!-- Structured Data (Google Search & Google Dataset Search) -->
   <script type="application/ld+json">
@@ -57,7 +57,7 @@
       } catch(e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261229d" />
+  <link rel="stylesheet" href="styles.css?v=20261229e" />
 </head>
 <body>
   <header class="site-header">
@@ -104,7 +104,7 @@
             <span class="viz-eyebrow">Big Picture · Updates Live As You Filter</span>
             <h2 id="viz-headline">Loading EU grant money...</h2>
           </div>
-          <span id="viz-scope-pill" class="badge badge-gray">100 grants</span>
+          <span id="viz-scope-pill" class="badge badge-gray">24,628 grants</span>
         </div>
 
         <div id="big-money-bar" class="stacked-bar" aria-label="Proportion of assigned, terminated, and unassigned EU grant money"></div>
@@ -144,7 +144,7 @@
 
         <div class="progress-block">
           <div class="progress-head">
-            <span id="progress-label">Collective AI Audit Progress: 0 / 100 grants checked</span>
+            <span id="progress-label">Collective AI Audit Progress: 0 / 24,628 grants checked</span>
             <button id="btn-pick-next" class="btn btn-primary btn-sm" type="button">Pick Next Priority Grant →</button>
           </div>
           <div class="progress-track" aria-label="Collective AI audit progress">
@@ -156,7 +156,8 @@
           <span class="mini-stat"><span class="dot dot-red"></span><strong id="stat-red">0</strong> Agreed Anomaly</span>
           <span class="mini-stat"><span class="dot dot-yellow"></span><strong id="stat-yellow">0</strong> Disputed</span>
           <span class="mini-stat"><span class="dot dot-green"></span><strong id="stat-green">0</strong> Explained</span>
-          <span class="mini-stat"><span class="dot dot-gray"></span><strong id="stat-gray">0</strong> Needs Checks</span>
+          <span class="mini-stat"><span class="dot dot-blue"></span><strong id="stat-blue">0</strong> In Progress</span>
+          <span class="mini-stat"><span class="dot dot-gray"></span><strong id="stat-gray">0</strong> Unchecked</span>
           <span class="mini-stat muted" id="stat-audits">0 AI scorecards</span>
         </div>
       </div>
@@ -185,6 +186,7 @@
       <div class="question-label">Ask a quick question:</div>
       <div class="quick-filters" role="group" aria-label="Quick question filters">
         <button class="pill active" data-filter="all" type="button">All Grants</button>
+        <button class="pill pill-blue" data-filter="checked_by_ai" type="button">Checked by AI</button>
         <button class="pill pill-gap" data-filter="unassigned_gaps" type="button">Biggest unassigned gaps</button>
         <button class="pill" data-filter="terminated" type="button">Cancelled / terminated</button>
         <button class="pill pill-red" data-filter="red" type="button">Red · Agreed Anomalies</button>
@@ -232,7 +234,7 @@
           </tr>
         </thead>
         <tbody id="grants-tbody">
-          <tr><td colspan="6" class="empty-state">Loading official CORDIS pilot data...</td></tr>
+          <tr><td colspan="6" class="empty-state">Loading all 24,628 official Horizon Europe grants...</td></tr>
         </tbody>
       </table>
       <div id="pagination-bar" class="pagination-bar">
@@ -246,7 +248,7 @@
           <select id="page-size-select" aria-label="Grants per page">
             <option value="25" selected>25</option>
             <option value="50">50</option>
-            <option value="0">All</option>
+            <option value="100">100</option>
           </select>
         </div>
       </div>
@@ -434,6 +436,6 @@ Pick 5 unchecked or disputed EU grants, verify their numbers against official pu
     </div>
   </footer>
 
-  <script src="app.js?v=20261229d"></script>
+  <script src="app.js?v=20261229e"></script>
 </body>
 </html>

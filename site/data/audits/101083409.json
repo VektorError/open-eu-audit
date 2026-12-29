@@ -1,0 +1,125 @@
+{
+  "grant_id": "101083409",
+  "consensus": {
+    "grant_id": "101083409",
+    "updated_utc": "2026-12-29T21:14:22.775973Z",
+    "traffic_light": "blue",
+    "consensus_level": "in_progress",
+    "label": "In Progress (1 AI check)",
+    "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+    "leading_status": "explained",
+    "top_category": "grant_amendment_or_unused_ceiling",
+    "total_audits": 1,
+    "unique_contributors": 1,
+    "unique_ai_brands": 1,
+    "ai_brands_used": [
+      "google"
+    ],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 1,
+        "unique_contributors": 1,
+        "unique_ai_brands": 1
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0,
+    "auto_plain_english": {
+      "source": "plain_english_catalog",
+      "topic": "Clean Energy",
+      "what_is_this": "Building a compact wood-pellet gasification, fuel-cell, and solar-panel power unit so apartment buildings can generate their own heat and electricity.",
+      "who_got_the_money": "Up to €3.92M promised across 6 organisation(s) in 5 country/countries, led by BIOS BIOENERGIESYSTEME GMBH (Austria).",
+      "whats_the_issue": "The EU promised up to €3.92M, but listed partners add up to €3.37M — leaving €551k (14.04%) not assigned to anyone on the public list.",
+      "why_might_that_happen": "Possible normal reasons: 1 partner(s) show €0 EU money because their own country (like Switzerland or the UK) pays them separately; or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
+    },
+    "ai_plain_english": {
+      "source": "ai_scorecard",
+      "contributor": "VektorError",
+      "ai_brand": "google",
+      "ai_model": "Gemini Pro",
+      "status": "insufficient_evidence",
+      "what_is_this": "Building a compact wood-gas, fuel-cell, and solar energy unit so apartment buildings can produce nearly all of their own heat and electricity with very low emissions.",
+      "whats_the_issue": "The EU grant ceiling is €3.92 million, but the five EU-funded partners add up to €3.37 million—leaving €551,151 (14.0%) unassigned in the public partner list.",
+      "why_might_that_happen": "The sixth partner is a Swiss fuel-cell company listed at €0 EU funding because Swiss participants receive national funding instead. Public records do not publish the detailed budget amendment needed to confirm if that explains the entire gap."
+    },
+    "disputed_plain_english": null
+  },
+  "audits": [
+    {
+      "schema_version": "1.0",
+      "grant_id": "101083409",
+      "programme": "HORIZON",
+      "snapshot_date": "2026-12-29",
+      "submitted_at": "2026-12-29T20:55:00Z",
+      "contributor": {
+        "github_handle": "VektorError",
+        "submission_method": "manual_pr"
+      },
+      "ai": {
+        "brand": "google",
+        "model": "Gemini Pro",
+        "prompt_version": "1.0"
+      },
+      "math_check": {
+        "eu_grant_ceiling_eur": 3924195.0,
+        "sum_partner_allocations_eur": 3373043.75,
+        "allocation_gap_eur": 551151.25,
+        "partner_row_count": 6,
+        "verdict": "reproduced"
+      },
+      "assessment": {
+        "status": "insufficient_evidence",
+        "category": "grant_amendment_or_unused_ceiling",
+        "confidence": "medium",
+        "summary": "Official EU CORDIS records for Horizon Europe Research and Innovation Action 101083409 (Micro-Bio-CHP, coordinated by BIOS Bioenergiesysteme GmbH, 2022-10-01 to 2026-03-31) list a maximum EU grant ceiling of €3,924,195.00, while the 6 listed partner rows sum to €3,373,043.75 (BIOS €1,546,605.00, Fraunhofer €1,035,272.50, Wuppertal Institut €316,740.00, HYSYTECH €312,796.25, CATATOR €161,630.00, and INERGIO Technologies SA €0.00), reproducing an exact arithmetic difference of €551,151.25 (14.04%). Public consortium records (microbiochp-project.eu and the Wuppertal Institute's March 25, 2026 Final Workshop announcement) confirm that the project operated normally through its scheduled March 2026 completion, tested the prototype system in a dedicated facility, and retained all six consortium partners without termination. Structurally, INERGIO Technologies SA (Lausanne, Switzerland) participates as a non-EU Associated Partner listed at €0 EU contribution under a 2021-call grant (HORIZON-CL5-2021-D3-03-08), meaning Swiss participation was funded via Swiss national channels rather than direct EU payouts. While a €551,151.25 gap between the headline ceiling and EU beneficiary sum is consistent with either a Swiss associated-partner budget remaining in the header ceiling or an unallocated/amended EU ceiling adjustment, no public EU amendment annex or Swiss funding table explicitly reconciles that exact euro amount. The €3.92M figure is a maximum ceiling, not verified cash spent.",
+        "limitations": "Neither CORDIS nor the project website publishes Grant Agreement Annex 2 budget tables, any grant amendments, final disbursed EU payments, or the exact Swiss federal grant amount awarded to INERGIO Technologies SA to reconcile the €551,151.25 difference."
+      },
+      "plain_english": {
+        "what_is_this": "Building a compact wood-gas, fuel-cell, and solar energy unit so apartment buildings can produce nearly all of their own heat and electricity with very low emissions.",
+        "whats_the_issue": "The EU grant ceiling is €3.92 million, but the five EU-funded partners add up to €3.37 million—leaving €551,151 (14.0%) unassigned in the public partner list.",
+        "why_might_that_happen": "The sixth partner is a Swiss fuel-cell company listed at €0 EU funding because Swiss participants receive national funding instead. Public records do not publish the detailed budget amendment needed to confirm if that explains the entire gap."
+      },
+      "sources": [
+        {
+          "url": "https://cordis.europa.eu/project/id/101083409/en",
+          "title": "CORDIS Official Project Fact Sheet — Micro-Bio-CHP (101083409)",
+          "source_type": "official_eu",
+          "accessed_date": "2026-12-29"
+        },
+        {
+          "url": "https://microbiochp-project.eu/project",
+          "title": "Micro-Bio-CHP Official Project Overview",
+          "source_type": "official_external_record",
+          "accessed_date": "2026-12-29"
+        },
+        {
+          "url": "https://microbiochp-project.eu/consortium",
+          "title": "Micro-Bio-CHP Official Consortium Partner List",
+          "source_type": "official_external_record",
+          "accessed_date": "2026-12-29"
+        },
+        {
+          "url": "https://wupperinst.org/en/a/wi/a/s/ad/9234/",
+          "title": "Wuppertal Institute — Final Workshop of the Micro-Bio-CHP Project (25 March 2026)",
+          "source_type": "official_external_record",
+          "accessed_date": "2026-12-29"
+        }
+      ]
+    }
+  ],
+  "replies": [],
+  "source_incidents": []
+}

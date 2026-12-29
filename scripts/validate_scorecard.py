@@ -31,6 +31,9 @@ from typing import Any
 ROOT_DIR = Path(__file__).resolve().parent.parent
 CASES_DIR = ROOT_DIR / "data" / "cases"
 SOURCE_HEALTH_LOG_PATH = ROOT_DIR / "data" / "source_health_log.json"
+if str(ROOT_DIR / "scripts") not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR / "scripts"))
+from get_case import load_case  # noqa: E402
 DEFAULT_LINK_TIMEOUT_SECONDS = 90
 DEFAULT_LINK_RETRIES = 2
 MAX_HEALTH_LOG_ENTRIES = 500
@@ -304,12 +307,12 @@ def validate_scorecard_file(
             f"Scorecard must be placed inside data/cases/{grant_id}/audits/ (found in {scorecard_path.parent})"
         )
 
-    case_path = CASES_DIR / grant_id / "case.json"
-    if not case_path.exists():
-        errors.append(f"Grant '{grant_id}' does not exist in data/cases/{grant_id}/case.json")
+    case_data = load_case(grant_id)
+    if not case_data:
+        errors.append(
+            f"Grant '{grant_id}' does not exist in official EU catalog (site/data/case_shards/ or data/cases/{grant_id}/case.json)"
+        )
         return errors
-
-    case_data = json.loads(case_path.read_text(encoding="utf-8"))
 
     # 2. Contributor validation + anti-spam
     contributor = data.get("contributor")

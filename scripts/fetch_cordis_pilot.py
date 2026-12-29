@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 Download official Horizon Europe open data from the European Commission's
-CORDIS portal and generate clean, deterministic case.json files.
+CORDIS portal and generate the ultra-fast sharded catalog covering ALL
+24,628 Horizon Europe grants and 36,367+ organisations.
 
 Source: https://cordis.europa.eu/data/cordis-HORIZONprojects-csv.zip
 Zero external dependencies (Python 3 standard library only).
@@ -14,6 +15,7 @@ import csv
 import hashlib
 import io
 import json
+import re
 import sys
 import urllib.request
 import zipfile
@@ -28,9 +30,55 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 RAW_CACHE_DIR = ROOT_DIR / "data" / "raw_cache"
 SNAPSHOTS_DIR = ROOT_DIR / "data" / "snapshots"
 CASES_DIR = ROOT_DIR / "data" / "cases"
+SITE_DATA_DIR = ROOT_DIR / "site" / "data"
+CASE_SHARDS_DIR = SITE_DATA_DIR / "case_shards"
+ORG_SHARDS_DIR = SITE_DATA_DIR / "orgs"
+PLAIN_ENGLISH_CATALOG_PATH = ROOT_DIR / "data" / "plain_english_catalog.json"
 
-# Ensure our flagship verification case is always included in the pilot if present
-PINNED_PILOT_IDS = ["101083409"]
+NUM_SHARDS = 64
+
+TOPIC_RULES: list[tuple[str, re.Pattern[str]]] = [
+    ("Health & Medicine", re.compile(r"\b(cancer|health|medic|clinical|disease|virus|viral|brain|neuro|alzheimer|patient|hospital|pharma|drug|therap|vaccin|pandemic|biomed|cell|gene|genom|immuno|cardiac|heart|mental|biolog|diagnos|infecti|oncolog)\b", re.I)),
+    ("Clean Energy", re.compile(r"\b(energy|solar|wind|photovoltaic|battery|batteries|hydrogen|fusion|nuclear|grid|renewable|geothermal|biomass|biogas|biomethane|electrif|power plant|fuel cell|euratom|heat pump|microgrid)\b", re.I)),
+    ("Chips, AI & Cyber", re.compile(r"\b(semiconductor|chip|chips|photonic|quantum|artificial intelligence|\bai\b|machine learning|cyber|cloud|iot|computing|software|algorithm|robot|autonomous|5g|6g|data space|digital twin|microelectron|neuromorphic|blockchain)\b", re.I)),
+    ("Space & Satellites", re.compile(r"\b(space|satellite|orbit|earth observation|copernicus|galileo|aerospace|astrophys|astronomy|rocket|lunar|mars|gnss)\b", re.I)),
+    ("Transport & Aviation", re.compile(r"\b(aviation|aircraft|maritime|shipping|vessel|rail|railway|mobility|transport|vehicle|electric car|urban mobility|logistics|traffic|airport|port|autonomous driving)\b", re.I)),
+    ("Food & Farming", re.compile(r"\b(food|farm|agricult|crop|soil|livestock|aquaculture|fisheries|nutrition|agrifood|fertilis|agroecolog|dairy|harvest|plant breeding)\b", re.I)),
+    ("Climate & Nature", re.compile(r"\b(climate|biodivers|ecosystem|forest|ocean|marine|water|flood|drought|circular economy|recycl|waste|pollution|carbon|co2|emission|plastic|sustainab|environment|green deal|nature)\b", re.I)),
+    ("Industry & Materials", re.compile(r"\b(manufactur|industrial|steel|cement|material|polymer|alloy|composite|3d printing|additive|laser|mining|raw material|chemical|catalyst|nanomat|textile|construction|building|factory|sme)\b", re.I)),
+]
+
+
+def classify_topic(title: str, keywords: str, topics_code: str, catalog_entry: dict[str, str] | None = None) -> str:
+    if catalog_entry and catalog_entry.get("topic"):
+        return catalog_entry["topic"]
+    tc = (topics_code or "").upper()
+    if "HLTH" in tc or "HEALTH" in tc:
+        return "Health & Medicine"
+    if "EURATOM" in tc or "CL5" in tc and "D3" in tc:
+        return "Clean Energy"
+    if "CL5" in tc and ("D5" in tc or "D6" in tc):
+        return "Transport & Aviation"
+    if "CL6" in tc:
+        return "Climate & Nature"
+    if "CL4" in tc and ("DIGITAL" in tc or "DATA" in tc or "HUMAN" in tc):
+        return "Chips, AI & Cyber"
+    if "CL4" in tc and "SPACE" in tc:
+        return "Space & Satellites"
+    hay = f"{title} {keywords}"
+    for label, pattern in TOPIC_RULES:
+        if pattern.search(hay):
+            return label
+    return "Science & Society"
+
+
+def shard_hex(key: str, num_shards: int = NUM_SHARDS) -> str:
+    s = str(key or "").strip()
+    if s.isdigit():
+        idx = int(s) % num_shards
+    else:
+        idx = sum(ord(ch) for ch in s) % num_shards
+    return f"{idx:02x}"
 
 
 def parse_euro(value: str | None) -> Decimal:
@@ -39,11 +87,9 @@ def parse_euro(value: str | None) -> Decimal:
     cleaned = value.strip().replace("\u00a0", "").replace(" ", "")
     if not cleaned:
         return Decimal("0.00")
-    # Handle European decimal commas (e.g. "1546605,50") vs standard dots
     if "," in cleaned and "." not in cleaned:
         cleaned = cleaned.replace(",", ".")
     elif "," in cleaned and "." in cleaned:
-        # e.g. "1.234,56" -> "1234.56"
         if cleaned.rfind(",") > cleaned.rfind("."):
             cleaned = cleaned.replace(".", "").replace(",", ".")
         else:
@@ -76,13 +122,19 @@ def download_cordis_zip(dest_path: Path, force: bool = False) -> tuple[Path, str
 def open_csv_from_zip(zf: zipfile.ZipFile, filename: str) -> csv.DictReader:
     raw = zf.read(filename)
     text = raw.decode("utf-8-sig", errors="replace")
-    # CORDIS CSVs are semicolon-delimited
     first_line = text.splitlines()[0] if text else ""
     delimiter = ";" if first_line.count(";") >= first_line.count(",") else ","
     return csv.DictReader(io.StringIO(text), delimiter=delimiter)
 
 
-def build_cases_from_zip(zip_path: Path, snapshot_date: str) -> list[dict[str, Any]]:
+def build_cases_from_zip(zip_path: Path, snapshot_date: str) -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
+    catalog = {}
+    if PLAIN_ENGLISH_CATALOG_PATH.exists():
+        try:
+            catalog = json.loads(PLAIN_ENGLISH_CATALOG_PATH.read_text(encoding="utf-8"))
+        except Exception:
+            catalog = {}
+
     with zipfile.ZipFile(zip_path, "r") as zf:
         names = {Path(n).name.lower(): n for n in zf.namelist()}
         project_file = names.get("project.csv")
@@ -91,37 +143,76 @@ def build_cases_from_zip(zip_path: Path, snapshot_date: str) -> list[dict[str, A
             raise RuntimeError(f"Expected project.csv and organization.csv in {zip_path}, found: {zf.namelist()}")
 
         orgs_by_project: dict[str, list[dict[str, Any]]] = defaultdict(list)
+        org_meta: dict[str, dict[str, Any]] = {}
+
         for row in open_csv_from_zip(zf, org_file):
             pid = (row.get("projectID") or "").strip()
             if not pid:
                 continue
+            pic = (row.get("organisationID") or "").strip()
             net_ec = parse_euro(row.get("netEcContribution"))
             ec_contrib = parse_euro(row.get("ecContribution"))
             total_cost = parse_euro(row.get("totalCost"))
             end_part = (row.get("endOfParticipation") or "false").strip().lower() == "true"
             is_sme = (row.get("SME") or "false").strip().lower() == "true"
-            orgs_by_project[pid].append(
-                {
-                    "organisation_id": (row.get("organisationID") or "").strip(),
-                    "name": (row.get("name") or "").strip(),
-                    "short_name": (row.get("shortName") or "").strip(),
-                    "vat_number": (row.get("vatNumber") or "").strip(),
-                    "sme": is_sme,
-                    "activity_type": (row.get("activityType") or "").strip().upper(),
-                    "street": (row.get("street") or "").strip(),
-                    "post_code": (row.get("postCode") or "").strip(),
-                    "city": (row.get("city") or "").strip(),
-                    "country": (row.get("country") or "").strip(),
-                    "geolocation": (row.get("geolocation") or "").strip(),
-                    "role": (row.get("role") or "").strip(),
-                    "end_of_participation": end_part,
-                    "net_ec_contribution_eur": float(net_ec),
-                    "ec_contribution_eur": float(ec_contrib),
-                    "total_cost_eur": float(total_cost),
-                    "organization_url": (row.get("organizationURL") or "").strip(),
-                    "contact_form": (row.get("contactForm") or "").strip(),
-                }
-            )
+            act_type = (row.get("activityType") or "").strip().upper()
+            name = (row.get("name") or "").strip()
+            country = (row.get("country") or "").strip().upper()
+            city = (row.get("city") or "").strip()
+
+            if pic:
+                if pic not in org_meta:
+                    org_meta[pic] = {
+                        "organisation_id": pic,
+                        "name": name,
+                        "short_name": (row.get("shortName") or "").strip(),
+                        "vat_number": (row.get("vatNumber") or "").strip(),
+                        "sme": is_sme,
+                        "activity_type": act_type,
+                        "street": (row.get("street") or "").strip(),
+                        "post_code": (row.get("postCode") or "").strip(),
+                        "city": city,
+                        "country": country,
+                        "geolocation": (row.get("geolocation") or "").strip(),
+                        "organization_url": (row.get("organizationURL") or "").strip(),
+                    }
+                else:
+                    m = org_meta[pic]
+                    for field, col in (
+                        ("short_name", "shortName"),
+                        ("vat_number", "vatNumber"),
+                        ("activity_type", "activityType"),
+                        ("street", "street"),
+                        ("post_code", "postCode"),
+                        ("city", "city"),
+                        ("geolocation", "geolocation"),
+                        ("organization_url", "organizationURL"),
+                    ):
+                        if not m.get(field) and (row.get(col) or "").strip():
+                            m[field] = (row.get(col) or "").strip()
+                    if is_sme:
+                        m["sme"] = True
+
+            # Keep per-grant partner entry ultra-lean (full address/VAT/map live in org shards!)
+            p_entry: dict[str, Any] = {
+                "organisation_id": pic,
+                "name": name,
+                "country": country,
+                "role": (row.get("role") or "").strip(),
+                "net_ec_contribution_eur": float(net_ec),
+                "total_cost_eur": float(total_cost),
+            }
+            if city:
+                p_entry["city"] = city
+            if is_sme:
+                p_entry["sme"] = True
+            if act_type:
+                p_entry["activity_type"] = act_type
+            if end_part:
+                p_entry["end_of_participation"] = True
+            if ec_contrib != net_ec:
+                p_entry["ec_contribution_eur"] = float(ec_contrib)
+            orgs_by_project[pid].append(p_entry)
 
         cases: list[dict[str, Any]] = []
         for row in open_csv_from_zip(zf, project_file):
@@ -142,7 +233,7 @@ def build_cases_from_zip(zip_path: Path, snapshot_date: str) -> list[dict[str, A
             gap = (ceiling - sum_partners).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
             gap_pct = float((gap / ceiling * Decimal("100")).quantize(Decimal("0.01"))) if ceiling > 0 else 0.0
 
-            ended_count = sum(1 for p in partners if p["end_of_participation"])
+            ended_count = sum(1 for p in partners if p.get("end_of_participation"))
             zero_assoc_count = sum(
                 1
                 for p in partners
@@ -165,21 +256,30 @@ def build_cases_from_zip(zip_path: Path, snapshot_date: str) -> list[dict[str, A
             if ended_count > 0:
                 info_notes.append(f"{ended_count} organisation entry marked endOfParticipation=true")
 
+            title = (row.get("title") or "").strip()
+            keywords = (row.get("keywords") or "").strip()
+            topics_code = (row.get("topics") or "").strip()
+            objective = (row.get("objective") or "").strip()
+            if len(objective) > 650:
+                objective = objective[:647].rsplit(" ", 1)[0] + "..."
+
+            topic_label = classify_topic(title, keywords, topics_code, catalog.get(pid))
+
             cases.append(
                 {
                     "grant_id": pid,
                     "programme": "HORIZON",
                     "acronym": (row.get("acronym") or pid).strip(),
-                    "title": (row.get("title") or "").strip(),
-                    "objective": (row.get("objective") or "").strip(),
-                    "keywords": (row.get("keywords") or "").strip(),
+                    "title": title,
+                    "objective": objective,
+                    "topic": topic_label,
                     "status": status,
                     "start_date": (row.get("startDate") or "").strip(),
                     "end_date": (row.get("endDate") or "").strip(),
                     "ec_signature_date": (row.get("ecSignatureDate") or "").strip(),
                     "framework_programme": (row.get("frameworkProgramme") or "HORIZON").strip(),
                     "funding_scheme": (row.get("fundingScheme") or "").strip(),
-                    "topics": (row.get("topics") or "").strip(),
+                    "topics": topics_code,
                     "cordis_url": f"https://cordis.europa.eu/project/id/{pid}/en",
                     "snapshot_date": snapshot_date,
                     "coordinator": {
@@ -205,89 +305,7 @@ def build_cases_from_zip(zip_path: Path, snapshot_date: str) -> list[dict[str, A
                     "partners": partners,
                 }
             )
-        return cases
-
-
-def select_smart_pilot(all_cases: list[dict[str, Any]], limit: int) -> list[dict[str, Any]]:
-    if limit <= 0 or limit >= len(all_cases):
-        return sorted(all_cases, key=lambda c: -c["financials"]["eu_grant_ceiling_eur"])
-
-    by_id = {c["grant_id"]: c for c in all_cases}
-    selected: dict[str, tuple[str, dict[str, Any]]] = {}
-
-    def add_case(case: dict[str, Any], bucket: str) -> bool:
-        gid = case["grant_id"]
-        if gid in selected or len(selected) >= limit:
-            return False
-        case["pilot_bucket"] = bucket
-        selected[gid] = (bucket, case)
-        return True
-
-    # 1. Pinned flagship cases (e.g., Micro-Bio-CHP 101083409)
-    for pid in PINNED_PILOT_IDS:
-        if pid in by_id:
-            add_case(by_id[pid], "math_gap")
-
-    # 2. Math-gap cases (largest absolute gaps with meaningful ceilings, up to 35% of pilot)
-    gap_target = max(1, int(limit * 0.35))
-    gap_candidates = [
-        c
-        for c in all_cases
-        if "allocation_gap" in c["auto_screening"]["flags"]
-        and c["financials"]["partner_row_count"] > 0
-        and c["financials"]["eu_grant_ceiling_eur"] >= 500_000
-    ]
-    gap_candidates.sort(key=lambda c: -abs(c["financials"]["allocation_gap_eur"]))
-    added = sum(1 for b, _ in selected.values() if b == "math_gap")
-    for c in gap_candidates:
-        if added >= gap_target:
-            break
-        if add_case(c, "math_gap"):
-            added += 1
-
-    # 3. Terminated grants (largest ceilings first, up to 25% of pilot)
-    term_target = max(1, int(limit * 0.25))
-    term_candidates = [c for c in all_cases if "terminated" in c["auto_screening"]["flags"]]
-    term_candidates.sort(key=lambda c: -c["financials"]["eu_grant_ceiling_eur"])
-    added = 0
-    for c in term_candidates:
-        if added >= term_target:
-            break
-        if add_case(c, "terminated"):
-            added += 1
-
-    # 4. Largest EU grants by budget ceiling (up to 20% of pilot)
-    top_target = max(1, int(limit * 0.20))
-    top_candidates = sorted(all_cases, key=lambda c: -c["financials"]["eu_grant_ceiling_eur"])
-    added = 0
-    for c in top_candidates:
-        if added >= top_target:
-            break
-        if add_case(c, "top_budget"):
-            added += 1
-
-    # 5. Clean control grants (exact arithmetic match, non-terminated, reproducible deterministic sample)
-    clean_candidates = [
-        c
-        for c in all_cases
-        if not c["auto_screening"]["flags"]
-        and c["financials"]["eu_grant_ceiling_eur"] >= 1_000_000
-        and c["financials"]["partner_row_count"] >= 3
-        and abs(c["financials"]["allocation_gap_eur"]) <= 1.0
-    ]
-    clean_candidates.sort(key=lambda c: hashlib.sha256(c["grant_id"].encode("utf-8")).hexdigest())
-    for c in clean_candidates:
-        if len(selected) >= limit:
-            break
-        add_case(c, "clean_control")
-
-    # Fill any remaining slots if needed
-    for c in top_candidates:
-        if len(selected) >= limit:
-            break
-        add_case(c, "top_budget")
-
-    return [pair[1] for pair in selected.values()]
+        return cases, org_meta
 
 
 def normalize_address_key(street: str, post_code: str, city: str, country: str) -> str:
@@ -300,29 +318,18 @@ def normalize_address_key(street: str, post_code: str, city: str, country: str) 
     return f"{ct}|{pc}|{c}|{s}"
 
 
-def build_org_profiles(
+def build_all_org_profiles(
     all_cases: list[dict[str, Any]],
-    pilot_cases: list[dict[str, Any]],
+    org_meta: dict[str, dict[str, Any]],
     snapshot_date: str,
-) -> dict[str, Any]:
-    """
-    Build rich, factual Horizon Europe track-record profiles across ALL 24,628 grants
-    for every organisation (PIC) appearing in the selected pilot grants.
-    """
-    pilot_ids = {c["grant_id"] for c in pilot_cases}
-    target_pics: set[str] = set()
-    pilot_grants_by_pic: dict[str, list[str]] = defaultdict(list)
-    for c in pilot_cases:
-        for p in c.get("partners", []):
-            pic = p.get("organisation_id", "")
-            if pic:
-                target_pics.add(pic)
-                if c["grant_id"] not in pilot_grants_by_pic[pic]:
-                    pilot_grants_by_pic[pic].append(c["grant_id"])
-
-    # Index all distinct organisations by normalized address across ALL 24,628 Horizon Europe grants
+) -> dict[str, dict[str, Any]]:
+    """Build complete Horizon Europe profiles across ALL 24,628 grants for EVERY organisation."""
     orgs_by_addr: dict[str, dict[str, str]] = defaultdict(dict)
-    org_meta: dict[str, dict[str, Any]] = {}
+    for pic, meta in org_meta.items():
+        akey = normalize_address_key(meta["street"], meta["post_code"], meta["city"], meta["country"])
+        if akey and pic not in orgs_by_addr[akey]:
+            orgs_by_addr[akey][pic] = meta["name"]
+
     org_stats: dict[str, dict[str, Any]] = defaultdict(
         lambda: {
             "grant_ids": set(),
@@ -333,7 +340,6 @@ def build_org_profiles(
             "cost_sum": 0.0,
             "yearly": defaultdict(float),
             "co_partners": defaultdict(int),
-            "partner_info": {},
             "grants_list": [],
         }
     )
@@ -343,48 +349,13 @@ def build_org_profiles(
         year = (c.get("start_date") or c.get("ec_signature_date") or "")[:4]
         is_term = c.get("status") == "TERMINATED"
         partners = c.get("partners", [])
+        distinct_pics = list({p["organisation_id"] for p in partners if p.get("organisation_id")})
+        # Skip O(n^2) co-partner cross product only on 150+ mega consortia? No, even 194^2=37k is tiny (~2ms)!
 
-        # Collect distinct PICs in this grant for co-partner network counting
-        grant_pics = []
         for p in partners:
             pic = p.get("organisation_id", "")
             if not pic:
                 continue
-            grant_pics.append((pic, p.get("name", ""), p.get("country", "")))
-            akey = normalize_address_key(p.get("street", ""), p.get("post_code", ""), p.get("city", ""), p.get("country", ""))
-            if akey and pic not in orgs_by_addr[akey]:
-                orgs_by_addr[akey][pic] = p.get("name", "")
-
-        for p in partners:
-            pic = p.get("organisation_id", "")
-            if pic not in target_pics:
-                continue
-
-            # Keep richest metadata seen for this PIC
-            if pic not in org_meta:
-                org_meta[pic] = {
-                    "organisation_id": pic,
-                    "name": p.get("name", ""),
-                    "short_name": p.get("short_name", ""),
-                    "vat_number": p.get("vat_number", ""),
-                    "sme": bool(p.get("sme", False)),
-                    "activity_type": p.get("activity_type", ""),
-                    "street": p.get("street", ""),
-                    "post_code": p.get("post_code", ""),
-                    "city": p.get("city", ""),
-                    "country": p.get("country", ""),
-                    "geolocation": p.get("geolocation", ""),
-                    "organization_url": p.get("organization_url", ""),
-                    "contact_form": p.get("contact_form", ""),
-                }
-            else:
-                meta = org_meta[pic]
-                for field in ("short_name", "vat_number", "activity_type", "street", "post_code", "city", "geolocation", "organization_url", "contact_form"):
-                    if not meta.get(field) and p.get(field):
-                        meta[field] = p[field]
-                if p.get("sme"):
-                    meta["sme"] = True
-
             st = org_stats[pic]
             eu_amt = float(p.get("net_ec_contribution_eur", 0.0))
             cost_amt = float(p.get("total_cost_eur", 0.0))
@@ -399,33 +370,17 @@ def build_org_profiles(
             st["cost_sum"] += cost_amt
             if year.isdigit() and len(year) == 4:
                 st["yearly"][year] = round(st["yearly"][year] + eu_amt, 2)
+            st["grants_list"].append((eu_amt, gid, c.get("acronym", gid), year, p.get("role", ""), c.get("status", "")))
 
-            st["grants_list"].append(
-                {
-                    "grant_id": gid,
-                    "acronym": c.get("acronym", gid),
-                    "year": year,
-                    "role": p.get("role", ""),
-                    "status": c.get("status", ""),
-                    "eu_eur": round(eu_amt, 2),
-                    "in_pilot": gid in pilot_ids,
-                }
-            )
+            for opic in distinct_pics:
+                if opic != pic:
+                    st["co_partners"][opic] += 1
 
-            seen_other = set()
-            for other_pic, other_name, other_ctry in grant_pics:
-                if other_pic != pic and other_pic not in seen_other:
-                    seen_other.add(other_pic)
-                    st["co_partners"][other_pic] += 1
-                    if other_pic not in st["partner_info"] and other_name:
-                        st["partner_info"][other_pic] = (other_name, other_ctry)
-
-    profiles: dict[str, Any] = {}
-    for pic in sorted(target_pics):
-        meta = org_meta.get(pic)
-        if not meta:
+    profiles: dict[str, dict[str, Any]] = {}
+    for pic, meta in org_meta.items():
+        st = org_stats.get(pic)
+        if not st or not st["grant_ids"]:
             continue
-        st = org_stats[pic]
         eu_total = round(st["eu_sum"], 2)
         cost_total = round(st["cost_sum"], 2)
         eu_share_pct = round((eu_total / cost_total) * 100, 1) if cost_total > 0 else (100.0 if eu_total > 0 else 0.0)
@@ -433,34 +388,44 @@ def build_org_profiles(
 
         akey = normalize_address_key(meta["street"], meta["post_code"], meta["city"], meta["country"])
         same_addr_peers = [
-            {"organisation_id": opic, "name": oname}
-            for opic, oname in (orgs_by_addr.get(akey, {}) if akey else {}).items()
-            if opic != pic
+            oname for opic, oname in (orgs_by_addr.get(akey, {}) if akey else {}).items() if opic != pic
         ]
-        same_addr_peers.sort(key=lambda x: x["name"])
+        same_addr_peers.sort()
 
         top_partners = sorted(st["co_partners"].items(), key=lambda kv: (-kv[1], kv[0]))[:5]
         freq_partners = [
             {
                 "organisation_id": opic,
-                "name": st["partner_info"].get(opic, (opic, ""))[0],
-                "country": st["partner_info"].get(opic, ("", ""))[1],
+                "name": org_meta.get(opic, {}).get("name", opic),
+                "country": org_meta.get(opic, {}).get("country", ""),
                 "shared_grants": cnt,
-                "has_profile": opic in target_pics,
             }
             for opic, cnt in top_partners
         ]
 
-        # Deduplicate grants_list by grant_id (keep highest eu_eur row if org appears twice)
-        best_grant_rows: dict[str, dict[str, Any]] = {}
-        for g in st["grants_list"]:
-            prev = best_grant_rows.get(g["grant_id"])
-            if not prev or g["eu_eur"] > prev["eu_eur"]:
-                best_grant_rows[g["grant_id"]] = g
-        top_grants = sorted(best_grant_rows.values(), key=lambda g: (-g["eu_eur"], g["grant_id"]))[:10]
+        best_grant_rows: dict[str, tuple[float, str, str, str, str, str]] = {}
+        for row in st["grants_list"]:
+            gid = row[1]
+            if gid not in best_grant_rows or row[0] > best_grant_rows[gid][0]:
+                best_grant_rows[gid] = row
+        top_grants = [
+            {
+                "grant_id": r[1],
+                "acronym": r[2],
+                "year": r[3],
+                "role": r[4],
+                "status": r[5],
+                "eu_eur": round(r[0], 2),
+            }
+            for r in sorted(best_grant_rows.values(), key=lambda x: (-x[0], x[1]))[:10]
+        ]
 
-        profiles[pic] = {
-            **meta,
+        compact_meta = {k: v for k, v in meta.items() if v not in ("", False, None)}
+        compact_meta["organisation_id"] = pic
+        compact_meta["name"] = meta["name"]
+        compact_meta["country"] = meta["country"]
+        prof_entry: dict[str, Any] = {
+            **compact_meta,
             "horizon_totals": {
                 "total_grants": len(st["grant_ids"]),
                 "coordinator_grants": len(st["coord_ids"]),
@@ -472,61 +437,107 @@ def build_org_profiles(
             },
             "yearly_eu_promised_eur": {yr: st["yearly"][yr] for yr in sorted(st["yearly"].keys())},
             "frequent_partners": freq_partners,
-            "same_address_org_count": len(same_addr_peers),
-            "same_address_examples": [p["name"] for p in same_addr_peers[:5]],
-            "pilot_grant_ids": sorted(pilot_grants_by_pic.get(pic, [])),
             "top_horizon_grants": top_grants,
         }
-
-    return {
-        "schema_version": "1.0",
-        "snapshot_date": snapshot_date,
-        "total_horizon_grants_analyzed": len(all_cases),
-        "profile_count": len(profiles),
-        "organisations": profiles,
-    }
+        if same_addr_peers:
+            prof_entry["same_address_org_count"] = len(same_addr_peers)
+            prof_entry["same_address_examples"] = same_addr_peers[:5]
+        profiles[pic] = prof_entry
+    return profiles
 
 
-def write_cases(cases: list[dict[str, Any]], snapshot_meta: dict[str, Any], org_profiles: dict[str, Any]) -> None:
+def write_sharded_catalog(
+    cases: list[dict[str, Any]],
+    org_profiles: dict[str, dict[str, Any]],
+    snapshot_meta: dict[str, Any],
+) -> None:
     SNAPSHOTS_DIR.mkdir(parents=True, exist_ok=True)
-    CASES_DIR.mkdir(parents=True, exist_ok=True)
+    CASE_SHARDS_DIR.mkdir(parents=True, exist_ok=True)
+    ORG_SHARDS_DIR.mkdir(parents=True, exist_ok=True)
 
+    # Clear old shard files (e.g., 16-shard single-hex files 0.json..f.json)
+    for old in ORG_SHARDS_DIR.glob("*.json"):
+        old.unlink()
+    for old in CASE_SHARDS_DIR.glob("*.json"):
+        old.unlink()
+
+    # Remove stale legacy monolithic files if present
+    (ROOT_DIR / "data" / "org_profiles.json").unlink(missing_ok=True)
+    (SITE_DATA_DIR / "org_profiles.json").unlink(missing_ok=True)
+    old_site_cases = SITE_DATA_DIR / "cases"
+    if old_site_cases.exists():
+        for f in old_site_cases.glob("*.json"):
+            f.unlink()
+
+    # Write 64 case shards (site/data/case_shards/00.json .. 3f.json)
+    case_shards: dict[str, dict[str, Any]] = {f"{i:02x}": {} for i in range(NUM_SHARDS)}
+    for c in cases:
+        case_shards[shard_hex(c["grant_id"])][c["grant_id"]] = c
+    total_case_bytes = 0
+    for skey, bucket in case_shards.items():
+        text = json.dumps(bucket, separators=(",", ":"), ensure_ascii=False)
+        (CASE_SHARDS_DIR / f"{skey}.json").write_text(text, encoding="utf-8")
+        total_case_bytes += len(text.encode("utf-8"))
+
+    # Write 64 org shards (site/data/orgs/00.json .. 3f.json)
+    org_shards: dict[str, dict[str, Any]] = {f"{i:02x}": {} for i in range(NUM_SHARDS)}
+    for pic, prof in org_profiles.items():
+        org_shards[shard_hex(pic)][pic] = prof
+    total_org_bytes = 0
+    for skey, bucket in org_shards.items():
+        payload = {
+            "snapshot_date": snapshot_meta["snapshot_date"],
+            "total_horizon_grants_analyzed": len(cases),
+            "organisations": bucket,
+        }
+        text = json.dumps(payload, separators=(",", ":"), ensure_ascii=False)
+        (ORG_SHARDS_DIR / f"{skey}.json").write_text(text, encoding="utf-8")
+        total_org_bytes += len(text.encode("utf-8"))
+
+    # Clean up empty unaudited legacy data/cases/<id>/ folders while keeping any folder with audits/ or replies/
+    if CASES_DIR.exists():
+        for d in list(CASES_DIR.iterdir()):
+            if not d.is_dir():
+                continue
+            has_audits = (d / "audits").exists() and any((d / "audits").glob("*.json"))
+            has_replies = (d / "replies").exists() and any((d / "replies").glob("*.json"))
+            if not has_audits and not has_replies:
+                for sub in d.rglob("*"):
+                    if sub.is_file():
+                        sub.unlink()
+                for sub in sorted(d.rglob("*"), reverse=True):
+                    if sub.is_dir():
+                        sub.rmdir()
+                d.rmdir()
+
+    snapshot_meta["case_shards_count"] = NUM_SHARDS
+    snapshot_meta["org_shards_count"] = NUM_SHARDS
+    snapshot_meta["case_shards_mb"] = round(total_case_bytes / (1024 * 1024), 2)
+    snapshot_meta["org_shards_mb"] = round(total_org_bytes / (1024 * 1024), 2)
     (SNAPSHOTS_DIR / "cordis_horizon_snapshot.json").write_text(
         json.dumps(snapshot_meta, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
-    (ROOT_DIR / "data" / "org_profiles.json").write_text(
-        json.dumps(org_profiles, indent=2, ensure_ascii=False) + "\n",
-        encoding="utf-8",
-    )
-
-    for case in cases:
-        case_dir = CASES_DIR / case["grant_id"]
-        (case_dir / "audits").mkdir(parents=True, exist_ok=True)
-        (case_dir / "replies").mkdir(parents=True, exist_ok=True)
-        (case_dir / "case.json").write_text(
-            json.dumps(case, indent=2, ensure_ascii=False) + "\n",
-            encoding="utf-8",
-        )
+    print(f"Wrote {NUM_SHARDS} case shards ({snapshot_meta['case_shards_mb']} MB) covering {len(cases):,} grants")
+    print(f"Wrote {NUM_SHARDS} org shards ({snapshot_meta['org_shards_mb']} MB) covering {len(org_profiles):,} organisations")
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Fetch official EU CORDIS Horizon Europe pilot data.")
-    parser.add_argument("--limit", type=int, default=100, help="Number of pilot grants (0 = all grants). Default: 100")
+    parser = argparse.ArgumentParser(description="Fetch official EU CORDIS Horizon Europe full sharded catalog.")
+    parser.add_argument("--limit", type=int, default=0, help="Number of grants (0 = ALL Horizon Europe grants). Default: 0")
     parser.add_argument("--force-download", action="store_true", help="Re-download official CORDIS ZIP even if cached.")
     args = parser.parse_args()
 
     zip_path, sha256 = download_cordis_zip(RAW_CACHE_DIR / "cordis-HORIZONprojects-csv.zip", force=args.force_download)
     snapshot_date = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
-    print("Parsing official CORDIS project.csv and organization.csv...")
-    all_cases = build_cases_from_zip(zip_path, snapshot_date)
-    print(f"Parsed {len(all_cases):,} official Horizon Europe grants.")
+    print("Parsing all official CORDIS project.csv and organization.csv records...")
+    all_cases, org_meta = build_cases_from_zip(zip_path, snapshot_date)
+    print(f"Parsed {len(all_cases):,} official Horizon Europe grants and {len(org_meta):,} unique organisations.")
 
-    pilot = select_smart_pilot(all_cases, args.limit)
-    buckets = defaultdict(int)
-    for c in pilot:
-        buckets[c.get("pilot_bucket", "all")] += 1
+    selected = all_cases if args.limit <= 0 else all_cases[: args.limit]
+    print("Building complete Horizon Europe organisation profiles across all grants...")
+    org_profiles = build_all_org_profiles(all_cases, org_meta, snapshot_date)
 
     snapshot_meta = {
         "source_name": "European Commission CORDIS — Horizon Europe Open Data",
@@ -536,15 +547,11 @@ def main() -> int:
         "snapshot_date": snapshot_date,
         "archive_sha256": sha256,
         "total_horizon_grants_in_archive": len(all_cases),
-        "selected_grants_count": len(pilot),
-        "pilot_buckets": dict(buckets),
+        "selected_grants_count": len(selected),
+        "total_organisations_count": len(org_profiles),
     }
 
-    print("Building full Horizon Europe track-record profiles for pilot organisations...")
-    org_profiles = build_org_profiles(all_cases, pilot, snapshot_date)
-    write_cases(pilot, snapshot_meta, org_profiles)
-    print(f"Wrote {len(pilot)} grant folders to {CASES_DIR} and {org_profiles['profile_count']} organisation profiles to data/org_profiles.json")
-    print("Pilot breakdown:", dict(buckets))
+    write_sharded_catalog(selected, org_profiles, snapshot_meta)
     return 0
 
 

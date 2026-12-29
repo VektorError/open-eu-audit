@@ -1,14 +1,34 @@
 (() => {
   let siteIndex = null;
+  const caseShardCache = new Map();
   const orgShardCache = new Map();
   let activeFilter = "all";
   let readingMode = "plain"; // "plain" | "jargon"
   let chartMode = "countries"; // "countries" | "orgs"
   let selectedOrg = "";
+  let selectedOrgId = "";
   let currentPage = 1;
   let pageSize = 25;
   let openGrantId = null;
   let openOrgId = null;
+  let searchDebounceTimer = null;
+
+  function shardHex64(key) {
+    const s = String(key || "").trim();
+    let idx = 0;
+    if (/^\d+$/.test(s)) {
+      idx = Number(BigInt(s) % 64n);
+    } else {
+      let sum = 0;
+      for (let i = 0; i < s.length; i++) sum += s.charCodeAt(i);
+      idx = sum % 64;
+    }
+    return idx.toString(16).padStart(2, "0");
+  }
+
+  function fmtInt(n) {
+    return Number(n || 0).toLocaleString("en-IE");
+  }
 
   const ACTIVITY_TYPES = {
     PRC: "Private Company",
@@ -74,6 +94,7 @@
     if (light === "red") return "badge badge-red";
     if (light === "yellow") return "badge badge-yellow";
     if (light === "green") return "badge badge-green";
+    if (light === "blue") return "badge badge-blue";
     return "badge badge-gray";
   }
 
@@ -118,6 +139,7 @@
     const sortBy = el("sort-select").value;
 
     let items = siteIndex.cases.filter((c) => {
+      if (activeFilter === "checked_by_ai" && c.total_audits <= 0) return false;
       if (activeFilter === "red" && c.traffic_light !== "red") return false;
       if (activeFilter === "yellow" && c.traffic_light !== "yellow") return false;
       if (activeFilter === "green" && c.traffic_light !== "green") return false;
@@ -128,22 +150,26 @@
 
       if (topic && c.topic !== topic) return false;
       if (country && !(c.countries || []).includes(country)) return false;
-      if (selectedOrg && !(c.partner_org_totals && Object.prototype.hasOwnProperty.call(c.partner_org_totals, selectedOrg))) return false;
-
-      if (q) {
-        const hay = `${c.grant_id} ${c.acronym} ${c.topic || ""} ${c.title} ${c.plain_english_what || ""} ${c.plain_english_summary} ${c.coordinator_name} ${countryName(c.coordinator_country)}`.toLowerCase();
-        if (!hay.includes(q)) return false;
+      if (selectedOrg) {
+        const matchId = selectedOrgId && c.coordinator_id === selectedOrgId;
+        const matchName = c.coordinator_name === selectedOrg;
+        if (!matchId && !matchName) return false;
       }
+
+      if (q && !c._search.includes(q)) return false;
       return true;
     });
 
-    const lightOrder = { red: 0, yellow: 1, green: 2, gray: 3 };
+    const lightOrder = { red: 0, yellow: 1, green: 2, blue: 3, gray: 4 };
     items = [...items].sort((a, b) => {
       if (sortBy === "gap_desc") return b.allocation_gap_eur - a.allocation_gap_eur;
       if (sortBy === "ceiling_desc") return b.eu_grant_ceiling_eur - a.eu_grant_ceiling_eur;
-      if (sortBy === "audits_desc") return b.total_audits - a.total_audits;
+      if (sortBy === "audits_desc") return b.total_audits - a.total_audits || b.eu_grant_ceiling_eur - a.eu_grant_ceiling_eur;
+      const aGapFlag = (a.auto_flags || []).includes("allocation_gap") ? 0 : 1;
+      const bGapFlag = (b.auto_flags || []).includes("allocation_gap") ? 0 : 1;
       return (
         (lightOrder[a.traffic_light] ?? 9) - (lightOrder[b.traffic_light] ?? 9) ||
+        aGapFlag - bGapFlag ||
         Math.abs(b.allocation_gap_eur) - Math.abs(a.allocation_gap_eur) ||
         b.eu_grant_ceiling_eur - a.eu_grant_ceiling_eur
       );
@@ -156,7 +182,8 @@
     let activeAssigned = 0;
     let terminatedTotal = 0;
     let unassignedGap = 0;
-    let red = 0, yellow = 0, green = 0, gray = 0, audits = 0, auditedCases = 0, earlyOrStrong = 0;
+    let red = 0, yellow = 0, green = 0, blue = 0, gray = 0, audits = 0, auditedCases = 0, earlyOrStrong = 0;
+    const isUnfiltered = items.length === siteIndex.cases.length;
     const countryTotals = {};
     const orgTotals = {};
     const orgIdByName = {};
@@ -166,32 +193,41 @@
       if (c.status === "TERMINATED") {
         terminatedTotal += c.eu_grant_ceiling_eur;
       } else {
-        activeAssigned += Math.min(c.eu_grant_ceiling_eur, c.sum_partner_allocations_eur);
         if (c.allocation_gap_eur >= 100) {
           unassignedGap += c.allocation_gap_eur;
+          activeAssigned += Math.max(0, c.eu_grant_ceiling_eur - c.allocation_gap_eur);
+        } else {
+          activeAssigned += c.eu_grant_ceiling_eur;
         }
       }
       if (c.traffic_light === "red") red++;
       else if (c.traffic_light === "yellow") yellow++;
       else if (c.traffic_light === "green") green++;
+      else if (c.traffic_light === "blue") blue++;
       else gray++;
       audits += c.total_audits;
       if (c.total_audits > 0) auditedCases++;
       if (c.consensus_level === "early_agreement" || c.consensus_level === "strong_consensus") earlyOrStrong++;
 
-      for (const [code, eur] of Object.entries(c.partner_country_totals || {})) {
-        countryTotals[code] = (countryTotals[code] || 0) + eur;
-      }
-      for (const [org, eur] of Object.entries(c.partner_org_totals || {})) {
-        orgTotals[org] = (orgTotals[org] || 0) + eur;
-      }
-      for (const [org, pic] of Object.entries(c.partner_org_ids || {})) {
-        if (!orgIdByName[org]) orgIdByName[org] = pic;
+      if (!isUnfiltered) {
+        const cList = c.countries && c.countries.length ? c.countries : (c.coordinator_country ? [c.coordinator_country] : []);
+        if (cList.length) {
+          const share = c.eu_grant_ceiling_eur / cList.length;
+          for (const code of cList) {
+            countryTotals[code] = (countryTotals[code] || 0) + share;
+          }
+        }
+        if (c.coordinator_name) {
+          orgTotals[c.coordinator_name] = (orgTotals[c.coordinator_name] || 0) + c.eu_grant_ceiling_eur;
+          if (c.coordinator_id && !orgIdByName[c.coordinator_name]) {
+            orgIdByName[c.coordinator_name] = c.coordinator_id;
+          }
+        }
       }
     }
 
-    el("viz-headline").innerHTML = `${fmtMoney(totalCeiling)} <span class="muted-inline">promised across ${items.length} grant${items.length === 1 ? "" : "s"}</span>`;
-    el("viz-scope-pill").textContent = `${items.length} of ${siteIndex.cases.length} shown`;
+    el("viz-headline").innerHTML = `${fmtMoney(totalCeiling)} <span class="muted-inline">promised across ${fmtInt(items.length)} grant${items.length === 1 ? "" : "s"}</span>`;
+    el("viz-scope-pill").textContent = `${fmtInt(items.length)} of ${fmtInt(siteIndex.cases.length)} shown`;
 
     // Stacked bar proportions (give non-zero gap/terminated a tiny min 1.5% sliver so users never miss them)
     const denom = Math.max(totalCeiling, 1);
@@ -221,15 +257,18 @@
     el("leg-gap").textContent = fmtMoney(unassignedGap);
     el("leg-gap").title = fmtExactEur(unassignedGap);
 
-    el("stat-red").textContent = red;
-    el("stat-yellow").textContent = yellow;
-    el("stat-green").textContent = green;
-    el("stat-gray").textContent = gray;
-    el("stat-audits").textContent = `${audits} verified AI scorecard${audits === 1 ? "" : "s"}`;
+    el("stat-red").textContent = fmtInt(red);
+    el("stat-yellow").textContent = fmtInt(yellow);
+    el("stat-green").textContent = fmtInt(green);
+    if (el("stat-blue")) el("stat-blue").textContent = fmtInt(blue);
+    el("stat-gray").textContent = fmtInt(gray);
+    el("stat-audits").textContent = `${fmtInt(audits)} verified AI scorecard${audits === 1 ? "" : "s"}`;
 
-    const progressPct = items.length ? Math.round((auditedCases / items.length) * 100) : 0;
-    el("progress-label").textContent = `Collective AI Audit Progress: ${auditedCases} / ${items.length} grants checked (${earlyOrStrong} agreed)`;
-    el("progress-fill").style.width = `${progressPct}%`;
+    const rawPct = items.length ? (auditedCases / items.length) * 100 : 0;
+    const pctText = rawPct === 0 ? "0%" : rawPct < 0.1 ? `${rawPct.toFixed(2)}%` : `${rawPct.toFixed(1)}%`;
+    const barWidthPct = auditedCases > 0 ? Math.max(0.6, rawPct) : 0;
+    el("progress-label").textContent = `Collective AI Audit Progress: ${fmtInt(auditedCases)} / ${fmtInt(items.length)} grants checked (${pctText} · ${fmtInt(earlyOrStrong)} agreed)`;
+    el("progress-fill").style.width = `${barWidthPct.toFixed(2)}%`;
 
     // Top Countries vs Top Organisations chart
     const selectedCountry = el("country-select").value;
@@ -238,12 +277,12 @@
 
     const orgBanner = el("active-org-banner");
     if (selectedOrg) {
-      const selPic = orgIdByName[selectedOrg] || "";
+      const selPic = selectedOrgId || orgIdByName[selectedOrg] || "";
       orgBanner.classList.remove("hidden");
       orgBanner.innerHTML = `
-        <span>Filtered to organisation: <strong>${escapeHtml(selectedOrg)}</strong></span>
+        <span>Grants led by: <strong>${escapeHtml(selectedOrg)}</strong></span>
         <span style="display:inline-flex;gap:10px;align-items:center;">
-          ${selPic ? `<button id="btn-view-org-inline" class="link-btn" type="button">View Profile</button>` : ""}
+          ${selPic ? `<button id="btn-view-org-inline" class="link-btn" type="button">Full Org Profile</button>` : ""}
           <button id="btn-clear-org-inline" class="link-btn" type="button">Clear ×</button>
         </span>`;
       if (selPic) {
@@ -251,6 +290,7 @@
       }
       el("btn-clear-org-inline").addEventListener("click", () => {
         selectedOrg = "";
+        selectedOrgId = "";
         currentPage = 1;
         renderTable();
       });
@@ -261,11 +301,10 @@
 
     const chartEl = el("country-chart");
     if (chartMode === "countries") {
-      el("chart-heading").innerHTML = `Top Countries <span class="muted-inline">(click a bar to filter)</span>`;
-      const sortedCountries = Object.entries(countryTotals)
-        .filter(([, v]) => v > 0)
-        .sort((a, b) => b[1] - a[1])
-        .slice(0, 8);
+      el("chart-heading").innerHTML = `Top Countries <span class="muted-inline">(${isUnfiltered ? "all 24,628 grants · " : ""}click a bar to filter)</span>`;
+      const sortedCountries = isUnfiltered && siteIndex.summary?.top_countries
+        ? siteIndex.summary.top_countries.slice(0, 8).map((x) => [x.code, x.total_eur])
+        : Object.entries(countryTotals).filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1]).slice(0, 8);
       const maxVal = sortedCountries.length ? sortedCountries[0][1] : 1;
       if (!sortedCountries.length) {
         chartEl.innerHTML = `<p class="muted">No matching grants in the current filter.</p>`;
@@ -285,22 +324,20 @@
           .join("");
       }
     } else {
-      el("chart-heading").innerHTML = `Top Organisations <span class="muted-inline">(click a bar to filter)</span>`;
-      const sortedOrgs = Object.entries(orgTotals)
-        .filter(([, v]) => v > 0)
-        .sort((a, b) => b[1] - a[1])
-        .slice(0, 8);
+      el("chart-heading").innerHTML = `Top Organisations <span class="muted-inline">(${isUnfiltered ? "all 36,367 orgs · " : "by lead grants · "}click bar or Profile)</span>`;
+      const sortedOrgs = isUnfiltered && siteIndex.summary?.top_orgs
+        ? siteIndex.summary.top_orgs.slice(0, 8).map((x) => [x.name, x.total_eur, x.organisation_id])
+        : Object.entries(orgTotals).filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1]).slice(0, 8).map(([n, e]) => [n, e, orgIdByName[n] || ""]);
       const maxVal = sortedOrgs.length ? sortedOrgs[0][1] : 1;
       if (!sortedOrgs.length) {
         chartEl.innerHTML = `<p class="muted">No matching organisations in the current filter.</p>`;
       } else {
         chartEl.innerHTML = sortedOrgs
-          .map(([org, eur]) => {
+          .map(([org, eur, pic]) => {
             const pct = Math.max(2, (eur / maxVal) * 100);
             const isSel = selectedOrg === org ? "selected" : "";
-            const pic = orgIdByName[org] || "";
             return `
-              <div class="bar-row org-row ${isSel}" data-org="${escapeHtml(org)}" title="${escapeHtml(org)}: ${fmtExactEur(eur)} — click bar to filter or Profile for full dossier">
+              <div class="bar-row org-row ${isSel}" data-org="${escapeHtml(org)}" data-org-id="${escapeHtml(pic)}" title="${escapeHtml(org)}: ${fmtExactEur(eur)} — click bar to filter lead grants or Profile for full dossier">
                 <span class="bar-name">${escapeHtml(org)}</span>
                 <div class="bar-track"><div class="bar-fill" style="width:${pct.toFixed(1)}%;background:#0d9488;"></div></div>
                 <span class="bar-val">${fmtShortEur(eur)}</span>
@@ -346,10 +383,10 @@
     el("th-project").textContent = readingMode === "plain" ? "Project (Plain English)" : "Project (Official CORDIS Title)";
     el("th-money").textContent = readingMode === "plain" ? "Money Breakdown" : "ecMaxContribution / Gap";
     el("results-count").textContent = items.length
-      ? `Showing ${startIdx + 1}–${startIdx + pageItems.length} of ${items.length} matching grant${items.length === 1 ? "" : "s"} (${siteIndex.cases.length} total)`
-      : `Showing 0 of ${siteIndex.cases.length} pilot grants`;
+      ? `Showing ${fmtInt(startIdx + 1)}–${fmtInt(startIdx + pageItems.length)} of ${fmtInt(items.length)} matching grant${items.length === 1 ? "" : "s"} (${fmtInt(siteIndex.cases.length)} total)`
+      : `Showing 0 of ${fmtInt(siteIndex.cases.length)} Horizon Europe grants`;
 
-    el("page-indicator").textContent = `Page ${currentPage} of ${totalPages}`;
+    el("page-indicator").textContent = `Page ${fmtInt(currentPage)} of ${fmtInt(totalPages)}`;
     el("btn-prev-page").disabled = currentPage <= 1;
     el("btn-next-page").disabled = currentPage >= totalPages;
 
@@ -384,7 +421,7 @@
 
         const descText =
           readingMode === "plain"
-            ? (c.plain_english_what || c.plain_english_summary)
+            ? (c.plain_english_what || c.plain_english_summary || c.title)
             : `${c.title.slice(0, 145)}${c.title.length > 145 ? "…" : ""}`;
 
         const topicPill =
@@ -483,6 +520,92 @@
       JSON.stringify(template, null, 2);
   }
 
+  function buildClientAutoPlainEnglish(c, indexRow) {
+    const fin = c.financials;
+    const ceiling = fin.eu_grant_ceiling_eur;
+    const partnerSum = fin.sum_partner_allocations_eur;
+    const gap = fin.allocation_gap_eur;
+    const gapPct = fin.allocation_gap_pct;
+    const pCount = fin.partner_row_count;
+    const status = c.status || "";
+    const what = (indexRow && indexRow.plain_english_what) || c.title || c.acronym || "EU Horizon Europe research grant.";
+    let issue, why;
+
+    if (status === "TERMINATED") {
+      issue = gap >= 100
+        ? `This project was cancelled / terminated. The EU ceiling was ${fmtShortEur(ceiling)}, with ${fmtShortEur(gap)} (${gapPct}%) unassigned on the public partner list.`
+        : `This project was cancelled / terminated before completion (original EU maximum promise: ${fmtShortEur(ceiling)}).`;
+      why = "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records.";
+    } else if (pCount === 0 && ceiling > 0) {
+      issue = `The EU lists a ${fmtShortEur(ceiling)} maximum grant, but 0 partner rows appear in the public EU partner file.`;
+      why = "This can happen with newly signed grants or incomplete CORDIS exports. Waiting for AI agents to check the official EU page.";
+    } else if (gap >= 100) {
+      issue = `The EU promised up to ${fmtShortEur(ceiling)}, but listed partners add up to ${fmtShortEur(partnerSum)} — leaving ${fmtShortEur(gap)} (${gapPct}%) not assigned to anyone on the public list.`;
+      const reasons = [];
+      if (fin.ended_participations > 0) reasons.push(`${fin.ended_participations} partner(s) left the project early`);
+      if (fin.zero_eu_associated_partners > 0) reasons.push(`${fin.zero_eu_associated_partners} partner(s) show €0 EU money because their own country pays them separately`);
+      reasons.push("or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet");
+      why = `Possible normal reasons: ${reasons.join("; ")}. Waiting for AI agents to check public records.`;
+    } else if (gap <= -100) {
+      issue = `Listed partner amounts (${fmtShortEur(partnerSum)}) are ${fmtShortEur(Math.abs(gap))} higher than the recorded EU ceiling (${fmtShortEur(ceiling)}).`;
+      why = "Usually happens when an official budget update has updated one EU table before the other. Waiting for AI verification.";
+    } else {
+      issue = `All ${fmtShortEur(ceiling)} matches the listed partner amounts cleanly on the public EU spreadsheet.`;
+      why = fin.zero_eu_associated_partners > 0
+        ? `Everything adds up cleanly. Note: ${fin.zero_eu_associated_partners} associated partner(s) list €0 EU money because their own national government funds their share.`
+        : "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify.";
+    }
+    return {
+      source: (indexRow && indexRow.plain_english_what) ? "plain_english_catalog" : "auto_from_eu_data",
+      topic: (indexRow && indexRow.topic) || c.topic || "Science & Society",
+      what_is_this: what,
+      whats_the_issue: issue,
+      why_might_that_happen: why,
+    };
+  }
+
+  async function loadCaseBundle(grantId) {
+    const skey = shardHex64(grantId);
+    if (!caseShardCache.has(skey)) {
+      const resp = await fetch(`data/case_shards/${skey}.json`);
+      if (!resp.ok) throw new Error(`HTTP ${resp.status} loading shard ${skey}`);
+      caseShardCache.set(skey, await resp.json());
+    }
+    const c = caseShardCache.get(skey)?.[grantId];
+    if (!c) throw new Error(`Grant #${grantId} not found in official catalog`);
+
+    const indexRow = siteIndex?.cases?.find((r) => r.grant_id === grantId);
+    let auditData = null;
+    if (indexRow && (indexRow.total_audits > 0 || indexRow.has_official_reply || indexRow.has_source_incidents)) {
+      try {
+        const aResp = await fetch(`data/audits/${encodeURIComponent(grantId)}.json`);
+        if (aResp.ok) auditData = await aResp.json();
+      } catch {}
+    }
+
+    const autoPe = buildClientAutoPlainEnglish(c, indexRow);
+    const consensus = auditData?.consensus || {
+      grant_id: grantId,
+      traffic_light: "gray",
+      consensus_level: "unchecked",
+      label: "Unchecked",
+      reason: "No AI scorecards submitted yet.",
+      unique_contributors: 0,
+      unique_ai_brands: 0,
+      new_evidence_urls: [],
+      auto_plain_english: autoPe,
+      ai_plain_english: null,
+      disputed_plain_english: null,
+    };
+    return {
+      case: c,
+      consensus,
+      audits: auditData?.audits || [],
+      replies: auditData?.replies || [],
+      source_incidents: auditData?.source_incidents || [],
+    };
+  }
+
   async function openCaseModal(grantId) {
     openGrantId = grantId;
     const modal = el("case-modal");
@@ -491,8 +614,7 @@
     el("modal-body").innerHTML = `<p class="muted">Loading grant #${escapeHtml(grantId)}...</p>`;
 
     try {
-      const resp = await fetch(`data/cases/${encodeURIComponent(grantId)}.json`);
-      const bundle = await resp.json();
+      const bundle = await loadCaseBundle(grantId);
       const c = bundle.case;
       const cons = bundle.consensus;
       const fin = c.financials;
@@ -742,15 +864,8 @@
     }
   }
 
-  function orgShardKey(orgId) {
-    let sum = 0;
-    const s = String(orgId || "");
-    for (let i = 0; i < s.length; i++) sum += s.charCodeAt(i);
-    return (sum % 16).toString(16);
-  }
-
   async function loadOrgProfile(orgId) {
-    const skey = orgShardKey(orgId);
+    const skey = shardHex64(orgId);
     if (!orgShardCache.has(skey)) {
       const resp = await fetch(`data/orgs/${skey}.json`);
       if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
@@ -851,7 +966,7 @@
             .map(
               (fp) => `<div class="org-list-row">
                 <div>
-                  ${fp.has_profile ? `<button class="org-link-btn" type="button" data-open-org="${escapeHtml(fp.organisation_id)}">${escapeHtml(fp.name)}</button>` : `<strong>${escapeHtml(fp.name)}</strong>`}
+                  ${fp.organisation_id ? `<button class="org-link-btn" type="button" data-open-org="${escapeHtml(fp.organisation_id)}">${escapeHtml(fp.name)}</button>` : `<strong>${escapeHtml(fp.name)}</strong>`}
                   <div class="muted">${escapeHtml(countryName(fp.country))}</div>
                 </div>
                 <span class="badge badge-gray">${fp.shared_grants} shared grant${fp.shared_grants === 1 ? "" : "s"}</span>
@@ -871,9 +986,7 @@
                 <div style="text-align:right;white-space:nowrap;">
                   <strong title="${fmtExactEur(g.eu_eur)}">${fmtMoney(g.eu_eur)}</strong>
                   <div>
-                    ${g.in_pilot
-                      ? `<button class="link-btn" type="button" data-open-grant-from-org="${escapeHtml(g.grant_id)}">Inspect in Pilot</button>`
-                      : `<a class="link-btn" href="https://cordis.europa.eu/project/id/${encodeURIComponent(g.grant_id)}/en" target="_blank" rel="noopener">CORDIS ↗</a>`}
+                    <button class="link-btn" type="button" data-open-grant-from-org="${escapeHtml(g.grant_id)}">Inspect Grant</button>
                   </div>
                 </div>
               </div>`
@@ -881,13 +994,13 @@
             .join("")
         : `<p class="muted">No grants listed.</p>`;
 
+      const ledCount = Number(ht.coordinator_grants || 0);
       el("org-modal-body").innerHTML = `
         <div class="modal-toolbar">
           ${siteHref ? `<a class="btn btn-secondary" href="${safeHref(siteHref)}" target="_blank" rel="noopener">Official Website ↗</a>` : ""}
           ${mapHref ? `<a class="btn btn-secondary" href="${safeHref(mapHref)}" target="_blank" rel="noopener">View on Map ↗</a>` : ""}
-          <button id="btn-filter-to-org" class="btn btn-primary" type="button">Filter Dashboard (${(org.pilot_grant_ids || []).length} pilot grant${(org.pilot_grant_ids || []).length === 1 ? "" : "s"})</button>
+          ${ledCount > 0 ? `<button id="btn-filter-to-org" class="btn btn-primary" type="button">Filter Grants Led by Them (${fmtInt(ledCount)})</button>` : ""}
           <button id="btn-copy-org-link" class="btn btn-secondary" type="button">Copy Org Link</button>
-          ${org.contact_form ? `<a class="btn btn-secondary" href="${safeHref(org.contact_form)}" target="_blank" rel="noopener">EU Contact Form ↗</a>` : ""}
         </div>
 
         <div class="info-box">
@@ -937,19 +1050,23 @@
         </div>
       `;
 
-      el("btn-filter-to-org").addEventListener("click", () => {
-        selectedOrg = org.name;
-        chartMode = "orgs";
-        el("tab-orgs").classList.add("active");
-        el("tab-countries").classList.remove("active");
-        currentPage = 1;
-        closeOrgModal();
-        if (!el("case-modal").classList.contains("hidden")) {
-          el("case-modal").classList.add("hidden");
-          openGrantId = null;
-        }
-        renderTable();
-      });
+      const filterOrgBtn = el("btn-filter-to-org");
+      if (filterOrgBtn) {
+        filterOrgBtn.addEventListener("click", () => {
+          selectedOrg = org.name;
+          selectedOrgId = org.organisation_id || "";
+          chartMode = "orgs";
+          el("tab-orgs").classList.add("active");
+          el("tab-countries").classList.remove("active");
+          currentPage = 1;
+          closeOrgModal();
+          if (!el("case-modal").classList.contains("hidden")) {
+            el("case-modal").classList.add("hidden");
+            openGrantId = null;
+          }
+          renderTable();
+        });
+      }
 
       el("btn-copy-org-link").addEventListener("click", async () => {
         try {
@@ -1035,7 +1152,30 @@
     }
     try {
       const resp = await fetch("data/site-index.json");
-      siteIndex = await resp.json();
+      const raw = await resp.json();
+      if (raw.format === "columnar_v1" && Array.isArray(raw.cols) && Array.isArray(raw.rows)) {
+        const cols = raw.cols;
+        const cases = new Array(raw.rows.length);
+        for (let i = 0; i < raw.rows.length; i++) {
+          const r = raw.rows[i];
+          const obj = {};
+          for (let j = 0; j < cols.length; j++) obj[cols[j]] = r[j];
+          obj.has_official_reply = Boolean(obj.has_official_reply);
+          obj.has_ai_plain_english = Boolean(obj.has_ai_plain_english);
+          obj.has_source_incidents = Boolean(obj.has_source_incidents);
+          obj.cordis_url = `https://cordis.europa.eu/project/id/${obj.grant_id}/en`;
+          obj._search = `${obj.grant_id} ${obj.acronym} ${obj.topic} ${obj.title} ${obj.plain_english_what || ""} ${obj.plain_english_summary || ""} ${obj.coordinator_name} ${countryName(obj.coordinator_country)}`.toLowerCase();
+          cases[i] = obj;
+        }
+        siteIndex = { generated_utc: raw.generated_utc, snapshot: raw.snapshot, summary: raw.summary, cases };
+      } else {
+        raw.cases = (raw.cases || []).map((c) => ({
+          ...c,
+          cordis_url: c.cordis_url || `https://cordis.europa.eu/project/id/${c.grant_id}/en`,
+          _search: `${c.grant_id} ${c.acronym} ${c.topic || ""} ${c.title} ${c.plain_english_what || ""} ${c.plain_english_summary || ""} ${c.coordinator_name} ${countryName(c.coordinator_country)}`.toLowerCase(),
+        }));
+        siteIndex = raw;
+      }
     } catch {
       el("grants-tbody").innerHTML = `<tr><td colspan="6" class="empty-state">Could not load site-index.json. Run <code>python scripts/preview_site.py</code> to view locally.</td></tr>`;
       return;
@@ -1056,8 +1196,9 @@
     }
     const aboutSnap = el("about-snapshot-info");
     if (aboutSnap && siteIndex.snapshot?.snapshot_date) {
-      const totalAll = Number(siteIndex.snapshot.total_horizon_grants_in_archive || 0).toLocaleString("en-IE");
-      aboutSnap.textContent = `snapshot ${siteIndex.snapshot.snapshot_date}, ${s.total_cases} pilot grants sampled from ${totalAll} official Horizon Europe records`;
+      const totalAll = fmtInt(s.total_cases);
+      const totalOrgs = fmtInt(s.total_organisations_count || 36367);
+      aboutSnap.textContent = `snapshot ${siteIndex.snapshot.snapshot_date} — ALL ${totalAll} official Horizon Europe grants & ${totalOrgs} organisations`;
     }
 
     const topicSel = el("topic-select");
@@ -1141,7 +1282,14 @@
       const orgRow = e.target.closest(".bar-row[data-org]");
       if (orgRow) {
         const org = orgRow.dataset.org;
-        selectedOrg = selectedOrg === org ? "" : org;
+        const oid = orgRow.dataset.orgId || "";
+        if (selectedOrg === org) {
+          selectedOrg = "";
+          selectedOrgId = "";
+        } else {
+          selectedOrg = org;
+          selectedOrgId = oid;
+        }
         currentPage = 1;
         renderTable();
       }
@@ -1149,6 +1297,7 @@
     el("btn-clear-chart-filter").addEventListener("click", () => {
       el("country-select").value = "";
       selectedOrg = "";
+      selectedOrgId = "";
       currentPage = 1;
       renderTable();
     });
@@ -1176,7 +1325,13 @@
       renderTable();
     });
 
-    el("search-input").addEventListener("input", () => { currentPage = 1; renderTable(); });
+    el("search-input").addEventListener("input", () => {
+      clearTimeout(searchDebounceTimer);
+      searchDebounceTimer = setTimeout(() => {
+        currentPage = 1;
+        renderTable();
+      }, 120);
+    });
     el("topic-select").addEventListener("change", () => { currentPage = 1; renderTable(); });
     el("country-select").addEventListener("change", () => { currentPage = 1; renderTable(); });
     el("sort-select").addEventListener("change", () => { currentPage = 1; renderTable(); });

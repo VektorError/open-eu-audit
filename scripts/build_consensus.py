@@ -2,8 +2,12 @@
 """
 Community Notes Tiered Consensus, Auto Plain-English & Money Aggregation Engine for open-eu-audit.
 
-Rules implemented:
-  - Gray ("needs_checks"): fewer than 3 independent contributors OR fewer than 2 AI brands.
+Covers ALL 24,628 official Horizon Europe grants from site/data/case_shards/ (with fallback to
+legacy data/cases/*/case.json).
+
+Traffic-light rules:
+  - Gray ("unchecked"): 0 AI scorecards submitted yet.
+  - Blue ("in_progress"): 1+ AI scorecards submitted, waiting for 3+ contributors across 2+ AI brands.
   - Early Agreement (Green or Red): 3+ distinct contributors AND 2+ distinct AI brands agree (>=75%).
   - Strong Consensus (Green or Red): 5+ distinct contributors AND 3+ distinct AI brands agree (>=75%).
   - Yellow ("disputed_new_evidence"): ANY valid report contradicting the majority with a NEW
@@ -11,17 +15,15 @@ Rules implemented:
     to verify that new proof (resolves once 2+ other independent contributors examine it).
   - Yellow ("disputed"): Valid reports split without reaching >=75% agreement.
 
-Also generates:
-  - Instant factual Plain-English summaries for every grant (upgraded automatically when AI scorecards arrive)
-  - Country-level euro totals & money breakdowns for the live visual dashboard in site/data/
-
 Zero external dependencies (Python 3 standard library only).
 """
 
 from __future__ import annotations
 
 import json
+import os
 import sys
+import time
 import urllib.parse
 from collections import defaultdict
 from datetime import datetime, timezone
@@ -33,9 +35,20 @@ CASES_DIR = ROOT_DIR / "data" / "cases"
 SNAPSHOTS_DIR = ROOT_DIR / "data" / "snapshots"
 PLAIN_ENGLISH_CATALOG_PATH = ROOT_DIR / "data" / "plain_english_catalog.json"
 SOURCE_HEALTH_LOG_PATH = ROOT_DIR / "data" / "source_health_log.json"
-ORG_PROFILES_PATH = ROOT_DIR / "data" / "org_profiles.json"
 SITE_DATA_DIR = ROOT_DIR / "site" / "data"
-SITE_CASES_DIR = SITE_DATA_DIR / "cases"
+CASE_SHARDS_DIR = SITE_DATA_DIR / "case_shards"
+SITE_AUDITS_DIR = SITE_DATA_DIR / "audits"
+
+COUNTRY_NAMES = {
+    "AT": "Austria", "BE": "Belgium", "BG": "Bulgaria", "CH": "Switzerland", "CY": "Cyprus",
+    "CZ": "Czechia", "DE": "Germany", "DK": "Denmark", "EE": "Estonia", "EL": "Greece",
+    "GR": "Greece", "ES": "Spain", "FI": "Finland", "FR": "France", "HR": "Croatia",
+    "HU": "Hungary", "IE": "Ireland", "IL": "Israel", "IS": "Iceland", "IT": "Italy",
+    "LT": "Lithuania", "LU": "Luxembourg", "LV": "Latvia", "MT": "Malta", "NL": "Netherlands",
+    "NO": "Norway", "PL": "Poland", "PT": "Portugal", "RO": "Romania", "RS": "Serbia",
+    "SE": "Sweden", "SI": "Slovenia", "SK": "Slovakia", "TR": "Türkiye", "UA": "Ukraine",
+    "UK": "United Kingdom", "GB": "United Kingdom", "US": "United States", "CA": "Canada",
+}
 
 
 def load_source_incidents_by_grant() -> dict[str, list[dict[str, Any]]]:
@@ -59,17 +72,6 @@ def load_plain_english_catalog() -> dict[str, dict[str, str]]:
         except Exception:
             return {}
     return {}
-
-COUNTRY_NAMES = {
-    "AT": "Austria", "BE": "Belgium", "BG": "Bulgaria", "CH": "Switzerland", "CY": "Cyprus",
-    "CZ": "Czechia", "DE": "Germany", "DK": "Denmark", "EE": "Estonia", "EL": "Greece",
-    "GR": "Greece", "ES": "Spain", "FI": "Finland", "FR": "France", "HR": "Croatia",
-    "HU": "Hungary", "IE": "Ireland", "IL": "Israel", "IS": "Iceland", "IT": "Italy",
-    "LT": "Lithuania", "LU": "Luxembourg", "LV": "Latvia", "MT": "Malta", "NL": "Netherlands",
-    "NO": "Norway", "PL": "Poland", "PT": "Portugal", "RO": "Romania", "RS": "Serbia",
-    "SE": "Sweden", "SI": "Slovenia", "SK": "Slovakia", "TR": "Türkiye", "UA": "Ukraine",
-    "UK": "United Kingdom", "GB": "United Kingdom", "US": "United States", "CA": "Canada",
-}
 
 
 def fmt_short_eur(amount: float) -> str:
@@ -101,7 +103,7 @@ def build_auto_plain_english(case_data: dict[str, Any], catalog: dict[str, dict[
     ctry_count = len(case_data.get("countries", []))
     status = case_data.get("status", "")
     cat_entry = (catalog or {}).get(case_data["grant_id"], {})
-    topic = cat_entry.get("topic") or "EU Research"
+    topic = cat_entry.get("topic") or case_data.get("topic") or "Science & Society"
     what_text = cat_entry.get("what_is_this") or case_data.get("title") or case_data.get("acronym") or "EU Horizon Europe research grant."
 
     who = (
@@ -278,13 +280,16 @@ def compute_case_consensus(
                 )
 
     traffic_light = "gray"
-    consensus_level = "needs_checks"
-    label = "Needs Checks"
-    reason = "Waiting for at least 3 independent contributors across 2+ AI brands."
+    consensus_level = "unchecked"
+    label = "Unchecked"
+    reason = "No AI scorecards submitted yet."
     needs_fresh_verification = 0
     new_evidence_urls: list[str] = []
 
     if total_audits == 0:
+        traffic_light = "gray"
+        consensus_level = "unchecked"
+        label = "Unchecked"
         reason = "No AI scorecards submitted yet."
     elif new_evidence_triggers:
         traffic_light = "yellow"
@@ -316,11 +321,12 @@ def compute_case_consensus(
         label = "Early Agreement: Explained" if traffic_light == "green" else "Early Agreement: Agreed Anomaly"
         reason = f"{lead_people} independent contributors across {lead_brands} AI brands agree ({leading_status}). Need 5+ people & 3+ AI brands for Strong Consensus."
     else:
-        traffic_light = "gray"
-        consensus_level = "needs_checks"
-        label = "Needs Checks"
+        traffic_light = "blue"
+        consensus_level = "in_progress"
+        plural = "s" if total_audits != 1 else ""
+        label = f"In Progress ({total_audits} AI check{plural})"
         reason = (
-            f"{len(unique_contributors)} contributor(s) and {len(unique_ai_brands)} AI brand(s) so far. "
+            f"{len(unique_contributors)} contributor(s) and {len(unique_ai_brands)} AI brand(s) checked so far. "
             "Need at least 3 contributors across 2+ AI brands for Early Agreement."
         )
 
@@ -363,7 +369,13 @@ def compute_case_consensus(
     }
 
 
-def write_json_if_changed(path: Path, payload: dict[str, Any], ignore_keys: tuple[str, ...] = ("updated_utc", "generated_utc")) -> bool:
+def write_json_if_changed(
+    path: Path,
+    payload: dict[str, Any],
+    *,
+    compact: bool = False,
+    ignore_keys: tuple[str, ...] = ("updated_utc", "generated_utc"),
+) -> bool:
     """Write JSON only when meaningful content changed (avoids noisy timestamp-only bot commits)."""
     if path.exists():
         try:
@@ -378,15 +390,82 @@ def write_json_if_changed(path: Path, payload: dict[str, Any], ignore_keys: tupl
                 return False
         except Exception:
             pass
-    path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    text = (
+        json.dumps(payload, separators=(",", ":"), ensure_ascii=False)
+        if compact
+        else json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+    )
+    tmp_path = path.with_suffix(path.suffix + ".tmp")
+    tmp_path.write_text(text, encoding="utf-8")
+    for attempt in range(5):
+        try:
+            os.replace(tmp_path, path)
+            return True
+        except OSError:
+            if attempt == 4:
+                tmp_path.unlink(missing_ok=True)
+                raise
+            time.sleep(0.15)
     return True
 
 
+def iter_all_cases() -> list[dict[str, Any]]:
+    """Load all official cases from site/data/case_shards/ (or fallback to data/cases/*/case.json)."""
+    cases: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    if CASE_SHARDS_DIR.exists():
+        for sp in sorted(CASE_SHARDS_DIR.glob("*.json")):
+            bucket = json.loads(sp.read_text(encoding="utf-8"))
+            for gid, cdata in bucket.items():
+                if gid not in seen:
+                    seen.add(gid)
+                    cases.append(cdata)
+    # Include any extra legacy data/cases/<id>/case.json not present in shards
+    if CASES_DIR.exists():
+        for p in sorted(CASES_DIR.iterdir()):
+            cp = p / "case.json"
+            if p.is_dir() and cp.exists():
+                cdata = json.loads(cp.read_text(encoding="utf-8"))
+                gid = str(cdata.get("grant_id", p.name))
+                if gid not in seen:
+                    seen.add(gid)
+                    cases.append(cdata)
+    return cases
+
+
+def load_audits_and_replies_map() -> tuple[dict[str, list[dict[str, Any]]], dict[str, list[dict[str, Any]]]]:
+    audits_map: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    replies_map: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    if not CASES_DIR.exists():
+        return audits_map, replies_map
+    for case_dir in sorted(CASES_DIR.iterdir()):
+        if not case_dir.is_dir():
+            continue
+        gid = case_dir.name
+        audits_dir = case_dir / "audits"
+        if audits_dir.exists():
+            for af in sorted(audits_dir.glob("*.json")):
+                try:
+                    audits_map[gid].append(json.loads(af.read_text(encoding="utf-8")))
+                except Exception as exc:
+                    print(f"Warning: skipping unreadable audit {af}: {exc}")
+        replies_dir = case_dir / "replies"
+        if replies_dir.exists():
+            for rf in sorted(replies_dir.glob("*.json")):
+                try:
+                    replies_map[gid].append(json.loads(rf.read_text(encoding="utf-8")))
+                except Exception as exc:
+                    print(f"Warning: skipping unreadable reply {rf}: {exc}")
+    return audits_map, replies_map
+
+
 def rebuild_all() -> dict[str, Any]:
-    SITE_CASES_DIR.mkdir(parents=True, exist_ok=True)
+    SITE_AUDITS_DIR.mkdir(parents=True, exist_ok=True)
     catalog = load_plain_english_catalog()
     incidents_by_grant = load_source_incidents_by_grant()
-    case_dirs = sorted([p for p in CASES_DIR.iterdir() if p.is_dir() and (p / "case.json").exists()])
+    audits_map, replies_map = load_audits_and_replies_map()
+    all_cases = iter_all_cases()
 
     index_items: list[dict[str, Any]] = []
     stats = defaultdict(int)
@@ -398,197 +477,332 @@ def rebuild_all() -> dict[str, Any]:
     total_partner_sum_eur = 0.0
     total_unassigned_gap_eur = 0.0
     total_terminated_ceiling_eur = 0.0
+    active_assigned_eur = 0.0
+    active_unassigned_gap_eur = 0.0
 
-    for case_dir in case_dirs:
-        case_data = json.loads((case_dir / "case.json").read_text(encoding="utf-8"))
+    global_country_totals: dict[str, float] = defaultdict(float)
+    global_country_grants: dict[str, int] = defaultdict(int)
+    global_org_totals: dict[str, float] = defaultdict(float)
+    global_org_grants: dict[str, int] = defaultdict(int)
+    global_org_meta: dict[str, tuple[str, str]] = {}
 
-        audits: list[dict[str, Any]] = []
-        audits_dir = case_dir / "audits"
-        if audits_dir.exists():
-            for af in sorted(audits_dir.glob("*.json")):
-                try:
-                    audits.append(json.loads(af.read_text(encoding="utf-8")))
-                except Exception as exc:
-                    print(f"Warning: skipping unreadable audit {af}: {exc}")
+    active_audit_files: set[str] = set()
 
-        replies: list[dict[str, Any]] = []
-        replies_dir = case_dir / "replies"
-        if replies_dir.exists():
-            for rf in sorted(replies_dir.glob("*.json")):
-                try:
-                    replies.append(json.loads(rf.read_text(encoding="utf-8")))
-                except Exception as exc:
-                    print(f"Warning: skipping unreadable reply {rf}: {exc}")
+    for case_data in all_cases:
+        gid = case_data["grant_id"]
+        audits = audits_map.get(gid, [])
+        replies = replies_map.get(gid, [])
+        incidents = incidents_by_grant.get(gid, [])
 
-        consensus = compute_case_consensus(case_data, audits, replies, catalog=catalog)
-        write_json_if_changed(case_dir / "consensus.json", consensus)
-
-        site_case_bundle = {
-            "case": case_data,
-            "consensus": consensus,
-            "audits": sorted(audits, key=lambda a: a.get("submitted_at", ""), reverse=True),
-            "replies": replies,
-            "source_incidents": incidents_by_grant.get(case_data["grant_id"], [])[-10:],
-        }
-        write_json_if_changed(SITE_CASES_DIR / f"{case_data['grant_id']}.json", site_case_bundle)
+        has_activity = bool(audits or replies or incidents)
+        if has_activity:
+            consensus = compute_case_consensus(case_data, audits, replies, catalog=catalog)
+            if audits or replies:
+                write_json_if_changed(CASES_DIR / gid / "consensus.json", consensus)
+            audit_bundle = {
+                "grant_id": gid,
+                "consensus": consensus,
+                "audits": sorted(audits, key=lambda a: a.get("submitted_at", ""), reverse=True),
+                "replies": replies,
+                "source_incidents": incidents[-10:],
+            }
+            write_json_if_changed(SITE_AUDITS_DIR / f"{gid}.json", audit_bundle)
+            active_audit_files.add(f"{gid}.json")
+            traffic_light = consensus["traffic_light"]
+            consensus_level = consensus["consensus_level"]
+            consensus_label = consensus["label"]
+            top_category = consensus["top_category"]
+            total_audits = consensus["total_audits"]
+            unique_contributors = consensus["unique_contributors"]
+            unique_ai_brands = consensus["unique_ai_brands"]
+            needs_fresh = consensus["needs_fresh_verification"]
+            has_reply = consensus["has_official_reply"]
+            has_ai_pe = consensus["ai_plain_english"] is not None
+            ai_pe_what = (consensus["ai_plain_english"] or {}).get("what_is_this", "")
+            ai_pe_issue = (consensus["ai_plain_english"] or {}).get("whats_the_issue", "")
+            for brand in consensus.get("ai_brands_used", []):
+                all_ai_brands.add(brand)
+        else:
+            traffic_light = "gray"
+            consensus_level = "unchecked"
+            consensus_label = "Unchecked"
+            top_category = None
+            total_audits = 0
+            unique_contributors = 0
+            unique_ai_brands = 0
+            needs_fresh = 0
+            has_reply = False
+            has_ai_pe = False
+            ai_pe_what = ""
+            ai_pe_issue = ""
 
         fin = case_data["financials"]
         ceiling = fin["eu_grant_ceiling_eur"]
         partner_sum = fin["sum_partner_allocations_eur"]
         gap = fin["allocation_gap_eur"]
+        is_terminated = case_data["status"] == "TERMINATED"
+
         total_ceiling_eur += ceiling
         total_partner_sum_eur += partner_sum
         if gap >= 100:
             total_unassigned_gap_eur += gap
-        if case_data["status"] == "TERMINATED":
+        if is_terminated:
             total_terminated_ceiling_eur += ceiling
+        else:
+            if gap >= 100:
+                active_unassigned_gap_eur += gap
+                active_assigned_eur += max(0.0, ceiling - gap)
+            else:
+                active_assigned_eur += ceiling
 
-        partner_country_totals: dict[str, float] = defaultdict(float)
-        partner_org_totals: dict[str, float] = defaultdict(float)
-        partner_org_ids: dict[str, str] = {}
+        seen_org_in_grant: set[str] = set()
+        seen_ctry_in_grant: set[str] = set()
         for p in case_data.get("partners", []):
             amt = float(p.get("net_ec_contribution_eur", 0.0))
             ctry = (p.get("country") or "").strip().upper()
             if ctry:
-                partner_country_totals[ctry] = round(partner_country_totals[ctry] + amt, 2)
-            org_name = (p.get("name") or "").strip()
+                global_country_totals[ctry] += amt
+                if ctry not in seen_ctry_in_grant:
+                    global_country_grants[ctry] += 1
+                    seen_ctry_in_grant.add(ctry)
             org_id = (p.get("organisation_id") or "").strip()
-            if org_name and amt > 0:
-                partner_org_totals[org_name] = round(partner_org_totals[org_name] + amt, 2)
-            if org_name and org_id and org_name not in partner_org_ids:
-                partner_org_ids[org_name] = org_id
+            org_name = (p.get("name") or "").strip()
+            if org_id and org_name:
+                global_org_totals[org_id] += amt
+                if org_id not in seen_org_in_grant:
+                    global_org_grants[org_id] += 1
+                    seen_org_in_grant.add(org_id)
+                if org_id not in global_org_meta:
+                    global_org_meta[org_id] = (org_name, ctry)
 
         stats["total_cases"] += 1
-        stats[f"light_{consensus['traffic_light']}"] += 1
-        stats[f"level_{consensus['consensus_level']}"] += 1
-        stats["total_audits"] += consensus["total_audits"]
+        stats[f"light_{traffic_light}"] += 1
+        stats[f"level_{consensus_level}"] += 1
+        stats["total_audits"] += total_audits
         if case_data["auto_screening"]["flags"]:
             stats["auto_flagged_cases"] += 1
-        if consensus["has_official_reply"]:
+        if has_reply:
             stats["cases_with_replies"] += 1
 
         for ctry in case_data.get("countries", []):
             all_countries.add(ctry)
-        for brand in consensus.get("ai_brands_used", []):
-            all_ai_brands.add(brand)
 
-        active_pe = consensus["ai_plain_english"] or consensus["auto_plain_english"]
-        topic = consensus["auto_plain_english"].get("topic", "EU Research")
+        cat_entry = catalog.get(gid, {})
+        topic = cat_entry.get("topic") or case_data.get("topic") or "Science & Society"
         all_topics.add(topic)
-        index_items.append(
-            {
-                "grant_id": case_data["grant_id"],
-                "acronym": case_data["acronym"],
-                "title": case_data["title"],
-                "topic": topic,
-                "status": case_data["status"],
-                "pilot_bucket": case_data.get("pilot_bucket", "all"),
-                "coordinator_name": case_data["coordinator"]["name"],
-                "coordinator_id": case_data["coordinator"].get("organisation_id", ""),
-                "coordinator_country": case_data["coordinator"]["country"],
-                "countries": case_data.get("countries", []),
-                "partner_country_totals": dict(partner_country_totals),
-                "partner_org_totals": dict(partner_org_totals),
-                "partner_org_ids": partner_org_ids,
-                "eu_grant_ceiling_eur": ceiling,
-                "sum_partner_allocations_eur": partner_sum,
-                "allocation_gap_eur": gap,
-                "allocation_gap_pct": fin["allocation_gap_pct"],
-                "partner_row_count": fin["partner_row_count"],
-                "zero_eu_associated_partners": fin.get("zero_eu_associated_partners", 0),
-                "auto_flags": case_data["auto_screening"]["flags"],
-                "cordis_url": case_data["cordis_url"],
-                "traffic_light": consensus["traffic_light"],
-                "consensus_level": consensus["consensus_level"],
-                "consensus_label": consensus["label"],
-                "consensus_reason": consensus["reason"],
-                "top_category": consensus["top_category"],
-                "total_audits": consensus["total_audits"],
-                "unique_contributors": consensus["unique_contributors"],
-                "unique_ai_brands": consensus["unique_ai_brands"],
-                "needs_fresh_verification": consensus["needs_fresh_verification"],
-                "has_official_reply": consensus["has_official_reply"],
-                "plain_english_summary": active_pe["whats_the_issue"],
-                "plain_english_what": active_pe["what_is_this"],
-                "has_ai_plain_english": consensus["ai_plain_english"] is not None,
-            }
-        )
 
-    light_order = {"red": 0, "yellow": 1, "green": 2, "gray": 3}
+        title = case_data.get("title", "")
+        short_title = title if len(title) <= 145 else title[:142].rsplit(" ", 1)[0] + "..."
+
+        row: dict[str, Any] = {
+            "grant_id": gid,
+            "acronym": case_data["acronym"],
+            "title": short_title,
+            "topic": topic,
+            "status": case_data["status"],
+            "coordinator_name": case_data["coordinator"]["name"],
+            "coordinator_id": case_data["coordinator"].get("organisation_id", ""),
+            "coordinator_country": case_data["coordinator"]["country"],
+            "countries": case_data.get("countries", []),
+            "eu_grant_ceiling_eur": ceiling,
+            "sum_partner_allocations_eur": partner_sum,
+            "allocation_gap_eur": gap,
+            "allocation_gap_pct": fin["allocation_gap_pct"],
+            "partner_row_count": fin["partner_row_count"],
+            "zero_eu_associated_partners": fin.get("zero_eu_associated_partners", 0),
+            "auto_flags": case_data["auto_screening"]["flags"],
+            "traffic_light": traffic_light,
+            "consensus_level": consensus_level,
+            "consensus_label": consensus_label,
+            "total_audits": total_audits,
+            "unique_contributors": unique_contributors,
+            "unique_ai_brands": unique_ai_brands,
+        }
+        if top_category:
+            row["top_category"] = top_category
+        if needs_fresh:
+            row["needs_fresh_verification"] = needs_fresh
+        if has_reply:
+            row["has_official_reply"] = True
+        if has_ai_pe:
+            row["has_ai_plain_english"] = True
+            row["plain_english_what"] = ai_pe_what
+            row["plain_english_summary"] = ai_pe_issue
+        elif cat_entry.get("what_is_this"):
+            row["plain_english_what"] = cat_entry["what_is_this"]
+        if incidents:
+            row["has_source_incidents"] = True
+        index_items.append(row)
+
+    # Clean up stale audit files in site/data/audits/
+    for old_f in SITE_AUDITS_DIR.glob("*.json"):
+        if old_f.name not in active_audit_files:
+            old_f.unlink()
+
+    light_order = {"red": 0, "yellow": 1, "green": 2, "blue": 3, "gray": 4}
     index_items.sort(
         key=lambda item: (
             light_order.get(item["traffic_light"], 9),
+            0 if "allocation_gap" in item["auto_flags"] else 1,
             -abs(item["allocation_gap_eur"]),
             -item["eu_grant_ceiling_eur"],
         )
     )
+
+    top_countries = [
+        {
+            "code": code,
+            "name": country_name(code),
+            "total_eur": round(eur, 2),
+            "grant_count": global_country_grants[code],
+        }
+        for code, eur in sorted(global_country_totals.items(), key=lambda kv: -kv[1])[:20]
+    ]
+    top_orgs = [
+        {
+            "organisation_id": oid,
+            "name": global_org_meta[oid][0],
+            "country": global_org_meta[oid][1],
+            "total_eur": round(eur, 2),
+            "grant_count": global_org_grants[oid],
+        }
+        for oid, eur in sorted(global_org_totals.items(), key=lambda kv: -kv[1])[:25]
+    ]
 
     snapshot_meta = {}
     snap_path = SNAPSHOTS_DIR / "cordis_horizon_snapshot.json"
     if snap_path.exists():
         snapshot_meta = json.loads(snap_path.read_text(encoding="utf-8"))
 
-    site_index = {
-        "generated_utc": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
-        "snapshot": snapshot_meta,
-        "summary": {
-            "total_cases": stats["total_cases"],
-            "total_audits": stats["total_audits"],
-            "auto_flagged_cases": stats["auto_flagged_cases"],
-            "cases_with_replies": stats["cases_with_replies"],
-            "red": stats["light_red"],
-            "yellow": stats["light_yellow"],
-            "green": stats["light_green"],
-            "gray": stats["light_gray"],
-            "strong_consensus": stats["level_strong_consensus"],
-            "early_agreement": stats["level_early_agreement"],
-            "disputed_new_evidence": stats["level_disputed_new_evidence"],
-            "total_ceiling_eur": round(total_ceiling_eur, 2),
-            "total_partner_sum_eur": round(total_partner_sum_eur, 2),
-            "total_unassigned_gap_eur": round(total_unassigned_gap_eur, 2),
-            "total_terminated_ceiling_eur": round(total_terminated_ceiling_eur, 2),
-            "countries": sorted(all_countries),
-            "topics": sorted(all_topics),
-            "ai_brands_active": sorted(all_ai_brands),
-            "cases_with_audits": sum(1 for item in index_items if item["total_audits"] > 0),
-            "source_health_incidents_total": sum(len(v) for v in incidents_by_grant.values()),
-        },
-        "cases": index_items,
+    summary = {
+        "total_cases": stats["total_cases"],
+        "total_audits": stats["total_audits"],
+        "cases_with_audits": sum(1 for item in index_items if item["total_audits"] > 0),
+        "auto_flagged_cases": stats["auto_flagged_cases"],
+        "allocation_gap_cases": sum(1 for item in index_items if "allocation_gap" in item["auto_flags"]),
+        "terminated_cases": sum(1 for item in index_items if item["status"] == "TERMINATED"),
+        "cases_with_replies": stats["cases_with_replies"],
+        "red": stats["light_red"],
+        "yellow": stats["light_yellow"],
+        "green": stats["light_green"],
+        "blue": stats["light_blue"],
+        "gray": stats["light_gray"],
+        "strong_consensus": stats["level_strong_consensus"],
+        "early_agreement": stats["level_early_agreement"],
+        "disputed_new_evidence": stats["level_disputed_new_evidence"],
+        "in_progress": stats["level_in_progress"],
+        "total_ceiling_eur": round(total_ceiling_eur, 2),
+        "total_partner_sum_eur": round(total_partner_sum_eur, 2),
+        "total_unassigned_gap_eur": round(total_unassigned_gap_eur, 2),
+        "total_terminated_ceiling_eur": round(total_terminated_ceiling_eur, 2),
+        "active_assigned_eur": round(active_assigned_eur, 2),
+        "active_unassigned_gap_eur": round(active_unassigned_gap_eur, 2),
+        "total_organisations_count": snapshot_meta.get("total_organisations_count", len(global_org_meta)),
+        "countries": sorted(all_countries),
+        "topics": sorted(all_topics),
+        "ai_brands_active": sorted(all_ai_brands),
+        "top_countries": top_countries,
+        "top_orgs": top_orgs,
+        "source_health_incidents_total": sum(len(v) for v in incidents_by_grant.values()),
     }
 
-    write_json_if_changed(ROOT_DIR / "data" / "site-index.json", site_index)
-    write_json_if_changed(SITE_DATA_DIR / "site-index.json", site_index)
+    now_iso = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    # Store site/data/site-index.json in ultra-lean columnar format (cols + rows)
+    # to eliminate 24,628x repeated key names (~60% smaller raw payload, ~1.2 MB gzipped!).
+    site_cols = [
+        "grant_id",
+        "acronym",
+        "title",
+        "topic",
+        "status",
+        "coordinator_name",
+        "coordinator_id",
+        "coordinator_country",
+        "countries",
+        "eu_grant_ceiling_eur",
+        "sum_partner_allocations_eur",
+        "allocation_gap_eur",
+        "allocation_gap_pct",
+        "partner_row_count",
+        "zero_eu_associated_partners",
+        "auto_flags",
+        "traffic_light",
+        "consensus_level",
+        "consensus_label",
+        "total_audits",
+        "unique_contributors",
+        "unique_ai_brands",
+        "top_category",
+        "needs_fresh_verification",
+        "has_official_reply",
+        "has_ai_plain_english",
+        "plain_english_what",
+        "plain_english_summary",
+        "has_source_incidents",
+    ]
+    site_rows = [
+        [
+            item["grant_id"],
+            item["acronym"],
+            item["title"],
+            item["topic"],
+            item["status"],
+            item["coordinator_name"],
+            item["coordinator_id"],
+            item["coordinator_country"],
+            item["countries"],
+            item["eu_grant_ceiling_eur"],
+            item["sum_partner_allocations_eur"],
+            item["allocation_gap_eur"],
+            item["allocation_gap_pct"],
+            item["partner_row_count"],
+            item["zero_eu_associated_partners"],
+            item["auto_flags"],
+            item["traffic_light"],
+            item["consensus_level"],
+            item["consensus_label"],
+            item["total_audits"],
+            item["unique_contributors"],
+            item["unique_ai_brands"],
+            item.get("top_category") or "",
+            item.get("needs_fresh_verification", 0),
+            1 if item.get("has_official_reply") else 0,
+            1 if item.get("has_ai_plain_english") else 0,
+            item.get("plain_english_what") or "",
+            item.get("plain_english_summary") or "",
+            1 if item.get("has_source_incidents") else 0,
+        ]
+        for item in index_items
+    ]
+    full_site_index = {
+        "generated_utc": now_iso,
+        "format": "columnar_v1",
+        "snapshot": snapshot_meta,
+        "summary": summary,
+        "cols": site_cols,
+        "rows": site_rows,
+    }
+    write_json_if_changed(SITE_DATA_DIR / "site-index.json", full_site_index, compact=True)
 
-    # Publish 16 tiny sharded org-profile buckets (site/data/orgs/0..f.json, ~180 KB each instead of one 3.1 MB file!)
-    if ORG_PROFILES_PATH.exists():
-        org_data = json.loads(ORG_PROFILES_PATH.read_text(encoding="utf-8"))
-        orgs_dir = SITE_DATA_DIR / "orgs"
-        orgs_dir.mkdir(parents=True, exist_ok=True)
-        shards: dict[str, dict[str, Any]] = {f"{i:x}": {} for i in range(16)}
-        for pic, prof in org_data.get("organisations", {}).items():
-            # Deterministic shard key from last digit/char of PIC mod 16
-            shard_key = f"{sum(ord(ch) for ch in str(pic)) % 16:x}"
-            shards[shard_key][pic] = prof
-        for skey, bucket in shards.items():
-            payload = {
-                "snapshot_date": org_data.get("snapshot_date", ""),
-                "total_horizon_grants_analyzed": org_data.get("total_horizon_grants_analyzed", 24628),
-                "organisations": bucket,
-            }
-            compact_text = json.dumps(payload, separators=(",", ":"), ensure_ascii=False)
-            sp = orgs_dir / f"{skey}.json"
-            if not sp.exists() or sp.read_text(encoding="utf-8") != compact_text:
-                sp.write_text(compact_text, encoding="utf-8")
-        # Remove monolithic site copy if present so site stays ultra-light
-        mono = SITE_DATA_DIR / "org_profiles.json"
-        if mono.exists():
-            mono.unlink()
+    # Compact priority queue for AI agents in data/site-index.json (top 500 priority cases + full 24,628 summary)
+    agent_queue_index = {
+        "generated_utc": now_iso,
+        "note": (
+            f"Priority queue of top {min(500, len(index_items))} grants out of all {len(index_items):,} Horizon Europe grants. "
+            "Full index lives in site/data/site-index.json; look up any grant via `python scripts/get_case.py <grant-id>`."
+        ),
+        "snapshot": snapshot_meta,
+        "summary": summary,
+        "cases": index_items[:500],
+    }
+    write_json_if_changed(ROOT_DIR / "data" / "site-index.json", agent_queue_index, compact=False)
 
     # Auto-generate SEO sitemap.xml for GitHub Pages
     site_base = "https://vektorerror.github.io/open-eu-audit/"
     lastmod = snapshot_meta.get("snapshot_date") or datetime.now(timezone.utc).strftime("%Y-%m-%d")
     sitemap_urls = [
         (site_base, "1.0"),
+        (f"{site_base}?filter=checked_by_ai", "0.9"),
         (f"{site_base}?filter=unassigned_gaps", "0.8"),
         (f"{site_base}?filter=terminated", "0.8"),
     ]
@@ -607,15 +821,21 @@ def rebuild_all() -> dict[str, Any]:
     if not sitemap_path.exists() or sitemap_path.read_text(encoding="utf-8") != sitemap_text:
         sitemap_path.write_text(sitemap_text, encoding="utf-8")
 
-    return site_index
+    return {
+        "generated_utc": now_iso,
+        "snapshot": snapshot_meta,
+        "summary": summary,
+        "cases": index_items,
+    }
 
 
 def main() -> int:
     index = rebuild_all()
     s = index["summary"]
     print(
-        f"Consensus rebuilt for {s['total_cases']} cases "
-        f"(Total EU promised: {fmt_short_eur(s['total_ceiling_eur'])}, "
+        f"Consensus rebuilt for {s['total_cases']:,} cases "
+        f"(Checked by AI: {s['cases_with_audits']:,} | In Progress: {s['blue']:,} | Unchecked: {s['gray']:,} | "
+        f"Total EU promised: {fmt_short_eur(s['total_ceiling_eur'])}, "
         f"Unassigned gap: {fmt_short_eur(s['total_unassigned_gap_eur'])}, "
         f"Terminated ceilings: {fmt_short_eur(s['total_terminated_ceiling_eur'])})."
     )

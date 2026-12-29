@@ -27,6 +27,7 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 CASES_DIR = ROOT_DIR / "data" / "cases"
 sys.path.insert(0, str(ROOT_DIR / "scripts"))
 
+from get_case import load_case  # noqa: E402
 from validate_scorecard import validate_scorecard_file  # noqa: E402
 from ingest_issue_submission import ingest_issue  # noqa: E402
 from build_consensus import rebuild_all  # noqa: E402
@@ -44,7 +45,8 @@ def build_valid_scorecard_for_grant(
     why_might_that_happen: str,
     summary: str,
 ) -> dict[str, Any]:
-    case = json.loads((CASES_DIR / grant_id / "case.json").read_text(encoding="utf-8"))
+    case = load_case(grant_id)
+    assert case is not None, f"Grant {grant_id} not found"
     fin = case["financials"]
     return {
         "schema_version": "1.0",
@@ -102,6 +104,7 @@ class TestAdversarialQA(unittest.TestCase):
 
     def write_temp_audit(self, grant_id: str, filename: str, payload: Any) -> Path:
         p = CASES_DIR / grant_id / "audits" / filename
+        p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(json.dumps(payload, indent=2), encoding="utf-8")
         self.created_files.append(p)
         return p
@@ -142,6 +145,7 @@ class TestAdversarialQA(unittest.TestCase):
             "Verified official CORDIS figures for NanoIC (101183277): €700,000,000.00 maximum EU grant ceiling matches the exact €700,000,000.00 sum across all 10 listed partner organisations. Ceilings represent maximum commitments.",
         )
 
+        baseline_audits = len(list(CASES_DIR.glob("*/audits/*.json")))
         # Simulate a real GitHub Issue Form body with markdown heading + fenced batch array
         issue_form_body = (
             "### Scorecard JSON (single object or batch array)\n\n"
@@ -154,9 +158,9 @@ class TestAdversarialQA(unittest.TestCase):
         self.assertEqual(len(accepted), 4, f"All 4 real good cases should pass live CORDIS checks! Report:\n{report}")
         self.assertEqual(rejected, [], f"Expected 0 rejections, got: {rejected}")
 
-        # Rebuild consensus & confirm all 4 show up in site-index cleanly
+        # Rebuild consensus & confirm all 4 show up in site-index cleanly on top of baseline
         idx = rebuild_all()
-        self.assertEqual(idx["summary"]["total_audits"], 4)
+        self.assertEqual(idx["summary"]["total_audits"], baseline_audits + 4)
 
     # ── BAD CASES (Adversarial wording, incomplete data, crashes, spoofs, logic errors) ──
 

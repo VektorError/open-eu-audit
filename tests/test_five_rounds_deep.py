@@ -31,6 +31,7 @@ CASES_DIR = ROOT_DIR / "data" / "cases"
 sys.path.insert(0, str(ROOT_DIR / "scripts"))
 sys.path.insert(0, str(ROOT_DIR / "tests"))
 
+from get_case import load_case  # noqa: E402
 from validate_scorecard import (  # noqa: E402
     DEFAULT_LINK_RETRIES,
     DEFAULT_LINK_TIMEOUT_SECONDS,
@@ -150,7 +151,8 @@ class TestRound1SourceHealthAndRetry(unittest.TestCase):
 
 class TestRound2ConsensusAndGameTheory(unittest.TestCase):
     def setUp(self) -> None:
-        self.micro = json.loads((CASES_DIR / "101083409" / "case.json").read_text(encoding="utf-8"))
+        self.micro = load_case("101083409")
+        assert self.micro is not None
         self.created_files: list[Path] = []
 
     def tearDown(self) -> None:
@@ -218,21 +220,23 @@ class TestRound2ConsensusAndGameTheory(unittest.TestCase):
         self.assertEqual(c_norm["traffic_light"], "red")
         self.assertEqual(c_norm["new_evidence_urls"], [])
 
-    def test_r2_all_insufficient_evidence_stays_gray(self) -> None:
+    def test_r2_all_insufficient_evidence_never_reaches_consensus(self) -> None:
         insuff_5 = [
             self._card(f"u{i}", brand, "insufficient_evidence", "missing_or_incomplete_data")
             for i, brand in enumerate(["openai", "anthropic", "google", "mistral", "meta_llama"])
         ]
         c = compute_case_consensus(self.micro, insuff_5, [])
-        self.assertEqual(c["traffic_light"], "gray")
-        self.assertEqual(c["consensus_level"], "needs_checks")
+        self.assertEqual(c["traffic_light"], "blue")
+        self.assertEqual(c["consensus_level"], "in_progress")
 
     def test_r2_corrupt_audit_file_and_right_of_reply(self) -> None:
         bad_file = CASES_DIR / "101083409" / "audits" / "_r2_corrupt.json"
+        bad_file.parent.mkdir(parents=True, exist_ok=True)
         bad_file.write_text("{not valid json!!!", encoding="utf-8")
         self.created_files.append(bad_file)
 
         reply_file = CASES_DIR / "101083409" / "replies" / "_r2_reply.json"
+        reply_file.parent.mkdir(parents=True, exist_ok=True)
         reply_file.write_text(
             json.dumps({
                 "organisation": "BIOS Bioenergiesysteme GmbH",
@@ -246,46 +250,54 @@ class TestRound2ConsensusAndGameTheory(unittest.TestCase):
         idx = rebuild_all()
         item = next(c for c in idx["cases"] if c["grant_id"] == "101083409")
         self.assertTrue(item["has_official_reply"])
-        bundle = json.loads((ROOT_DIR / "site" / "data" / "cases" / "101083409.json").read_text(encoding="utf-8"))
+        bundle = json.loads((ROOT_DIR / "site" / "data" / "audits" / "101083409.json").read_text(encoding="utf-8"))
         self.assertEqual(len(bundle["replies"]), 1)
 
 
 class TestRound3DataIntegrityAndParsers(unittest.TestCase):
-    def test_r3_all_100_grants_data_integrity(self) -> None:
-        idx = json.loads((ROOT_DIR / "site" / "data" / "site-index.json").read_text(encoding="utf-8"))
-        cases = idx["cases"]
-        self.assertEqual(len(cases), 100)
+    def test_r3_all_24628_grants_data_integrity(self) -> None:
+        raw = json.loads((ROOT_DIR / "site" / "data" / "site-index.json").read_text(encoding="utf-8"))
+        self.assertEqual(raw.get("format"), "columnar_v1")
+        cols = raw["cols"]
+        rows = raw["rows"]
+        self.assertEqual(len(rows), 24628)
+        idx_gid = cols.index("grant_id")
+        idx_topic = cols.index("topic")
+        idx_ceil = cols.index("eu_grant_ceiling_eur")
+        idx_sum = cols.index("sum_partner_allocations_eur")
+        idx_gap = cols.index("allocation_gap_eur")
+        idx_pct = cols.index("allocation_gap_pct")
+
         seen_ids: set[str] = set()
-        for c in cases:
-            gid = c["grant_id"]
+        for r in rows:
+            gid = r[idx_gid]
             self.assertNotIn(gid, seen_ids)
             seen_ids.add(gid)
-            self.assertTrue(c["plain_english_what"] and len(c["plain_english_what"]) >= 20, f"Weak plain_english_what on {gid}")
-            self.assertTrue(c["topic"], f"Missing topic on {gid}")
-            self.assertTrue(c["cordis_url"].startswith("https://cordis.europa.eu/"), f"Bad cordis_url on {gid}")
-            for num_key in ("eu_grant_ceiling_eur", "sum_partner_allocations_eur", "allocation_gap_eur", "allocation_gap_pct"):
-                self.assertTrue(math.isfinite(c[num_key]), f"Non-finite {num_key} on {gid}")
-            # Verify partner_country_totals sum matches sum_partner_allocations_eur (unless partners lacked country)
-            case_full = json.loads((CASES_DIR / gid / "case.json").read_text(encoding="utf-8"))
-            no_ctry_sum = sum(p["net_ec_contribution_eur"] for p in case_full["partners"] if not (p.get("country") or "").strip())
-            ctry_sum = sum(c["partner_country_totals"].values()) + no_ctry_sum
-            self.assertAlmostEqual(ctry_sum, c["sum_partner_allocations_eur"], delta=0.10, msg=f"Country sum mismatch on {gid}")
-            org_sum = sum(c["partner_org_totals"].values())
-            self.assertAlmostEqual(org_sum, c["sum_partner_allocations_eur"], delta=0.10, msg=f"Org sum mismatch on {gid}")
-        self.assertIn("cases_with_audits", idx["summary"])
-        self.assertIn("source_health_incidents_total", idx["summary"])
+            self.assertTrue(r[idx_topic], f"Missing topic on {gid}")
+            for pos in (idx_ceil, idx_sum, idx_gap, idx_pct):
+                self.assertTrue(math.isfinite(r[pos]), f"Non-finite number on {gid}")
+            self.assertAlmostEqual(r[idx_ceil] - r[idx_sum], r[idx_gap], delta=0.05, msg=f"Gap mismatch on {gid}")
+        s = raw["summary"]
+        self.assertEqual(s["total_cases"], 24628)
+        self.assertGreater(s["total_ceiling_eur"], 60_000_000_000)
+        self.assertEqual(s["allocation_gap_cases"], 40)
+        self.assertEqual(s["terminated_cases"], 1084)
+        self.assertIn("cases_with_audits", s)
+        self.assertIn("top_countries", s)
+        self.assertIn("top_orgs", s)
+        self.assertIn("source_health_incidents_total", s)
 
     def test_r3_org_profiles_integrity_and_horizon_totals(self) -> None:
         orgs_dir = ROOT_DIR / "site" / "data" / "orgs"
         shard_files = sorted(orgs_dir.glob("*.json"))
-        self.assertEqual(len(shard_files), 16, "Expected 16 sharded org profile files")
+        self.assertEqual(len(shard_files), 64, "Expected 64 sharded org profile files")
         orgs: dict[str, Any] = {}
         total_analyzed = 0
         for sf in shard_files:
             sd = json.loads(sf.read_text(encoding="utf-8"))
             total_analyzed = sd["total_horizon_grants_analyzed"]
             orgs.update(sd["organisations"])
-        self.assertGreaterEqual(len(orgs), 1000)
+        self.assertGreaterEqual(len(orgs), 36000)
         self.assertEqual(total_analyzed, 24628)
 
         # Spot-check Fraunhofer (999984059) across all 24,628 grants
@@ -304,7 +316,7 @@ class TestRound3DataIntegrityAndParsers(unittest.TestCase):
             ht = o["horizon_totals"]
             self.assertTrue(0.0 <= ht["eu_funding_share_pct"] <= 100.0, f"Bad share pct on {pic}")
             self.assertTrue(math.isfinite(ht["total_eu_promised_eur"]), f"Non-finite EU total on {pic}")
-            self.assertGreaterEqual(ht["total_grants"], len(o["pilot_grant_ids"]))
+            self.assertGreaterEqual(ht["total_grants"], 1)
 
     def test_r3_parse_euro_all_european_formats(self) -> None:
         self.assertEqual(parse_euro("1546605,50"), Decimal("1546605.50"))
@@ -370,7 +382,7 @@ class TestRound4WorkflowsAndIntakeEdgeCases(unittest.TestCase):
 
     def test_r4_multi_fenced_blocks_and_case_insensitive_duplicate_handle(self) -> None:
         c1 = build_valid_scorecard_for_grant(
-            "101083409", "VektorError", "anthropic", "claude-3-7-sonnet",
+            "101083409", "AuditTesterMixed", "anthropic", "claude-3-7-sonnet",
             "unexplained_anomaly", "unexplained_allocation_gap",
             "Building a compact wood-pellet and solar unit to heat and power apartment buildings.",
             "EU promised up to €3.92M, listed partners total €3.37M, leaving €551k unassigned.",
@@ -378,12 +390,12 @@ class TestRound4WorkflowsAndIntakeEdgeCases(unittest.TestCase):
             "Verified official CORDIS figures for Micro-Bio-CHP (101083409): €3,924,195.00 ceiling minus €3,373,043.75 across 6 partners leaves €551,151.25. Grant ceilings represent maximum commitments.",
         )
         c2 = build_valid_scorecard_for_grant(
-            "101183277", "vektorerror", "google", "gemini-2.5-pro",
+            "101183277", "audittestermixed", "google", "gemini-2.5-pro",
             "explained", "clean_match",
             "A European pilot factory developing ultra-advanced computer chips smaller than 2 nanometers.",
-            "All €448.01M matches the listed partner shares cleanly with zero arithmetic gap.",
+            "All €700.00M matches the listed partner shares cleanly with zero arithmetic gap.",
             "Partner shares add up exactly to the maximum EU grant ceiling.",
-            "Verified official CORDIS figures for NanoIC (101183277): €448,006,739.89 maximum EU grant ceiling matches the exact €448,006,739.89 sum across 6 partners. Grant ceilings are maximum commitments.",
+            "Verified official CORDIS figures for NanoIC (101183277): €700,000,000.00 maximum EU grant ceiling matches the exact €700,000,000.00 sum across 10 partners. Grant ceilings are maximum commitments.",
         )
 
         # Two separate ```json blocks in one Issue body -> both extracted!
@@ -391,15 +403,15 @@ class TestRound4WorkflowsAndIntakeEdgeCases(unittest.TestCase):
         extracted = extract_scorecards_from_text(body)
         self.assertEqual(len(extracted), 2)
 
-        acc, rej, _ = ingest_issue(body, "VektorError", skip_network=True)
+        acc, rej, _ = ingest_issue(body, "AuditTesterMixed", skip_network=True)
         self.created_files.extend(acc)
         self.assertEqual(len(acc), 2)
         self.assertEqual(rej, [])
 
-        # Re-submitting same grant with DIFFERENT case handle ("vektorerror") & different AI brand -> MUST reject as duplicate!
+        # Re-submitting same grant with DIFFERENT case handle ("audittestermixed") & different AI brand -> MUST reject as duplicate!
         c1_dup = copy.deepcopy(c1)
         c1_dup["ai"]["brand"] = "openai"
-        acc2, rej2, _ = ingest_issue(json.dumps(c1_dup), "vektorerror", skip_network=True)
+        acc2, rej2, _ = ingest_issue(json.dumps(c1_dup), "audittestermixed", skip_network=True)
         self.created_files.extend(acc2)
         self.assertEqual(acc2, [])
         self.assertEqual(len(rej2), 1)

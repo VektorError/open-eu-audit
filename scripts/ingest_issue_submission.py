@@ -28,6 +28,7 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 CASES_DIR = ROOT_DIR / "data" / "cases"
 sys.path.insert(0, str(ROOT_DIR / "scripts"))
 
+from get_case import load_case  # noqa: E402
 from validate_scorecard import GRANT_ID_RE, validate_scorecard_file  # noqa: E402
 
 MAX_BATCH_PER_ISSUE = 25
@@ -113,8 +114,8 @@ def ingest_issue(
         if sc["contributor"].get("submission_method") not in ("ai_auditor_cli", "web_paste_tool", "manual_pr"):
             sc["contributor"]["submission_method"] = "web_paste_tool"
 
-        if not GRANT_ID_RE.match(gid) or not (CASES_DIR / gid / "case.json").exists():
-            rejected.append((gid, [f"Grant '{gid}' does not exist in data/cases/."]))
+        if not GRANT_ID_RE.match(gid) or load_case(gid) is None:
+            rejected.append((gid, [f"Grant '{gid}' does not exist in the official Horizon Europe catalog."]))
             continue
 
         ai_obj = sc.get("ai") if isinstance(sc.get("ai"), dict) else {}
