@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101094250",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:22:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 9569677.5,
+    "sum_partner_allocations_eur": 9534677.5,
+    "allocation_gap_eur": 35000.0,
+    "partner_row_count": 30,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "insufficient_evidence",
+    "category": "grant_amendment_or_unused_ceiling",
+    "confidence": "medium",
+    "summary": "Official EU CORDIS records for Horizon Europe Research and Innovation Action 101094250 (IMAGINE, coordinated by European Molecular Biology Laboratory — EMBL, 2023-05-01 to 2028-04-30) list a maximum EU grant ceiling of €9,569,677.50, while the 30 listed partner rows (including 4 Associated Partners at €0 EU contribution: Universidade do Minho, TESCAN Brno, The Rosalind Franklin Institute, and Paul Scherrer Institut) sum to €9,534,677.50, reproducing an exact arithmetic difference of €35,000.00 (0.37%). Official CORDIS reporting and EMBL's project page confirm active execution with Period 1 reporting and 27 peer-reviewed publications and no ended participations. A round €35,000.00 (0.37%) residual across 30 partners is consistent with an unallocated budget amendment, minor partner change, or unused ceiling, but public CORDIS records do not publish Annex 2 budget updates to confirm the exact cause. Ceilings are maximum commitments, not confirmed cash spent.",
+    "limitations": "CORDIS does not disclose detailed Grant Agreement Annex 2 budget revisions, amendment logs, or interim cash disbursements across the 30 IMAGINE partners to reconcile the €35,000.00 (0.37%) difference."
+  },
+  "plain_english": {
+    "what_is_this": "A 30-partner life-sciences project led by the European Molecular Biology Laboratory developing next-generation microscopes and software to image living cells in detail.",
+    "whats_the_issue": "The EU grant ceiling is €9.57 million, while the 30 listed partner allocations sum to €9.53 million—leaving €35,000 (0.37%) unassigned.",
+    "why_might_that_happen": "The project is actively running with 27 published papers. A tiny €35,000 remainder in a 30-partner grant typically reflects a minor budget amendment or unallocated reserve, as detailed budget sheets are not public."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101094250/en",
+      "title": "CORDIS Official Project Fact Sheet — IMAGINE (101094250)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101094250/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — IMAGINE (101094250)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://www.embl.org/about/info/imagine/",
+      "title": "EMBL Official Project Page — IMAGINE",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
