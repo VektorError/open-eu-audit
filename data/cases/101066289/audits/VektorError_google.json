@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101066289",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:17:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 189687.36,
+    "sum_partner_allocations_eur": 189687.36,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101066289 (MORPHOMICS-IPF — A multi-layered -omics study to understand the dynamics leading to morphological progression in pulmonary fibrosis, coordinated by HELMHOLTZ ZENTRUM MUENCHEN DEUTSCHES FORSCHUNGSZENTRUM FUER GESUNDHEIT UND UMWELT GMBH, scheduled 2022-08-01 to 2024-07-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€189,687.36) and the sum of allocations across all 1 listed partner row(s) (€189,687.36, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 31 August 2023. A CORDIS Periodic Report summarizes partial scientific work performed before closure, but does not state why the grant terminated early. Crucially, €189,687.36 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 31 August 2023 for grant 101066289 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying A multi-layered -omics study to understand the dynamics leading to morphological progression in pulmonary fibrosis.",
+    "whats_the_issue": "The sole beneficiary matches the €189,687 EU ceiling to the cent, but the grant was officially terminated early on 31 August 2023.",
+    "why_might_that_happen": "Official EU records confirm the early termination date and partial progress summary, but do not publish the specific reason the grant ended or the final cash amount paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101066289/en",
+      "title": "CORDIS Official Project Fact Sheet — MORPHOMICS-IPF (101066289)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

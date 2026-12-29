@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101155027",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:17:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 188590.08,
+    "sum_partner_allocations_eur": 188590.08,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101155027 (SYNERGIES — Smart bioreactor-based platform for the multi-phYsical stimulatioN of Engineered osteochondRal tissues towards functional reGeneratIon and advanced diseasE modelS, coordinated by POLITECNICO DI TORINO, scheduled 2024-05-16 to 2026-05-15) reproduce an exact arithmetic match between the maximum EU grant ceiling (€188,590.08) and the sum of allocations across all 2 listed partner row(s) (€188,590.08, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 30 June 2025. A CORDIS Periodic Report summarizes partial scientific work performed before closure, but does not state why the grant terminated early. Crucially, €188,590.08 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 30 June 2025 for grant 101155027 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying smart bioreactor-based platform for the multi-phYsical stimulatioN of Engineered osteochondRal tissues towards functional reGeneratIon and advanced diseasE modelS.",
+    "whats_the_issue": "All 2 partner allocations match the €188,590 EU ceiling to the cent, but the grant was officially terminated early on 30 June 2025.",
+    "why_might_that_happen": "Official EU records confirm the early termination date and partial progress summary, but do not publish the specific reason the grant ended or the final cash amount paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101155027/en",
+      "title": "CORDIS Official Project Fact Sheet — SYNERGIES (101155027)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
