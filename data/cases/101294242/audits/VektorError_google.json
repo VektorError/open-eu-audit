@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101294242",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:22:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1971586.46,
+    "sum_partner_allocations_eur": 1921711.46,
+    "allocation_gap_eur": 49875.0,
+    "partner_row_count": 13,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "insufficient_evidence",
+    "category": "grant_amendment_or_unused_ceiling",
+    "confidence": "medium",
+    "summary": "Official EU CORDIS records for Horizon Europe Coordination and Support Action 101294242 (AMBIENT — Advanced Materials for NEB-Inspired Environmental Public Procurement, coordinated by Science & Innovation Link Office SL, 2026-06-01 to 2028-05-31) list a maximum EU grant ceiling of €1,971,586.46, while the 13 listed partner rows sum to €1,921,711.46, reproducing an exact allocation gap of €49,875.00 (2.53%). Official CORDIS records confirm AMBIENT is an active, newly launched New European Bauhaus initiative connecting public procurers and materials experts with no termination or ended participations listed. Because CORDIS does not publish detailed grant agreement budget annexes or early amendment logs, it is not possible from public records alone to confirm whether the €49,875.00 gap represents an unallocated ceiling reserve, an omitted affiliated entity, or a pending partner update. Headline ceilings do not represent cash disbursed.",
+    "limitations": "As a newly signed grant starting June 2026, AMBIENT has no published periodic reports, grant amendments, or Annex 2 budget tables on CORDIS to reconcile the exact €49,875.00 unassigned ceiling."
+  },
+  "plain_english": {
+    "what_is_this": "A 13-partner European project helping public buyers adopt climate-friendly, sustainable building materials inspired by the New European Bauhaus.",
+    "whats_the_issue": "The EU grant ceiling is €1.97 million, while the 13 listed partners add up to €1.92 million—leaving €49,875 (2.5%) unassigned.",
+    "why_might_that_happen": "The project only began in June 2026 and has no public budget breakdown or amendment history yet, so public records cannot confirm whether that small remainder is an unallocated reserve or a pending partner update."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101294242/en",
+      "title": "CORDIS Official Project Fact Sheet — AMBIENT (101294242)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
