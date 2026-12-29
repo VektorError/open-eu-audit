@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101110373",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:10:12Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 211754.88,
+    "sum_partner_allocations_eur": 211754.88,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101110373 (PATHOGEN — Paleogenomic Analysis of Tuberculosis epidemiological Histories Over Geo-cultural and Ecological Networks in South America, coordinated by INSTITUT PASTEUR, scheduled 2023-05-01 to 2025-04-30) reproduce an exact arithmetic match between the maximum EU grant ceiling (€211,754.88) and the sum of allocations across all 1 listed partner row(s) (€211,754.88, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 31 July 2024. A CORDIS Periodic Report summarizes partial scientific work performed before closure, but does not state why the grant terminated early. Crucially, €211,754.88 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 31 July 2024 for grant 101110373 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying paleogenomic Analysis of Tuberculosis epidemiological Histories Over Geo-cultural and Ecological Networks in South America.",
+    "whats_the_issue": "The sole beneficiary matches the €211,755 EU ceiling to the cent, but the grant was officially terminated early on 31 July 2024.",
+    "why_might_that_happen": "Official EU records confirm the early termination date and partial progress summary, but do not publish the specific reason the grant ended or the final cash amount paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101110373/en",
+      "title": "CORDIS Official Project Fact Sheet — PATHOGEN (101110373)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
