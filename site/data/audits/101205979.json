@@ -1,0 +1,113 @@
+{
+  "grant_id": "101205979",
+  "consensus": {
+    "grant_id": "101205979",
+    "updated_utc": "2026-12-29T22:18:08.153856Z",
+    "traffic_light": "blue",
+    "consensus_level": "in_progress",
+    "label": "In Progress (1 AI check)",
+    "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+    "leading_status": "explained",
+    "top_category": "terminated_with_public_reason",
+    "total_audits": 1,
+    "unique_contributors": 1,
+    "unique_ai_brands": 1,
+    "ai_brands_used": [
+      "google"
+    ],
+    "status_breakdown": {
+      "explained": {
+        "count": 1,
+        "unique_contributors": 1,
+        "unique_ai_brands": 1
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0,
+    "auto_plain_english": {
+      "source": "auto_from_eu_data",
+      "topic": "Science & Society",
+      "what_is_this": "In silico modelling of cold atmospheric pressure plasma on cholangiocarcinoma",
+      "who_got_the_money": "Up to €190k promised across 3 organisation(s) in 2 country/countries, led by UNIVERSITY OF CYPRUS (Cyprus).",
+      "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €190k).",
+      "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    },
+    "ai_plain_english": {
+      "source": "ai_scorecard",
+      "contributor": "VektorError",
+      "ai_brand": "google",
+      "ai_model": "Gemini Pro",
+      "status": "explained",
+      "what_is_this": "A European postdoctoral research fellowship studying in silico modelling of cold atmospheric pressure plasma on cholangiocarcinoma.",
+      "whats_the_issue": "All 3 partner allocations match the €190,219 EU ceiling to the cent, but the grant was officially terminated early on 9 June 2026.",
+      "why_might_that_happen": "The official EU report confirms the project was closed before it ever started. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+    },
+    "disputed_plain_english": null
+  },
+  "audits": [
+    {
+      "schema_version": "1.0",
+      "grant_id": "101205979",
+      "programme": "HORIZON",
+      "snapshot_date": "2026-12-29",
+      "submitted_at": "2026-12-29T22:17:08Z",
+      "contributor": {
+        "github_handle": "VektorError",
+        "submission_method": "manual_pr"
+      },
+      "ai": {
+        "brand": "google",
+        "model": "Gemini Pro",
+        "prompt_version": "1.0"
+      },
+      "math_check": {
+        "eu_grant_ceiling_eur": 190219.44,
+        "sum_partner_allocations_eur": 190219.44,
+        "allocation_gap_eur": 0.0,
+        "partner_row_count": 3,
+        "verdict": "reproduced"
+      },
+      "assessment": {
+        "status": "explained",
+        "category": "terminated_with_public_reason",
+        "confidence": "high",
+        "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101205979 (InSilicoCAPP — In silico modelling of cold atmospheric pressure plasma on cholangiocarcinoma, coordinated by UNIVERSITY OF CYPRUS, scheduled 2026-01-02 to 2028-01-01) reproduce an exact arithmetic match between the maximum EU grant ceiling (€190,219.44) and the sum of allocations across all 3 partner row(s) (€190,219.44, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 9 June 2026. The official CORDIS Periodic Report explicitly states that the project never started. Crucially, €190,219.44 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+        "limitations": "While CORDIS publishes the termination date (9 June 2026) and qualitative Periodic Report explanation for grant 101205979, it does not disclose the final audited EU cash disbursement settled prior to closure."
+      },
+      "plain_english": {
+        "what_is_this": "A European postdoctoral research fellowship studying in silico modelling of cold atmospheric pressure plasma on cholangiocarcinoma.",
+        "whats_the_issue": "All 3 partner allocations match the €190,219 EU ceiling to the cent, but the grant was officially terminated early on 9 June 2026.",
+        "why_might_that_happen": "The official EU report confirms the project was closed before it ever started. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+      },
+      "sources": [
+        {
+          "url": "https://cordis.europa.eu/project/id/101205979/en",
+          "title": "CORDIS Official Project Fact Sheet — InSilicoCAPP (101205979)",
+          "source_type": "official_eu",
+          "accessed_date": "2026-12-29"
+        },
+        {
+          "url": "https://cordis.europa.eu/project/id/101205979/reporting/en",
+          "title": "CORDIS Official Periodic Reporting — InSilicoCAPP (101205979)",
+          "source_type": "official_eu",
+          "accessed_date": "2026-12-29"
+        }
+      ]
+    }
+  ],
+  "replies": [],
+  "source_incidents": []
+}

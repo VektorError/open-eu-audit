@@ -1,0 +1,107 @@
+{
+  "grant_id": "101106872",
+  "consensus": {
+    "grant_id": "101106872",
+    "updated_utc": "2026-12-29T22:18:08.515467Z",
+    "traffic_light": "blue",
+    "consensus_level": "in_progress",
+    "label": "In Progress (1 AI check)",
+    "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+    "leading_status": "unexplained_anomaly",
+    "top_category": "unexplained_termination",
+    "total_audits": 1,
+    "unique_contributors": 1,
+    "unique_ai_brands": 1,
+    "ai_brands_used": [
+      "google"
+    ],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 1,
+        "unique_contributors": 1,
+        "unique_ai_brands": 1
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0,
+    "auto_plain_english": {
+      "source": "auto_from_eu_data",
+      "topic": "Climate & Nature",
+      "what_is_this": "Shifting the baseline and assessing its impact on the status and trends of biodiversity and its implication for decision-making in conservation",
+      "who_got_the_money": "Up to €181k promised across 1 organisation(s) in 1 country/countries, led by AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS (Spain).",
+      "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €181k).",
+      "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    },
+    "ai_plain_english": {
+      "source": "ai_scorecard",
+      "contributor": "VektorError",
+      "ai_brand": "google",
+      "ai_model": "Gemini Pro",
+      "status": "unexplained_anomaly",
+      "what_is_this": "A European postdoctoral research fellowship studying shifting the baseline and assessing its impact on the status and trends of biodiversity and its implication for decision-making in conservation.",
+      "whats_the_issue": "The sole beneficiary matches the €181,153 EU ceiling to the cent, but the grant was officially terminated early on 31 August 2024.",
+      "why_might_that_happen": "Official EU records confirm the early termination date and partial progress summary, but do not publish the specific reason the grant ended or the final cash amount paid."
+    },
+    "disputed_plain_english": null
+  },
+  "audits": [
+    {
+      "schema_version": "1.0",
+      "grant_id": "101106872",
+      "programme": "HORIZON",
+      "snapshot_date": "2026-12-29",
+      "submitted_at": "2026-12-29T22:17:14Z",
+      "contributor": {
+        "github_handle": "VektorError",
+        "submission_method": "manual_pr"
+      },
+      "ai": {
+        "brand": "google",
+        "model": "Gemini Pro",
+        "prompt_version": "1.0"
+      },
+      "math_check": {
+        "eu_grant_ceiling_eur": 181152.96,
+        "sum_partner_allocations_eur": 181152.96,
+        "allocation_gap_eur": 0.0,
+        "partner_row_count": 1,
+        "verdict": "reproduced"
+      },
+      "assessment": {
+        "status": "unexplained_anomaly",
+        "category": "unexplained_termination",
+        "confidence": "high",
+        "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101106872 (BaseShift — Shifting the baseline and assessing its impact on the status and trends of biodiversity and its implication for decision-making in conservation, coordinated by AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS, scheduled 2023-07-01 to 2025-06-30) reproduce an exact arithmetic match between the maximum EU grant ceiling (€181,152.96) and the sum of allocations across all 1 listed partner row(s) (€181,152.96, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 31 August 2024. A CORDIS Periodic Report summarizes partial scientific work performed before closure, but does not state why the grant terminated early. Crucially, €181,152.96 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+        "limitations": "CORDIS confirms termination on 31 August 2024 for grant 101106872 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+      },
+      "plain_english": {
+        "what_is_this": "A European postdoctoral research fellowship studying shifting the baseline and assessing its impact on the status and trends of biodiversity and its implication for decision-making in conservation.",
+        "whats_the_issue": "The sole beneficiary matches the €181,153 EU ceiling to the cent, but the grant was officially terminated early on 31 August 2024.",
+        "why_might_that_happen": "Official EU records confirm the early termination date and partial progress summary, but do not publish the specific reason the grant ended or the final cash amount paid."
+      },
+      "sources": [
+        {
+          "url": "https://cordis.europa.eu/project/id/101106872/en",
+          "title": "CORDIS Official Project Fact Sheet — BaseShift (101106872)",
+          "source_type": "official_eu",
+          "accessed_date": "2026-12-29"
+        }
+      ]
+    }
+  ],
+  "replies": [],
+  "source_incidents": []
+}
