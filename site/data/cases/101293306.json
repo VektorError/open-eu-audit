@@ -734,7 +734,7 @@
   },
   "consensus": {
     "grant_id": "101293306",
-    "updated_utc": "2026-12-29T14:30:34.351799Z",
+    "updated_utc": "2026-12-29T14:43:05.225263Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -766,7 +766,16 @@
     "new_evidence_urls": [],
     "new_evidence_triggers": [],
     "has_official_reply": false,
-    "reply_count": 0
+    "reply_count": 0,
+    "auto_plain_english": {
+      "source": "auto_from_eu_data",
+      "what_is_this": "INTEGRATED SERVICES FOR INFECTIOUS DISEASE OUTBREAK RESEARCH II",
+      "who_got_the_money": "Up to €10.46M promised across 56 organisation(s) in 20 country/countries, led by EUROPEAN RESEARCH INFRASTRUCTURE ON HIGHLY PATHOGENIC AGENTS (Belgium).",
+      "whats_the_issue": "The EU promised up to €10.46M, but listed partners add up to €10.42M — leaving €40k (0.38%) not assigned to anyone on the public list.",
+      "why_might_that_happen": "Possible normal reasons: or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
+    },
+    "ai_plain_english": null,
+    "disputed_plain_english": null
   },
   "audits": [],
   "replies": []

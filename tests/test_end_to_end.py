@@ -91,6 +91,15 @@ def make_micro_bio_scorecard(
             ),
             "limitations": "Actual disbursed payments and non-public grant amendment annexes are not listed in CORDIS.",
         },
+        "plain_english": {
+            "what_is_this": "A research project building a small wood-pellet and solar power unit to heat and power apartment buildings.",
+            "whats_the_issue": "The EU promised up to €3.92M, but the 6 listed partners add up to €3.37M, leaving €551k unassigned on the public list.",
+            "why_might_that_happen": (
+                "Original lead company Windhager went bankrupt in January 2024 and BIOS took over; the remaining €551k likely reflects that change, though updated EU paperwork is not public."
+                if status == "explained"
+                else "No public EU amendment explains the €551k difference yet; grant ceilings are maximum limits, not cash already spent."
+            ),
+        },
         "sources": sources,
     }
 
@@ -137,6 +146,12 @@ class TestOpenEuAudit(unittest.TestCase):
         p = self.write_temp_audit("_test_defamation.json", make_micro_bio_scorecard("carol-bad", "google", "gemini-2.5", summary=bad_summary))
         errs = validate_scorecard_file(p, skip_network=True)
         self.assertTrue(any("blocked accusatory" in e.lower() for e in errs), f"Expected accusation block, got: {errs}")
+
+        sc_pe_bad = make_micro_bio_scorecard("carol-pe", "google", "gemini-2.5")
+        sc_pe_bad["plain_english"]["whats_the_issue"] = "This looks like a total scam where €551k was stolen by partners."
+        p_pe = self.write_temp_audit("_test_pe_bad.json", sc_pe_bad)
+        errs_pe = validate_scorecard_file(p_pe, skip_network=True)
+        self.assertTrue(any("plain_english.whats_the_issue" in e for e in errs_pe), f"Expected plain_english accusation block, got: {errs_pe}")
 
     def test_05_bouncer_rejects_duplicate_contributor_and_pr_spoofing(self) -> None:
         p1 = self.write_temp_audit("_test_dup1.json", make_micro_bio_scorecard("dave-user", "openai", "gpt-4o"))
@@ -214,6 +229,8 @@ class TestOpenEuAudit(unittest.TestCase):
         self.assertEqual(c_disputed["consensus_level"], "disputed_new_evidence")
         self.assertEqual(c_disputed["needs_fresh_verification"], 2)
         self.assertIn("https://www.catator.com/news/micro-bio-chp-kickoff-windhager", c_disputed["new_evidence_urls"])
+        self.assertIsNotNone(c_disputed["disputed_plain_english"])
+        self.assertIn("Windhager", c_disputed["disputed_plain_english"]["challenging_view"]["why_might_that_happen"])
 
         # 2 fresh independent verifiers examine that new proof -> fresh verification count drops to 0
         fresh_checks = [

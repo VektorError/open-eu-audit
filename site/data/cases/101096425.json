@@ -267,7 +267,7 @@
   },
   "consensus": {
     "grant_id": "101096425",
-    "updated_utc": "2026-12-29T14:30:34.285799Z",
+    "updated_utc": "2026-12-29T14:43:05.152262Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -299,7 +299,16 @@
     "new_evidence_urls": [],
     "new_evidence_triggers": [],
     "has_official_reply": false,
-    "reply_count": 0
+    "reply_count": 0,
+    "auto_plain_english": {
+      "source": "auto_from_eu_data",
+      "what_is_this": "Wind turbine blades End of Life through Open HUBs for circular materials in sustainable business models",
+      "who_got_the_money": "Up to €9.99M promised across 18 organisation(s) in 7 country/countries, led by FUNDACION AITIIP (Spain).",
+      "whats_the_issue": "The EU promised up to €9.99M, but listed partners add up to €9.99M — leaving €3k (0.03%) not assigned to anyone on the public list.",
+      "why_might_that_happen": "Possible normal reasons: 3 partner(s) show €0 EU money because their own country (like Switzerland or the UK) pays them separately; or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
+    },
+    "ai_plain_english": null,
+    "disputed_plain_english": null
   },
   "audits": [],
   "replies": []

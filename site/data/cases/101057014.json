@@ -2458,7 +2458,7 @@
   },
   "consensus": {
     "grant_id": "101057014",
-    "updated_utc": "2026-12-29T14:30:34.256799Z",
+    "updated_utc": "2026-12-29T14:43:05.116713Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -2490,7 +2490,16 @@
     "new_evidence_urls": [],
     "new_evidence_triggers": [],
     "has_official_reply": false,
-    "reply_count": 0
+    "reply_count": 0,
+    "auto_plain_english": {
+      "source": "auto_from_eu_data",
+      "what_is_this": "Partnership for the Assessment of Risks from Chemicals",
+      "who_got_the_money": "Up to €200.00M promised across 199 organisation(s) in 28 country/countries, led by AGENCE NATIONALE DE LA SECURITE SANITAIRE DE L ALIMENTATION DE L ENVIRONNEMENT ET DU TRAVAIL (France).",
+      "whats_the_issue": "All €200.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "why_might_that_happen": "Everything adds up cleanly. Note: 23 associated partner(s) list €0 EU money because their own national government funds their share."
+    },
+    "ai_plain_english": null,
+    "disputed_plain_english": null
   },
   "audits": [],
   "replies": []

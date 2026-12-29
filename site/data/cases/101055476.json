@@ -656,7 +656,7 @@
   },
   "consensus": {
     "grant_id": "101055476",
-    "updated_utc": "2026-12-29T14:30:34.252799Z",
+    "updated_utc": "2026-12-29T14:43:05.112714Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -688,7 +688,16 @@
     "new_evidence_urls": [],
     "new_evidence_triggers": [],
     "has_official_reply": false,
-    "reply_count": 0
+    "reply_count": 0,
+    "auto_plain_english": {
+      "source": "auto_from_eu_data",
+      "what_is_this": "European Partnership on Innovative SMEs",
+      "who_got_the_money": "Up to €250.11M promised across 48 organisation(s) in 37 country/countries, led by EUREKA NETWORK (Belgium).",
+      "whats_the_issue": "All €250.11M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "why_might_that_happen": "Everything adds up cleanly. Note: 5 associated partner(s) list €0 EU money because their own national government funds their share."
+    },
+    "ai_plain_english": null,
+    "disputed_plain_english": null
   },
   "audits": [],
   "replies": []

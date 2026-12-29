@@ -490,7 +490,7 @@
   },
   "consensus": {
     "grant_id": "101058427",
-    "updated_utc": "2026-12-29T14:30:34.260799Z",
+    "updated_utc": "2026-12-29T14:43:05.121713Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -522,7 +522,16 @@
     "new_evidence_urls": [],
     "new_evidence_triggers": [],
     "has_official_reply": false,
-    "reply_count": 0
+    "reply_count": 0,
+    "auto_plain_english": {
+      "source": "auto_from_eu_data",
+      "what_is_this": "A European-wide foundation to accelerate Data-driven Cancer Research",
+      "who_got_the_money": "Up to €7.81M promised across 36 organisation(s) in 13 country/countries, led by BARCELONA SUPERCOMPUTING CENTER CENTRO NACIONAL DE SUPERCOMPUTACION (Spain).",
+      "whats_the_issue": "The EU promised up to €7.81M, but listed partners add up to €7.75M — leaving €64k (0.82%) not assigned to anyone on the public list.",
+      "why_might_that_happen": "Possible normal reasons: 2 partner(s) left the project early; 1 partner(s) show €0 EU money because their own country (like Switzerland or the UK) pays them separately; or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
+    },
+    "ai_plain_english": null,
+    "disputed_plain_english": null
   },
   "audits": [],
   "replies": []

@@ -1,6 +1,6 @@
 {
   "grant_id": "101040651",
-  "updated_utc": "2026-12-29T14:30:34.238799Z",
+  "updated_utc": "2026-12-29T14:43:05.096714Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -32,5 +32,14 @@
   "new_evidence_urls": [],
   "new_evidence_triggers": [],
   "has_official_reply": false,
-  "reply_count": 0
+  "reply_count": 0,
+  "auto_plain_english": {
+    "source": "auto_from_eu_data",
+    "what_is_this": "Understanding, Engineering, and Probing Correlated Many-Body Physics in Superlattices of Graphene and Beyond",
+    "who_got_the_money": "Up to €1.35M promised across 1 organisation(s) in 1 country/countries, led by UNIVERSITY OF STUTTGART (Germany).",
+    "whats_the_issue": "The EU promised up to €1.35M, but listed partners add up to €1.21M — leaving €133k (9.91%) not assigned to anyone on the public list.",
+    "why_might_that_happen": "Possible normal reasons: or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
+  },
+  "ai_plain_english": null,
+  "disputed_plain_english": null
 }

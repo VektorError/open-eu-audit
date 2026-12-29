@@ -1,14 +1,46 @@
 (() => {
   let siteIndex = null;
   let activeFilter = "all";
+  let readingMode = "plain"; // "plain" | "jargon"
+  let openGrantId = null;
+
+  const COUNTRY_NAMES = {
+    AT: "Austria", BE: "Belgium", BG: "Bulgaria", CH: "Switzerland", CY: "Cyprus",
+    CZ: "Czechia", DE: "Germany", DK: "Denmark", EE: "Estonia", EL: "Greece",
+    GR: "Greece", ES: "Spain", FI: "Finland", FR: "France", HR: "Croatia",
+    HU: "Hungary", IE: "Ireland", IL: "Israel", IS: "Iceland", IT: "Italy",
+    LT: "Lithuania", LU: "Luxembourg", LV: "Latvia", MT: "Malta", NL: "Netherlands",
+    NO: "Norway", PL: "Poland", PT: "Portugal", RO: "Romania", RS: "Serbia",
+    SE: "Sweden", SI: "Slovenia", SK: "Slovakia", TR: "Türkiye", UA: "Ukraine",
+    UK: "United Kingdom", GB: "United Kingdom", US: "United States", CA: "Canada",
+  };
 
   const el = (id) => document.getElementById(id);
 
-  function fmtEur(val) {
+  function countryName(code) {
+    if (!code) return "Unknown";
+    return COUNTRY_NAMES[code.toUpperCase()] || code;
+  }
+
+  function fmtExactEur(val) {
     return "€" + Number(val || 0).toLocaleString("en-IE", {
       minimumFractionDigits: 2,
       maximumFractionDigits: 2,
     });
+  }
+
+  function fmtShortEur(val) {
+    const num = Number(val || 0);
+    const abs = Math.abs(num);
+    const sign = num < 0 ? "-" : "";
+    if (abs >= 1e9) return `${sign}€${(abs / 1e9).toFixed(2)}B`;
+    if (abs >= 1e6) return `${sign}€${(abs / 1e6).toFixed(2)}M`;
+    if (abs >= 1e3) return `${sign}€${Math.round(abs / 1e3)}k`;
+    return `${sign}€${Math.round(abs)}`;
+  }
+
+  function fmtMoney(val) {
+    return readingMode === "plain" ? fmtShortEur(val) : fmtExactEur(val);
   }
 
   function escapeHtml(str) {
@@ -26,6 +58,14 @@
     return "badge badge-gray";
   }
 
+  function plainRole(role, amount) {
+    const r = (role || "").toLowerCase();
+    if (r === "coordinator") return "Project Lead";
+    if (r === "associatedpartner" && Number(amount) === 0) return "Paid by Own Country (€0 EU)";
+    if (r === "associatedpartner") return "Associated Partner";
+    return "Partner";
+  }
+
   function getFilteredCases() {
     if (!siteIndex) return [];
     const q = el("search-input").value.trim().toLowerCase();
@@ -36,14 +76,15 @@
       if (activeFilter === "red" && c.traffic_light !== "red") return false;
       if (activeFilter === "yellow" && c.traffic_light !== "yellow") return false;
       if (activeFilter === "green" && c.traffic_light !== "green") return false;
-      if (activeFilter === "gray" && c.traffic_light !== "gray") return false;
-      if (activeFilter === "auto_flagged" && (!c.auto_flags || c.auto_flags.length === 0)) return false;
+      if (activeFilter === "unassigned_gaps" && c.allocation_gap_eur < 100) return false;
+      if (activeFilter === "terminated" && c.status !== "TERMINATED") return false;
+      if (activeFilter === "clean" && ((c.auto_flags && c.auto_flags.length > 0) || Math.abs(c.allocation_gap_eur) >= 100)) return false;
       if (activeFilter === "strong" && c.consensus_level !== "strong_consensus") return false;
 
       if (country && !(c.countries || []).includes(country)) return false;
 
       if (q) {
-        const hay = `${c.grant_id} ${c.acronym} ${c.title} ${c.coordinator_name} ${c.coordinator_country}`.toLowerCase();
+        const hay = `${c.grant_id} ${c.acronym} ${c.title} ${c.plain_english_summary} ${c.coordinator_name} ${countryName(c.coordinator_country)}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -51,52 +92,185 @@
 
     const lightOrder = { red: 0, yellow: 1, green: 2, gray: 3 };
     items = [...items].sort((a, b) => {
-      if (sortBy === "gap_desc") return Math.abs(b.allocation_gap_eur) - Math.abs(a.allocation_gap_eur);
+      if (sortBy === "gap_desc") return b.allocation_gap_eur - a.allocation_gap_eur;
       if (sortBy === "ceiling_desc") return b.eu_grant_ceiling_eur - a.eu_grant_ceiling_eur;
       if (sortBy === "audits_desc") return b.total_audits - a.total_audits;
       return (
         (lightOrder[a.traffic_light] ?? 9) - (lightOrder[b.traffic_light] ?? 9) ||
-        Math.abs(b.allocation_gap_eur) - Math.abs(a.allocation_gap_eur)
+        Math.abs(b.allocation_gap_eur) - Math.abs(a.allocation_gap_eur) ||
+        b.eu_grant_ceiling_eur - a.eu_grant_ceiling_eur
       );
     });
     return items;
   }
 
+  function renderVisualDashboard(items) {
+    let totalCeiling = 0;
+    let activeAssigned = 0;
+    let terminatedTotal = 0;
+    let unassignedGap = 0;
+    let red = 0, yellow = 0, green = 0, gray = 0, audits = 0;
+    const countryTotals = {};
+
+    for (const c of items) {
+      totalCeiling += c.eu_grant_ceiling_eur;
+      if (c.status === "TERMINATED") {
+        terminatedTotal += c.eu_grant_ceiling_eur;
+      } else {
+        activeAssigned += Math.min(c.eu_grant_ceiling_eur, c.sum_partner_allocations_eur);
+      }
+      if (c.allocation_gap_eur >= 100) {
+        unassignedGap += c.allocation_gap_eur;
+      }
+      if (c.traffic_light === "red") red++;
+      else if (c.traffic_light === "yellow") yellow++;
+      else if (c.traffic_light === "green") green++;
+      else gray++;
+      audits += c.total_audits;
+
+      for (const [code, eur] of Object.entries(c.partner_country_totals || {})) {
+        countryTotals[code] = (countryTotals[code] || 0) + eur;
+      }
+    }
+
+    const totalAssignedAll = items.reduce((s, c) => s + c.sum_partner_allocations_eur, 0);
+    el("viz-headline").innerHTML = `${fmtMoney(totalCeiling)} <span class="muted-inline">promised across ${items.length} grant${items.length === 1 ? "" : "s"}</span>`;
+    el("viz-scope-pill").textContent = `${items.length} of ${siteIndex.cases.length} shown`;
+
+    // Stacked bar proportions (give non-zero gap/terminated a tiny min 1.5% sliver so users never miss them)
+    const denom = Math.max(totalCeiling, 1);
+    let pctAssigned = (activeAssigned / denom) * 100;
+    let pctTerm = (terminatedTotal / denom) * 100;
+    let pctGap = (unassignedGap / denom) * 100;
+    if (unassignedGap > 0 && pctGap < 1.5) pctGap = 1.5;
+    if (terminatedTotal > 0 && pctTerm < 1.5) pctTerm = 1.5;
+    const sumPct = pctAssigned + pctTerm + pctGap;
+    if (sumPct > 100) {
+      const scale = 100 / sumPct;
+      pctAssigned *= scale;
+      pctTerm *= scale;
+      pctGap *= scale;
+    }
+
+    el("big-money-bar").innerHTML = `
+      <div class="seg seg-assigned" style="width:${pctAssigned.toFixed(2)}%" title="Assigned to active partners: ${fmtExactEur(activeAssigned)}"></div>
+      <div class="seg seg-terminated" style="width:${pctTerm.toFixed(2)}%" title="Cancelled / terminated ceilings: ${fmtExactEur(terminatedTotal)}"></div>
+      <div class="seg seg-gap" style="width:${pctGap.toFixed(2)}%" title="Unassigned in public partner lists: ${fmtExactEur(unassignedGap)}"></div>
+    `;
+
+    el("leg-assigned").textContent = fmtMoney(totalAssignedAll);
+    el("leg-assigned").title = fmtExactEur(totalAssignedAll);
+    el("leg-terminated").textContent = fmtMoney(terminatedTotal);
+    el("leg-terminated").title = fmtExactEur(terminatedTotal);
+    el("leg-gap").textContent = fmtMoney(unassignedGap);
+    el("leg-gap").title = fmtExactEur(unassignedGap);
+
+    el("stat-red").textContent = red;
+    el("stat-yellow").textContent = yellow;
+    el("stat-green").textContent = green;
+    el("stat-gray").textContent = gray;
+    el("stat-audits").textContent = `${audits} verified AI scorecard${audits === 1 ? "" : "s"}`;
+
+    // Country bar chart (Top 8 countries by listed EU funds)
+    const selectedCountry = el("country-select").value;
+    el("btn-clear-country").classList.toggle("hidden", !selectedCountry);
+
+    const sortedCountries = Object.entries(countryTotals)
+      .filter(([, v]) => v > 0)
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 8);
+
+    const maxCountryVal = sortedCountries.length ? sortedCountries[0][1] : 1;
+    const chartEl = el("country-chart");
+    if (!sortedCountries.length) {
+      chartEl.innerHTML = `<p class="muted">No partner country totals for this filter.</p>`;
+    } else {
+      chartEl.innerHTML = sortedCountries
+        .map(([code, eur]) => {
+          const pct = Math.max(2, (eur / maxCountryVal) * 100);
+          const isSel = selectedCountry === code ? "selected" : "";
+          return `
+            <div class="bar-row ${isSel}" data-country="${escapeHtml(code)}" title="${escapeHtml(countryName(code))}: ${fmtExactEur(eur)} — click to filter">
+              <span class="bar-name">${escapeHtml(countryName(code))}</span>
+              <div class="bar-track"><div class="bar-fill" style="width:${pct.toFixed(1)}%"></div></div>
+              <span class="bar-val">${fmtShortEur(eur)}</span>
+            </div>
+          `;
+        })
+        .join("");
+    }
+  }
+
   function renderTable() {
     const items = getFilteredCases();
+    renderVisualDashboard(items);
+
+    el("th-project").textContent = readingMode === "plain" ? "Project (Plain English)" : "Project (Official CORDIS Title)";
+    el("th-money").textContent = readingMode === "plain" ? "Money Breakdown" : "ecMaxContribution / Gap";
     el("results-count").textContent = `Showing ${items.length} of ${siteIndex.cases.length} pilot grants`;
 
     const tbody = el("grants-tbody");
     if (!items.length) {
-      tbody.innerHTML = `<tr><td colspan="7" class="empty-state">No grants match your current filter.</td></tr>`;
+      tbody.innerHTML = `<tr><td colspan="6" class="empty-state">No grants match your current filter.</td></tr>`;
       return;
     }
 
     tbody.innerHTML = items
       .map((c) => {
-        const flagsHtml = (c.auto_flags || [])
-          .map((f) => `<span class="badge badge-flag">${escapeHtml(f.replace(/_/g, " "))}</span>`)
-          .join("");
-        const gapCls = Math.abs(c.allocation_gap_eur) >= 100 ? "gap-nonzero" : "gap-zero";
+        const ceiling = Math.max(c.eu_grant_ceiling_eur, 1);
+        const isTerm = c.status === "TERMINATED";
+        const hasGap = c.allocation_gap_eur >= 100;
+        const assignedPct = Math.max(0, Math.min(100, (c.sum_partner_allocations_eur / ceiling) * 100));
+        const gapPct = hasGap ? Math.max(3, Math.min(100 - assignedPct, (c.allocation_gap_eur / ceiling) * 100)) : 0;
+
+        const barHtml = isTerm
+          ? `<div class="mini-bar"><div class="seg seg-terminated" style="width:100%"></div></div>`
+          : `<div class="mini-bar">
+               <div class="seg seg-assigned" style="width:${assignedPct.toFixed(1)}%"></div>
+               ${hasGap ? `<div class="seg seg-gap" style="width:${gapPct.toFixed(1)}%"></div>` : ""}
+             </div>`;
+
+        const moneySub = isTerm
+          ? `<span class="muted">Cancelled / terminated${hasGap ? ` · <strong class="gap-nonzero">${fmtMoney(c.allocation_gap_eur)} unassigned</strong>` : ""}</span>`
+          : hasGap
+          ? `<span class="gap-nonzero">${fmtMoney(c.allocation_gap_eur)} unassigned (${c.allocation_gap_pct}%)</span>`
+          : `<span class="gap-zero">100% matched across ${c.partner_row_count} partners</span>`;
+
+        const descText =
+          readingMode === "plain"
+            ? c.plain_english_summary
+            : `${c.title.slice(0, 140)}${c.title.length > 140 ? "…" : ""}`;
+
+        const coordCountryDisplay =
+          readingMode === "plain" ? countryName(c.coordinator_country) : c.coordinator_country || "—";
+
+        const statusFriendly =
+          readingMode === "plain"
+            ? c.status === "TERMINATED" ? "Cancelled" : c.status === "CLOSED" ? "Completed" : "Active"
+            : c.status;
+
         return `
           <tr data-grant-id="${escapeHtml(c.grant_id)}">
             <td>
               <span class="${badgeClass(c.traffic_light)}">${escapeHtml(c.consensus_label)}</span>
               ${c.has_official_reply ? `<div><span class="badge badge-flag">Official Reply</span></div>` : ""}
+              ${c.has_ai_plain_english ? `<div><span class="badge badge-ai">AI Plain English</span></div>` : ""}
             </td>
             <td>
               <div class="project-name">${escapeHtml(c.acronym)} <span class="project-id">#${escapeHtml(c.grant_id)}</span></div>
-              <div class="project-title">${escapeHtml(c.title.slice(0, 120))}${c.title.length > 120 ? "…" : ""}</div>
-              <div>${flagsHtml}</div>
+              <div class="project-title">${escapeHtml(descText)}</div>
             </td>
             <td>
               <div>${escapeHtml(c.coordinator_name || "—")}</div>
-              <div class="muted">${escapeHtml(c.coordinator_country || "")} · ${escapeHtml(c.status)}</div>
+              <div class="muted">${escapeHtml(coordCountryDisplay)} · ${escapeHtml(statusFriendly)}</div>
             </td>
-            <td class="num">${fmtEur(c.eu_grant_ceiling_eur)}</td>
-            <td class="num ${gapCls}">
-              ${fmtEur(c.allocation_gap_eur)}
-              <div class="muted">${c.allocation_gap_pct}%</div>
+            <td class="money-col">
+              <div class="mini-money-top">
+                <strong title="${fmtExactEur(c.eu_grant_ceiling_eur)}">${fmtMoney(c.eu_grant_ceiling_eur)}</strong>
+                <span class="muted">${readingMode === "plain" ? "promised" : "ceiling"}</span>
+              </div>
+              ${barHtml}
+              <div class="mini-money-sub">${moneySub}</div>
             </td>
             <td class="num">
               <strong>${c.total_audits}</strong>
@@ -115,7 +289,7 @@
     const today = new Date().toISOString().slice(0, 10);
     const partners = (c.partners || [])
       .slice(0, 20)
-      .map((p) => `- ${p.name} (${p.country || "N/A"}) | ${p.role} | endOfParticipation=${p.end_of_participation} | EUR ${p.net_ec_contribution_eur}`)
+      .map((p) => `- ${p.name} (${countryName(p.country)}) | ${p.role} | endOfParticipation=${p.end_of_participation} | EUR ${p.net_ec_contribution_eur}`)
       .join("\n");
 
     const template = {
@@ -137,8 +311,13 @@
         status: "explained | unexplained_anomaly | insufficient_evidence",
         category: "clean_match | associated_partner_zero_eu | coordinator_change_or_insolvency | grant_amendment_or_unused_ceiling | terminated_with_public_reason | unexplained_allocation_gap | unexplained_termination | missing_or_incomplete_data | other_documented_factor",
         confidence: "low | medium | high",
-        summary: "80-3500 chars factual summary distinguishing grant ceilings from actual disbursed payments.",
+        summary: "80-3500 chars factual technical summary distinguishing grant ceilings from actual disbursed payments.",
         limitations: "20-1000 chars noting missing public documents or access limitations.",
+      },
+      plain_english: {
+        what_is_this: "20-260 chars everyday English explaining what this project actually builds or studies (zero EU jargon).",
+        whats_the_issue: "20-260 chars everyday English stating whether the money adds up or how much is unassigned/cancelled.",
+        why_might_that_happen: "20-320 chars everyday English giving the factual likely reason or what public document is missing.",
       },
       sources: [
         { url: c.cordis_url, title: `CORDIS Official Fact Sheet — ${c.acronym}`, source_type: "official_eu", accessed_date: today },
@@ -149,11 +328,12 @@
       `Official CORDIS URL: ${c.cordis_url}\n` +
       `Ceiling: EUR ${fin.eu_grant_ceiling_eur} | Sum of ${fin.partner_row_count} partners: EUR ${fin.sum_partner_allocations_eur} | Difference: EUR ${fin.allocation_gap_eur} (${fin.allocation_gap_pct}%)\n` +
       `Partners:\n${partners}\n\n` +
-      `RULES: Return ONLY valid JSON matching the template below. Be 100% factual (never accuse anyone of fraud/scam/theft). Distinguish grant ceilings from actual payments. Cite real https:// URLs.\n\n` +
+      `RULES: Return ONLY valid JSON matching the template below. Be 100% factual (never accuse anyone of fraud/scam/theft). Write plain_english in simple everyday language with zero acronyms. Cite real https:// URLs.\n\n` +
       JSON.stringify(template, null, 2);
   }
 
   async function openCaseModal(grantId) {
+    openGrantId = grantId;
     const modal = el("case-modal");
     modal.classList.remove("hidden");
     el("modal-body").innerHTML = `<p class="muted">Loading grant #${escapeHtml(grantId)}...</p>`;
@@ -165,10 +345,15 @@
       const cons = bundle.consensus;
       const fin = c.financials;
 
+      const pe = cons.ai_plain_english || cons.auto_plain_english;
+      const peBadge = cons.ai_plain_english
+        ? `<span class="badge badge-ai">Translated by AI (${escapeHtml(cons.ai_plain_english.ai_brand)} / @${escapeHtml(cons.ai_plain_english.contributor)})</span>`
+        : `<span class="badge badge-gray">Auto-generated from official EU numbers · waiting for AI plain-English check</span>`;
+
       el("modal-badge").className = badgeClass(cons.traffic_light);
       el("modal-badge").textContent = cons.label;
       el("modal-title").textContent = `${c.acronym} (#${c.grant_id})`;
-      el("modal-subtitle").textContent = `${c.title} · ${c.status} (${c.start_date} – ${c.end_date})`;
+      el("modal-subtitle").textContent = `${countryName(c.coordinator.country)} · ${c.status === "TERMINATED" ? "Cancelled / Terminated" : c.status} · ${c.start_date} to ${c.end_date}`;
 
       const newEvHtml =
         cons.new_evidence_urls && cons.new_evidence_urls.length
@@ -179,6 +364,23 @@
              </div>`
           : "";
 
+      const disputedSplitHtml =
+        cons.disputed_plain_english && (cons.disputed_plain_english.majority_view || cons.disputed_plain_english.challenging_view)
+          ? `<div class="info-box alert-yellow">
+               <strong>Two Views in Plain English (Why AIs Disagree)</strong>
+               <div class="dispute-split">
+                 <div>
+                   <div class="muted"><strong>View A (${escapeHtml(cons.disputed_plain_english.majority_view?.status || "")})</strong></div>
+                   <p>${escapeHtml(cons.disputed_plain_english.majority_view?.why_might_that_happen || "—")}</p>
+                 </div>
+                 <div>
+                   <div class="muted"><strong>View B (${escapeHtml(cons.disputed_plain_english.challenging_view?.status || "")})</strong></div>
+                   <p>${escapeHtml(cons.disputed_plain_english.challenging_view?.why_might_that_happen || "—")}</p>
+                 </div>
+               </div>
+             </div>`
+          : "";
+
       const repliesHtml =
         bundle.replies && bundle.replies.length
           ? bundle.replies
@@ -186,20 +388,65 @@
                 (r) => `<div class="info-box alert-reply">
                   <strong>Official Right of Reply — ${escapeHtml(r.organisation)}</strong>
                   <p>${escapeHtml(r.explanation)}</p>
-                  ${r.official_url ? `<a href="${escapeHtml(r.official_url)}" target="_blank" rel="noopener">Official supporting link</a>` : ""}
+                  ${r.official_url ? `<a href="${escapeHtml(r.official_url)}" target="_blank" rel="noopener">Official supporting link ↗</a>` : ""}
                 </div>`
               )
               .join("")
           : "";
 
-      const partnersRows = (c.partners || [])
+      // Visual "Who Got What?" horizontal partner bars
+      const sortedPartners = [...(c.partners || [])].sort((a, b) => b.net_ec_contribution_eur - a.net_ec_contribution_eur);
+      const ceilingDenom = Math.max(fin.eu_grant_ceiling_eur, 1);
+
+      const partnerBarsHtml = sortedPartners
+        .map((p) => {
+          const pct = Math.max(0, Math.min(100, (p.net_ec_contribution_eur / ceilingDenom) * 100));
+          const isLead = (p.role || "").toLowerCase() === "coordinator";
+          const isZero = p.net_ec_contribution_eur === 0;
+          const roleLabel = readingMode === "plain" ? plainRole(p.role, p.net_ec_contribution_eur) : p.role;
+          return `
+            <div class="partner-bar-row ${isZero ? "is-zero" : ""}">
+              <div class="partner-meta">
+                <strong>${escapeHtml(p.name)}</strong>
+                <span>${escapeHtml(countryName(p.country))} · ${escapeHtml(roleLabel)}${p.end_of_participation ? " · Ended early" : ""}</span>
+              </div>
+              <div class="partner-track">
+                ${isZero ? "" : `<div class="partner-fill ${isLead ? "is-lead" : ""}" style="width:${Math.max(2, pct).toFixed(1)}%"></div>`}
+              </div>
+              <div class="partner-amt" title="${fmtExactEur(p.net_ec_contribution_eur)}">
+                <strong>${isZero ? "€0 EU" : fmtMoney(p.net_ec_contribution_eur)}</strong>
+                <span class="muted">${isZero ? "National funding" : `${pct.toFixed(1)}% of grant`}</span>
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+
+      const gapBarHtml =
+        fin.allocation_gap_eur >= 100
+          ? `<div class="partner-bar-row is-gap">
+               <div class="partner-meta">
+                 <strong class="text-danger">Unassigned in Public Partner List</strong>
+                 <span>Difference between EU ceiling and listed partners</span>
+               </div>
+               <div class="partner-track">
+                 <div class="partner-fill is-gap" style="width:${Math.max(3, Math.min(100, fin.allocation_gap_pct)).toFixed(1)}%"></div>
+               </div>
+               <div class="partner-amt text-danger" title="${fmtExactEur(fin.allocation_gap_eur)}">
+                 <strong>${fmtMoney(fin.allocation_gap_eur)}</strong>
+                 <span>${fin.allocation_gap_pct}% gap</span>
+               </div>
+             </div>`
+          : "";
+
+      const partnersTableRows = sortedPartners
         .map(
           (p) => `<tr>
-            <td>${escapeHtml(p.name)}</td>
+            <td>${escapeHtml(p.name)} <span class="project-id">(${escapeHtml(p.organisation_id)})</span></td>
             <td>${escapeHtml(p.country || "—")}</td>
             <td>${escapeHtml(p.role)}</td>
-            <td>${p.end_of_participation ? "Ended" : "Active"}</td>
-            <td class="num">${fmtEur(p.net_ec_contribution_eur)}</td>
+            <td>${p.end_of_participation ? "true" : "false"}</td>
+            <td class="num">${fmtExactEur(p.net_ec_contribution_eur)}</td>
           </tr>`
         )
         .join("");
@@ -220,6 +467,7 @@
                       </span>
                     </div>
                   </div>
+                  ${a.plain_english ? `<p><strong>Plain English:</strong> ${escapeHtml(a.plain_english.whats_the_issue)} ${escapeHtml(a.plain_english.why_might_that_happen)}</p>` : ""}
                   <p>${escapeHtml(a.assessment.summary)}</p>
                   <p class="muted"><strong>Limitations:</strong> ${escapeHtml(a.assessment.limitations)}</p>
                   <ul class="audit-sources">
@@ -243,25 +491,53 @@
 
         ${repliesHtml}
         ${newEvHtml}
+        ${disputedSplitHtml}
+
+        <div style="margin-bottom:10px;">${peBadge}</div>
+        <div class="story-grid">
+          <div class="story-card">
+            <h4>What Is This Project?</h4>
+            <p>${escapeHtml(pe.what_is_this)}</p>
+          </div>
+          <div class="story-card story-issue">
+            <h4>What's the Money Situation?</h4>
+            <p>${escapeHtml(pe.whats_the_issue)}</p>
+          </div>
+          <div class="story-card story-why">
+            <h4>Why Might That Happen?</h4>
+            <p>${escapeHtml(pe.why_might_that_happen)}</p>
+          </div>
+        </div>
+
+        <h3>Who Got What? <span class="muted-inline">(Out of ${fmtMoney(fin.eu_grant_ceiling_eur)} max EU promise)</span></h3>
+        <div class="partner-viz">
+          ${partnerBarsHtml || `<p class="muted">No partner rows listed in the public EU export.</p>`}
+          ${gapBarHtml}
+        </div>
+
+        <details class="jargon-details" ${readingMode === "jargon" ? "open" : ""}>
+          <summary>Official EU Receipt &amp; Technical Jargon (CORDIS ${escapeHtml(c.snapshot_date)})</summary>
+          <div class="jargon-grid">
+            <div><strong>Grant ID:</strong> ${escapeHtml(c.grant_id)}</div>
+            <div><strong>Programme / Scheme:</strong> ${escapeHtml(c.framework_programme)} / ${escapeHtml(c.funding_scheme || "—")}</div>
+            <div><strong>Topic Code:</strong> ${escapeHtml(c.topics || "—")}</div>
+            <div><strong>Signature Date:</strong> ${escapeHtml(c.ec_signature_date || "—")}</div>
+            <div><strong>ecMaxContribution:</strong> ${fmtExactEur(fin.eu_grant_ceiling_eur)}</div>
+            <div><strong>Σ netEcContribution:</strong> ${fmtExactEur(fin.sum_partner_allocations_eur)}</div>
+            <div><strong>Exact Difference:</strong> ${fmtExactEur(fin.allocation_gap_eur)} (${fin.allocation_gap_pct}%)</div>
+            <div><strong>Status:</strong> ${escapeHtml(c.status)}</div>
+          </div>
+          <p class="muted" style="margin-top:10px;"><strong>Full Official Title:</strong> ${escapeHtml(c.title)}</p>
+          <table class="partner-table">
+            <thead><tr><th>Organisation (PIC)</th><th>Country</th><th>role</th><th>endOfParticipation</th><th class="num">netEcContribution</th></tr></thead>
+            <tbody>${partnersTableRows || `<tr><td colspan="5" class="muted">No rows in organization.csv</td></tr>`}</tbody>
+          </table>
+        </details>
 
         <div class="info-box">
           <strong>Community Notes Consensus:</strong> ${escapeHtml(cons.label)}<br/>
           <span class="muted">${escapeHtml(cons.reason)} (${cons.unique_contributors} contributor(s), ${cons.unique_ai_brands} AI brand(s))</span>
         </div>
-
-        <div class="math-grid">
-          <div class="info-box math-item"><span class="muted">EU Grant Ceiling</span><strong>${fmtEur(fin.eu_grant_ceiling_eur)}</strong></div>
-          <div class="info-box math-item"><span class="muted">Sum of ${fin.partner_row_count} Partners</span><strong>${fmtEur(fin.sum_partner_allocations_eur)}</strong></div>
-          <div class="info-box math-item"><span class="muted">Arithmetic Difference</span><strong>${fmtEur(fin.allocation_gap_eur)} (${fin.allocation_gap_pct}%)</strong></div>
-        </div>
-
-        ${c.auto_screening.notes && c.auto_screening.notes.length ? `<p class="muted"><strong>Automatic notes:</strong> ${escapeHtml(c.auto_screening.notes.join(" · "))}</p>` : ""}
-
-        <h3>Partner Allocations (Official CORDIS Snapshot ${escapeHtml(c.snapshot_date)})</h3>
-        <table class="partner-table">
-          <thead><tr><th>Organisation</th><th>Country</th><th>Role</th><th>Status</th><th class="num">Net EU Contribution</th></tr></thead>
-          <tbody>${partnersRows || `<tr><td colspan="5" class="muted">No partner rows listed in CORDIS.</td></tr>`}</tbody>
-        </table>
 
         <h3>Verified AI Scorecards (${bundle.audits.length})</h3>
         ${auditsHtml}
@@ -284,20 +560,10 @@
   function exportFilteredCsv() {
     const items = getFilteredCases();
     const headers = [
-      "grant_id",
-      "acronym",
-      "traffic_light",
-      "consensus_label",
-      "eu_grant_ceiling_eur",
-      "sum_partner_allocations_eur",
-      "allocation_gap_eur",
-      "allocation_gap_pct",
-      "coordinator_name",
-      "coordinator_country",
-      "status",
-      "total_audits",
-      "unique_ai_brands",
-      "cordis_url",
+      "grant_id", "acronym", "traffic_light", "consensus_label",
+      "eu_grant_ceiling_eur", "sum_partner_allocations_eur", "allocation_gap_eur", "allocation_gap_pct",
+      "coordinator_name", "coordinator_country", "status", "total_audits", "unique_ai_brands",
+      "plain_english_summary", "cordis_url",
     ];
     const esc = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
     const rows = [headers.join(","), ...items.map((c) => headers.map((h) => esc(c[h])).join(","))];
@@ -308,42 +574,103 @@
     a.click();
   }
 
+  function initTooltips() {
+    const tipBox = el("tooltip-box");
+    function showTip(btn) {
+      const text = btn.getAttribute("data-tip");
+      if (!text) return;
+      tipBox.textContent = text;
+      tipBox.classList.remove("hidden");
+      const r = btn.getBoundingClientRect();
+      const top = Math.min(window.innerHeight - tipBox.offsetHeight - 10, r.bottom + 8);
+      const left = Math.max(10, Math.min(window.innerWidth - tipBox.offsetWidth - 10, r.left - 120));
+      tipBox.style.top = `${top}px`;
+      tipBox.style.left = `${left}px`;
+    }
+    function hideTip() {
+      tipBox.classList.add("hidden");
+    }
+    document.addEventListener("mouseover", (e) => {
+      const btn = e.target.closest(".tip-btn");
+      if (btn) showTip(btn);
+    });
+    document.addEventListener("mouseout", (e) => {
+      if (e.target.closest(".tip-btn")) hideTip();
+    });
+    document.addEventListener("click", (e) => {
+      const btn = e.target.closest(".tip-btn");
+      if (btn) {
+        e.stopPropagation();
+        showTip(btn);
+      } else {
+        hideTip();
+      }
+    });
+  }
+
   async function init() {
+    initTooltips();
     try {
       const resp = await fetch("data/site-index.json");
       siteIndex = await resp.json();
-    } catch (err) {
-      el("grants-tbody").innerHTML = `<tr><td colspan="7" class="empty-state">Could not load site-index.json. Run <code>python scripts/preview_site.py</code> to view locally.</td></tr>`;
+    } catch {
+      el("grants-tbody").innerHTML = `<tr><td colspan="6" class="empty-state">Could not load site-index.json. Run <code>python scripts/preview_site.py</code> to view locally.</td></tr>`;
       return;
     }
 
     const s = siteIndex.summary;
-    el("stat-total").textContent = s.total_cases;
-    el("stat-red").textContent = s.red;
-    el("stat-yellow").textContent = s.yellow;
-    el("stat-green").textContent = s.green;
-    el("stat-gray").textContent = s.gray;
-    el("stat-audits").textContent = `${s.total_audits} verified AI scorecard(s)`;
-    if (siteIndex.snapshot && siteIndex.snapshot.snapshot_date) {
-      el("stat-snapshot").textContent = `CORDIS snapshot ${siteIndex.snapshot.snapshot_date}`;
-    }
-    el("footer-updated").textContent = `Last rebuilt: ${siteIndex.generated_utc}`;
+    el("footer-updated").textContent = `CORDIS snapshot ${siteIndex.snapshot?.snapshot_date || ""} · Rebuilt ${siteIndex.generated_utc}`;
 
     const countrySel = el("country-select");
-    (s.countries || []).forEach((code) => {
-      const opt = document.createElement("option");
-      opt.value = code;
-      opt.textContent = code;
-      countrySel.appendChild(opt);
+    (s.countries || [])
+      .map((code) => ({ code, name: countryName(code) }))
+      .sort((a, b) => a.name.localeCompare(b.name))
+      .forEach(({ code, name }) => {
+        const opt = document.createElement("option");
+        opt.value = code;
+        opt.textContent = `${name} (${code})`;
+        countrySel.appendChild(opt);
+      });
+
+    // Plain English vs Official Jargon toggle
+    el("mode-plain").addEventListener("click", () => {
+      readingMode = "plain";
+      el("mode-plain").classList.add("active");
+      el("mode-jargon").classList.remove("active");
+      renderTable();
+      if (openGrantId && !el("case-modal").classList.contains("hidden")) openCaseModal(openGrantId);
+    });
+    el("mode-jargon").addEventListener("click", () => {
+      readingMode = "jargon";
+      el("mode-jargon").classList.add("active");
+      el("mode-plain").classList.remove("active");
+      renderTable();
+      if (openGrantId && !el("case-modal").classList.contains("hidden")) openCaseModal(openGrantId);
     });
 
+    // Quick question pills
     document.querySelectorAll(".pill").forEach((btn) => {
       btn.addEventListener("click", () => {
         document.querySelectorAll(".pill").forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
         activeFilter = btn.dataset.filter;
+        if (activeFilter === "unassigned_gaps") el("sort-select").value = "gap_desc";
+        else if (activeFilter === "terminated") el("sort-select").value = "ceiling_desc";
         renderTable();
       });
+    });
+
+    // Clickable country bars
+    el("country-chart").addEventListener("click", (e) => {
+      const row = e.target.closest(".bar-row[data-country]");
+      if (!row) return;
+      const code = row.dataset.country;
+      el("country-select").value = el("country-select").value === code ? "" : code;
+      renderTable();
+    });
+    el("btn-clear-country").addEventListener("click", () => {
+      el("country-select").value = "";
+      renderTable();
     });
 
     el("search-input").addEventListener("input", renderTable);

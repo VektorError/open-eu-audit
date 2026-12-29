@@ -12,6 +12,7 @@
     "ai",
     "math_check",
     "assessment",
+    "plain_english",
     "sources"
   ],
   "properties": {
@@ -82,6 +83,16 @@
         "confidence": { "type": "string", "enum": ["low", "medium", "high"] },
         "summary": { "type": "string", "minLength": 80, "maxLength": 3500 },
         "limitations": { "type": "string", "minLength": 20, "maxLength": 1000 }
+      }
+    },
+    "plain_english": {
+      "type": "object",
+      "description": "Everyday, jargon-free explanation for non-technical citizens.",
+      "required": ["what_is_this", "whats_the_issue", "why_might_that_happen"],
+      "properties": {
+        "what_is_this": { "type": "string", "minLength": 20, "maxLength": 260 },
+        "whats_the_issue": { "type": "string", "minLength": 20, "maxLength": 260 },
+        "why_might_that_happen": { "type": "string", "minLength": 20, "maxLength": 320 }
       }
     },
     "sources": {

@@ -181,6 +181,7 @@ def validate_scorecard_file(
         "ai",
         "math_check",
         "assessment",
+        "plain_english",
         "sources",
     ]
     for key in required_top:
@@ -324,8 +325,31 @@ def validate_scorecard_file(
     if not isinstance(limitations, str) or not (20 <= len(limitations.strip()) <= 1000):
         errors.append("assessment.limitations must be 20–1,000 characters")
 
-    # Legal-safety factual wording check
-    for field_name, text_val in (("assessment.summary", summary), ("assessment.limitations", limitations)):
+    # 5b. Plain English summary completeness & legal-safety filter
+    pe = data.get("plain_english", {})
+    if not isinstance(pe, dict):
+        errors.append("plain_english must be an object with what_is_this, whats_the_issue, and why_might_that_happen")
+    else:
+        pe_limits = (
+            ("what_is_this", 20, 260),
+            ("whats_the_issue", 20, 260),
+            ("why_might_that_happen", 20, 320),
+        )
+        for pe_key, min_len, max_len in pe_limits:
+            val = pe.get(pe_key, "")
+            if not isinstance(val, str) or not (min_len <= len(val.strip()) <= max_len):
+                errors.append(f"plain_english.{pe_key} must be {min_len}–{max_len} characters of everyday English")
+
+    # Legal-safety factual wording check (applies to both technical summary and Plain English)
+    text_fields_to_check = [
+        ("assessment.summary", summary),
+        ("assessment.limitations", limitations),
+    ]
+    if isinstance(pe, dict):
+        for pe_key in ("what_is_this", "whats_the_issue", "why_might_that_happen"):
+            text_fields_to_check.append((f"plain_english.{pe_key}", pe.get(pe_key, "")))
+
+    for field_name, text_val in text_fields_to_check:
         if isinstance(text_val, str):
             found = BLOCKED_WORDS_RE.findall(text_val)
             if found:

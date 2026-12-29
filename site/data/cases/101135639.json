@@ -244,7 +244,7 @@
   },
   "consensus": {
     "grant_id": "101135639",
-    "updated_utc": "2026-12-29T14:30:34.312799Z",
+    "updated_utc": "2026-12-29T14:43:05.182263Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -276,7 +276,16 @@
     "new_evidence_urls": [],
     "new_evidence_triggers": [],
     "has_official_reply": false,
-    "reply_count": 0
+    "reply_count": 0,
+    "auto_plain_english": {
+      "source": "auto_from_eu_data",
+      "what_is_this": "Survivability assessment, cost redUction pathways and eNvironmental evaluation of offshoRe Installed floating Solar energy farms",
+      "who_got_the_money": "Up to €6.80M promised across 16 organisation(s) in 8 country/countries, led by STICHTING DUTCH MARINE ENERGY CENTRE (Netherlands).",
+      "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €6.80M).",
+      "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    },
+    "ai_plain_english": null,
+    "disputed_plain_english": null
   },
   "audits": [],
   "replies": []

@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T14:30:34.367798Z",
+  "generated_utc": "2026-12-29T14:43:05.243264Z",
   "snapshot": {
     "source_name": "European Commission CORDIS — Horizon Europe Open Data",
     "source_url": "https://cordis.europa.eu/data/cordis-HORIZONprojects-csv.zip",
@@ -28,6 +28,10 @@
     "strong_consensus": 0,
     "early_agreement": 0,
     "disputed_new_evidence": 0,
+    "total_ceiling_eur": 4535032715.69,
+    "total_partner_sum_eur": 4531107623.03,
+    "total_unassigned_gap_eur": 3925092.66,
+    "total_terminated_ceiling_eur": 282330468.48,
     "countries": [
       "AL",
       "AT",
@@ -133,11 +137,43 @@
         "UA",
         "UK"
       ],
+      "partner_country_totals": {
+        "FR": 59175467.6,
+        "PL": 7970019.38,
+        "ES": 21760513.83,
+        "IT": 96601693.31,
+        "DK": 5659707.24,
+        "SI": 3812972.55,
+        "AT": 2749357.62,
+        "UA": 3371949.75,
+        "HR": 686053.3,
+        "EE": 700538.84,
+        "FI": 13329742.58,
+        "RO": 2203417.22,
+        "SE": 5850400.99,
+        "DE": 287271017.13,
+        "IE": 476027.85,
+        "BE": 12517296.03,
+        "EL": 1739498.73,
+        "CZ": 3817704.42,
+        "BG": 87534.4,
+        "NO": 0.0,
+        "NL": 10004633.43,
+        "HU": 2926349.97,
+        "CH": 0.0,
+        "PT": 3059579.25,
+        "SK": 290067.05,
+        "UK": 0.0,
+        "LV": 1279419.74,
+        "MT": 352257.43,
+        "LT": 504179.12
+      },
       "eu_grant_ceiling_eur": 549442000.0,
       "sum_partner_allocations_eur": 548197398.76,
       "allocation_gap_eur": 1244601.24,
       "allocation_gap_pct": 0.23,
       "partner_row_count": 194,
+      "zero_eu_associated_partners": 3,
       "auto_flags": [
         "allocation_gap"
       ],
@@ -151,7 +187,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "The EU promised up to €549.44M, but listed partners add up to €548.20M — leaving €1.24M (0.23%) not assigned to anyone on the public list.",
+      "plain_english_what": "Implementation of activities described in the Roadmap to Fusion during Horizon Europe through a joint programme of the members of the EUROfusion consortium",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101041177",
@@ -164,11 +203,15 @@
       "countries": [
         "DE"
       ],
+      "partner_country_totals": {
+        "DE": 1421349.82
+      },
       "eu_grant_ceiling_eur": 1998008.75,
       "sum_partner_allocations_eur": 1421349.82,
       "allocation_gap_eur": 576658.93,
       "allocation_gap_pct": 28.86,
       "partner_row_count": 1,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "allocation_gap"
       ],
@@ -182,7 +225,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "The EU promised up to €2.00M, but listed partners add up to €1.42M — leaving €577k (28.86%) not assigned to anyone on the public list.",
+      "plain_english_what": "Deciphering cellular and viral determinants of lytic HSV-1 infection, latency and reactivation",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101083409",
@@ -199,11 +245,19 @@
         "IT",
         "SE"
       ],
+      "partner_country_totals": {
+        "AT": 1546605.0,
+        "DE": 1352012.5,
+        "CH": 0.0,
+        "IT": 312796.25,
+        "SE": 161630.0
+      },
       "eu_grant_ceiling_eur": 3924195.0,
       "sum_partner_allocations_eur": 3373043.75,
       "allocation_gap_eur": 551151.25,
       "allocation_gap_pct": 14.04,
       "partner_row_count": 6,
+      "zero_eu_associated_partners": 1,
       "auto_flags": [
         "allocation_gap"
       ],
@@ -217,7 +271,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "The EU promised up to €3.92M, but listed partners add up to €3.37M — leaving €551k (14.04%) not assigned to anyone on the public list.",
+      "plain_english_what": "Development of a novel highly efficient energy supply system for energy autonomous multi-family buildings based on biomass gasification coupled with an SOFC and a PV system",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101041570",
@@ -230,11 +287,15 @@
       "countries": [
         "DE"
       ],
+      "partner_country_totals": {
+        "DE": 1371987.86
+      },
       "eu_grant_ceiling_eur": 1619687.0,
       "sum_partner_allocations_eur": 1371987.86,
       "allocation_gap_eur": 247699.14,
       "allocation_gap_pct": 15.29,
       "partner_row_count": 1,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "allocation_gap"
       ],
@@ -248,7 +309,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "The EU promised up to €1.62M, but listed partners add up to €1.37M — leaving €248k (15.29%) not assigned to anyone on the public list.",
+      "plain_english_what": "Designing Allosteric Protein Switches by In Vivo Directed Evolution and Computational Inference",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101040529",
@@ -261,11 +325,15 @@
       "countries": [
         "FR"
       ],
+      "partner_country_totals": {
+        "FR": 1251212.46
+      },
       "eu_grant_ceiling_eur": 1496500.0,
       "sum_partner_allocations_eur": 1251212.46,
       "allocation_gap_eur": 245287.54,
       "allocation_gap_pct": 16.39,
       "partner_row_count": 1,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "allocation_gap"
       ],
@@ -279,7 +347,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "The EU promised up to €1.50M, but listed partners add up to €1.25M — leaving €245k (16.39%) not assigned to anyone on the public list.",
+      "plain_english_what": "Exploring the Prokaryotic-Eukaryotic Conservation of Antiviral immunity: from bacterial immune systems to novel antiviral drugs",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101058391",
@@ -296,11 +367,19 @@
         "IT",
         "RS"
       ],
+      "partner_country_totals": {
+        "IE": 317081.25,
+        "IT": 962837.95,
+        "ES": 30412.48,
+        "RS": 146230.0,
+        "DK": 327500.94
+      },
       "eu_grant_ceiling_eur": 2000000.0,
       "sum_partner_allocations_eur": 1784062.62,
       "allocation_gap_eur": 215937.38,
       "allocation_gap_pct": 10.8,
       "partner_row_count": 6,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "allocation_gap"
       ],
@@ -314,7 +393,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "The EU promised up to €2.00M, but listed partners add up to €1.78M — leaving €216k (10.8%) not assigned to anyone on the public list.",
+      "plain_english_what": "Standardisation Booster for H2020 & HE research results",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101043645",
@@ -327,11 +409,15 @@
       "countries": [
         "DE"
       ],
+      "partner_country_totals": {
+        "DE": 1801739.92
+      },
       "eu_grant_ceiling_eur": 1981555.0,
       "sum_partner_allocations_eur": 1801739.92,
       "allocation_gap_eur": 179815.08,
       "allocation_gap_pct": 9.07,
       "partner_row_count": 1,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "allocation_gap"
       ],
@@ -345,7 +431,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "The EU promised up to €1.98M, but listed partners add up to €1.80M — leaving €180k (9.07%) not assigned to anyone on the public list.",
+      "plain_english_what": "Translational specialization of cellular identity in embryonic development and disease",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101040651",
@@ -358,11 +447,15 @@
       "countries": [
         "DE"
       ],
+      "partner_country_totals": {
+        "DE": 1212684.94
+      },
       "eu_grant_ceiling_eur": 1346126.0,
       "sum_partner_allocations_eur": 1212684.94,
       "allocation_gap_eur": 133441.06,
       "allocation_gap_pct": 9.91,
       "partner_row_count": 1,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "allocation_gap"
       ],
@@ -376,7 +469,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "The EU promised up to €1.35M, but listed partners add up to €1.21M — leaving €133k (9.91%) not assigned to anyone on the public list.",
+      "plain_english_what": "Understanding, Engineering, and Probing Correlated Many-Body Physics in Superlattices of Graphene and Beyond",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101040238",
@@ -389,11 +485,15 @@
       "countries": [
         "DE"
       ],
+      "partner_country_totals": {
+        "DE": 1378301.0
+      },
       "eu_grant_ceiling_eur": 1499651.0,
       "sum_partner_allocations_eur": 1378301.0,
       "allocation_gap_eur": 121350.0,
       "allocation_gap_pct": 8.09,
       "partner_row_count": 1,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "allocation_gap"
       ],
@@ -407,7 +507,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "The EU promised up to €1.50M, but listed partners add up to €1.38M — leaving €121k (8.09%) not assigned to anyone on the public list.",
+      "plain_english_what": "Beyond Representative Volume Elements for Random Heterogeneous Materials",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101088955",
@@ -420,11 +523,15 @@
       "countries": [
         "IL"
       ],
+      "partner_country_totals": {
+        "IL": 1897200.0
+      },
       "eu_grant_ceiling_eur": 2000000.0,
       "sum_partner_allocations_eur": 1897200.0,
       "allocation_gap_eur": 102800.0,
       "allocation_gap_pct": 5.14,
       "partner_row_count": 1,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "allocation_gap"
       ],
@@ -438,7 +545,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "The EU promised up to €2.00M, but listed partners add up to €1.90M — leaving €103k (5.14%) not assigned to anyone on the public list.",
+      "plain_english_what": "Neuronal control of fascia",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101058427",
@@ -463,11 +573,27 @@
         "SE",
         "UK"
       ],
+      "partner_country_totals": {
+        "ES": 1349345.67,
+        "FR": 439765.0,
+        "DE": 1692528.62,
+        "NL": 1745314.03,
+        "CZ": 398125.0,
+        "EL": 130000.0,
+        "UK": 82500.0,
+        "AT": 580500.0,
+        "FI": 216546.0,
+        "IT": 481875.0,
+        "BE": 16738.7,
+        "NO": 294750.0,
+        "SE": 322500.0
+      },
       "eu_grant_ceiling_eur": 7814549.0,
       "sum_partner_allocations_eur": 7750488.02,
       "allocation_gap_eur": 64060.98,
       "allocation_gap_pct": 0.82,
       "partner_row_count": 36,
+      "zero_eu_associated_partners": 1,
       "auto_flags": [
         "allocation_gap"
       ],
@@ -481,7 +607,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "The EU promised up to €7.81M, but listed partners add up to €7.75M — leaving €64k (0.82%) not assigned to anyone on the public list.",
+      "plain_english_what": "A European-wide foundation to accelerate Data-driven Cancer Research",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101040439",
@@ -494,11 +623,15 @@
       "countries": [
         "DE"
       ],
+      "partner_country_totals": {
+        "DE": 1449115.0
+      },
       "eu_grant_ceiling_eur": 1499477.5,
       "sum_partner_allocations_eur": 1449115.0,
       "allocation_gap_eur": 50362.5,
       "allocation_gap_pct": 3.36,
       "partner_row_count": 1,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "allocation_gap"
       ],
@@ -512,7 +645,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "The EU promised up to €1.50M, but listed partners add up to €1.45M — leaving €50k (3.36%) not assigned to anyone on the public list.",
+      "plain_english_what": "The Structure of Normativity",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101294242",
@@ -534,11 +670,24 @@
         "PT",
         "SI"
       ],
+      "partner_country_totals": {
+        "ES": 425915.55,
+        "NL": 146782.5,
+        "DE": 365015.13,
+        "BE": 149242.5,
+        "HR": 68750.0,
+        "NO": 198795.64,
+        "PT": 130000.0,
+        "SI": 142500.0,
+        "EL": 124375.0,
+        "FR": 170335.14
+      },
       "eu_grant_ceiling_eur": 1971586.46,
       "sum_partner_allocations_eur": 1921711.46,
       "allocation_gap_eur": 49875.0,
       "allocation_gap_pct": 2.53,
       "partner_row_count": 13,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "allocation_gap"
       ],
@@ -552,7 +701,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "The EU promised up to €1.97M, but listed partners add up to €1.92M — leaving €50k (2.53%) not assigned to anyone on the public list.",
+      "plain_english_what": "Advanced Materials for NEB-Inspired Environmental Public Procurement",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101116227",
@@ -565,11 +717,15 @@
       "countries": [
         "ES"
       ],
+      "partner_country_totals": {
+        "ES": 1666199.62
+      },
       "eu_grant_ceiling_eur": 1708614.0,
       "sum_partner_allocations_eur": 1666199.62,
       "allocation_gap_eur": 42414.38,
       "allocation_gap_pct": 2.48,
       "partner_row_count": 1,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "allocation_gap"
       ],
@@ -583,7 +739,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "The EU promised up to €1.71M, but listed partners add up to €1.67M — leaving €42k (2.48%) not assigned to anyone on the public list.",
+      "plain_english_what": "A two-photon compound fiberscope to study the brain at all spatial and temporal scales.",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101293306",
@@ -615,11 +774,34 @@
         "SK",
         "UK"
       ],
+      "partner_country_totals": {
+        "FR": 1249441.25,
+        "IT": 87092.5,
+        "NO": 58750.0,
+        "NL": 505312.5,
+        "FI": 288582.5,
+        "AT": 255375.0,
+        "UK": 511562.5,
+        "DE": 1267005.0,
+        "DK": 10000.0,
+        "CZ": 55250.0,
+        "HU": 10000.0,
+        "EL": 10000.0,
+        "BE": 5968125.0,
+        "PT": 30000.0,
+        "ES": 40000.0,
+        "CH": 20000.0,
+        "SE": 20000.0,
+        "SK": 10000.0,
+        "LV": 10000.0,
+        "SI": 10000.0
+      },
       "eu_grant_ceiling_eur": 10456496.25,
       "sum_partner_allocations_eur": 10416496.25,
       "allocation_gap_eur": 40000.0,
       "allocation_gap_pct": 0.38,
       "partner_row_count": 56,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "allocation_gap"
       ],
@@ -633,7 +815,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "The EU promised up to €10.46M, but listed partners add up to €10.42M — leaving €40k (0.38%) not assigned to anyone on the public list.",
+      "plain_english_what": "INTEGRATED SERVICES FOR INFECTIOUS DISEASE OUTBREAK RESEARCH II",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101094250",
@@ -660,11 +845,29 @@
         "SE",
         "UK"
       ],
+      "partner_country_totals": {
+        "NL": 263575.0,
+        "PT": 355500.0,
+        "CZ": 75000.0,
+        "FR": 1201100.0,
+        "SE": 316750.0,
+        "UK": 862895.0,
+        "BE": 92500.0,
+        "DE": 5472712.5,
+        "EL": 130000.0,
+        "AT": 34879.98,
+        "FI": 206086.58,
+        "DK": 34875.0,
+        "IT": 224808.44,
+        "CH": 0.0,
+        "ES": 263995.0
+      },
       "eu_grant_ceiling_eur": 9569677.5,
       "sum_partner_allocations_eur": 9534677.5,
       "allocation_gap_eur": 35000.0,
       "allocation_gap_pct": 0.37,
       "partner_row_count": 30,
+      "zero_eu_associated_partners": 4,
       "auto_flags": [
         "allocation_gap"
       ],
@@ -678,7 +881,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "The EU promised up to €9.57M, but listed partners add up to €9.53M — leaving €35k (0.37%) not assigned to anyone on the public list.",
+      "plain_english_what": "Next generation imaging technologies to probe structure and function of biological specimen across scales in their natural context",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101137057",
@@ -705,11 +911,29 @@
         "SI",
         "UK"
       ],
+      "partner_country_totals": {
+        "FR": 449812.5,
+        "NO": 69088.75,
+        "FI": 231718.75,
+        "AT": 352786.25,
+        "NL": 417211.25,
+        "SI": 31812.5,
+        "BE": 1122273.75,
+        "IT": 244300.0,
+        "PT": 109227.5,
+        "UK": 0.0,
+        "DE": 96448.75,
+        "HR": 19937.5,
+        "IE": 59625.0,
+        "ES": 668747.5,
+        "EL": 8718.75
+      },
       "eu_grant_ceiling_eur": 3903751.25,
       "sum_partner_allocations_eur": 3881708.75,
       "allocation_gap_eur": 22042.5,
       "allocation_gap_pct": 0.56,
       "partner_row_count": 41,
+      "zero_eu_associated_partners": 4,
       "auto_flags": [
         "allocation_gap"
       ],
@@ -723,7 +947,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "The EU promised up to €3.90M, but listed partners add up to €3.88M — leaving €22k (0.56%) not assigned to anyone on the public list.",
+      "plain_english_what": "Quality, Utility and Maturity Measured; Developing a Data Quality and Utility Label for HealthData@EU",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101096425",
@@ -742,11 +969,21 @@
         "NL",
         "UK"
       ],
+      "partner_country_totals": {
+        "DE": 3224948.63,
+        "DK": 1000247.5,
+        "UK": 0.0,
+        "NL": 1931832.5,
+        "IT": 212515.0,
+        "ES": 3441293.07,
+        "FR": 181250.0
+      },
       "eu_grant_ceiling_eur": 9994682.38,
       "sum_partner_allocations_eur": 9992086.7,
       "allocation_gap_eur": 2595.68,
       "allocation_gap_pct": 0.03,
       "partner_row_count": 18,
+      "zero_eu_associated_partners": 3,
       "auto_flags": [
         "allocation_gap"
       ],
@@ -760,7 +997,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "The EU promised up to €9.99M, but listed partners add up to €9.99M — leaving €3k (0.03%) not assigned to anyone on the public list.",
+      "plain_english_what": "Wind turbine blades End of Life through Open HUBs for circular materials in sustainable business models",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101183277",
@@ -778,11 +1018,20 @@
         "IE",
         "RO"
       ],
+      "partner_country_totals": {
+        "FI": 568200.0,
+        "DE": 1978320.63,
+        "FR": 4971672.63,
+        "BE": 432633226.0,
+        "RO": 2243120.0,
+        "IE": 5612200.63
+      },
       "eu_grant_ceiling_eur": 448006739.89,
       "sum_partner_allocations_eur": 448006739.89,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 6,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101183277/en",
       "traffic_light": "gray",
@@ -794,7 +1043,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €448.01M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "European pilot line for beyond 2nm leading edge System-on-Chip leadership",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101055476",
@@ -843,11 +1095,51 @@
         "UK",
         "ZA"
       ],
+      "partner_country_totals": {
+        "EE": 1243407.0,
+        "CZ": 1554259.0,
+        "HU": 2072344.0,
+        "IT": 14025298.0,
+        "HR": 1482744.0,
+        "KR": 0.0,
+        "BE": 16667423.26,
+        "EL": 1248658.0,
+        "ZA": 600933.0,
+        "ES": 16290061.0,
+        "CH": 11334684.0,
+        "IS": 2366257.0,
+        "BG": 875206.0,
+        "CY": 734732.0,
+        "SG": 0.0,
+        "IL": 2383131.0,
+        "LT": 2419550.0,
+        "RO": 1630412.0,
+        "TR": 10410407.0,
+        "FI": 5767035.0,
+        "DK": 15567740.0,
+        "IE": 3048517.0,
+        "DE": 28329551.0,
+        "PT": 2396566.0,
+        "FR": 17753379.0,
+        "NL": 33097400.0,
+        "SE": 14807364.0,
+        "LU": 1346652.0,
+        "UK": 6035926.0,
+        "NO": 14494615.0,
+        "LV": 1775110.0,
+        "CA": 0.0,
+        "SI": 2591896.0,
+        "SK": 832987.0,
+        "MT": 908937.0,
+        "PL": 5926609.0,
+        "AT": 8092813.0
+      },
       "eu_grant_ceiling_eur": 250112603.26,
       "sum_partner_allocations_eur": 250112603.26,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 48,
+      "zero_eu_associated_partners": 5,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101055476/en",
       "traffic_light": "gray",
@@ -859,7 +1151,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €250.11M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "European Partnership on Innovative SMEs",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101316812",
@@ -882,11 +1177,25 @@
         "PL",
         "PT"
       ],
+      "partner_country_totals": {
+        "PL": 0.0,
+        "DE": 0.0,
+        "FR": 440450.0,
+        "BE": 218466148.75,
+        "ES": 306875.0,
+        "IT": 426250.0,
+        "FI": 28125.0,
+        "AT": 0.0,
+        "CZ": 0.0,
+        "NL": 0.0,
+        "PT": 327500.0
+      },
       "eu_grant_ceiling_eur": 219995348.75,
       "sum_partner_allocations_eur": 219995348.75,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 12,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101316812/en",
       "traffic_light": "gray",
@@ -898,7 +1207,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €220.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Democratizing European Chip Innovation and Design Ecosystem",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101182279",
@@ -918,11 +1230,22 @@
         "IE",
         "PL"
       ],
+      "partner_country_totals": {
+        "FR": 192573296.0,
+        "FI": 3429221.5,
+        "DE": 3000929.0,
+        "BE": 7965873.0,
+        "ES": 500000.0,
+        "AT": 2300000.0,
+        "PL": 2927935.0,
+        "IE": 4113787.0
+      },
       "eu_grant_ceiling_eur": 216811041.5,
       "sum_partner_allocations_eur": 216811041.5,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 11,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101182279/en",
       "traffic_light": "gray",
@@ -934,7 +1257,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €216.81M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "FD-SOI Pilot Line for Applications with embedded non-volatile Memories, RF, 3D integration and PMIC, to ensure European Sovereignty",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101269525",
@@ -951,11 +1277,19 @@
         "ES",
         "NL"
       ],
+      "partner_country_totals": {
+        "CZ": 3722736.0,
+        "NL": 4174087.5,
+        "ES": 190353627.0,
+        "DK": 3971056.25,
+        "DE": 4649986.25
+      },
       "eu_grant_ceiling_eur": 206871493.0,
       "sum_partner_allocations_eur": 206871493.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 7,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101269525/en",
       "traffic_light": "gray",
@@ -967,7 +1301,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €206.87M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "EIT Urban Mobility Business Plan 2026-2028",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101057014",
@@ -1007,11 +1344,42 @@
         "SK",
         "UK"
       ],
+      "partner_country_totals": {
+        "CZ": 6176397.51,
+        "NO": 7850661.26,
+        "FR": 51221999.12,
+        "LU": 4940455.63,
+        "BE": 16612185.64,
+        "AT": 5102402.52,
+        "DE": 33591544.4,
+        "PT": 5008113.76,
+        "DK": 8292882.51,
+        "UK": 0.0,
+        "NL": 14754070.64,
+        "ES": 9490861.29,
+        "EE": 507507.5,
+        "SE": 10881959.41,
+        "CH": 0.0,
+        "IT": 5166753.76,
+        "FI": 1750098.13,
+        "IL": 130181.25,
+        "PL": 1608290.0,
+        "SI": 4600258.14,
+        "EL": 9423438.75,
+        "HR": 177481.88,
+        "HU": 1441369.38,
+        "LT": 327611.88,
+        "LV": 367621.88,
+        "SK": 175831.25,
+        "CY": 188297.51,
+        "IS": 211725.0
+      },
       "eu_grant_ceiling_eur": 200000000.0,
       "sum_partner_allocations_eur": 200000000.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 199,
+      "zero_eu_associated_partners": 23,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101057014/en",
       "traffic_light": "gray",
@@ -1023,7 +1391,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €200.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Partnership for the Assessment of Risks from Chemicals",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101101912",
@@ -1040,11 +1411,19 @@
         "PL",
         "UK"
       ],
+      "partner_country_totals": {
+        "BE": 161255810.78,
+        "PL": 12746165.25,
+        "DE": 4868561.25,
+        "UK": 0.0,
+        "ES": 17239917.5
+      },
       "eu_grant_ceiling_eur": 196110454.78,
       "sum_partner_allocations_eur": 196110454.78,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 7,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101101912/en",
       "traffic_light": "gray",
@@ -1056,7 +1435,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €196.11M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "EIT Food Business Plan 2023-2025",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101113034",
@@ -1075,11 +1457,21 @@
         "PL",
         "SE"
       ],
+      "partner_country_totals": {
+        "BE": 1758020.0,
+        "SE": 783035.0,
+        "FI": 2303775.0,
+        "IT": 1649878.0,
+        "FR": 1108625.0,
+        "PL": 2050062.0,
+        "DE": 145864374.0
+      },
       "eu_grant_ceiling_eur": 155517769.0,
       "sum_partner_allocations_eur": 155517769.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 7,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101113034/en",
       "traffic_light": "gray",
@@ -1091,7 +1483,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €155.52M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "EIT RawMatrials Business Plan 2023-2025",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101052416",
@@ -1104,11 +1499,15 @@
       "countries": [
         "BE"
       ],
+      "partner_country_totals": {
+        "BE": 153000000.0
+      },
       "eu_grant_ceiling_eur": 153000000.0,
       "sum_partner_allocations_eur": 153000000.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 1,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101052416/en",
       "traffic_light": "gray",
@@ -1120,7 +1519,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €153.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "COST: Europe's most empowering research programme Strengthening science and innovation through research networking",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101112673",
@@ -1137,11 +1539,19 @@
         "ES",
         "NL"
       ],
+      "partner_country_totals": {
+        "CZ": 3966491.0,
+        "NL": 3250288.75,
+        "ES": 136671070.16,
+        "DK": 3715943.75,
+        "DE": 4508766.25
+      },
       "eu_grant_ceiling_eur": 152112559.91,
       "sum_partner_allocations_eur": 152112559.91,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 7,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101112673/en",
       "traffic_light": "gray",
@@ -1153,7 +1563,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €152.11M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "EIT Urban Mobility Business Plan 2023-2025",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101132349",
@@ -1195,11 +1608,44 @@
         "TR",
         "UK"
       ],
+      "partner_country_totals": {
+        "EE": 494109.5,
+        "HU": 2807536.75,
+        "DK": 9934155.5,
+        "FR": 19142901.02,
+        "BE": 12543618.75,
+        "UK": 3065501.88,
+        "ES": 19868204.9,
+        "SK": 2622803.5,
+        "CH": 991986.25,
+        "FI": 3273489.0,
+        "AT": 1702368.75,
+        "DE": 27401659.67,
+        "IS": 944928.5,
+        "NL": 4779702.5,
+        "CY": 1284177.0,
+        "IT": 7463525.0,
+        "LT": 1616016.0,
+        "RO": 2085217.75,
+        "SI": 1977433.5,
+        "NO": 5290367.51,
+        "TR": 2049200.25,
+        "CZ": 999312.5,
+        "PL": 505812.5,
+        "SE": 7198610.38,
+        "EL": 573125.0,
+        "IE": 4939832.38,
+        "PT": 3051655.0,
+        "RS": 70779.38,
+        "NZ": 308681.88,
+        "KE": 1013287.5
+      },
       "eu_grant_ceiling_eur": 150000000.0,
       "sum_partner_allocations_eur": 150000000.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 114,
+      "zero_eu_associated_partners": 3,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101132349/en",
       "traffic_light": "gray",
@@ -1211,7 +1657,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €150.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "European partnership on accelerating farming systems transition – agroecology living labs and research infrastructures",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101259512",
@@ -1257,11 +1706,48 @@
         "TR",
         "UK"
       ],
+      "partner_country_totals": {
+        "NL": 4509193.2,
+        "HU": 2651343.9,
+        "CA": 0.0,
+        "EL": 2628750.15,
+        "BE": 7993008.9,
+        "AT": 3787445.7,
+        "EE": 161230.05,
+        "FR": 20729269.43,
+        "IL": 1927055.4,
+        "IS": 527263.35,
+        "IT": 12522978.9,
+        "SI": 488882.06,
+        "NO": 3489228.15,
+        "ES": 6356142.9,
+        "IE": 3192214.8,
+        "LT": 817447.58,
+        "HR": 238241.55,
+        "TR": 1665562.65,
+        "SE": 6087485.25,
+        "DK": 2651156.4,
+        "CZ": 1151642.27,
+        "SK": 1775507.1,
+        "DE": 27281710.05,
+        "MT": 1352352.41,
+        "FI": 987979.13,
+        "UK": 12332601.9,
+        "NZ": 327124.8,
+        "PT": 1396368.98,
+        "LV": 1161736.8,
+        "CH": 5269688.1,
+        "RO": 2632031.4,
+        "MD": 324684.3,
+        "LU": 1375547.1,
+        "PL": 6710638.95
+      },
       "eu_grant_ceiling_eur": 146503513.61,
       "sum_partner_allocations_eur": 146503513.61,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 59,
+      "zero_eu_associated_partners": 5,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101259512/en",
       "traffic_light": "gray",
@@ -1273,7 +1759,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €146.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "EUROPEAN PARTNERSHIP FOR BRAIN HEALTH (EP BRAINHEALTH)",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101069750",
@@ -1316,11 +1805,45 @@
         "TR",
         "UK"
       ],
+      "partner_country_totals": {
+        "SE": 7042798.66,
+        "ES": 7252658.08,
+        "NL": 10388821.57,
+        "HU": 1327201.75,
+        "MA": 0.0,
+        "IT": 25619009.38,
+        "BE": 2397727.55,
+        "EL": 1260663.21,
+        "EE": 561807.57,
+        "UK": 0.0,
+        "IS": 1902007.84,
+        "DE": 22989019.03,
+        "CZ": 1629760.95,
+        "IE": 1094933.51,
+        "CY": 646790.28,
+        "LT": 1504548.71,
+        "RO": 599317.47,
+        "AT": 13713576.76,
+        "TR": 2490696.88,
+        "FI": 6102542.66,
+        "DK": 3794364.01,
+        "FR": 6792113.08,
+        "HR": 30365.71,
+        "NO": 9650608.33,
+        "LV": 604727.53,
+        "CH": 0.0,
+        "IL": 1647304.84,
+        "MT": 658428.19,
+        "TN": 268785.01,
+        "PT": 724181.08,
+        "PL": 3622633.2
+      },
       "eu_grant_ceiling_eur": 136317392.84,
       "sum_partner_allocations_eur": 136317392.84,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 70,
+      "zero_eu_associated_partners": 7,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101069750/en",
       "traffic_light": "gray",
@@ -1332,7 +1855,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €136.32M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Clean Energy Transition Partnership",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101264271",
@@ -1351,11 +1877,21 @@
         "NL",
         "SK"
       ],
+      "partner_country_totals": {
+        "ES": 1855602.5,
+        "SK": 1553587.5,
+        "AT": 1462281.25,
+        "DE": 120728340.25,
+        "IT": 2526356.25,
+        "FI": 1497398.75,
+        "NL": 1992562.5
+      },
       "eu_grant_ceiling_eur": 131616129.0,
       "sum_partner_allocations_eur": 131616129.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 7,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101264271/en",
       "traffic_light": "gray",
@@ -1367,7 +1903,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €131.62M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "EITCC BP26-28",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101270329",
@@ -1385,11 +1924,20 @@
         "IT",
         "NL"
       ],
+      "partner_country_totals": {
+        "ES": 19940135.0,
+        "FR": 0.0,
+        "BE": 23633163.32,
+        "NL": 12008067.57,
+        "DE": 74067636.11,
+        "IT": 350000.0
+      },
       "eu_grant_ceiling_eur": 129999002.0,
       "sum_partner_allocations_eur": 129999002.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 11,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101270329/en",
       "traffic_light": "gray",
@@ -1401,7 +1949,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €130.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "EIT Higher Education Initiative - Scaling Europe’s Innovation Ecosystems",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101112921",
@@ -1420,11 +1971,21 @@
         "NL",
         "SE"
       ],
+      "partner_country_totals": {
+        "ES": 1659610.57,
+        "SE": 1843938.8,
+        "FR": 3013714.25,
+        "DE": 116670475.17,
+        "NL": 1586626.84,
+        "AT": 1526192.73,
+        "IE": 1658399.19
+      },
       "eu_grant_ceiling_eur": 127958957.55,
       "sum_partner_allocations_eur": 127958957.55,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 14,
+      "zero_eu_associated_partners": 1,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101112921/en",
       "traffic_light": "gray",
@@ -1436,7 +1997,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €127.96M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "EIT Health Business Plan 2023-2025",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101269771",
@@ -1452,11 +2016,18 @@
         "ES",
         "PL"
       ],
+      "partner_country_totals": {
+        "BE": 110756271.72,
+        "PL": 5923659.23,
+        "DE": 2381176.05,
+        "ES": 6208861.53
+      },
       "eu_grant_ceiling_eur": 125269968.53,
       "sum_partner_allocations_eur": 125269968.53,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 5,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101269771/en",
       "traffic_light": "gray",
@@ -1468,7 +2039,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €125.27M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "EIT Food Business Plan 2026-2028",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101197135",
@@ -1481,11 +2055,15 @@
       "countries": [
         "BE"
       ],
+      "partner_country_totals": {
+        "BE": 120000000.0
+      },
       "eu_grant_ceiling_eur": 120000000.0,
       "sum_partner_allocations_eur": 120000000.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 1,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101197135/en",
       "traffic_light": "gray",
@@ -1497,7 +2075,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €120.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "COST: Europe's most empowering research programme Strengthening science and innovation through research networking",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101113259",
@@ -1516,11 +2097,21 @@
         "IT",
         "SE"
       ],
+      "partner_country_totals": {
+        "SE": 2106625.25,
+        "ES": 2780445.65,
+        "FR": 106472649.34,
+        "IT": 2237205.0,
+        "DE": 1857088.75,
+        "AT": 2944468.75,
+        "EL": 1381750.0
+      },
       "eu_grant_ceiling_eur": 119780232.74,
       "sum_partner_allocations_eur": 119780232.74,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 8,
+      "zero_eu_associated_partners": 1,
       "auto_flags": [
         "terminated"
       ],
@@ -1534,7 +2125,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €119.78M).",
+      "plain_english_what": "EIT Manufacturing Business Plan 2023-2025",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101052342",
@@ -1585,11 +2179,53 @@
         "UK",
         "ZA"
       ],
+      "partner_country_totals": {
+        "AL": 0.0,
+        "NL": 3239819.66,
+        "EE": 675000.79,
+        "HU": 617853.48,
+        "ES": 5726761.96,
+        "CY": 26833.55,
+        "BG": 380419.2,
+        "IT": 6097302.37,
+        "EL": 647009.71,
+        "ZA": 411545.94,
+        "AT": 1880280.4,
+        "IL": 5166155.45,
+        "IS": 783538.32,
+        "FI": 5755032.86,
+        "CZ": 1605952.87,
+        "DE": 5352800.21,
+        "LT": 198942.94,
+        "RO": 517020.44,
+        "FR": 20420300.21,
+        "PT": 1269763.11,
+        "TR": 313663.55,
+        "GE": 449714.08,
+        "DK": 8995513.69,
+        "BE": 8080177.64,
+        "FO": 54847.73,
+        "NO": 4939639.79,
+        "LV": 177281.88,
+        "ME": 51130.84,
+        "SE": 12715698.93,
+        "PL": 1391904.0,
+        "HR": 849074.56,
+        "UK": 1063.72,
+        "SK": 1932664.24,
+        "CH": 1835.16,
+        "IE": 3061017.9,
+        "MD": 45852.91,
+        "TN": 197423.44,
+        "SI": 892990.33,
+        "MA": 76172.14
+      },
       "eu_grant_ceiling_eur": 105000000.0,
       "sum_partner_allocations_eur": 105000000.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 85,
+      "zero_eu_associated_partners": 4,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101052342/en",
       "traffic_light": "gray",
@@ -1601,7 +2237,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €105.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "The European Biodiversity Partnership",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101095426",
@@ -1640,11 +2279,41 @@
         "UK",
         "US"
       ],
+      "partner_country_totals": {
+        "ES": 12970112.64,
+        "FR": 20626015.88,
+        "NL": 5403382.5,
+        "HU": 422287.5,
+        "EL": 895593.75,
+        "BE": 5721205.31,
+        "AT": 2268750.0,
+        "TW": 0.0,
+        "EE": 235087.5,
+        "IL": 1808325.0,
+        "CZ": 718877.25,
+        "LT": 1653150.0,
+        "RO": 2882266.88,
+        "TR": 2819812.5,
+        "IT": 11403056.25,
+        "SE": 1463700.0,
+        "DK": 1605150.0,
+        "EG": 507675.0,
+        "SK": 1012050.0,
+        "UK": 4447068.75,
+        "DE": 7857960.0,
+        "PT": 1380602.63,
+        "US": 936375.0,
+        "NO": 3899006.25,
+        "LV": 1728300.0,
+        "IE": 2210073.75,
+        "PL": 5736281.06
+      },
       "eu_grant_ceiling_eur": 102612165.4,
       "sum_partner_allocations_eur": 102612165.4,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 60,
+      "zero_eu_associated_partners": 1,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101095426/en",
       "traffic_light": "gray",
@@ -1656,7 +2325,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €102.61M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Fostering a European Research Area for Health Research",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101140638",
@@ -1674,11 +2346,20 @@
         "PL",
         "TR"
       ],
+      "partner_country_totals": {
+        "FR": 14553123.11,
+        "IT": 847125.63,
+        "DE": 1168224.22,
+        "PL": 465891.72,
+        "BE": 837244.63,
+        "TR": 2727414.76
+      },
       "eu_grant_ceiling_eur": 20599024.07,
       "sum_partner_allocations_eur": 20599024.07,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 21,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "terminated"
       ],
@@ -1692,7 +2373,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €20.60M).",
+      "plain_english_what": "Technological Research On Propulsion by HYdrogen",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101084323",
@@ -1713,11 +2397,23 @@
         "TR",
         "UK"
       ],
+      "partner_country_totals": {
+        "AT": 319375.0,
+        "ES": 848124.75,
+        "UK": 0.0,
+        "BE": 825198.63,
+        "BG": 775031.25,
+        "FR": 2579871.88,
+        "DE": 299998.75,
+        "RO": 9558261.0,
+        "TR": 277500.0
+      },
       "eu_grant_ceiling_eur": 15483361.26,
       "sum_partner_allocations_eur": 15483361.26,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 17,
+      "zero_eu_associated_partners": 3,
       "auto_flags": [
         "terminated"
       ],
@@ -1731,7 +2427,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €15.48M).",
+      "plain_english_what": "Black sea fLoating Offshore Wind",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101084321",
@@ -1748,11 +2447,19 @@
         "PT",
         "UK"
       ],
+      "partner_country_totals": {
+        "ES": 13378286.51,
+        "UK": 0.0,
+        "FR": 263900.88,
+        "EL": 1266545.0,
+        "PT": 547212.5
+      },
       "eu_grant_ceiling_eur": 15455944.89,
       "sum_partner_allocations_eur": 15455944.89,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 10,
+      "zero_eu_associated_partners": 1,
       "auto_flags": [
         "terminated"
       ],
@@ -1766,7 +2473,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €15.46M).",
+      "plain_english_what": "INnovative oFfshore wInd techNologies In deep waTErs",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101069740",
@@ -1788,11 +2498,24 @@
         "SK",
         "TN"
       ],
+      "partner_country_totals": {
+        "FR": 8979331.25,
+        "TN": 160781.25,
+        "NO": 810237.5,
+        "BE": 687977.5,
+        "CZ": 317887.5,
+        "EL": 787312.5,
+        "DE": 671232.5,
+        "SK": 1286687.5,
+        "CH": 0.0,
+        "FI": 285512.5
+      },
       "eu_grant_ceiling_eur": 13986960.0,
       "sum_partner_allocations_eur": 13986960.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 16,
+      "zero_eu_associated_partners": 1,
       "auto_flags": [
         "terminated"
       ],
@@ -1806,7 +2529,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €13.99M).",
+      "plain_english_what": "DEmonstrator of industrial CArbon-free power Generation from Orc-based waste-heat-to-Energy systems",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101112555",
@@ -1822,11 +2548,18 @@
         "FR",
         "NO"
       ],
+      "partner_country_totals": {
+        "DE": 797312.5,
+        "FR": 12180202.58,
+        "NO": 218250.0,
+        "EE": 713250.0
+      },
       "eu_grant_ceiling_eur": 13909015.08,
       "sum_partner_allocations_eur": 13909015.08,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 17,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "terminated"
       ],
@@ -1840,7 +2573,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €13.91M).",
+      "plain_english_what": "Alternative sources for high added value food and/or feed ingredients",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101096329",
@@ -1863,11 +2599,25 @@
         "SI",
         "US"
       ],
+      "partner_country_totals": {
+        "FR": 571367.25,
+        "IL": 5035687.0,
+        "DE": 2962614.0,
+        "BE": 651312.5,
+        "NL": 491875.0,
+        "LT": 317500.0,
+        "SI": 297875.0,
+        "US": 0.0,
+        "IT": 411875.0,
+        "CH": 0.0,
+        "IE": 691938.0
+      },
       "eu_grant_ceiling_eur": 11432043.75,
       "sum_partner_allocations_eur": 11432043.75,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 17,
+      "zero_eu_associated_partners": 2,
       "auto_flags": [
         "terminated"
       ],
@@ -1881,7 +2631,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €11.43M).",
+      "plain_english_what": "An innovative non-contact and harmless screening modality set to change the course of breast cancer detection and patient monitoring",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101137074",
@@ -1904,11 +2657,25 @@
         "PT",
         "US"
       ],
+      "partner_country_totals": {
+        "BE": 1075251.25,
+        "AT": 705125.0,
+        "DE": 300000.0,
+        "NL": 2155298.75,
+        "ES": 930266.25,
+        "IT": 2198565.0,
+        "US": 671101.25,
+        "PT": 498851.25,
+        "CH": 0.0,
+        "BG": 654375.0,
+        "DK": 800000.0
+      },
       "eu_grant_ceiling_eur": 9988833.75,
       "sum_partner_allocations_eur": 9988833.75,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 19,
+      "zero_eu_associated_partners": 1,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101137074/en",
       "traffic_light": "gray",
@@ -1920,7 +2687,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €9.99M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "HetERogeneous sEmantic Data integratIon for the guT-bRain interplaY",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101294850",
@@ -1937,11 +2707,19 @@
         "NL",
         "UK"
       ],
+      "partner_country_totals": {
+        "NL": 2090547.38,
+        "ES": 4551697.5,
+        "DE": 899500.0,
+        "UK": 750761.25,
+        "IT": 1400667.1
+      },
       "eu_grant_ceiling_eur": 9693173.23,
       "sum_partner_allocations_eur": 9693173.23,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 15,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101294850/en",
       "traffic_light": "gray",
@@ -1953,7 +2731,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €9.69M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "ADVANCED ELECTRIFICATION OF KEY INDUSTRIAL REACTIONS",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101239638",
@@ -1978,11 +2759,27 @@
         "TR",
         "UA"
       ],
+      "partner_country_totals": {
+        "IT": 2331937.5,
+        "LT": 588750.0,
+        "EL": 982500.0,
+        "BE": 1071250.0,
+        "DE": 1146375.0,
+        "NL": 350000.0,
+        "PT": 795000.0,
+        "CH": 0.0,
+        "TR": 277500.0,
+        "LV": 627500.0,
+        "CZ": 350000.0,
+        "UA": 107500.0,
+        "HR": 337500.0
+      },
       "eu_grant_ceiling_eur": 8965812.5,
       "sum_partner_allocations_eur": 8965812.5,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 32,
+      "zero_eu_associated_partners": 3,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101239638/en",
       "traffic_light": "gray",
@@ -1994,7 +2791,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €8.97M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "INTEGRATING SUSTAINABLE MOBILITY AND LOGISTICS WITH CITIZEN-CENTRIC INTELLIGENT SOLUTIONS FOR SAFE, SMART, GREEN, RESILIENT, AND INCLUSIVE CITIES",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101263875",
@@ -2017,11 +2817,25 @@
         "RO",
         "SE"
       ],
+      "partner_country_totals": {
+        "RO": 0.0,
+        "PL": 209492.5,
+        "ID": 0.0,
+        "HU": 106420.54,
+        "MY": 0.0,
+        "IT": 1568097.64,
+        "HR": 0.0,
+        "FR": 5760643.23,
+        "FI": 199018.75,
+        "SE": 413137.15,
+        "DE": 0.0
+      },
       "eu_grant_ceiling_eur": 8256809.81,
       "sum_partner_allocations_eur": 8256809.81,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 15,
+      "zero_eu_associated_partners": 5,
       "auto_flags": [
         "terminated"
       ],
@@ -2035,7 +2849,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €8.26M).",
+      "plain_english_what": "Space-based Presicion & Exact Surveillance with multilAteRation as a Service",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101287941",
@@ -2061,11 +2878,28 @@
         "UK",
         "US"
       ],
+      "partner_country_totals": {
+        "SI": 596600.0,
+        "IT": 1825492.5,
+        "CH": 600975.0,
+        "DE": 728921.88,
+        "FI": 402358.13,
+        "CZ": 400362.5,
+        "UK": 609015.63,
+        "BE": 815000.0,
+        "US": 267912.5,
+        "NL": 375721.25,
+        "AT": 310688.75,
+        "IE": 210000.0,
+        "PT": 699300.0,
+        "HU": 150250.0
+      },
       "eu_grant_ceiling_eur": 7992598.14,
       "sum_partner_allocations_eur": 7992598.14,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 19,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101287941/en",
       "traffic_light": "gray",
@@ -2077,7 +2911,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €7.99M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Environmentally Relevant Human Exposure to Micro- and Nanoplastics: Inflammatory Effects through Mechanistic Insights, Clinical Validation, and Predictive Modelling",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101096672",
@@ -2095,11 +2932,20 @@
         "PL",
         "SE"
       ],
+      "partner_country_totals": {
+        "SE": 1164553.88,
+        "DE": 315388.0,
+        "NL": 1055053.0,
+        "DK": 4923226.62,
+        "PL": 471746.0,
+        "BE": 54525.0
+      },
       "eu_grant_ceiling_eur": 7984492.5,
       "sum_partner_allocations_eur": 7984492.5,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 17,
+      "zero_eu_associated_partners": 2,
       "auto_flags": [
         "terminated"
       ],
@@ -2113,7 +2959,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €7.98M).",
+      "plain_english_what": "2nd Life for Power Plants",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101138031",
@@ -2132,11 +2981,21 @@
         "IT",
         "TR"
       ],
+      "partner_country_totals": {
+        "IT": 449375.0,
+        "CH": 0.0,
+        "DE": 819028.13,
+        "FR": 1677750.92,
+        "BE": 1773338.39,
+        "ES": 1356292.5,
+        "TR": 1401824.99
+      },
       "eu_grant_ceiling_eur": 7477609.93,
       "sum_partner_allocations_eur": 7477609.93,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 11,
+      "zero_eu_associated_partners": 2,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101138031/en",
       "traffic_light": "gray",
@@ -2148,7 +3007,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €7.48M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Reusable battery module and management system development for reliable 2nd life",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101130187",
@@ -2177,11 +3039,31 @@
         "SE",
         "UK"
       ],
+      "partner_country_totals": {
+        "FR": 989772.5,
+        "PT": 177500.0,
+        "AT": 862000.0,
+        "PL": 326250.0,
+        "ES": 1011125.0,
+        "NL": 748750.0,
+        "CZ": 425250.0,
+        "DE": 133500.0,
+        "EL": 1400500.0,
+        "NO": 283750.0,
+        "UK": 0.0,
+        "FI": 338750.0,
+        "IT": 178750.0,
+        "RS": 43250.0,
+        "IE": 127250.0,
+        "SE": 110750.0,
+        "HR": 117000.0
+      },
       "eu_grant_ceiling_eur": 7274147.5,
       "sum_partner_allocations_eur": 7274147.5,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 41,
+      "zero_eu_associated_partners": 2,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101130187/en",
       "traffic_light": "gray",
@@ -2193,7 +3075,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €7.27M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Open Science Plan-Track-Assess Pathways",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101056799",
@@ -2214,11 +3099,23 @@
         "NL",
         "PL"
       ],
+      "partner_country_totals": {
+        "IE": 579198.59,
+        "BE": 1613125.0,
+        "FR": 356944.0,
+        "CY": 782437.0,
+        "EL": 848738.41,
+        "IT": 1185375.0,
+        "ES": 742000.0,
+        "NL": 735638.0,
+        "PL": 143875.0
+      },
       "eu_grant_ceiling_eur": 6987331.0,
       "sum_partner_allocations_eur": 6987331.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 23,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101056799/en",
       "traffic_light": "gray",
@@ -2230,7 +3127,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €6.99M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Open collaboration and open Digital Twin infrastructure for Green Smart Shipping",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101122332",
@@ -2252,11 +3152,24 @@
         "TR",
         "UA"
       ],
+      "partner_country_totals": {
+        "FR": 841218.18,
+        "LT": 279124.99,
+        "BE": 576750.0,
+        "DE": 912765.0,
+        "NO": 2533160.63,
+        "CH": 0.0,
+        "ES": 985582.75,
+        "TR": 279387.5,
+        "RO": 208500.0,
+        "UA": 327312.5
+      },
       "eu_grant_ceiling_eur": 6943801.55,
       "sum_partner_allocations_eur": 6943801.55,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 21,
+      "zero_eu_associated_partners": 1,
       "auto_flags": [
         "terminated"
       ],
@@ -2270,7 +3183,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €6.94M).",
+      "plain_english_what": "Reintegration of photovoltaic panel waste back into manufacturing as high value products",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101135639",
@@ -2290,11 +3206,22 @@
         "PT",
         "UK"
       ],
+      "partner_country_totals": {
+        "BE": 439113.5,
+        "NL": 3324106.25,
+        "DE": 705122.13,
+        "NO": 879053.75,
+        "PT": 1047531.25,
+        "IT": 136295.82,
+        "ES": 271781.25,
+        "UK": 0.0
+      },
       "eu_grant_ceiling_eur": 6803003.95,
       "sum_partner_allocations_eur": 6803003.95,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 16,
+      "zero_eu_associated_partners": 1,
       "auto_flags": [
         "terminated"
       ],
@@ -2308,7 +3235,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €6.80M).",
+      "plain_english_what": "Survivability assessment, cost redUction pathways and eNvironmental evaluation of offshoRe Installed floating Solar energy farms",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101156998",
@@ -2329,11 +3259,23 @@
         "PT",
         "UK"
       ],
+      "partner_country_totals": {
+        "IT": 1638984.5,
+        "PL": 363203.75,
+        "ES": 2053450.5,
+        "UK": 0.0,
+        "FR": 598669.0,
+        "CH": 0.0,
+        "PT": 1029137.5,
+        "NL": 466016.25,
+        "AT": 354566.25
+      },
       "eu_grant_ceiling_eur": 6504027.75,
       "sum_partner_allocations_eur": 6504027.75,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 18,
+      "zero_eu_associated_partners": 2,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101156998/en",
       "traffic_light": "gray",
@@ -2345,7 +3287,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €6.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Recycling Locally Produced Bio-Wastes to Ensure Affordability and Availability of Innovative Bio-Based Fertilisers",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101138842",
@@ -2364,11 +3309,21 @@
         "SE",
         "UK"
       ],
+      "partner_country_totals": {
+        "SE": 1405000.0,
+        "IT": 745000.0,
+        "IE": 400000.0,
+        "NO": 1874000.0,
+        "DE": 1176000.0,
+        "UK": 0.0,
+        "ES": 400000.0
+      },
       "eu_grant_ceiling_eur": 6000000.0,
       "sum_partner_allocations_eur": 6000000.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 13,
+      "zero_eu_associated_partners": 1,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101138842/en",
       "traffic_light": "gray",
@@ -2380,7 +3335,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €6.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Adaptive Laser Beam for additive manufacturing",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101297311",
@@ -2399,11 +3357,21 @@
         "NL",
         "PL"
       ],
+      "partner_country_totals": {
+        "FI": 505000.0,
+        "DE": 430875.0,
+        "ES": 178750.0,
+        "PL": 594500.0,
+        "NL": 1300000.0,
+        "IE": 1292357.5,
+        "CH": 1695000.0
+      },
       "eu_grant_ceiling_eur": 5996482.5,
       "sum_partner_allocations_eur": 5996482.5,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 7,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101297311/en",
       "traffic_light": "gray",
@@ -2415,7 +3383,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €6.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Speckle-free Photonics Integrated Circuit based Light Engine Using Superluminescent Diodes for Next-generation Augmented Reality Glasses",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101168438",
@@ -2438,11 +3409,25 @@
         "SI",
         "UK"
       ],
+      "partner_country_totals": {
+        "EL": 1440225.0,
+        "FR": 1135387.75,
+        "RO": 294437.5,
+        "DE": 736742.5,
+        "CY": 339500.0,
+        "SI": 330099.0,
+        "BG": 266000.0,
+        "UK": 0.0,
+        "AT": 625050.0,
+        "IE": 477125.0,
+        "CH": 0.0
+      },
       "eu_grant_ceiling_eur": 5644566.75,
       "sum_partner_allocations_eur": 5644566.75,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 19,
+      "zero_eu_associated_partners": 2,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101168438/en",
       "traffic_light": "gray",
@@ -2454,7 +3439,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €5.64M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "“integrated software toolbox for secure IoT-to-Cloud computing” (INTACT)",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101182350",
@@ -2471,11 +3459,19 @@
         "IT",
         "LT"
       ],
+      "partner_country_totals": {
+        "LT": 426250.0,
+        "IT": 2714450.0,
+        "EL": 1261312.5,
+        "BE": 234500.0,
+        "DE": 361812.5
+      },
       "eu_grant_ceiling_eur": 4998325.0,
       "sum_partner_allocations_eur": 4998325.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 14,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101182350/en",
       "traffic_light": "gray",
@@ -2487,7 +3483,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €5.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "CIRCULAR SYSTEMIC SOLUTION FOR SUSTAINABLE TOURISM IN EUROPEAN ISLANDS BY MOVABLE PLANT ON A BOAT AND CO-CREATION WITH ISLAND STAKEHOLDERS",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101093110",
@@ -2505,11 +3504,20 @@
         "IL",
         "IT"
       ],
+      "partner_country_totals": {
+        "ES": 1873625.0,
+        "CH": 0.0,
+        "IT": 1125500.0,
+        "FR": 608000.0,
+        "FI": 521000.0,
+        "IL": 869750.0
+      },
       "eu_grant_ceiling_eur": 4997875.0,
       "sum_partner_allocations_eur": 4997875.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 12,
+      "zero_eu_associated_partners": 1,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101093110/en",
       "traffic_light": "gray",
@@ -2521,7 +3529,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €5.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "A distributed data-mining software platform for extreme data across the compute continuum",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101118129",
@@ -2541,11 +3552,22 @@
         "SE",
         "SI"
       ],
+      "partner_country_totals": {
+        "RO": 119375.0,
+        "ES": 2113158.75,
+        "SE": 474950.0,
+        "IT": 707250.0,
+        "SI": 823753.75,
+        "EE": 128250.0,
+        "FR": 409015.0,
+        "EL": 218000.0
+      },
       "eu_grant_ceiling_eur": 4993752.5,
       "sum_partner_allocations_eur": 4993752.5,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 17,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101118129/en",
       "traffic_light": "gray",
@@ -2557,7 +3579,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €4.99M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "PHOTOelectrocatalytic systems for Solar fuels energy INTegration into the industry with local resources",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101296478",
@@ -2576,11 +3601,21 @@
         "NL",
         "NO"
       ],
+      "partner_country_totals": {
+        "KR": 500024.63,
+        "EL": 318817.2,
+        "DE": 544075.0,
+        "NO": 2403929.53,
+        "NL": 99773.65,
+        "CA": 620035.6,
+        "MV": 499335.39
+      },
       "eu_grant_ceiling_eur": 4985991.0,
       "sum_partner_allocations_eur": 4985991.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 11,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101296478/en",
       "traffic_light": "gray",
@@ -2592,7 +3627,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €4.99M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Pollution Observation from Space: Environmental Imaging for Detections in Oceans & Nearshore (POSEIDON)",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101086110",
@@ -2609,11 +3647,19 @@
         "IE",
         "TR"
       ],
+      "partner_country_totals": {
+        "EL": 1802562.5,
+        "IE": 410000.0,
+        "TR": 2167053.75,
+        "DE": 206156.0,
+        "BE": 260625.0
+      },
       "eu_grant_ceiling_eur": 4846397.25,
       "sum_partner_allocations_eur": 4846397.25,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 21,
+      "zero_eu_associated_partners": 1,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101086110/en",
       "traffic_light": "gray",
@@ -2625,7 +3671,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €4.85M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "A Greek-Turkish Solar Energy Excellence Hub to Advance the European Green Deal",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101145822",
@@ -2644,11 +3693,21 @@
         "US",
         "ZA"
       ],
+      "partner_country_totals": {
+        "TZ": 1244896.25,
+        "ZA": 2212218.75,
+        "CH": 0.0,
+        "RW": 267500.0,
+        "NL": 128437.5,
+        "US": 0.0,
+        "SN": 518937.5
+      },
       "eu_grant_ceiling_eur": 4371990.0,
       "sum_partner_allocations_eur": 4371990.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 11,
+      "zero_eu_associated_partners": 4,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101145822/en",
       "traffic_light": "gray",
@@ -2660,7 +3719,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €4.37M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "POINT OF CARE ULTRASOUND FOR PEDIATRIC LOWER RESPIRATORY TRACT INFECTIONS IN SUB-SAHARAN AFRICA",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101112701",
@@ -2678,11 +3740,20 @@
         "IT",
         "NL"
       ],
+      "partner_country_totals": {
+        "IT": 417439.61,
+        "CZ": 177280.84,
+        "NL": 507389.98,
+        "DE": 960635.08,
+        "HU": 768508.07,
+        "ES": 1225159.05
+      },
       "eu_grant_ceiling_eur": 4056412.63,
       "sum_partner_allocations_eur": 4056412.63,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 7,
+      "zero_eu_associated_partners": 1,
       "auto_flags": [
         "terminated"
       ],
@@ -2696,7 +3767,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €4.06M).",
+      "plain_english_what": "EIT Hydrogen Cities",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101071175",
@@ -2711,11 +3785,17 @@
         "NL",
         "PT"
       ],
+      "partner_country_totals": {
+        "PT": 700582.5,
+        "CZ": 860625.0,
+        "NL": 2482167.5
+      },
       "eu_grant_ceiling_eur": 4043375.0,
       "sum_partner_allocations_eur": 4043375.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 3,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "terminated"
       ],
@@ -2729,7 +3809,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €4.04M).",
+      "plain_english_what": "Up-scaled continuous production of artificial hair, fur and wool follicules using FUROID and HAROID technology",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101115253",
@@ -2742,11 +3825,15 @@
       "countries": [
         "FR"
       ],
+      "partner_country_totals": {
+        "FR": 4000000.0
+      },
       "eu_grant_ceiling_eur": 4000000.0,
       "sum_partner_allocations_eur": 4000000.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 1,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "terminated"
       ],
@@ -2760,7 +3847,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €4.00M).",
+      "plain_english_what": "Proof of concept of affordable and scalable DNA data storage by developing a writing technology based on enzymatic DNA synthesis with a very dense semiconductor integrated circuit (CMOS chip)",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101134993",
@@ -2776,11 +3866,18 @@
         "IT",
         "US"
       ],
+      "partner_country_totals": {
+        "IE": 3578062.5,
+        "IT": 248437.5,
+        "US": 0.0,
+        "DE": 173500.0
+      },
       "eu_grant_ceiling_eur": 4000000.0,
       "sum_partner_allocations_eur": 4000000.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 6,
+      "zero_eu_associated_partners": 2,
       "auto_flags": [
         "terminated"
       ],
@@ -2794,7 +3891,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €4.00M).",
+      "plain_english_what": "NGI platform for coordinated EU-US Open Calls for networking, research, and innovation",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101160720",
@@ -2816,11 +3916,24 @@
         "RS",
         "UA"
       ],
+      "partner_country_totals": {
+        "RO": 492500.0,
+        "DE": 356020.0,
+        "EL": 731345.13,
+        "IT": 524437.5,
+        "ES": 975406.25,
+        "EE": 311250.0,
+        "NL": 267250.0,
+        "UA": 121250.0,
+        "RS": 220325.0,
+        "CH": 0.0
+      },
       "eu_grant_ceiling_eur": 3999783.88,
       "sum_partner_allocations_eur": 3999783.88,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 18,
+      "zero_eu_associated_partners": 2,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101160720/en",
       "traffic_light": "gray",
@@ -2832,7 +3945,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €4.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "leveraging the energy transition by gamified learning and AI, guided by cross sectoral integrated services and digital twin models to foster accessible and human-centered energy saving experiences",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101310979",
@@ -2850,11 +3966,20 @@
         "IT",
         "UK"
       ],
+      "partner_country_totals": {
+        "IT": 1127020.32,
+        "FI": 629049.6,
+        "FR": 1258676.64,
+        "HR": 259812.36,
+        "UK": 0.0,
+        "DE": 580544.64
+      },
       "eu_grant_ceiling_eur": 3855103.56,
       "sum_partner_allocations_eur": 3855103.56,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 12,
+      "zero_eu_associated_partners": 6,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101310979/en",
       "traffic_light": "gray",
@@ -2866,7 +3991,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €3.86M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "The doctoral network for cell METAbolism and MORPHology interplay in cortical malformation-associated neurodevelopmental disorders",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101235677",
@@ -2884,11 +4012,20 @@
         "SI",
         "UK"
       ],
+      "partner_country_totals": {
+        "NL": 1435519.95,
+        "IN": 0.0,
+        "UK": 561908.75,
+        "SI": 398583.75,
+        "ES": 812720.0,
+        "DE": 485250.0
+      },
       "eu_grant_ceiling_eur": 3693982.45,
       "sum_partner_allocations_eur": 3693982.45,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 12,
+      "zero_eu_associated_partners": 2,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101235677/en",
       "traffic_light": "gray",
@@ -2900,7 +4037,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €3.69M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "BIO-BASED FUELS AND SUSTAINABLE MATERIALS FROM ADVANCED RENEWABLE TECHNOLOGIES",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101099654",
@@ -2916,11 +4056,18 @@
         "IL",
         "PT"
       ],
+      "partner_country_totals": {
+        "IL": 870250.0,
+        "DE": 218750.0,
+        "PT": 493750.0,
+        "FR": 1905733.0
+      },
       "eu_grant_ceiling_eur": 3488483.0,
       "sum_partner_allocations_eur": 3488483.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 10,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101099654/en",
       "traffic_light": "gray",
@@ -2932,7 +4079,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €3.49M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Real-Time high-content Super-Resolution Imaging of ES Cell States",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101227458",
@@ -2952,11 +4102,22 @@
         "NL",
         "PL"
       ],
+      "partner_country_totals": {
+        "AT": 605085.84,
+        "IT": 845265.24,
+        "FR": 629338.32,
+        "NL": 305285.76,
+        "CH": 0.0,
+        "PL": 502301.52,
+        "BE": 577080.0,
+        "HU": 0.0
+      },
       "eu_grant_ceiling_eur": 3464356.68,
       "sum_partner_allocations_eur": 3464356.68,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 16,
+      "zero_eu_associated_partners": 9,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101227458/en",
       "traffic_light": "gray",
@@ -2968,7 +4129,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €3.46M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Chiral Nanocluster Materials",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101120301",
@@ -2991,11 +4155,25 @@
         "UK",
         "US"
       ],
+      "partner_country_totals": {
+        "DE": 0.0,
+        "US": 0.0,
+        "NL": 1097481.6,
+        "AT": 0.0,
+        "FR": 848080.8,
+        "ES": 503942.4,
+        "UK": 0.0,
+        "EL": 960393.6,
+        "CH": 0.0,
+        "DK": 0.0,
+        "BE": 0.0
+      },
       "eu_grant_ceiling_eur": 3409898.4,
       "sum_partner_allocations_eur": 3409898.4,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 22,
+      "zero_eu_associated_partners": 11,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101120301/en",
       "traffic_light": "gray",
@@ -3007,7 +4185,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €3.41M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Controlling Colloidal Gels for Novel Sustainable Materials",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101071178",
@@ -3026,11 +4207,21 @@
         "SE",
         "UK"
       ],
+      "partner_country_totals": {
+        "ES": 691875.0,
+        "EL": 310000.0,
+        "UK": 0.0,
+        "NL": 670000.0,
+        "DE": 585625.0,
+        "SE": 400000.0,
+        "FR": 474960.0
+      },
       "eu_grant_ceiling_eur": 3132460.0,
       "sum_partner_allocations_eur": 3132460.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 12,
+      "zero_eu_associated_partners": 2,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101071178/en",
       "traffic_light": "gray",
@@ -3042,7 +4233,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €3.13M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Counterfactual Assessment and Valuation for Awareness Architecture",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101288631",
@@ -3067,11 +4261,27 @@
         "SI",
         "UA"
       ],
+      "partner_country_totals": {
+        "DK": 515267.09,
+        "BE": 783052.37,
+        "AT": 233880.63,
+        "DE": 251936.77,
+        "RO": 54920.0,
+        "SI": 46670.0,
+        "ES": 91801.43,
+        "PL": 79394.63,
+        "IT": 241281.25,
+        "NL": 359589.31,
+        "FR": 240611.25,
+        "UA": 33853.75,
+        "HU": 67687.5
+      },
       "eu_grant_ceiling_eur": 2999945.98,
       "sum_partner_allocations_eur": 2999945.98,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 17,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101288631/en",
       "traffic_light": "gray",
@@ -3083,7 +4293,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €3.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Collaborative Crop Breeding Research and Innovation for a Green Europe",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101094685",
@@ -3100,11 +4313,19 @@
         "EL",
         "FR"
       ],
+      "partner_country_totals": {
+        "DK": 526875.0,
+        "EL": 499000.0,
+        "CH": 0.0,
+        "FR": 499980.0,
+        "BE": 1473745.0
+      },
       "eu_grant_ceiling_eur": 2999600.0,
       "sum_partner_allocations_eur": 2999600.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 5,
+      "zero_eu_associated_partners": 1,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101094685/en",
       "traffic_light": "gray",
@@ -3116,7 +4337,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €3.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Integrating Multi-Disciplinary Expertise in a Learning and Adaptive European Pandemic Preparedness System",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101101946",
@@ -3132,11 +4356,18 @@
         "EL",
         "SI"
       ],
+      "partner_country_totals": {
+        "AT": 1463210.0,
+        "SI": 751590.0,
+        "BE": 449941.25,
+        "EL": 333750.0
+      },
       "eu_grant_ceiling_eur": 2998491.25,
       "sum_partner_allocations_eur": 2998491.25,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 6,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "terminated"
       ],
@@ -3150,7 +4381,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €3.00M).",
+      "plain_english_what": "flight demonstration of a Liquid HYdrogen load-bearing tank in an unmanned cargo platform",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101135110",
@@ -3169,11 +4403,21 @@
         "KE",
         "UK"
       ],
+      "partner_country_totals": {
+        "DE": 202558.75,
+        "KE": 90322.5,
+        "IT": 424727.88,
+        "FR": 1026132.0,
+        "AT": 391815.0,
+        "UK": 859355.0,
+        "BE": 0.0
+      },
       "eu_grant_ceiling_eur": 2994911.13,
       "sum_partner_allocations_eur": 2994911.13,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 9,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101135110/en",
       "traffic_light": "gray",
@@ -3185,7 +4429,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €2.99M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Strenghtening Extreme Events Detection for Flood and Drought",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101046458",
@@ -3202,11 +4449,19 @@
         "IT",
         "UK"
       ],
+      "partner_country_totals": {
+        "DE": 1108000.0,
+        "FR": 290500.0,
+        "IT": 923437.5,
+        "UK": 0.0,
+        "EL": 321250.0
+      },
       "eu_grant_ceiling_eur": 2643187.5,
       "sum_partner_allocations_eur": 2643187.5,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 10,
+      "zero_eu_associated_partners": 3,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101046458/en",
       "traffic_light": "gray",
@@ -3218,7 +4473,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €2.64M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Emerging technologies for crystal-based gamma-ray light sources",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101043957",
@@ -3231,11 +4489,15 @@
       "countries": [
         "DE"
       ],
+      "partner_country_totals": {
+        "DE": 2597500.0
+      },
       "eu_grant_ceiling_eur": 2597500.0,
       "sum_partner_allocations_eur": 2597500.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 1,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "terminated"
       ],
@@ -3249,7 +4511,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €2.60M).",
+      "plain_english_what": "Tunable Interactions in 2-dimensional Materials for Quantum Matter and Light",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101096455",
@@ -3262,11 +4527,15 @@
       "countries": [
         "SE"
       ],
+      "partner_country_totals": {
+        "SE": 2500000.0
+      },
       "eu_grant_ceiling_eur": 2500000.0,
       "sum_partner_allocations_eur": 2500000.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 1,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "terminated"
       ],
@@ -3280,7 +4549,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €2.50M).",
+      "plain_english_what": "Novel biomarkers for improving diagnostics, prognostics, and treatments of Alzheimer’s disease",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "190111595",
@@ -3293,11 +4565,15 @@
       "countries": [
         "SE"
       ],
+      "partner_country_totals": {
+        "SE": 2500000.0
+      },
       "eu_grant_ceiling_eur": 2500000.0,
       "sum_partner_allocations_eur": 2500000.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 1,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "terminated"
       ],
@@ -3311,7 +4587,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €2.50M).",
+      "plain_english_what": "EUROZIP: European Zinc-Ion Plant",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "190120429",
@@ -3324,11 +4603,15 @@
       "countries": [
         "SE"
       ],
+      "partner_country_totals": {
+        "SE": 2500000.0
+      },
       "eu_grant_ceiling_eur": 2500000.0,
       "sum_partner_allocations_eur": 2500000.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 1,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "terminated"
       ],
@@ -3342,7 +4625,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €2.50M).",
+      "plain_english_what": "Innovative, minimally invasive device to support the natural movement of the heart in heart failure patients",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "190124455",
@@ -3355,11 +4641,15 @@
       "countries": [
         "IL"
       ],
+      "partner_country_totals": {
+        "IL": 2500000.0
+      },
       "eu_grant_ceiling_eur": 2500000.0,
       "sum_partner_allocations_eur": 2500000.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 1,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "terminated"
       ],
@@ -3373,7 +4663,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €2.50M).",
+      "plain_english_what": "The OVAL study for VB-111 treatment of platinum-resistant ovarian cancer",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "190138295",
@@ -3386,11 +4679,15 @@
       "countries": [
         "FR"
       ],
+      "partner_country_totals": {
+        "FR": 2500000.0
+      },
       "eu_grant_ceiling_eur": 2500000.0,
       "sum_partner_allocations_eur": 2500000.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 1,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "terminated"
       ],
@@ -3404,7 +4701,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €2.50M).",
+      "plain_english_what": "LCTB-21: A DYRK1A protein kinase inhibitor for treatment of cognitive decline in Down Syndrome.",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "190163360",
@@ -3417,11 +4717,15 @@
       "countries": [
         "IT"
       ],
+      "partner_country_totals": {
+        "IT": 2500000.0
+      },
       "eu_grant_ceiling_eur": 2500000.0,
       "sum_partner_allocations_eur": 2500000.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 1,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "terminated"
       ],
@@ -3435,7 +4739,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €2.50M).",
+      "plain_english_what": "A complete biomethane set, from agricultural byproducts to energy, a new concept for the exploitation of agricultural residues.",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "190183175",
@@ -3448,11 +4755,15 @@
       "countries": [
         "NL"
       ],
+      "partner_country_totals": {
+        "NL": 2500000.0
+      },
       "eu_grant_ceiling_eur": 2500000.0,
       "sum_partner_allocations_eur": 2500000.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 1,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "terminated"
       ],
@@ -3466,7 +4777,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €2.50M).",
+      "plain_english_what": "A unique commercially viable  recombinant manufacturing platform for human fibrinogen (rhFib) & thrombin (rhThr",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "190186747",
@@ -3479,11 +4793,15 @@
       "countries": [
         "FR"
       ],
+      "partner_country_totals": {
+        "FR": 2500000.0
+      },
       "eu_grant_ceiling_eur": 2500000.0,
       "sum_partner_allocations_eur": 2500000.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 1,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [
         "terminated"
       ],
@@ -3497,7 +4815,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €2.50M).",
+      "plain_english_what": "Revolutionising allergies diagnostics with the next generation of ultra-sensitive highly multiplexed diagnostic tests based on micro-pearls",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101212687",
@@ -3511,11 +4832,16 @@
         "FR",
         "NL"
       ],
+      "partner_country_totals": {
+        "FR": 798499.37,
+        "NL": 1701250.0
+      },
       "eu_grant_ceiling_eur": 2499749.37,
       "sum_partner_allocations_eur": 2499749.37,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 3,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101212687/en",
       "traffic_light": "gray",
@@ -3527,7 +4853,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €2.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "reStoring sIGHt wiTh a neuroprosthEsis for the blinD",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101060742",
@@ -3547,11 +4876,22 @@
         "PT",
         "SK"
       ],
+      "partner_country_totals": {
+        "NL": 723725.0,
+        "EL": 228062.5,
+        "PT": 203687.5,
+        "SK": 219312.5,
+        "EE": 255062.5,
+        "IT": 420437.5,
+        "DE": 256067.5,
+        "CZ": 192812.5
+      },
       "eu_grant_ceiling_eur": 2499167.5,
       "sum_partner_allocations_eur": 2499167.5,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 10,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101060742/en",
       "traffic_light": "gray",
@@ -3563,7 +4903,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €2.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Mobilizing European Communities of Practice in bio-based systems for better governance and skills development networks in bioeconomy",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101072717",
@@ -3583,11 +4926,22 @@
         "NL",
         "UK"
       ],
+      "partner_country_totals": {
+        "UK": 0.0,
+        "BE": 262620.0,
+        "IT": 778312.8,
+        "ES": 251971.2,
+        "FR": 282693.6,
+        "DK": 301788.0,
+        "NL": 274370.4,
+        "DE": 260539.2
+      },
       "eu_grant_ceiling_eur": 2412295.2,
       "sum_partner_allocations_eur": 2412295.2,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 16,
+      "zero_eu_associated_partners": 8,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101072717/en",
       "traffic_light": "gray",
@@ -3599,7 +4953,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €2.41M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Understanding the Role of Glycans in Human Norovirus Infection: a Key to Unlock New Therapies",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101235382",
@@ -3618,11 +4975,21 @@
         "PT",
         "SI"
       ],
+      "partner_country_totals": {
+        "ES": 483500.0,
+        "BE": 448318.75,
+        "PT": 265000.0,
+        "EL": 149687.5,
+        "PL": 166562.5,
+        "IT": 315812.5,
+        "SI": 170625.0
+      },
       "eu_grant_ceiling_eur": 1999506.25,
       "sum_partner_allocations_eur": 1999506.25,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 9,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101235382/en",
       "traffic_light": "gray",
@@ -3634,7 +5001,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €2.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Leading Utility-scale RES Market Expansion towards Next-generation Energy Systems",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101194393",
@@ -3650,11 +5020,18 @@
         "EL",
         "KR"
       ],
+      "partner_country_totals": {
+        "DE": 250000.0,
+        "EL": 600000.0,
+        "BE": 649956.0,
+        "KR": 0.0
+      },
       "eu_grant_ceiling_eur": 1499956.0,
       "sum_partner_allocations_eur": 1499956.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 5,
+      "zero_eu_associated_partners": 2,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101194393/en",
       "traffic_light": "gray",
@@ -3666,7 +5043,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €1.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Heterogeneously integrated Multi- material Photonic Chiplets for Neuromorphic Photonic Transfer Learning AI Engines",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101079354",
@@ -3681,11 +5061,17 @@
         "HU",
         "NL"
       ],
+      "partner_country_totals": {
+        "HU": 678700.0,
+        "NL": 409937.5,
+        "FI": 409562.5
+      },
       "eu_grant_ceiling_eur": 1498200.0,
       "sum_partner_allocations_eur": 1498200.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 3,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101079354/en",
       "traffic_light": "gray",
@@ -3697,7 +5083,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €1.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "CiRCLETECH – Twinning partnership to deliver enhanced networking for circular technological and socio-economic impact, raising research excellence and strengthening management capacity",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101086178",
@@ -3715,11 +5104,20 @@
         "TR",
         "UA"
       ],
+      "partner_country_totals": {
+        "UA": 73600.0,
+        "PT": 634800.0,
+        "PL": 156400.0,
+        "TR": 345000.0,
+        "AZ": 0.0,
+        "CZ": 248400.0
+      },
       "eu_grant_ceiling_eur": 1458200.0,
       "sum_partner_allocations_eur": 1458200.0,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 9,
+      "zero_eu_associated_partners": 2,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101086178/en",
       "traffic_light": "gray",
@@ -3731,7 +5129,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €1.46M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Innovative Photodetector Module for advanced Hybrid “Magnetic Resonance Imaging/Positron Emission Tomography” Scanners for Nuclear Medicine",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101249031",
@@ -3746,11 +5147,17 @@
         "NL",
         "UG"
       ],
+      "partner_country_totals": {
+        "ML": 301813.77,
+        "UG": 698550.36,
+        "NL": 300006.77
+      },
       "eu_grant_ceiling_eur": 1300370.9,
       "sum_partner_allocations_eur": 1300370.9,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 4,
+      "zero_eu_associated_partners": 0,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101249031/en",
       "traffic_light": "gray",
@@ -3762,7 +5169,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €1.30M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Strategic Training Hub for Infectious Disease Modelling in Sub Saharan Africa",
+      "has_ai_plain_english": false
     },
     {
       "grant_id": "101195079",
@@ -3795,11 +5205,35 @@
         "TR",
         "UK"
       ],
+      "partner_country_totals": {
+        "LU": 33678.75,
+        "LT": 15000.0,
+        "NO": 46512.5,
+        "EL": 69125.0,
+        "BE": 91030.0,
+        "FI": 29812.0,
+        "FR": 290368.75,
+        "DK": 45122.5,
+        "ES": 70050.0,
+        "TR": 15000.0,
+        "IT": 35016.25,
+        "SE": 17045.0,
+        "NL": 52520.0,
+        "AT": 130000.0,
+        "PL": 15000.0,
+        "UK": 0.0,
+        "DE": 106853.75,
+        "PT": 30345.0,
+        "HU": 0.0,
+        "CH": 0.0,
+        "IE": 0.0
+      },
       "eu_grant_ceiling_eur": 1092479.5,
       "sum_partner_allocations_eur": 1092479.5,
       "allocation_gap_eur": 0.0,
       "allocation_gap_pct": 0.0,
       "partner_row_count": 31,
+      "zero_eu_associated_partners": 4,
       "auto_flags": [],
       "cordis_url": "https://cordis.europa.eu/project/id/101195079/en",
       "traffic_light": "gray",
@@ -3811,7 +5245,10 @@
       "unique_contributors": 0,
       "unique_ai_brands": 0,
       "needs_fresh_verification": 0,
-      "has_official_reply": false
+      "has_official_reply": false,
+      "plain_english_summary": "All €1.09M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "plain_english_what": "Building a European strategic Research and Innovation Area in Direct Synergy with EU and International Initiatives for Pandemic Preparedness PLUS",
+      "has_ai_plain_english": false
     }
   ]
 }

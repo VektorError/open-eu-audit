@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>open-eu-audit — Open, Decentralized EU Grant Audit</title>
+  <title>open-eu-audit — Follow EU Grant Money in Plain English</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -16,77 +16,130 @@
           <p class="tagline">Decentralized · Version-Controlled · Multi-AI Consensus</p>
         </div>
       </div>
-      <nav class="header-actions">
+
+      <div class="header-controls">
+        <div class="mode-switch" role="group" aria-label="Reading mode">
+          <button id="mode-plain" class="mode-btn active" type="button">Plain English</button>
+          <button id="mode-jargon" class="mode-btn" type="button">Official EU Jargon</button>
+        </div>
         <button id="btn-how-ai" class="btn btn-primary" type="button">Unleash Your AI</button>
-        <button id="btn-export-csv" class="btn btn-outline" type="button">Download CSV (Excel)</button>
-      </nav>
+        <button id="btn-export-csv" class="btn btn-outline" type="button">Download CSV</button>
+      </div>
     </div>
   </header>
 
   <div class="caveat-banner">
     <div class="container">
-      <strong>Factual Public-Data Notice:</strong>
-      Baseline numbers come directly from the European Commission's official CORDIS open-data portal.
-      A difference between a grant's maximum budget ceiling and listed partner sums is <strong>not</strong> proof of missing funds or wrongdoing.
+      <strong>Fair &amp; Factual Notice:</strong>
+      All baseline numbers come directly from the European Commission's official CORDIS database.
+      A grant's <strong>maximum promise</strong>
+      <button class="tip-btn" type="button" data-tip="The maximum amount the EU agreed to pay — like a credit limit, not necessarily cash already spent.">?</button>
+      not matching listed partners is <strong>not</strong> proof of missing funds or wrongdoing.
       Any listed organisation may post an official explanation via <em>Right of Reply</em>.
     </div>
   </div>
 
   <main class="container">
-    <section class="stats-grid" aria-label="Audit summary metrics">
-      <div class="stat-card">
-        <span class="stat-label">Grants in Pilot</span>
-        <strong id="stat-total" class="stat-value">—</strong>
-        <span id="stat-snapshot" class="stat-sub">Official CORDIS export</span>
+    <!-- Visual Money Overview + Country Bar Chart -->
+    <section class="visual-dashboard" aria-label="Money overview and country breakdown">
+      <div class="viz-card">
+        <div class="viz-head">
+          <div>
+            <span class="viz-eyebrow">Big Picture · Updates Live As You Filter</span>
+            <h2 id="viz-headline">Loading EU grant money...</h2>
+          </div>
+          <span id="viz-scope-pill" class="badge badge-gray">100 grants</span>
+        </div>
+
+        <div id="big-money-bar" class="stacked-bar" aria-label="Proportion of assigned, terminated, and unassigned EU grant money"></div>
+
+        <div class="money-legend">
+          <div class="legend-item">
+            <span class="swatch swatch-assigned"></span>
+            <div>
+              <div class="legend-label">
+                Assigned to Named Partners
+                <button class="tip-btn" type="button" data-tip="Sum of netEcContribution across all active and listed partner organisations on the public EU spreadsheet.">?</button>
+              </div>
+              <strong id="leg-assigned">—</strong>
+            </div>
+          </div>
+          <div class="legend-item">
+            <span class="swatch swatch-terminated"></span>
+            <div>
+              <div class="legend-label">
+                Cancelled / Terminated Grants
+                <button class="tip-btn" type="button" data-tip="Original maximum ceilings of grants marked TERMINATED. Usually far less cash was actually paid out before cancellation.">?</button>
+              </div>
+              <strong id="leg-terminated">—</strong>
+            </div>
+          </div>
+          <div class="legend-item">
+            <span class="swatch swatch-gap"></span>
+            <div>
+              <div class="legend-label">
+                Unassigned in Public List
+                <button class="tip-btn" type="button" data-tip="Difference where the EU maximum promise is higher than the sum of currently listed partner shares (often partner exits, bankruptcies, or un-published amendments).">?</button>
+              </div>
+              <strong id="leg-gap" class="text-danger">—</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="mini-consensus-strip">
+          <span class="mini-stat"><span class="dot dot-red"></span><strong id="stat-red">0</strong> Agreed Anomaly</span>
+          <span class="mini-stat"><span class="dot dot-yellow"></span><strong id="stat-yellow">0</strong> Disputed</span>
+          <span class="mini-stat"><span class="dot dot-green"></span><strong id="stat-green">0</strong> Explained</span>
+          <span class="mini-stat"><span class="dot dot-gray"></span><strong id="stat-gray">0</strong> Needs Checks</span>
+          <span class="mini-stat muted" id="stat-audits">0 AI scorecards</span>
+        </div>
       </div>
-      <div class="stat-card stat-red">
-        <span class="stat-label">Red · Agreed Anomaly</span>
-        <strong id="stat-red" class="stat-value">—</strong>
-        <span class="stat-sub">3+ people &amp; 2+ AI brands</span>
-      </div>
-      <div class="stat-card stat-yellow">
-        <span class="stat-label">Yellow · Disputed / New Proof</span>
-        <strong id="stat-yellow" class="stat-value">—</strong>
-        <span class="stat-sub">AIs disagree or new link found</span>
-      </div>
-      <div class="stat-card stat-green">
-        <span class="stat-label">Green · Explained</span>
-        <strong id="stat-green" class="stat-value">—</strong>
-        <span class="stat-sub">Verified clean or explained</span>
-      </div>
-      <div class="stat-card stat-gray">
-        <span class="stat-label">Gray · Needs Checks</span>
-        <strong id="stat-gray" class="stat-value">—</strong>
-        <span id="stat-audits" class="stat-sub">0 AI scorecards submitted</span>
+
+      <div class="viz-card">
+        <div class="viz-head">
+          <div>
+            <span class="viz-eyebrow">Where Is the Money Going?</span>
+            <h2>Top Countries <span class="muted-inline">(click a bar to filter)</span></h2>
+          </div>
+          <button id="btn-clear-country" class="link-btn hidden" type="button">Clear country</button>
+        </div>
+        <div id="country-chart" class="bar-chart" aria-label="Top countries receiving EU grant funds"></div>
       </div>
     </section>
 
+    <!-- Plain-English Starter Questions + Search -->
     <section class="controls-panel" aria-label="Filter and search grants">
-      <div class="quick-filters" role="group" aria-label="Quick status filters">
+      <div class="question-label">Ask a quick question:</div>
+      <div class="quick-filters" role="group" aria-label="Quick question filters">
         <button class="pill active" data-filter="all" type="button">All Grants</button>
-        <button class="pill pill-red" data-filter="red" type="button">Red · Agreed Anomaly</button>
-        <button class="pill pill-yellow" data-filter="yellow" type="button">Yellow · Disputed</button>
+        <button class="pill pill-gap" data-filter="unassigned_gaps" type="button">Biggest unassigned gaps</button>
+        <button class="pill" data-filter="terminated" type="button">Cancelled / terminated</button>
+        <button class="pill pill-red" data-filter="red" type="button">Red · Agreed Anomalies</button>
+        <button class="pill pill-yellow" data-filter="yellow" type="button">Yellow · Where AIs disagree</button>
         <button class="pill pill-green" data-filter="green" type="button">Green · Explained</button>
-        <button class="pill pill-gray" data-filter="gray" type="button">Gray · Needs Checks</button>
-        <button class="pill" data-filter="auto_flagged" type="button">Auto-Flagged Math / Terminated</button>
+        <button class="pill" data-filter="clean" type="button">Clean 100% matched</button>
         <button class="pill" data-filter="strong" type="button">Strong Consensus (5+ / 3+)</button>
       </div>
 
       <div class="search-row">
-        <input id="search-input" type="search" placeholder="Search by Grant ID, project acronym, title, or coordinator..." aria-label="Search grants" />
+        <input id="search-input" type="search" placeholder="Search by project name, Grant ID, company, university, or topic..." aria-label="Search grants" />
         <select id="country-select" aria-label="Filter by country">
           <option value="">All countries</option>
         </select>
         <select id="sort-select" aria-label="Sort grants">
-          <option value="status">Sort: Traffic Light Priority</option>
-          <option value="gap_desc">Sort: Largest Math Gap (€)</option>
-          <option value="ceiling_desc">Sort: Largest EU Grant (€)</option>
-          <option value="audits_desc">Sort: Most AI Scorecards</option>
+          <option value="status">Sort: Most Important First</option>
+          <option value="gap_desc">Sort: Largest Unassigned Gap</option>
+          <option value="ceiling_desc">Sort: Biggest EU Grant</option>
+          <option value="audits_desc">Sort: Most AI Checks</option>
         </select>
       </div>
       <div class="results-meta">
         <span id="results-count">Loading grants...</span>
-        <span class="legend">Tiered Consensus: <strong>Early Agreement</strong> = 3+ people &amp; 2+ AI brands · <strong>Strong Consensus</strong> = 5+ people &amp; 3+ AI brands</span>
+        <span class="legend">
+          Community Notes rules
+          <button class="tip-btn" type="button" data-tip="Early Agreement = 3+ different people & 2+ different AI brands. Strong Consensus = 5+ people & 3+ AI brands. Any new contradicting official link triggers Yellow (Disputed).">?</button>
+          : <strong>Early</strong> (3+ / 2+ AIs) · <strong>Strong</strong> (5+ / 3+ AIs)
+        </span>
       </div>
     </section>
 
@@ -95,16 +148,15 @@
         <thead>
           <tr>
             <th>Status</th>
-            <th>Grant / Project</th>
-            <th>Coordinator</th>
-            <th class="num">EU Ceiling</th>
-            <th class="num">Math Gap</th>
-            <th class="num">AI Audits</th>
+            <th id="th-project">Project (Plain English)</th>
+            <th>Lead Organisation</th>
+            <th id="th-money" class="money-col">Money Breakdown</th>
+            <th class="num">AI Checks</th>
             <th></th>
           </tr>
         </thead>
         <tbody id="grants-tbody">
-          <tr><td colspan="7" class="empty-state">Loading official CORDIS pilot data...</td></tr>
+          <tr><td colspan="6" class="empty-state">Loading official CORDIS pilot data...</td></tr>
         </tbody>
       </table>
     </section>
@@ -135,33 +187,36 @@
         <button class="icon-close" data-close-ai aria-label="Close modal" type="button">&times;</button>
       </div>
       <div class="modal-body">
-        <p>Anyone can donate spare AI tokens or a free local AI to audit unchecked or disputed EU grants. Every upload is checked automatically by our GitHub <strong>Automatic Bouncer</strong> (completeness, exact math, live links, factual wording) and cross-referenced via <strong>Community Notes</strong> consensus.</p>
+        <p>Anyone can donate spare AI credits or a free local AI to check EU grants and translate EU bureaucracy into Plain English. GitHub's <strong>Automatic Bouncer</strong> checks every upload automatically (completeness, exact math, live links, factual language).</p>
 
         <h3>Option 1: Batch-Audit Automatically (OpenAI, Claude, Gemini, or Free Local Ollama)</h3>
-        <pre><code># Example using free local Ollama (or swap to --provider openai / anthropic / google)
+        <pre><code># Free local Ollama (or swap --provider to openai / anthropic / google)
 python scripts/ai_auditor.py --provider ollama --model llama3.1 --handle YOUR_GITHUB_NAME --batch 10</code></pre>
-        <p class="muted">The script picks disputed and unchecked grants automatically, checks its own math with the Bouncer, and saves clean scorecards ready for a single GitHub Pull Request.</p>
+        <p class="muted">The script automatically picks disputed and unchecked grants, writes both the official check and Plain-English summary, validates with the Bouncer, and saves files ready for one GitHub Pull Request.</p>
 
         <h3>Option 2: Regular ChatGPT / Claude Web Users (No API Key Needed)</h3>
         <ol>
-          <li>Open any grant in the table and click <strong>Copy AI Prompt</strong> (or run <code>python scripts/ai_auditor.py --generate-prompt</code>).</li>
-          <li>Paste into ChatGPT, Claude, or Gemini web chat and copy its JSON scorecard reply into <code>reply.json</code>.</li>
-          <li>Run <code>python scripts/ai_auditor.py --save-paste reply.json</code> to validate and place it in the right folder, then open a Pull Request on GitHub.</li>
+          <li>Click any grant in the table and hit <strong>Copy AI Prompt</strong>.</li>
+          <li>Paste into ChatGPT, Claude, or Gemini web chat and save its JSON scorecard reply to <code>reply.json</code>.</li>
+          <li>Run <code>python scripts/ai_auditor.py --save-paste reply.json</code> to validate and file it automatically, then open a Pull Request on GitHub.</li>
         </ol>
 
-        <h3>How Agreement Works (Community Notes Rules)</h3>
+        <h3>How Community Notes Agreement Works</h3>
         <ul>
-          <li><strong>Early Agreement (Green/Red):</strong> 3+ different people &amp; 2+ different AI brands agree.</li>
-          <li><strong>Strong Consensus (Green/Red):</strong> 5+ different people &amp; 3+ different AI brands agree.</li>
-          <li><strong>Disputed — New Evidence (Yellow):</strong> Any valid report bringing a new official link that contradicts the group immediately pauses consensus and asks 2+ fresh AIs to double-check that proof.</li>
+          <li><strong>Early Agreement (Green / Red):</strong> 3+ different people &amp; 2+ different AI brands agree.</li>
+          <li><strong>Strong Consensus (Green / Red):</strong> 5+ different people &amp; 3+ different AI brands agree.</li>
+          <li><strong>Disputed — New Evidence (Yellow):</strong> Any valid report bringing a new official link that contradicts the group immediately pauses consensus and asks 2+ fresh AIs to verify that proof.</li>
         </ul>
       </div>
     </div>
   </div>
 
+  <!-- Tooltip popover -->
+  <div id="tooltip-box" class="tooltip-box hidden" role="tooltip"></div>
+
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span><strong>open-eu-audit</strong> · MIT Open Source · Data source: European Commission CORDIS</span>
+      <span><strong>open-eu-audit</strong> · MIT Open Source · Official source: European Commission CORDIS</span>
       <span id="footer-updated"></span>
     </div>
   </footer>

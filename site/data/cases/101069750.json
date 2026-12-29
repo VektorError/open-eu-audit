@@ -914,7 +914,7 @@
   },
   "consensus": {
     "grant_id": "101069750",
-    "updated_utc": "2026-12-29T14:30:34.264799Z",
+    "updated_utc": "2026-12-29T14:43:05.126263Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -946,7 +946,16 @@
     "new_evidence_urls": [],
     "new_evidence_triggers": [],
     "has_official_reply": false,
-    "reply_count": 0
+    "reply_count": 0,
+    "auto_plain_english": {
+      "source": "auto_from_eu_data",
+      "what_is_this": "Clean Energy Transition Partnership",
+      "who_got_the_money": "Up to €136.32M promised across 70 organisation(s) in 31 country/countries, led by BUNDESMINISTERIUM FUER INNOVATION, MOBILITAET UND INFRASTRUKTUR (Austria).",
+      "whats_the_issue": "All €136.32M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "why_might_that_happen": "Everything adds up cleanly. Note: 7 associated partner(s) list €0 EU money because their own national government funds their share."
+    },
+    "ai_plain_english": null,
+    "disputed_plain_english": null
   },
   "audits": [],
   "replies": []

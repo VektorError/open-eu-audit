@@ -182,7 +182,7 @@
   },
   "consensus": {
     "grant_id": "101145822",
-    "updated_utc": "2026-12-29T14:30:34.320799Z",
+    "updated_utc": "2026-12-29T14:43:05.191263Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -214,7 +214,16 @@
     "new_evidence_urls": [],
     "new_evidence_triggers": [],
     "has_official_reply": false,
-    "reply_count": 0
+    "reply_count": 0,
+    "auto_plain_english": {
+      "source": "auto_from_eu_data",
+      "what_is_this": "POINT OF CARE ULTRASOUND FOR PEDIATRIC LOWER RESPIRATORY TRACT INFECTIONS IN SUB-SAHARAN AFRICA",
+      "who_got_the_money": "Up to €4.37M promised across 11 organisation(s) in 7 country/countries, led by WITS HEALTH CONSORTIUM (PTY) LTD (ZA).",
+      "whats_the_issue": "All €4.37M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+      "why_might_that_happen": "Everything adds up cleanly. Note: 4 associated partner(s) list €0 EU money because their own national government funds their share."
+    },
+    "ai_plain_english": null,
+    "disputed_plain_english": null
   },
   "audits": [],
   "replies": []

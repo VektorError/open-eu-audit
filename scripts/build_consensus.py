@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Community Notes Tiered Consensus & Disputed/New-Evidence Engine for open-eu-audit.
+Community Notes Tiered Consensus, Auto Plain-English & Money Aggregation Engine for open-eu-audit.
 
 Rules implemented:
   - Gray ("needs_checks"): fewer than 3 independent contributors OR fewer than 2 AI brands.
@@ -8,10 +8,13 @@ Rules implemented:
   - Strong Consensus (Green or Red): 5+ distinct contributors AND 3+ distinct AI brands agree (>=75%).
   - Yellow ("disputed_new_evidence"): ANY valid report contradicting the majority with a NEW
     official/external source URL immediately flips the grant to Yellow and requests 2+ fresh AIs
-    to verify that new proof (resolves once 2+ subsequent independent reports evaluate it).
+    to verify that new proof (resolves once 2+ other independent contributors examine it).
   - Yellow ("disputed"): Valid reports split without reaching >=75% agreement.
 
-Also generates self-contained static data files inside site/data/ for GitHub Pages and local preview.
+Also generates:
+  - Instant factual Plain-English summaries for every grant (upgraded automatically when AI scorecards arrive)
+  - Country-level euro totals & money breakdowns for the live visual dashboard in site/data/
+
 Zero external dependencies (Python 3 standard library only).
 """
 
@@ -30,6 +33,105 @@ CASES_DIR = ROOT_DIR / "data" / "cases"
 SNAPSHOTS_DIR = ROOT_DIR / "data" / "snapshots"
 SITE_DATA_DIR = ROOT_DIR / "site" / "data"
 SITE_CASES_DIR = SITE_DATA_DIR / "cases"
+
+COUNTRY_NAMES = {
+    "AT": "Austria", "BE": "Belgium", "BG": "Bulgaria", "CH": "Switzerland", "CY": "Cyprus",
+    "CZ": "Czechia", "DE": "Germany", "DK": "Denmark", "EE": "Estonia", "EL": "Greece",
+    "GR": "Greece", "ES": "Spain", "FI": "Finland", "FR": "France", "HR": "Croatia",
+    "HU": "Hungary", "IE": "Ireland", "IL": "Israel", "IS": "Iceland", "IT": "Italy",
+    "LT": "Lithuania", "LU": "Luxembourg", "LV": "Latvia", "MT": "Malta", "NL": "Netherlands",
+    "NO": "Norway", "PL": "Poland", "PT": "Portugal", "RO": "Romania", "RS": "Serbia",
+    "SE": "Sweden", "SI": "Slovenia", "SK": "Slovakia", "TR": "Türkiye", "UA": "Ukraine",
+    "UK": "United Kingdom", "GB": "United Kingdom", "US": "United States", "CA": "Canada",
+}
+
+
+def fmt_short_eur(amount: float) -> str:
+    abs_val = abs(amount)
+    sign = "-" if amount < 0 else ""
+    if abs_val >= 1_000_000_000:
+        return f"{sign}€{abs_val / 1_000_000_000:.2f}B"
+    if abs_val >= 1_000_000:
+        return f"{sign}€{abs_val / 1_000_000:.2f}M"
+    if abs_val >= 1_000:
+        return f"{sign}€{abs_val / 1_000:.0f}k"
+    return f"{sign}€{abs_val:,.0f}"
+
+
+def country_name(code: str) -> str:
+    return COUNTRY_NAMES.get((code or "").upper(), code or "Unknown")
+
+
+def build_auto_plain_english(case_data: dict[str, Any]) -> dict[str, str]:
+    """Generate a clean, factual, jargon-free baseline summary directly from official EU CORDIS data."""
+    fin = case_data["financials"]
+    ceiling = fin["eu_grant_ceiling_eur"]
+    partner_sum = fin["sum_partner_allocations_eur"]
+    gap = fin["allocation_gap_eur"]
+    gap_pct = fin["allocation_gap_pct"]
+    p_count = fin["partner_row_count"]
+    coord_name = case_data["coordinator"].get("name") or "an EU coordinator"
+    coord_ctry = country_name(case_data["coordinator"].get("country", ""))
+    ctry_count = len(case_data.get("countries", []))
+    status = case_data.get("status", "")
+
+    who = (
+        f"Up to {fmt_short_eur(ceiling)} promised across {p_count} organisation(s) in {ctry_count} country/countries, led by {coord_name} ({coord_ctry})."
+        if p_count > 0
+        else f"Up to {fmt_short_eur(ceiling)} promised, but no individual partner amounts are listed in the public EU export."
+    )
+
+    if status == "TERMINATED":
+        if gap >= 100:
+            issue = (
+                f"This project was cancelled / terminated. The EU ceiling was {fmt_short_eur(ceiling)}, "
+                f"with {fmt_short_eur(gap)} ({gap_pct}%) unassigned on the public partner list."
+            )
+        else:
+            issue = f"This project was cancelled / terminated before completion (original EU maximum promise: {fmt_short_eur(ceiling)})."
+        why = (
+            "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). "
+            "Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+        )
+    elif p_count == 0 and ceiling > 0:
+        issue = f"The EU lists a {fmt_short_eur(ceiling)} maximum grant, but 0 partner rows appear in the public EU partner file."
+        why = "This can happen with newly signed grants or incomplete CORDIS exports. Waiting for AI agents to check the official EU page."
+    elif gap >= 100:
+        issue = (
+            f"The EU promised up to {fmt_short_eur(ceiling)}, but listed partners add up to {fmt_short_eur(partner_sum)} — "
+            f"leaving {fmt_short_eur(gap)} ({gap_pct}%) not assigned to anyone on the public list."
+        )
+        reasons = []
+        if fin.get("ended_participations", 0) > 0:
+            reasons.append(f"{fin['ended_participations']} partner(s) left the project early")
+        if fin.get("zero_eu_associated_partners", 0) > 0:
+            reasons.append(
+                f"{fin['zero_eu_associated_partners']} partner(s) show €0 EU money because their own country (like Switzerland or the UK) pays them separately"
+            )
+        reasons.append("or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet")
+        why = "Possible normal reasons: " + "; ".join(reasons) + ". Waiting for AI agents to check public records."
+    elif gap <= -100:
+        issue = (
+            f"Listed partner amounts ({fmt_short_eur(partner_sum)}) are {fmt_short_eur(abs(gap))} higher than the recorded EU ceiling ({fmt_short_eur(ceiling)})."
+        )
+        why = "Usually happens when an official budget update has updated one EU table before the other. Waiting for AI verification."
+    else:
+        issue = f"All {fmt_short_eur(ceiling)} matches the listed partner amounts cleanly on the public EU spreadsheet."
+        if fin.get("zero_eu_associated_partners", 0) > 0:
+            why = (
+                f"Everything adds up cleanly. Note: {fin['zero_eu_associated_partners']} associated partner(s) list €0 EU money "
+                "because their own national government funds their share."
+            )
+        else:
+            why = "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+
+    return {
+        "source": "auto_from_eu_data",
+        "what_is_this": case_data.get("title") or case_data.get("acronym") or "EU Horizon Europe research grant.",
+        "who_got_the_money": who,
+        "whats_the_issue": issue,
+        "why_might_that_happen": why,
+    }
 
 
 def normalize_url(url: str) -> str:
@@ -52,12 +154,29 @@ def extract_authoritative_urls(audit: dict[str, Any], default_cordis_url: str) -
     return urls
 
 
+def pick_plain_english_from_group(group: list[dict[str, Any]]) -> dict[str, Any] | None:
+    """Pick the most recent verified AI plain_english block from a group of audits."""
+    for a in reversed(group):
+        pe = a.get("plain_english")
+        if isinstance(pe, dict) and pe.get("what_is_this") and pe.get("whats_the_issue"):
+            return {
+                "source": "ai_scorecard",
+                "contributor": a["contributor"]["github_handle"],
+                "ai_brand": a["ai"]["brand"],
+                "ai_model": a["ai"]["model"],
+                "status": a["assessment"]["status"],
+                "what_is_this": pe["what_is_this"],
+                "whats_the_issue": pe["whats_the_issue"],
+                "why_might_that_happen": pe.get("why_might_that_happen", ""),
+            }
+    return None
+
+
 def compute_case_consensus(
     case_data: dict[str, Any],
     audits: list[dict[str, Any]],
     replies: list[dict[str, Any]],
 ) -> dict[str, Any]:
-    # Sort chronologically so "new evidence" and subsequent fresh checks are deterministic
     ordered_audits = sorted(audits, key=lambda a: (a.get("submitted_at", ""), a["contributor"]["github_handle"].lower()))
 
     default_cordis = case_data.get("cordis_url", "")
@@ -81,7 +200,6 @@ def compute_case_consensus(
             "unique_ai_brands": len({a["ai"]["brand"] for a in group}),
         }
 
-    # Determine leading decisive status (explained vs unexplained_anomaly)
     decisive_counts = [
         ("explained", status_breakdown["explained"]["unique_contributors"], status_breakdown["explained"]["unique_ai_brands"]),
         ("unexplained_anomaly", status_breakdown["unexplained_anomaly"]["unique_contributors"], status_breakdown["unexplained_anomaly"]["unique_ai_brands"]),
@@ -91,7 +209,6 @@ def compute_case_consensus(
     runner_status, runner_people, runner_brands = decisive_counts[1]
     decisive_total = lead_people + runner_people
 
-    # Check if any contradicting report brings NEW official/external evidence not cited by the majority.
     # Track each novel URL by the FIRST minority report that introduced it, and count how many other
     # independent contributors have since examined/cited that URL.
     new_evidence_triggers: list[dict[str, Any]] = []
@@ -178,6 +295,18 @@ def compute_case_consensus(
 
     top_category = max(categories_count.items(), key=lambda kv: kv[1])[0] if categories_count else None
 
+    auto_pe = build_auto_plain_english(case_data)
+    ai_pe = pick_plain_english_from_group(by_status.get(leading_status, [])) if total_audits > 0 else None
+    if not ai_pe and total_audits > 0:
+        ai_pe = pick_plain_english_from_group(ordered_audits)
+
+    disputed_pe = None
+    if traffic_light == "yellow" and lead_people >= 1 and runner_people >= 1:
+        side_a = pick_plain_english_from_group(by_status.get(leading_status, []))
+        side_b = pick_plain_english_from_group(by_status.get(runner_status, []))
+        if side_a or side_b:
+            disputed_pe = {"majority_view": side_a, "challenging_view": side_b}
+
     return {
         "grant_id": case_data["grant_id"],
         "updated_utc": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
@@ -197,6 +326,9 @@ def compute_case_consensus(
         "new_evidence_triggers": new_evidence_triggers,
         "has_official_reply": len(replies) > 0,
         "reply_count": len(replies),
+        "auto_plain_english": auto_pe,
+        "ai_plain_english": ai_pe,
+        "disputed_plain_english": disputed_pe,
     }
 
 
@@ -208,6 +340,11 @@ def rebuild_all() -> dict[str, Any]:
     stats = defaultdict(int)
     all_countries: set[str] = set()
     all_ai_brands: set[str] = set()
+
+    total_ceiling_eur = 0.0
+    total_partner_sum_eur = 0.0
+    total_unassigned_gap_eur = 0.0
+    total_terminated_ceiling_eur = 0.0
 
     for case_dir in case_dirs:
         case_data = json.loads((case_dir / "case.json").read_text(encoding="utf-8"))
@@ -236,7 +373,6 @@ def rebuild_all() -> dict[str, Any]:
             encoding="utf-8",
         )
 
-        # Write full self-contained bundle for the static GitHub Pages website
         site_case_bundle = {
             "case": case_data,
             "consensus": consensus,
@@ -247,6 +383,25 @@ def rebuild_all() -> dict[str, Any]:
             json.dumps(site_case_bundle, indent=2, ensure_ascii=False) + "\n",
             encoding="utf-8",
         )
+
+        fin = case_data["financials"]
+        ceiling = fin["eu_grant_ceiling_eur"]
+        partner_sum = fin["sum_partner_allocations_eur"]
+        gap = fin["allocation_gap_eur"]
+        total_ceiling_eur += ceiling
+        total_partner_sum_eur += partner_sum
+        if gap >= 100:
+            total_unassigned_gap_eur += gap
+        if case_data["status"] == "TERMINATED":
+            total_terminated_ceiling_eur += ceiling
+
+        partner_country_totals: dict[str, float] = defaultdict(float)
+        for p in case_data.get("partners", []):
+            ctry = (p.get("country") or "").strip().upper()
+            if ctry:
+                partner_country_totals[ctry] = round(
+                    partner_country_totals[ctry] + float(p.get("net_ec_contribution_eur", 0.0)), 2
+                )
 
         stats["total_cases"] += 1
         stats[f"light_{consensus['traffic_light']}"] += 1
@@ -262,6 +417,7 @@ def rebuild_all() -> dict[str, Any]:
         for brand in consensus.get("ai_brands_used", []):
             all_ai_brands.add(brand)
 
+        active_pe = consensus["ai_plain_english"] or consensus["auto_plain_english"]
         index_items.append(
             {
                 "grant_id": case_data["grant_id"],
@@ -272,11 +428,13 @@ def rebuild_all() -> dict[str, Any]:
                 "coordinator_name": case_data["coordinator"]["name"],
                 "coordinator_country": case_data["coordinator"]["country"],
                 "countries": case_data.get("countries", []),
-                "eu_grant_ceiling_eur": case_data["financials"]["eu_grant_ceiling_eur"],
-                "sum_partner_allocations_eur": case_data["financials"]["sum_partner_allocations_eur"],
-                "allocation_gap_eur": case_data["financials"]["allocation_gap_eur"],
-                "allocation_gap_pct": case_data["financials"]["allocation_gap_pct"],
-                "partner_row_count": case_data["financials"]["partner_row_count"],
+                "partner_country_totals": dict(partner_country_totals),
+                "eu_grant_ceiling_eur": ceiling,
+                "sum_partner_allocations_eur": partner_sum,
+                "allocation_gap_eur": gap,
+                "allocation_gap_pct": fin["allocation_gap_pct"],
+                "partner_row_count": fin["partner_row_count"],
+                "zero_eu_associated_partners": fin.get("zero_eu_associated_partners", 0),
                 "auto_flags": case_data["auto_screening"]["flags"],
                 "cordis_url": case_data["cordis_url"],
                 "traffic_light": consensus["traffic_light"],
@@ -289,10 +447,12 @@ def rebuild_all() -> dict[str, Any]:
                 "unique_ai_brands": consensus["unique_ai_brands"],
                 "needs_fresh_verification": consensus["needs_fresh_verification"],
                 "has_official_reply": consensus["has_official_reply"],
+                "plain_english_summary": active_pe["whats_the_issue"],
+                "plain_english_what": active_pe["what_is_this"],
+                "has_ai_plain_english": consensus["ai_plain_english"] is not None,
             }
         )
 
-    # Sort website default view: Red -> Yellow -> Green -> Gray, then largest absolute math gap
     light_order = {"red": 0, "yellow": 1, "green": 2, "gray": 3}
     index_items.sort(
         key=lambda item: (
@@ -322,6 +482,10 @@ def rebuild_all() -> dict[str, Any]:
             "strong_consensus": stats["level_strong_consensus"],
             "early_agreement": stats["level_early_agreement"],
             "disputed_new_evidence": stats["level_disputed_new_evidence"],
+            "total_ceiling_eur": round(total_ceiling_eur, 2),
+            "total_partner_sum_eur": round(total_partner_sum_eur, 2),
+            "total_unassigned_gap_eur": round(total_unassigned_gap_eur, 2),
+            "total_terminated_ceiling_eur": round(total_terminated_ceiling_eur, 2),
             "countries": sorted(all_countries),
             "ai_brands_active": sorted(all_ai_brands),
         },
@@ -344,7 +508,9 @@ def main() -> int:
     s = index["summary"]
     print(
         f"Consensus rebuilt for {s['total_cases']} cases "
-        f"(Red: {s['red']}, Yellow: {s['yellow']}, Green: {s['green']}, Gray: {s['gray']}, Total audits: {s['total_audits']})."
+        f"(Total EU promised: {fmt_short_eur(s['total_ceiling_eur'])}, "
+        f"Unassigned gap: {fmt_short_eur(s['total_unassigned_gap_eur'])}, "
+        f"Terminated ceilings: {fmt_short_eur(s['total_terminated_ceiling_eur'])})."
     )
     return 0
 
