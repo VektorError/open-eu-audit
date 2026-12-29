@@ -536,6 +536,16 @@ body {
 .project-name { font-weight: 700; color: var(--navy); font-size: 14.5px; }
 .project-id { font-size: 12px; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-weight: 500; }
 .project-title { font-size: 13px; color: #334155; margin-top: 3px; max-width: 440px; }
+.table-finding {
+  margin-top: 6px;
+  padding: 5px 8px;
+  border-left: 3px solid var(--teal);
+  background: #f0fdfa;
+  border-radius: 0 6px 6px 0;
+  font-size: 12.5px;
+  color: #134e4a;
+  max-width: 440px;
+}
 .gap-nonzero { color: var(--red); font-weight: 700; }
 .gap-zero { color: var(--green); font-weight: 600; }
 .muted { color: var(--muted); font-size: 13px; }
@@ -1044,6 +1054,7 @@ html[data-theme="dark"] .badge-topic,
 html[data-theme="dark"] .tag-normal { background: #102a43; color: #7dd3fc; border-color: #1e4e79; }
 html[data-theme="dark"] .badge-flag { background: #1e1b4b; color: #c7d2fe; border-color: #3730a3; }
 html[data-theme="dark"] .badge-ai { background: #064e3b; color: #6ee7b7; border-color: #065f46; }
+html[data-theme="dark"] .table-finding { background: #0d2b2a; color: #99f6e4; border-left-color: #2dd4bf; }
 html[data-theme="dark"] .tag-flag { background: #451a03; color: #fcd34d; }
 html[data-theme="dark"] .cofund-bar { background: #334155; }
 html[data-theme="dark"] .partner-fill.is-lead { background: #60a5fa; }

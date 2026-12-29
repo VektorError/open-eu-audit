@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T21:30:31.800477Z",
+  "generated_utc": "2026-12-29T21:36:32.816286Z",
   "note": "Priority queue of top 500 grants out of all 24,628 Horizon Europe grants. Full index lives in site/data/site-index.json; look up any grant via `python scripts/get_case.py <grant-id>`.",
   "snapshot": {
     "source_name": "European Commission CORDIS — Horizon Europe Open Data",
@@ -605,7 +605,8 @@
       "top_category": "grant_amendment_or_unused_ceiling",
       "has_ai_plain_english": true,
       "plain_english_what": "Europe's joint nuclear fusion research programme uniting 194 laboratories and universities to prepare for future fusion power plants that generate clean electricity.",
-      "plain_english_summary": "The maximum EU ceiling is €549.44 million, while the 194 listed partner allocations sum to €548.20 million—leaving €1.24 million (0.23%) unassigned on the public table."
+      "plain_english_summary": "The maximum EU ceiling is €549.44 million, while the 194 listed partner allocations sum to €548.20 million—leaving €1.24 million (0.23%) unassigned on the public table.",
+      "plain_english_why": "In a five-year, 194-partner programme with nationally funded UK, Swiss, and Norwegian partners and one exited university, a small 0.23% residual commonly reflects budget amendments or unused ceiling. Final payment accounts are not public."
     },
     {
       "grant_id": "101041177",
@@ -637,7 +638,8 @@
       "top_category": "coordinator_change_or_insolvency",
       "has_ai_plain_english": true,
       "plain_english_what": "Medical research studying how the common cold-sore virus stays hidden inside human cells and later reactivates, aiming to guide future antiviral treatments.",
-      "plain_english_summary": "The maximum EU grant ceiling is €2.00 million, while the single listed university (Hannover Medical School) is shown with €1.42 million—leaving €576,659 unassigned on the public list."
+      "plain_english_summary": "The maximum EU grant ceiling is €2.00 million, while the single listed university (Hannover Medical School) is shown with €1.42 million—leaving €576,659 unassigned on the public list.",
+      "plain_english_why": "The lead scientist moved from the University of Würzburg to Hannover Medical School in April 2024 and transferred the grant. The public table lists only the new host's remaining share, not the earlier university's portion."
     },
     {
       "grant_id": "101083409",
@@ -673,7 +675,8 @@
       "top_category": "grant_amendment_or_unused_ceiling",
       "has_ai_plain_english": true,
       "plain_english_what": "Building a compact wood-gas, fuel-cell, and solar energy unit so apartment buildings can produce nearly all of their own heat and electricity with very low emissions.",
-      "plain_english_summary": "The EU grant ceiling is €3.92 million, but the five EU-funded partners add up to €3.37 million—leaving €551,151 (14.0%) unassigned in the public partner list."
+      "plain_english_summary": "The EU grant ceiling is €3.92 million, but the five EU-funded partners add up to €3.37 million—leaving €551,151 (14.0%) unassigned in the public partner list.",
+      "plain_english_why": "The sixth partner is a Swiss fuel-cell company listed at €0 EU funding because Swiss participants receive national funding instead. Public records do not publish the detailed budget amendment needed to confirm if that explains the entire gap."
     },
     {
       "grant_id": "101041570",
@@ -705,7 +708,8 @@
       "top_category": "coordinator_change_or_insolvency",
       "has_ai_plain_english": true,
       "plain_english_what": "Biotech research designing custom proteins that can be switched on or off with light or chemicals for future medical and laboratory tools.",
-      "plain_english_summary": "The maximum EU grant ceiling is €1.62 million, while Heidelberg University is listed with €1.37 million—leaving €247,699 unassigned on the public list."
+      "plain_english_summary": "The maximum EU grant ceiling is €1.62 million, while Heidelberg University is listed with €1.37 million—leaving €247,699 unassigned on the public list.",
+      "plain_english_why": "The lead scientist originally won the grant at Technical University of Darmstadt and later moved his lab to Heidelberg University. The public table lists only the new university's remaining share."
     },
     {
       "grant_id": "101040529",
@@ -737,7 +741,8 @@
       "top_category": "coordinator_change_or_insolvency",
       "has_ai_plain_english": true,
       "plain_english_what": "Biology research studying how bacteria defend themselves against viruses to uncover new biological ideas for future human antiviral medicines.",
-      "plain_english_summary": "The EU grant ceiling is €1.50 million, while the single listed host (Institut Pasteur) is shown with €1.25 million—leaving €245,288 unassigned."
+      "plain_english_summary": "The EU grant ceiling is €1.50 million, while the single listed host (Institut Pasteur) is shown with €1.25 million—leaving €245,288 unassigned.",
+      "plain_english_why": "The lead scientist started the project at another French research institution and later moved her lab to Institut Pasteur, transferring the remaining grant budget while the earlier host's row is omitted."
     },
     {
       "grant_id": "101058391",
@@ -773,7 +778,8 @@
       "top_category": "grant_amendment_or_unused_ceiling",
       "has_ai_plain_english": true,
       "plain_english_what": "A European support service that paired standardization experts with EU-funded research teams to help turn project results into official technical standards.",
-      "plain_english_summary": "The maximum EU grant ceiling is €2.00 million, but the six listed partner budgets add up to €1.78 million—leaving €215,937 (10.8%) unassigned."
+      "plain_english_summary": "The maximum EU grant ceiling is €2.00 million, but the six listed partner budgets add up to €1.78 million—leaving €215,937 (10.8%) unassigned.",
+      "plain_english_why": "The project completed its three-year run normally. The unassigned amount likely reflects an unused ceiling, a budget update, or expert-support funds not shown on individual partner rows, as final payment records are not public."
     },
     {
       "grant_id": "101043645",
@@ -805,7 +811,8 @@
       "top_category": "coordinator_change_or_insolvency",
       "has_ai_plain_english": true,
       "plain_english_what": "Biomedical research investigating how cells control protein production to decide their identity during early embryo and heart development.",
-      "plain_english_summary": "The maximum EU ceiling is €1.98 million, while Goethe University Frankfurt is listed with €1.80 million—leaving €179,815 (9.1%) unassigned."
+      "plain_english_summary": "The maximum EU ceiling is €1.98 million, while Goethe University Frankfurt is listed with €1.80 million—leaving €179,815 (9.1%) unassigned.",
+      "plain_english_why": "The lead scientist originally won this grant at the University of Cologne and later moved his lab to Goethe University Frankfurt. The public table shows only the new host's remaining share."
     },
     {
       "grant_id": "101040651",
@@ -837,7 +844,8 @@
       "top_category": "coordinator_change_or_insolvency",
       "has_ai_plain_english": true,
       "plain_english_what": "Theoretical physics research studying unusual quantum behaviors and superconductivity in layered ultra-thin carbon materials like twisted graphene.",
-      "plain_english_summary": "The EU grant ceiling is €1.35 million, while the University of Stuttgart is listed with €1.21 million—leaving €133,441 (9.9%) unassigned."
+      "plain_english_summary": "The EU grant ceiling is €1.35 million, while the University of Stuttgart is listed with €1.21 million—leaving €133,441 (9.9%) unassigned.",
+      "plain_english_why": "The lead physicist started the grant at the University of Innsbruck in Austria and later moved to a professorship at the University of Stuttgart, so the public table shows only the new host's remaining share."
     },
     {
       "grant_id": "101040238",
@@ -869,7 +877,8 @@
       "top_category": "coordinator_change_or_insolvency",
       "has_ai_plain_english": true,
       "plain_english_what": "Engineering research creating faster computer models to predict the strength and reliability of composite materials used in lightweight structures.",
-      "plain_english_summary": "The EU grant ceiling is €1.50 million, while the University of Duisburg-Essen is listed with €1.38 million—leaving €121,350 (8.1%) unassigned."
+      "plain_english_summary": "The EU grant ceiling is €1.50 million, while the University of Duisburg-Essen is listed with €1.38 million—leaving €121,350 (8.1%) unassigned.",
+      "plain_english_why": "The lead professor began this grant at Karlsruhe Institute of Technology and moved his research group to the University of Duisburg-Essen in 2023, leaving only the new host's remaining share on the public list."
     },
     {
       "grant_id": "101065060",
@@ -901,7 +910,8 @@
       "top_category": "grant_amendment_or_unused_ceiling",
       "has_ai_plain_english": true,
       "plain_english_what": "Physics and chemistry fellowship simulating ultra-thin filtration membranes to separate liquid mixtures using far less energy than boiling.",
-      "plain_english_summary": "The maximum EU grant ceiling is €176,276, while the listed host institution shows €70,399—leaving €105,877 (60.1%) unassigned."
+      "plain_english_summary": "The maximum EU grant ceiling is €176,276, while the listed host institution shows €70,399—leaving €105,877 (60.1%) unassigned.",
+      "plain_english_why": "The project closed normally with published papers, and the fellow took a permanent French research post. Public records do not publish the budget update confirming how many fellowship months were actually used."
     },
     {
       "grant_id": "101088955",
@@ -933,7 +943,8 @@
       "top_category": "coordinator_change_or_insolvency",
       "has_ai_plain_english": true,
       "plain_english_what": "Medical research investigating whether fascia—the connective tissue wrapping muscles and organs—senses local damage and signals the brain to guide immune responses.",
-      "plain_english_summary": "The EU grant ceiling is €2.00 million, while Tel Aviv University is listed with €1.90 million—leaving €102,800 (5.1%) unassigned."
+      "plain_english_summary": "The EU grant ceiling is €2.00 million, while Tel Aviv University is listed with €1.90 million—leaving €102,800 (5.1%) unassigned.",
+      "plain_english_why": "The lead neuroscientist started the grant at the Technion and moved her lab to Tel Aviv University. The public table lists only the new university's remaining share."
     },
     {
       "grant_id": "101109605",
@@ -965,7 +976,8 @@
       "top_category": "coordinator_change_or_insolvency",
       "has_ai_plain_english": true,
       "plain_english_what": "History and computer-mapping fellowship reconstructing the ancient Roman road and sea network to study how transport shaped cities across Europe.",
-      "plain_english_summary": "The EU grant ceiling is €165,313, while Barcelona Supercomputing Center is listed with exactly half (€82,656)—leaving the other €82,656 (50%) unassigned."
+      "plain_english_summary": "The EU grant ceiling is €165,313, while Barcelona Supercomputing Center is listed with exactly half (€82,656)—leaving the other €82,656 (50%) unassigned.",
+      "plain_english_why": "The fellow began the two-year fellowship at the Catalan Institute of Classical Archaeology and transferred halfway through to Barcelona Supercomputing Center, so only the second host's half appears on the public list."
     },
     {
       "grant_id": "101058427",
@@ -1009,7 +1021,8 @@
       "top_category": "coordinator_change_or_insolvency",
       "has_ai_plain_english": true,
       "plain_english_what": "A 36-partner European project building secure shared systems so doctors and scientists can analyze cancer data across borders.",
-      "plain_english_summary": "The EU grant ceiling is €7.81 million, while the 36 listed partner rows add up to €7.75 million—leaving €64,061 (0.82%) unassigned."
+      "plain_english_summary": "The EU grant ceiling is €7.81 million, while the 36 listed partner rows add up to €7.75 million—leaving €64,061 (0.82%) unassigned.",
+      "plain_english_why": "Two original partners ended their participation during the project, including a Dutch life-sciences institute that merged into Health-RI in 2023. The small gap reflects that partner restructuring, though final payment tables are not public."
     },
     {
       "grant_id": "101149980",
@@ -1041,7 +1054,8 @@
       "top_category": "grant_amendment_or_unused_ceiling",
       "has_ai_plain_english": true,
       "plain_english_what": "Wearable robotics research creating a soft magnetic skin sensor that tracks human movement accurately for rehabilitation and assistive devices.",
-      "plain_english_summary": "The maximum EU grant ceiling is €173,847, while Technical University of Munich is listed with €123,142—leaving €50,705 (exactly 7 of 24 months) unassigned."
+      "plain_english_summary": "The maximum EU grant ceiling is €173,847, while Technical University of Munich is listed with €123,142—leaving €50,705 (exactly 7 of 24 months) unassigned.",
+      "plain_english_why": "An exact seven-month fraction in a two-year fellowship typically points to a shortened stay or a transfer between universities, but the EU has not published the budget update confirming why."
     },
     {
       "grant_id": "101040439",
@@ -1073,7 +1087,8 @@
       "top_category": "coordinator_change_or_insolvency",
       "has_ai_plain_english": true,
       "plain_english_what": "Philosophy research examining whether moral values, obligations, and beliefs can all be explained through a unified theory of human reasons.",
-      "plain_english_summary": "The maximum EU grant ceiling is €1.50 million, while Bielefeld University is listed with €1.45 million—leaving €50,363 (3.4%) unassigned."
+      "plain_english_summary": "The maximum EU grant ceiling is €1.50 million, while Bielefeld University is listed with €1.45 million—leaving €50,363 (3.4%) unassigned.",
+      "plain_english_why": "The lead professor won the grant at Humboldt University in Berlin and later moved to Bielefeld University, transferring the project so only the new university's remaining share appears."
     },
     {
       "grant_id": "101294242",
@@ -1114,7 +1129,8 @@
       "top_category": "grant_amendment_or_unused_ceiling",
       "has_ai_plain_english": true,
       "plain_english_what": "A 13-partner European project helping public buyers adopt climate-friendly, sustainable building materials inspired by the New European Bauhaus.",
-      "plain_english_summary": "The EU grant ceiling is €1.97 million, while the 13 listed partners add up to €1.92 million—leaving €49,875 (2.5%) unassigned."
+      "plain_english_summary": "The EU grant ceiling is €1.97 million, while the 13 listed partners add up to €1.92 million—leaving €49,875 (2.5%) unassigned.",
+      "plain_english_why": "The project only began in June 2026 and has no public budget breakdown or amendment history yet, so public records cannot confirm whether that small remainder is an unallocated reserve or a pending partner update."
     },
     {
       "grant_id": "101105624",
@@ -1146,7 +1162,8 @@
       "top_category": "grant_amendment_or_unused_ceiling",
       "has_ai_plain_english": true,
       "plain_english_what": "Chemistry research building tiny continuous-flow reactors with magnetic liquid walls to speed up cleaner pharmaceutical and chemical manufacturing.",
-      "plain_english_summary": "The maximum EU ceiling is €172,963, while the listed Spanish research institute shows €123,985—leaving €48,979 (28.3%) unassigned."
+      "plain_english_summary": "The maximum EU ceiling is €172,963, while the listed Spanish research institute shows €123,985—leaving €48,979 (28.3%) unassigned.",
+      "plain_english_why": "The fellowship finished on schedule with its official report published. The lower partner figure likely reflects fewer months worked, an allowance adjustment, or an unprinted budget update, as exact settlement sheets are private."
     },
     {
       "grant_id": "101062393",
@@ -1179,7 +1196,8 @@
       "top_category": "grant_amendment_or_unused_ceiling",
       "has_ai_plain_english": true,
       "plain_english_what": "Chemistry fellowship using electricity to build complex natural-like molecules more cleanly for future drug discovery.",
-      "plain_english_summary": "The EU grant ceiling is €165,313, while the University of Bologna is listed with €117,097—leaving €48,216 (exactly 7 of 24 months) unassigned."
+      "plain_english_summary": "The EU grant ceiling is €165,313, while the University of Bologna is listed with €117,097—leaving €48,216 (exactly 7 of 24 months) unassigned.",
+      "plain_english_why": "The project closed normally with its official report filed. An exact seven-month difference in a two-year fellowship usually means a shortened stay or budget update, though the exact amendment document is not public."
     },
     {
       "grant_id": "101116227",
@@ -1211,7 +1229,8 @@
       "top_category": "coordinator_change_or_insolvency",
       "has_ai_plain_english": true,
       "plain_english_what": "Neuroscience and optics research building a tiny two-photon fiber microscope to watch large networks of brain cells in action at high speed.",
-      "plain_english_summary": "The maximum EU grant ceiling is €1.71 million, while the Barcelona bioengineering institute is listed with €1.67 million—leaving €42,414 (2.5%) unassigned."
+      "plain_english_summary": "The maximum EU grant ceiling is €1.71 million, while the Barcelona bioengineering institute is listed with €1.67 million—leaving €42,414 (2.5%) unassigned.",
+      "plain_english_why": "The lead scientist started the grant at the Vision Institute in Paris and moved his lab to Barcelona, transferring the remaining budget while the initial Paris host's early share is omitted from the table."
     },
     {
       "grant_id": "101293306",
@@ -1262,7 +1281,8 @@
       "top_category": "grant_amendment_or_unused_ceiling",
       "has_ai_plain_english": true,
       "plain_english_what": "A 56-partner European network of high-security labs providing shared testing and research services to help scientists respond rapidly to infectious disease outbreaks.",
-      "plain_english_summary": "The EU grant ceiling is €10.46 million, while the 56 listed partner allocations sum to €10.42 million—leaving €40,000 (0.38%) unassigned."
+      "plain_english_summary": "The EU grant ceiling is €10.46 million, while the 56 listed partner allocations sum to €10.42 million—leaving €40,000 (0.38%) unassigned.",
+      "plain_english_why": "The project only started in June 2026. In a 56-partner grant, a small round €40,000 difference often reflects an unallocated reserve or partner table update, though detailed budget annexes are not public."
     },
     {
       "grant_id": "101094250",
@@ -1308,7 +1328,8 @@
       "top_category": "grant_amendment_or_unused_ceiling",
       "has_ai_plain_english": true,
       "plain_english_what": "A 30-partner life-sciences project led by the European Molecular Biology Laboratory developing next-generation microscopes and software to image living cells in detail.",
-      "plain_english_summary": "The EU grant ceiling is €9.57 million, while the 30 listed partner allocations sum to €9.53 million—leaving €35,000 (0.37%) unassigned."
+      "plain_english_summary": "The EU grant ceiling is €9.57 million, while the 30 listed partner allocations sum to €9.53 million—leaving €35,000 (0.37%) unassigned.",
+      "plain_english_why": "The project is actively running with 27 published papers. A tiny €35,000 remainder in a 30-partner grant typically reflects a minor budget amendment or unallocated reserve, as detailed budget sheets are not public."
     },
     {
       "grant_id": "101065819",
@@ -1341,7 +1362,8 @@
       "top_category": "unexplained_termination",
       "has_ai_plain_english": true,
       "plain_english_what": "A biotechnology fellowship at University College Dublin exploring whether harmless probiotic bacteria can be used to produce affordable RNA medicines.",
-      "plain_english_summary": "The grant was terminated early on 7 November 2023 and the host's listed budget (€143,958) is €28,792 (exactly 4 of 24 months) below the €172,750 EU ceiling."
+      "plain_english_summary": "The grant was terminated early on 7 November 2023 and the host's listed budget (€143,958) is €28,792 (exactly 4 of 24 months) below the €172,750 EU ceiling.",
+      "plain_english_why": "The official EU report confirms the project ended early before key lab tests were finished, leaving four months unassigned, but no public record states why the fellowship stopped."
     },
     {
       "grant_id": "101137057",
@@ -1387,7 +1409,8 @@
       "top_category": "coordinator_change_or_insolvency",
       "has_ai_plain_english": true,
       "plain_english_what": "A 41-partner European project designing a standard quality label so researchers and health authorities can judge how reliable datasets are on Europe's shared health-data network.",
-      "plain_english_summary": "The EU grant ceiling is €3.90 million, while the 41 listed partner allocations add up to €3.88 million—leaving €22,043 (0.56%) unassigned."
+      "plain_english_summary": "The EU grant ceiling is €3.90 million, while the 41 listed partner allocations add up to €3.88 million—leaving €22,043 (0.56%) unassigned.",
+      "plain_english_why": "Two partners ended participation during the project, including Norway's e-Health Directorate, which officially merged into the Norwegian Directorate of Health in January 2024. Final payment sheets are not public."
     },
     {
       "grant_id": "101140638",
@@ -1424,7 +1447,8 @@
       "top_category": "terminated_with_public_reason",
       "has_ai_plain_english": true,
       "plain_english_what": "An aerospace partnership led by Safran Aircraft Engines designing hydrogen fuel systems and engine integration parts for future zero-carbon passenger planes.",
-      "plain_english_summary": "The planned partner budgets match the €20.60 million EU ceiling to the cent, but the project was terminated early on 8 November 2024 instead of running until the end of 2026."
+      "plain_english_summary": "The planned partner budgets match the €20.60 million EU ceiling to the cent, but the project was terminated early on 8 November 2024 instead of running until the end of 2026.",
+      "plain_english_why": "In the official EU report, the partners explain that the wider European hydrogen-engine test strategy shifted from flight testing to simpler ground rig tests, making the original grant goals no longer relevant."
     },
     {
       "grant_id": "101084323",
@@ -1464,7 +1488,8 @@
       "top_category": "coordinator_change_or_insolvency",
       "has_ai_plain_english": true,
       "plain_english_what": "A 17-partner clean-energy project planning to build and test a 5-megawatt floating offshore wind turbine in the Black Sea.",
-      "plain_english_summary": "Partner allocations match the €15.48 million EU ceiling exactly, but the grant was terminated early on 10 July 2025 with its project end date shortened to 30 April 2025."
+      "plain_english_summary": "Partner allocations match the €15.48 million EU ceiling exactly, but the grant was terminated early on 10 July 2025 with its project end date shortened to 30 April 2025.",
+      "plain_english_why": "The largest partner (Romania's GSP Offshore, slated for €8.80 million or 57% of the ceiling) entered court-ordered insolvency on 8 July 2025, two days before termination. The EU has not published the formal legal termination notice."
     },
     {
       "grant_id": "101282068",

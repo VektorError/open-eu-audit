@@ -447,6 +447,7 @@
             <td>
               <div class="project-name">${escapeHtml(c.acronym)} <span class="project-id">#${escapeHtml(c.grant_id)}</span>${topicPill}</div>
               <div class="project-title">${escapeHtml(descText)}</div>
+              ${readingMode === "plain" && c.plain_english_why ? `<div class="table-finding"><strong>AI Finding:</strong> ${escapeHtml(c.plain_english_why)}</div>` : ""}
             </td>
             <td>
               <div>${c.coordinator_id ? `<button class="org-link-btn" type="button" data-open-org="${escapeHtml(c.coordinator_id)}">${escapeHtml(c.coordinator_name || "—")}</button>` : escapeHtml(c.coordinator_name || "—")}</div>
@@ -671,37 +672,45 @@
               .join("")
           : "";
 
-      // Visual "Who Got What?" horizontal partner bars
+      // Visual "Who Got What?" horizontal partner bars (cap visible rows at 10 on mega-consortia with a 1-click expand button)
       const sortedPartners = [...(c.partners || [])].sort((a, b) => b.net_ec_contribution_eur - a.net_ec_contribution_eur);
       const ceilingDenom = Math.max(fin.eu_grant_ceiling_eur, 1);
+      const PARTNER_PREVIEW_LIMIT = 10;
 
-      const partnerBarsHtml = sortedPartners
-        .map((p) => {
-          const pct = Math.max(0, Math.min(100, (p.net_ec_contribution_eur / ceilingDenom) * 100));
-          const isLead = (p.role || "").toLowerCase() === "coordinator";
-          const isZero = p.net_ec_contribution_eur === 0;
-          const roleLabel = readingMode === "plain" ? plainRole(p.role, p.net_ec_contribution_eur) : p.role;
-          const orgTagParts = [];
-          if (p.activity_type && ACTIVITY_TYPES[p.activity_type]) orgTagParts.push(ACTIVITY_TYPES[p.activity_type]);
-          if (p.sme) orgTagParts.push("Small Business");
-          const cityPart = p.city ? `${p.city}, ` : "";
-          return `
-            <div class="partner-bar-row ${isZero ? "is-zero" : ""}">
-              <div class="partner-meta">
-                <strong>${p.organisation_id ? `<button class="org-link-btn" type="button" data-open-org="${escapeHtml(p.organisation_id)}">${escapeHtml(p.name)}</button>` : escapeHtml(p.name)}</strong>
-                <span>${escapeHtml(cityPart)}${escapeHtml(countryName(p.country))} · ${escapeHtml(roleLabel)}${orgTagParts.length ? ` · ${escapeHtml(orgTagParts.join(" · "))}` : ""}${p.end_of_participation ? " · Ended early" : ""}</span>
-              </div>
-              <div class="partner-track">
-                ${isZero ? "" : `<div class="partner-fill ${isLead ? "is-lead" : ""}" style="width:${Math.max(2, pct).toFixed(1)}%"></div>`}
-              </div>
-              <div class="partner-amt" title="${fmtExactEur(p.net_ec_contribution_eur)}">
-                <strong>${isZero ? "€0 EU" : fmtMoney(p.net_ec_contribution_eur)}</strong>
-                <span class="muted">${isZero ? "National funding" : `${pct.toFixed(1)}% of grant`}</span>
-              </div>
+      const renderPartnerBar = (p, extraClass = "") => {
+        const pct = Math.max(0, Math.min(100, (p.net_ec_contribution_eur / ceilingDenom) * 100));
+        const isLead = (p.role || "").toLowerCase() === "coordinator";
+        const isZero = p.net_ec_contribution_eur === 0;
+        const roleLabel = readingMode === "plain" ? plainRole(p.role, p.net_ec_contribution_eur) : p.role;
+        const orgTagParts = [];
+        if (p.activity_type && ACTIVITY_TYPES[p.activity_type]) orgTagParts.push(ACTIVITY_TYPES[p.activity_type]);
+        if (p.sme) orgTagParts.push("Small Business");
+        const cityPart = p.city ? `${p.city}, ` : "";
+        return `
+          <div class="partner-bar-row ${isZero ? "is-zero" : ""} ${extraClass}">
+            <div class="partner-meta">
+              <strong>${p.organisation_id ? `<button class="org-link-btn" type="button" data-open-org="${escapeHtml(p.organisation_id)}">${escapeHtml(p.name)}</button>` : escapeHtml(p.name)}</strong>
+              <span>${escapeHtml(cityPart)}${escapeHtml(countryName(p.country))} · ${escapeHtml(roleLabel)}${orgTagParts.length ? ` · ${escapeHtml(orgTagParts.join(" · "))}` : ""}${p.end_of_participation ? " · Ended early" : ""}</span>
             </div>
-          `;
-        })
+            <div class="partner-track">
+              ${isZero ? "" : `<div class="partner-fill ${isLead ? "is-lead" : ""}" style="width:${Math.max(2, pct).toFixed(1)}%"></div>`}
+            </div>
+            <div class="partner-amt" title="${fmtExactEur(p.net_ec_contribution_eur)}">
+              <strong>${isZero ? "€0 EU" : fmtMoney(p.net_ec_contribution_eur)}</strong>
+              <span class="muted">${isZero ? "National funding" : `${pct.toFixed(1)}% of grant`}</span>
+            </div>
+          </div>
+        `;
+      };
+
+      const hasExtraPartners = sortedPartners.length > PARTNER_PREVIEW_LIMIT;
+      const partnerBarsHtml = sortedPartners
+        .map((p, idx) => renderPartnerBar(p, hasExtraPartners && idx >= PARTNER_PREVIEW_LIMIT ? "extra-partner-row hidden" : ""))
         .join("");
+
+      const expandPartnersBtnHtml = hasExtraPartners
+        ? `<button id="btn-toggle-all-partners" class="btn btn-secondary btn-sm" type="button" style="align-self:flex-start;">Show all ${sortedPartners.length} partners (${sortedPartners.length - PARTNER_PREVIEW_LIMIT} more) ↓</button>`
+        : "";
 
       const gapBarHtml =
         fin.allocation_gap_eur >= 100
@@ -805,10 +814,19 @@
           </div>
         </div>
 
-        <h3>Who Got What? <span class="muted-inline">(Out of ${fmtMoney(fin.eu_grant_ceiling_eur)} max EU promise)</span></h3>
+        <div class="info-box">
+          <strong>Community Notes Consensus:</strong> ${escapeHtml(cons.label)}<br/>
+          <span class="muted">${escapeHtml(cons.reason)} (${cons.unique_contributors} contributor(s), ${cons.unique_ai_brands} AI brand(s))</span>
+        </div>
+
+        <h3>AI Key Findings &amp; Verified Scorecards (${bundle.audits.length})</h3>
+        ${auditsHtml}
+
+        <h3>Who Got What? <span class="muted-inline">(${sortedPartners.length} partner${sortedPartners.length === 1 ? "" : "s"} · out of ${fmtMoney(fin.eu_grant_ceiling_eur)} max EU promise)</span></h3>
         <div class="partner-viz">
           ${partnerBarsHtml || `<p class="muted">No partner rows listed in the public EU export.</p>`}
           ${gapBarHtml}
+          ${expandPartnersBtnHtml}
         </div>
 
         <details class="jargon-details" ${readingMode === "jargon" ? "open" : ""}>
@@ -830,15 +848,19 @@
             <tbody>${partnersTableRows || `<tr><td colspan="5" class="muted">No rows in organization.csv</td></tr>`}</tbody>
           </table>
         </details>
-
-        <div class="info-box">
-          <strong>Community Notes Consensus:</strong> ${escapeHtml(cons.label)}<br/>
-          <span class="muted">${escapeHtml(cons.reason)} (${cons.unique_contributors} contributor(s), ${cons.unique_ai_brands} AI brand(s))</span>
-        </div>
-
-        <h3>Verified AI Scorecards (${bundle.audits.length})</h3>
-        ${auditsHtml}
       `;
+
+      const togglePartnersBtn = el("btn-toggle-all-partners");
+      if (togglePartnersBtn) {
+        togglePartnersBtn.addEventListener("click", () => {
+          const extras = el("modal-body").querySelectorAll(".extra-partner-row");
+          const expanding = extras.length && extras[0].classList.contains("hidden");
+          extras.forEach((row) => row.classList.toggle("hidden", !expanding));
+          togglePartnersBtn.textContent = expanding
+            ? `Show top ${PARTNER_PREVIEW_LIMIT} partners only ↑`
+            : `Show all ${sortedPartners.length} partners (${sortedPartners.length - PARTNER_PREVIEW_LIMIT} more) ↓`;
+        });
+      }
 
       el("btn-copy-prompt").addEventListener("click", async () => {
         const promptText = buildCopyPrompt(bundle);
@@ -1164,7 +1186,7 @@
           obj.has_ai_plain_english = Boolean(obj.has_ai_plain_english);
           obj.has_source_incidents = Boolean(obj.has_source_incidents);
           obj.cordis_url = `https://cordis.europa.eu/project/id/${obj.grant_id}/en`;
-          obj._search = `${obj.grant_id} ${obj.acronym} ${obj.topic} ${obj.title} ${obj.plain_english_what || ""} ${obj.plain_english_summary || ""} ${obj.coordinator_name} ${countryName(obj.coordinator_country)}`.toLowerCase();
+          obj._search = `${obj.grant_id} ${obj.acronym} ${obj.topic} ${obj.title} ${obj.plain_english_what || ""} ${obj.plain_english_summary || ""} ${obj.plain_english_why || ""} ${obj.coordinator_name} ${countryName(obj.coordinator_country)}`.toLowerCase();
           cases[i] = obj;
         }
         siteIndex = { generated_utc: raw.generated_utc, snapshot: raw.snapshot, summary: raw.summary, cases };

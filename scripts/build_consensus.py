@@ -520,6 +520,7 @@ def rebuild_all() -> dict[str, Any]:
             has_ai_pe = consensus["ai_plain_english"] is not None
             ai_pe_what = (consensus["ai_plain_english"] or {}).get("what_is_this", "")
             ai_pe_issue = (consensus["ai_plain_english"] or {}).get("whats_the_issue", "")
+            ai_pe_why = (consensus["ai_plain_english"] or {}).get("why_might_that_happen", "")
             for brand in consensus.get("ai_brands_used", []):
                 all_ai_brands.add(brand)
         else:
@@ -535,6 +536,7 @@ def rebuild_all() -> dict[str, Any]:
             has_ai_pe = False
             ai_pe_what = ""
             ai_pe_issue = ""
+            ai_pe_why = ""
 
         fin = case_data["financials"]
         ceiling = fin["eu_grant_ceiling_eur"]
@@ -628,6 +630,7 @@ def rebuild_all() -> dict[str, Any]:
             row["has_ai_plain_english"] = True
             row["plain_english_what"] = ai_pe_what
             row["plain_english_summary"] = ai_pe_issue
+            row["plain_english_why"] = ai_pe_why
         elif cat_entry.get("what_is_this"):
             row["plain_english_what"] = cat_entry["what_is_this"]
         if incidents:
@@ -738,6 +741,7 @@ def rebuild_all() -> dict[str, Any]:
         "has_ai_plain_english",
         "plain_english_what",
         "plain_english_summary",
+        "plain_english_why",
         "has_source_incidents",
     ]
     site_rows = [
@@ -770,6 +774,7 @@ def rebuild_all() -> dict[str, Any]:
             1 if item.get("has_ai_plain_english") else 0,
             item.get("plain_english_what") or "",
             item.get("plain_english_summary") or "",
+            item.get("plain_english_why") or "",
             1 if item.get("has_source_incidents") else 0,
         ]
         for item in index_items
