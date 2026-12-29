@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T23:38:28.588976Z",
+  "generated_utc": "2026-12-29T23:42:12.202657Z",
   "note": "Priority queue of top 500 grants out of all 24,628 Horizon Europe grants. Full index lives in site/data/site-index.json; look up any grant via `python scripts/get_case.py <grant-id>`.",
   "snapshot": {
     "source_name": "European Commission CORDIS — Horizon Europe Open Data",
@@ -549,6 +549,7 @@
   "cases": [
     {
       "grant_id": "101052200",
+      "programme": "HORIZON",
       "acronym": "EUROfusion",
       "title": "Implementation of activities described in the Roadmap to Fusion during Horizon Europe through a joint programme of the members of the...",
       "topic": "Clean Energy",
@@ -610,6 +611,7 @@
     },
     {
       "grant_id": "101041177",
+      "programme": "HORIZON",
       "acronym": "DecipherHSV",
       "title": "Deciphering cellular and viral determinants of lytic HSV-1 infection, latency and reactivation",
       "topic": "Health & Medicine",
@@ -643,6 +645,7 @@
     },
     {
       "grant_id": "101083409",
+      "programme": "HORIZON",
       "acronym": "Micro-Bio-CHP",
       "title": "Development of a novel highly efficient energy supply system for energy autonomous multi-family buildings based on biomass gasification...",
       "topic": "Clean Energy",
@@ -680,6 +683,7 @@
     },
     {
       "grant_id": "101282068",
+      "programme": "HORIZON",
       "acronym": "SIBTEN",
       "title": "Surface Curvature-mediated Immunomodulation for Bone Tissue Engineering in Non-load-bearing defects",
       "topic": "Science & Society",
@@ -714,6 +718,7 @@
     },
     {
       "grant_id": "101210078",
+      "programme": "HORIZON",
       "acronym": "HYPERNET",
       "title": "Design of Immune Modulating Dendritic Networks for future treatment of Diabetic Foot Ulcers",
       "topic": "Science & Society",
@@ -748,6 +753,7 @@
     },
     {
       "grant_id": "101279399",
+      "programme": "HORIZON",
       "acronym": "MultiOrder",
       "title": "International Law and Ordering Infrastructures in a Multipolar World",
       "topic": "Science & Society",
@@ -784,6 +790,7 @@
     },
     {
       "grant_id": "101207018",
+      "programme": "HORIZON",
       "acronym": "PallaVen",
       "title": "The Palladates Venture",
       "topic": "Science & Society",
@@ -818,6 +825,7 @@
     },
     {
       "grant_id": "101207180",
+      "programme": "HORIZON",
       "acronym": "SPIN-COF",
       "title": "Chiral covalent organic frameworks for spin-selective processes",
       "topic": "Science & Society",
@@ -853,6 +861,7 @@
     },
     {
       "grant_id": "101274267",
+      "programme": "HORIZON",
       "acronym": "FRESH-OODFT",
       "title": "Fast and Reliable Excited State Hypersurfaces with Orbital-Optimized Density Functional Theory",
       "topic": "Science & Society",
@@ -887,6 +896,7 @@
     },
     {
       "grant_id": "101209987",
+      "programme": "HORIZON",
       "acronym": "EcoPlanAge",
       "title": "Ecological Planning and Economic Rationalities: Political and Epistemological Theories in the Age of Polycrisis",
       "topic": "Science & Society",
@@ -923,6 +933,7 @@
     },
     {
       "grant_id": "101280264",
+      "programme": "HORIZON",
       "acronym": "knOttS",
       "title": "Digital Iconographic Routes through the Ottoman and Safavid Worlds",
       "topic": "Science & Society",
@@ -958,6 +969,7 @@
     },
     {
       "grant_id": "101275549",
+      "programme": "HORIZON",
       "acronym": "OPTIRBLEND",
       "title": "AI-guided design and optimization of recycled polymer blends for high-performance and sustainable composites",
       "topic": "Chips, AI & Cyber",
@@ -993,6 +1005,7 @@
     },
     {
       "grant_id": "101281899",
+      "programme": "HORIZON",
       "acronym": "HOL-PROteCH",
       "title": "HOListic PRObabilistic framework addressed to Seismic PROtection of Cultural Heritage",
       "topic": "Science & Society",
@@ -1028,6 +1041,7 @@
     },
     {
       "grant_id": "101041570",
+      "programme": "HORIZON",
       "acronym": "DaVinci-Switches",
       "title": "Designing Allosteric Protein Switches by In Vivo Directed Evolution and Computational Inference",
       "topic": "Health & Medicine",
@@ -1061,6 +1075,7 @@
     },
     {
       "grant_id": "101040529",
+      "programme": "HORIZON",
       "acronym": "PECAN",
       "title": "Exploring the Prokaryotic-Eukaryotic Conservation of Antiviral immunity: from bacterial immune systems to novel antiviral drugs",
       "topic": "Health & Medicine",
@@ -1094,6 +1109,7 @@
     },
     {
       "grant_id": "101198735",
+      "programme": "HORIZON",
       "acronym": "SCITIZEN",
       "title": "Science with citizens",
       "topic": "Science & Society",
@@ -1129,6 +1145,7 @@
     },
     {
       "grant_id": "101058391",
+      "programme": "HORIZON",
       "acronym": "HSbooster.eu",
       "title": "Standardisation Booster for H2020 & HE research results",
       "topic": "Industry & Materials",
@@ -1166,6 +1183,7 @@
     },
     {
       "grant_id": "101043645",
+      "programme": "HORIZON",
       "acronym": "TRANSCEND",
       "title": "Translational specialization of cellular identity in embryonic development and disease",
       "topic": "Health & Medicine",
@@ -1199,6 +1217,7 @@
     },
     {
       "grant_id": "101204560",
+      "programme": "HORIZON",
       "acronym": "COSTI",
       "title": "The Cost of Stigma: Tackling and Responding to Discrimination Against Students in the Sex Industry within Spanish and Italian Universities",
       "topic": "Science & Society",
@@ -1234,6 +1253,7 @@
     },
     {
       "grant_id": "101040651",
+      "programme": "HORIZON",
       "acronym": "SuperCorr",
       "title": "Understanding, Engineering, and Probing Correlated Many-Body Physics in Superlattices of Graphene and Beyond",
       "topic": "Science & Society",
@@ -1267,6 +1287,7 @@
     },
     {
       "grant_id": "101040238",
+      "programme": "HORIZON",
       "acronym": "BeyondRVE",
       "title": "Beyond Representative Volume Elements for Random Heterogeneous Materials",
       "topic": "Industry & Materials",
@@ -1300,6 +1321,7 @@
     },
     {
       "grant_id": "101065060",
+      "programme": "HORIZON",
       "acronym": "NanoSep",
       "title": "Hybrid nanoporous materials for the separation of fluid mixtures",
       "topic": "Science & Society",
@@ -1333,6 +1355,7 @@
     },
     {
       "grant_id": "101088955",
+      "programme": "HORIZON",
       "acronym": "NEUROFASCIA",
       "title": "Neuronal control of fascia",
       "topic": "Health & Medicine",
@@ -1366,6 +1389,7 @@
     },
     {
       "grant_id": "101109605",
+      "programme": "HORIZON",
       "acronym": "R3NUrb",
       "title": "Reconstructing Roman Road Network for the understanding of Urban development",
       "topic": "Transport & Aviation",
@@ -1399,6 +1423,7 @@
     },
     {
       "grant_id": "101279286",
+      "programme": "HORIZON",
       "acronym": "PANDA",
       "title": "Partial differntiAl equatioN founDation models and their Application to mobile networks",
       "topic": "Science & Society",
@@ -1433,6 +1458,7 @@
     },
     {
       "grant_id": "101203356",
+      "programme": "HORIZON",
       "acronym": "SUPMAB",
       "title": "SUstainable Preservation of Masonry Arch Bridges",
       "topic": "Health & Medicine",
@@ -1468,6 +1494,7 @@
     },
     {
       "grant_id": "101058427",
+      "programme": "HORIZON",
       "acronym": "EOSC4Cancer",
       "title": "A European-wide foundation to accelerate Data-driven Cancer Research",
       "topic": "Health & Medicine",
@@ -1513,6 +1540,7 @@
     },
     {
       "grant_id": "101275761",
+      "programme": "HORIZON",
       "acronym": "WElCOME",
       "title": "Wellbeing in Early Childhoods' Ordinary Microbial Encounters",
       "topic": "Science & Society",
@@ -1546,6 +1574,7 @@
     },
     {
       "grant_id": "101283087",
+      "programme": "HORIZON",
       "acronym": "FADO-ME",
       "title": "Fado between Tradition and Market: Rethinking Heritage Music in Iberia's Cultural Economy.",
       "topic": "Science & Society",
@@ -1579,6 +1608,7 @@
     },
     {
       "grant_id": "101149980",
+      "programme": "HORIZON",
       "acronym": "SCOUT",
       "title": "Soft magnetic exoskin transducing human motion",
       "topic": "Chips, AI & Cyber",
@@ -1612,6 +1642,7 @@
     },
     {
       "grant_id": "101040439",
+      "programme": "HORIZON",
       "acronym": "REASONS F1RST",
       "title": "The Structure of Normativity",
       "topic": "Science & Society",
@@ -1645,6 +1676,7 @@
     },
     {
       "grant_id": "101294242",
+      "programme": "HORIZON",
       "acronym": "AMBIENT",
       "title": "Advanced Materials for NEB-Inspired Environmental Public Procurement",
       "topic": "Climate & Nature",
@@ -1687,6 +1719,7 @@
     },
     {
       "grant_id": "101105624",
+      "programme": "HORIZON",
       "acronym": "LiquidWallCat",
       "title": "Embedding catalysts in liquid wall flow devices",
       "topic": "Science & Society",
@@ -1720,6 +1753,7 @@
     },
     {
       "grant_id": "101062393",
+      "programme": "HORIZON",
       "acronym": "ELECTRO-ASYMMETRIC",
       "title": "Electrochemical stereoselective radical cascades for accessing natural-like compounds",
       "topic": "Health & Medicine",
@@ -1754,6 +1788,7 @@
     },
     {
       "grant_id": "101116227",
+      "programme": "HORIZON",
       "acronym": "2P-BRAINSCOPY",
       "title": "A two-photon compound fiberscope to study the brain at all spatial and temporal scales.",
       "topic": "Health & Medicine",
@@ -1787,6 +1822,7 @@
     },
     {
       "grant_id": "101293306",
+      "programme": "HORIZON",
       "acronym": "ISIDORe II",
       "title": "INTEGRATED SERVICES FOR INFECTIOUS DISEASE OUTBREAK RESEARCH II",
       "topic": "Health & Medicine",
@@ -1839,6 +1875,7 @@
     },
     {
       "grant_id": "101094250",
+      "programme": "HORIZON",
       "acronym": "IMAGINE",
       "title": "Next generation imaging technologies to probe structure and function of biological specimen across scales in their natural context",
       "topic": "Health & Medicine",
@@ -1886,6 +1923,7 @@
     },
     {
       "grant_id": "101065819",
+      "programme": "HORIZON",
       "acronym": "BacTheRNA",
       "title": "Bacterial-Derived Therapeutics based on CircRNAs (BacTheRNA)",
       "topic": "Science & Society",
@@ -1920,6 +1958,7 @@
     },
     {
       "grant_id": "101137057",
+      "programme": "HORIZON",
       "acronym": "QUANTUM",
       "title": "Quality, Utility and Maturity Measured; Developing a Data Quality and Utility Label for HealthData@EU",
       "topic": "Health & Medicine",
@@ -1967,6 +2006,7 @@
     },
     {
       "grant_id": "101096425",
+      "programme": "HORIZON",
       "acronym": "EoLO-HUBs",
       "title": "Wind turbine blades End of Life through Open HUBs for circular materials in sustainable business models",
       "topic": "Climate & Nature",
@@ -2006,6 +2046,7 @@
     },
     {
       "grant_id": "101183277",
+      "programme": "HORIZON",
       "acronym": "NanoIC",
       "title": "European pilot line for beyond 2nm leading edge System-on-Chip leadership",
       "topic": "Chips, AI & Cyber",
@@ -2042,6 +2083,7 @@
     },
     {
       "grant_id": "101055476",
+      "programme": "HORIZON",
       "acronym": "InnovativeSMEs",
       "title": "European Partnership on Innovative SMEs",
       "topic": "Industry & Materials",
@@ -2109,6 +2151,7 @@
     },
     {
       "grant_id": "101316812",
+      "programme": "HORIZON",
       "acronym": "DECIDE FSTP",
       "title": "Democratizing European Chip Innovation and Design Ecosystem",
       "topic": "Chips, AI & Cyber",
@@ -2150,6 +2193,7 @@
     },
     {
       "grant_id": "101182279",
+      "programme": "HORIZON",
       "acronym": "FAMES",
       "title": "FD-SOI Pilot Line for Applications with embedded non-volatile Memories, RF, 3D integration and PMIC, to ensure European Sovereignty",
       "topic": "Chips, AI & Cyber",
@@ -2188,6 +2232,7 @@
     },
     {
       "grant_id": "101269525",
+      "programme": "HORIZON",
       "acronym": "EITUM-BP26-28",
       "title": "EIT Urban Mobility Business Plan 2026-2028",
       "topic": "Transport & Aviation",
@@ -2223,6 +2268,7 @@
     },
     {
       "grant_id": "101057014",
+      "programme": "HORIZON",
       "acronym": "PARC",
       "title": "Partnership for the Assessment of Risks from Chemicals",
       "topic": "Health & Medicine",
@@ -2281,6 +2327,7 @@
     },
     {
       "grant_id": "101101912",
+      "programme": "HORIZON",
       "acronym": "EITFood BP23-25",
       "title": "EIT Food Business Plan 2023-2025",
       "topic": "Food & Farming",
@@ -2316,6 +2363,7 @@
     },
     {
       "grant_id": "101113034",
+      "programme": "HORIZON",
       "acronym": "EIT RM BP23-25",
       "title": "EIT RawMatrials Business Plan 2023-2025",
       "topic": "Industry & Materials",
@@ -2353,6 +2401,7 @@
     },
     {
       "grant_id": "101052416",
+      "programme": "HORIZON",
       "acronym": "SGA1-HE",
       "title": "COST: Europe's most empowering research programme Strengthening science and innovation through research networking",
       "topic": "Science & Society",
@@ -2384,6 +2433,7 @@
     },
     {
       "grant_id": "101112673",
+      "programme": "HORIZON",
       "acronym": "EITUM-BP23-25",
       "title": "EIT Urban Mobility Business Plan 2023-2025",
       "topic": "Transport & Aviation",
@@ -2419,6 +2469,7 @@
     },
     {
       "grant_id": "101132349",
+      "programme": "HORIZON",
       "acronym": "AGROECOLOGY",
       "title": "European partnership on accelerating farming systems transition – agroecology living labs and research infrastructures",
       "topic": "Food & Farming",
@@ -2479,6 +2530,7 @@
     },
     {
       "grant_id": "101259512",
+      "programme": "HORIZON",
       "acronym": "EP BrainHealth",
       "title": "EUROPEAN PARTNERSHIP FOR BRAIN HEALTH (EP BRAINHEALTH)",
       "topic": "Health & Medicine",
@@ -2543,6 +2595,7 @@
     },
     {
       "grant_id": "101069750",
+      "programme": "HORIZON",
       "acronym": "CETP",
       "title": "Clean Energy Transition Partnership",
       "topic": "Clean Energy",
@@ -2604,6 +2657,7 @@
     },
     {
       "grant_id": "101264271",
+      "programme": "HORIZON",
       "acronym": "BP26-28 EITCC",
       "title": "EITCC BP26-28",
       "topic": "Science & Society",
@@ -2641,6 +2695,7 @@
     },
     {
       "grant_id": "101270329",
+      "programme": "HORIZON",
       "acronym": "EIT HEI",
       "title": "EIT Higher Education Initiative - Scaling Europe’s Innovation Ecosystems",
       "topic": "Science & Society",
@@ -2677,6 +2732,7 @@
     },
     {
       "grant_id": "101112921",
+      "programme": "HORIZON",
       "acronym": "HORIZONEIT2022HEALTH",
       "title": "EIT Health Business Plan 2023-2025",
       "topic": "Health & Medicine",
@@ -2714,6 +2770,7 @@
     },
     {
       "grant_id": "101269771",
+      "programme": "HORIZON",
       "acronym": "EITFood BP26-28",
       "title": "EIT Food Business Plan 2026-2028",
       "topic": "Food & Farming",
@@ -2748,6 +2805,7 @@
     },
     {
       "grant_id": "101197135",
+      "programme": "HORIZON",
       "acronym": "SGA2",
       "title": "COST: Europe's most empowering research programme Strengthening science and innovation through research networking",
       "topic": "Science & Society",
@@ -2779,6 +2837,7 @@
     },
     {
       "grant_id": "101113259",
+      "programme": "HORIZON",
       "acronym": "EITM BP 2023-2025",
       "title": "EIT Manufacturing Business Plan 2023-2025",
       "topic": "Industry & Materials",
@@ -2818,6 +2877,7 @@
     },
     {
       "grant_id": "101052342",
+      "programme": "HORIZON",
       "acronym": "Biodiversa-plus",
       "title": "The European Biodiversity Partnership",
       "topic": "Climate & Nature",
@@ -2887,6 +2947,7 @@
     },
     {
       "grant_id": "101095426",
+      "programme": "HORIZON",
       "acronym": "ERA4Health",
       "title": "Fostering a European Research Area for Health Research",
       "topic": "Health & Medicine",
@@ -2944,6 +3005,7 @@
     },
     {
       "grant_id": "101202459",
+      "programme": "HORIZON",
       "acronym": "DARE SGA 1",
       "title": "Digital Autonomy for RISC-V in Europe (Specific Grant Agreement 1)",
       "topic": "Chips, AI & Cyber",
@@ -2989,6 +3051,7 @@
     },
     {
       "grant_id": "101137129",
+      "programme": "HORIZON",
       "acronym": "EP PerMed",
       "title": "European Partnership for Personalised Medicine",
       "topic": "Health & Medicine",
@@ -3048,6 +3111,7 @@
     },
     {
       "grant_id": "101102011",
+      "programme": "HORIZON",
       "acronym": "OFELIA",
       "title": "Open Fan for Environmental Low Impact of Aviation",
       "topic": "Transport & Aviation",
@@ -3089,6 +3153,7 @@
     },
     {
       "grant_id": "101256962",
+      "programme": "HORIZON",
       "acronym": "TAKE OFF",
       "title": "Technology And Knowledge for European Open Fan Flight",
       "topic": "Science & Society",
@@ -3128,6 +3193,7 @@
     },
     {
       "grant_id": "101183307",
+      "programme": "HORIZON",
       "acronym": "APECS-PL",
       "title": "Advanced Packaging and Heterogeneous Integration for Electronic Components and Systems Pilot Line",
       "topic": "Chips, AI & Cyber",
@@ -3166,6 +3232,7 @@
     },
     {
       "grant_id": "101095654",
+      "programme": "HORIZON",
       "acronym": "THCS",
       "title": "European Partnership on Transforming Health and Care Systems",
       "topic": "Health & Medicine",
@@ -3223,6 +3290,7 @@
     },
     {
       "grant_id": "101286492",
+      "programme": "HORIZON",
       "acronym": "RAMP",
       "title": "Raw Materials Partnership for the Green and Digital Transition",
       "topic": "Science & Society",
@@ -3285,6 +3353,7 @@
     },
     {
       "grant_id": "101213727",
+      "programme": "HORIZON",
       "acronym": "PIXEurope",
       "title": "Advanced Photonic Integrated Circuits Pilot Line for Europe",
       "topic": "Chips, AI & Cyber",
@@ -3326,6 +3395,7 @@
     },
     {
       "grant_id": "101121530",
+      "programme": "HORIZON",
       "acronym": "SGA-NZC",
       "title": "Specific Grant Agreement n°1 to Scale the Cities Mission Platform",
       "topic": "Climate & Nature",
@@ -3368,6 +3438,7 @@
     },
     {
       "grant_id": "101194278",
+      "programme": "HORIZON",
       "acronym": "GN5-2",
       "title": "GN5-2",
       "topic": "Science & Society",
@@ -3436,6 +3507,7 @@
     },
     {
       "grant_id": "101113035",
+      "programme": "HORIZON",
       "acronym": "HEI Initiative",
       "title": "HEI Initiative - Innovation Capacity Building for Higher Education",
       "topic": "Industry & Materials",
@@ -3474,6 +3546,7 @@
     },
     {
       "grant_id": "101252667",
+      "programme": "HORIZON",
       "acronym": "TURANDOT",
       "title": "TUning Risc-V to Automotive Needs & Different Other Themes",
       "topic": "Chips, AI & Cyber",
@@ -3516,6 +3589,7 @@
     },
     {
       "grant_id": "101102019",
+      "programme": "HORIZON",
       "acronym": "HYDEA",
       "title": "HYdrogen DEmonstrator for Aviation",
       "topic": "Clean Energy",
@@ -3555,6 +3629,7 @@
     },
     {
       "grant_id": "101069506",
+      "programme": "HORIZON",
       "acronym": "DUT",
       "title": "European Partnership Driving Urban Transitions",
       "topic": "Clean Energy",
@@ -3613,6 +3688,7 @@
     },
     {
       "grant_id": "101217154",
+      "programme": "HORIZON",
       "acronym": "OHAMR",
       "title": "European Partnership One Health AntiMicrobial Resistance",
       "topic": "Health & Medicine",
@@ -3673,6 +3749,7 @@
     },
     {
       "grant_id": "101297599",
+      "programme": "HORIZON",
       "acronym": "EURO-3C",
       "title": "EUROpean 3C Networks for Secure Telco-Cloud-Edge",
       "topic": "Chips, AI & Cyber",
@@ -3722,6 +3799,7 @@
     },
     {
       "grant_id": "101270585",
+      "programme": "HORIZON",
       "acronym": "EIT RM BP26-28",
       "title": "EIT RawMaterials Business Plan 2026-2028",
       "topic": "Science & Society",
@@ -3759,6 +3837,7 @@
     },
     {
       "grant_id": "101126531",
+      "programme": "HORIZON",
       "acronym": "CHIKVAX_CHIM",
       "title": "Late-stage clinical development of Chikungunya vaccines in endemic countries (CHIKV) and  Controlled Human Infection Models for SARS-CoV2 and...",
       "topic": "Health & Medicine",
@@ -3790,6 +3869,7 @@
     },
     {
       "grant_id": "101272463",
+      "programme": "HORIZON",
       "acronym": "FOREST",
       "title": "European Partnership for Forests, forestry, and the forest-based sector: Research and innovation for a Sustainable Transition (FOREST)",
       "topic": "Climate & Nature",
@@ -3848,6 +3928,7 @@
     },
     {
       "grant_id": "101256972",
+      "programme": "HORIZON",
       "acronym": "PHARES",
       "title": "Powerplant Hybrid Application for REegional Segment",
       "topic": "Transport & Aviation",
@@ -3886,6 +3967,7 @@
     },
     {
       "grant_id": "101269968",
+      "programme": "HORIZON",
       "acronym": "EIT Health 26-28",
       "title": "EIT Health Business Plan 2026-2028",
       "topic": "Health & Medicine",
@@ -3917,6 +3999,7 @@
     },
     {
       "grant_id": "101304744",
+      "programme": "HORIZON",
       "acronym": "RCH",
       "title": "European Partnership for Resilient Cultural Heritage",
       "topic": "Science & Society",
@@ -3977,6 +4060,7 @@
     },
     {
       "grant_id": "101256789",
+      "programme": "HORIZON",
       "acronym": "UNIFIED",
       "title": "Ultra Novel and Innovative Fully Integrated Engine Demonstrations",
       "topic": "Science & Society",
@@ -4013,6 +4097,7 @@
     },
     {
       "grant_id": "101226682",
+      "programme": "HORIZON",
       "acronym": "BE READY NOW",
       "title": "BE READY NOW - EUROPEAN PARTNERSHIP FOR PANDEMIC PREPAREDNESS",
       "topic": "Health & Medicine",
@@ -4070,6 +4155,7 @@
     },
     {
       "grant_id": "101136346",
+      "programme": "HORIZON",
       "acronym": "EUPAHW",
       "title": "European Partnership Animal health and Welfare",
       "topic": "Climate & Nature",
@@ -4124,6 +4210,7 @@
     },
     {
       "grant_id": "101060874",
+      "programme": "HORIZON",
       "acronym": "Water4All",
       "title": "Water4All – Water Security for the Planet",
       "topic": "Climate & Nature",
@@ -4187,6 +4274,7 @@
     },
     {
       "grant_id": "101156595",
+      "programme": "HORIZON",
       "acronym": "ERDERA",
       "title": "EUROPEAN RARE DISEASES RESEARCH ALLIANCE",
       "topic": "Health & Medicine",
@@ -4255,6 +4343,7 @@
     },
     {
       "grant_id": "101100680",
+      "programme": "HORIZON",
       "acronym": "GN5-1",
       "title": "GN5-1",
       "topic": "Science & Society",
@@ -4323,6 +4412,7 @@
     },
     {
       "grant_id": "101102001",
+      "programme": "HORIZON",
       "acronym": "FP2 - R2DATO",
       "title": "Europe’s Rail Flagship Project 2 - Rail to Digital automated up to autonomous train operation",
       "topic": "Chips, AI & Cyber",
@@ -4365,6 +4455,7 @@
     },
     {
       "grant_id": "101086379",
+      "programme": "HORIZON",
       "acronym": "SBEP",
       "title": "A climate neutral, sustainable and productive blue economy Partnership",
       "topic": "Climate & Nature",
@@ -4427,6 +4518,7 @@
     },
     {
       "grant_id": "101095874",
+      "programme": "HORIZON",
       "acronym": "InterOPERA",
       "title": "Enabling interoperability of multi-vendor HVDC grids",
       "topic": "Clean Energy",
@@ -4467,6 +4559,7 @@
     },
     {
       "grant_id": "101183211",
+      "programme": "HORIZON",
       "acronym": "WBGPilotLine",
       "title": "WBG Pilot Line",
       "topic": "Science & Society",
@@ -4504,6 +4597,7 @@
     },
     {
       "grant_id": "101102006",
+      "programme": "HORIZON",
       "acronym": "SWITCH",
       "title": "Sustainable Water-Injecting Turbofan Comprising Hybrid-electrics",
       "topic": "Transport & Aviation",
@@ -4545,6 +4639,7 @@
     },
     {
       "grant_id": "101112778",
+      "programme": "HORIZON",
       "acronym": "KIC SE BP2023- 2024",
       "title": "EIT InnoEnergy Business Plan 2023 - 2024",
       "topic": "Clean Energy",
@@ -4581,6 +4676,7 @@
     },
     {
       "grant_id": "101297140",
+      "programme": "HORIZON",
       "acronym": "QIA-Phase2",
       "title": "Quantum Internet Alliance - Phase2",
       "topic": "Chips, AI & Cyber",
@@ -4623,6 +4719,7 @@
     },
     {
       "grant_id": "101101966",
+      "programme": "HORIZON",
       "acronym": "FP3 - IAM4RAIL",
       "title": "Europe’s Rail Flagship Project 3 - Holistic and Integrated Asset Management for Europe’s RAIL System",
       "topic": "Transport & Aviation",
@@ -4665,6 +4762,7 @@
     },
     {
       "grant_id": "101101955",
+      "programme": "HORIZON",
       "acronym": "SMR ACAP",
       "title": "SMR aircraft architecture and technology integration project",
       "topic": "Transport & Aviation",
@@ -4705,6 +4803,7 @@
     },
     {
       "grant_id": "101299128",
+      "programme": "HORIZON",
       "acronym": "euroFMX",
       "title": "European TrUstworthy GeneRative AI & AutonOmisation Frontier Models for Manufacturing-X Competitiveness",
       "topic": "Chips, AI & Cyber",
@@ -4755,6 +4854,7 @@
     },
     {
       "grant_id": "101102013",
+      "programme": "HORIZON",
       "acronym": "HE-ART",
       "title": "Hybrid Electric propulsion system for regional AiRcrafT",
       "topic": "Transport & Aviation",
@@ -4794,6 +4894,7 @@
     },
     {
       "grant_id": "101102009",
+      "programme": "HORIZON",
       "acronym": "FP5 – TRANS4M-R",
       "title": "Europe’s Rail Flagship Project 5 - Transforming Europe’s Rail Freight",
       "topic": "Chips, AI & Cyber",
@@ -4838,6 +4939,7 @@
     },
     {
       "grant_id": "101298421",
+      "programme": "HORIZON",
       "acronym": "GRAIL",
       "title": "Generative Robotics & AI  for EU Industrial Leadership",
       "topic": "Chips, AI & Cyber",
@@ -4877,6 +4979,7 @@
     },
     {
       "grant_id": "101255537",
+      "programme": "HORIZON",
       "acronym": "OSYRYS",
       "title": "On-board SYstems Relevant for hYbridization of Regional aircraftS",
       "topic": "Clean Energy",
@@ -4916,6 +5019,7 @@
     },
     {
       "grant_id": "101139652",
+      "programme": "HORIZON",
       "acronym": "SGA2-NZC",
       "title": "SPECIFIC GRANT AGREEMENT N°2 TO SCALE THE CITIES MISSION PLATFORM",
       "topic": "Science & Society",
@@ -4957,6 +5061,7 @@
     },
     {
       "grant_id": "101082007",
+      "programme": "HORIZON",
       "acronym": "SALTO",
       "title": "reuSable strAtegic space Launcher Technologies & Operations",
       "topic": "Space & Satellites",
@@ -4999,6 +5104,7 @@
     },
     {
       "grant_id": "101101917",
+      "programme": "HORIZON",
       "acronym": "FP4 - Rail4EARTH",
       "title": "Europe’s Rail Flagship Project 4 - Sustainable and green rail systems",
       "topic": "Clean Energy",
@@ -5039,6 +5145,7 @@
     },
     {
       "grant_id": "101101974",
+      "programme": "HORIZON",
       "acronym": "UP Wing",
       "title": "Ultra Performance Wing",
       "topic": "Transport & Aviation",
@@ -5077,6 +5184,7 @@
     },
     {
       "grant_id": "101147319",
+      "programme": "HORIZON",
       "acronym": "EBRAINS 2.0",
       "title": "EBRAINS 2.0: A Research Infrastructure to Advance Neuroscience and Brain Health",
       "topic": "Health & Medicine",
@@ -5123,6 +5231,7 @@
     },
     {
       "grant_id": "101101973",
+      "programme": "HORIZON",
       "acronym": "FP1 - MOTIONAL",
       "title": "Europe’s Rail Flagship Project 1 - MObility managemenT multImodal envirOnment aNd digitAl enabLers",
       "topic": "Transport & Aviation",
@@ -5166,6 +5275,7 @@
     },
     {
       "grant_id": "101081290",
+      "programme": "HORIZON",
       "acronym": "RIFTVAX",
       "title": "Clinical development of Rift Valley fever vaccines in endemic regions",
       "topic": "Health & Medicine",
@@ -5197,6 +5307,7 @@
     },
     {
       "grant_id": "101255065",
+      "programme": "HORIZON",
       "acronym": "LEIA",
       "title": "Large scalE Integration demonstrator of hybrid electrical Architecture",
       "topic": "Transport & Aviation",
@@ -5238,6 +5349,7 @@
     },
     {
       "grant_id": "101167138",
+      "programme": "HORIZON",
       "acronym": "FILOVAX",
       "title": "Development of Broadly Protective Filovirus Vaccines",
       "topic": "Health & Medicine",
@@ -5269,6 +5381,7 @@
     },
     {
       "grant_id": "101101923",
+      "programme": "HORIZON",
       "acronym": "MSCA4Ukraine",
       "title": "MSCA4Ukraine",
       "topic": "Science & Society",
@@ -5304,6 +5417,7 @@
     },
     {
       "grant_id": "101256955",
+      "programme": "HORIZON",
       "acronym": "DEMETRA",
       "title": "Demonstrator of an Electrified Modern Efficient Transport Regional Aircraft",
       "topic": "Clean Energy",
@@ -5340,6 +5454,7 @@
     },
     {
       "grant_id": "101140559",
+      "programme": "HORIZON",
       "acronym": "FAME",
       "title": "Fuel cell propulsion system for Aircraft Megawatt Engines",
       "topic": "Health & Medicine",
@@ -5377,6 +5492,7 @@
     },
     {
       "grant_id": "101102007",
+      "programme": "HORIZON",
       "acronym": "HERA",
       "title": "Hybrid-Electric Regional Architecture",
       "topic": "Transport & Aviation",
@@ -5421,6 +5537,7 @@
     },
     {
       "grant_id": "101101961",
+      "programme": "HORIZON",
       "acronym": "HECATE",
       "title": "Hybrid ElectriC regional Aircraft distribution TEchnologies",
       "topic": "Chips, AI & Cyber",
@@ -5462,6 +5579,7 @@
     },
     {
       "grant_id": "101113245",
+      "programme": "HORIZON",
       "acronym": "EIT Digital BP",
       "title": "EIT Digital Sustainable Growth",
       "topic": "Science & Society",
@@ -5498,6 +5616,7 @@
     },
     {
       "grant_id": "101101967",
+      "programme": "HORIZON",
       "acronym": "NEWBORN",
       "title": "NExt generation high poWer fuel cells for airBORNe applications",
       "topic": "Health & Medicine",
@@ -5539,6 +5658,7 @@
     },
     {
       "grant_id": "101189797",
+      "programme": "HORIZON",
       "acronym": "2D-PL",
       "title": "2D-Pilot Line",
       "topic": "Chips, AI & Cyber",
@@ -5579,6 +5699,7 @@
     },
     {
       "grant_id": "101136361",
+      "programme": "HORIZON",
       "acronym": "FutureFoodS",
       "title": "European partnership for a sustainable Future of Food Systems",
       "topic": "Climate & Nature",
@@ -5638,6 +5759,7 @@
     },
     {
       "grant_id": "101166227",
+      "programme": "HORIZON",
       "acronym": "READI",
       "title": "REpresentative Clinical Research - ADvancing Inclusivity in Europe",
       "topic": "Health & Medicine",
@@ -5688,6 +5810,7 @@
     },
     {
       "grant_id": "101102020",
+      "programme": "HORIZON",
       "acronym": "AMBER",
       "title": "InnovAtive DeMonstrator for hyBrid-Electric Regional Application",
       "topic": "Health & Medicine",
@@ -5724,6 +5847,7 @@
     },
     {
       "grant_id": "101261829",
+      "programme": "HORIZON",
       "acronym": "SGA3-NZC",
       "title": "Specific Grant Agreement n°3 to the FPA to reinforce the operations of the Climate-Neutral and Smart Cities Mission Platform",
       "topic": "Climate & Nature",
@@ -5764,6 +5888,7 @@
     },
     {
       "grant_id": "101295156",
+      "programme": "HORIZON",
       "acronym": "FUTURA",
       "title": "Future Climate, Impact and Emission Pathways and Infrastructure: Informing Risk, Transitions and Responses for Assessment and Society",
       "topic": "Climate & Nature",
@@ -5808,6 +5933,7 @@
     },
     {
       "grant_id": "101197332",
+      "programme": "HORIZON",
       "acronym": "AgData",
       "title": "Agriculture of Data (AgData)",
       "topic": "Climate & Nature",
@@ -5860,6 +5986,7 @@
     },
     {
       "grant_id": "101101446",
+      "programme": "HORIZON",
       "acronym": "H2Accelerate TRUCKS",
       "title": "Large scale deployment project to accelerate the uptake of Hydrogen Trucks in Europe",
       "topic": "Clean Energy",
@@ -5902,6 +6029,7 @@
     },
     {
       "grant_id": "101215206",
+      "programme": "HORIZON",
       "acronym": "UNCAN-Connect",
       "title": "UNCAN-CONNECT: Decentralized Collaborative Network for Advancing Cancer Research and Innovation",
       "topic": "Health & Medicine",
@@ -5953,6 +6081,7 @@
     },
     {
       "grant_id": "101102004",
+      "programme": "HORIZON",
       "acronym": "HEAVEN",
       "title": "Hydrogen Engine Architecture Virtually Engineered Novelly",
       "topic": "Clean Energy",
@@ -5988,6 +6117,7 @@
     },
     {
       "grant_id": "101252959",
+      "programme": "HORIZON",
       "acronym": "LIGAND-AI",
       "title": "Protein-ligand data generation at scale to support computational hit finding and optimization",
       "topic": "Health & Medicine",
@@ -6029,6 +6159,7 @@
     },
     {
       "grant_id": "101140499",
+      "programme": "HORIZON",
       "acronym": "HEROPS",
       "title": "Hydrogen-Electric Zero Emission Propulsion System",
       "topic": "Health & Medicine",
@@ -6067,6 +6198,7 @@
     },
     {
       "grant_id": "101096691",
+      "programme": "HORIZON",
       "acronym": "HERCCULES",
       "title": "HERCCULES: HEROES IN SOUTHERN EUROPE TO DECARBONIZE INDUSTRY WITH CCUS",
       "topic": "Clean Energy",
@@ -6108,6 +6240,7 @@
     },
     {
       "grant_id": "101093942",
+      "programme": "HORIZON",
       "acronym": "P2R",
       "title": "Pathways2Resilience: Co-developing pathways towards Climate resilient regions in Europe",
       "topic": "Climate & Nature",
@@ -6148,6 +6281,7 @@
     },
     {
       "grant_id": "101061037",
+      "programme": "HORIZON",
       "acronym": "PIANOFORTE",
       "title": "Partnership for european research in radiation protection and detection of ionising radiation : towards a safer use and improved protection...",
       "topic": "Clean Energy",
@@ -6206,6 +6340,7 @@
     },
     {
       "grant_id": "101136217",
+      "programme": "HORIZON",
       "acronym": "COREU",
       "title": "CO2 ROUTES ACROSS EUROPE",
       "topic": "Clean Energy",
@@ -6249,6 +6384,7 @@
     },
     {
       "grant_id": "101253264",
+      "programme": "HORIZON",
       "acronym": "COMPASS",
       "title": "Cardio-Oncology Multidisciplinary Patient ASsistance Solution",
       "topic": "Health & Medicine",
@@ -6301,6 +6437,7 @@
     },
     {
       "grant_id": "101293545",
+      "programme": "HORIZON",
       "acronym": "MaterialsCommons",
       "title": "Federated Digital Infrastructure for European Advanced Materials Research and Development",
       "topic": "Chips, AI & Cyber",
@@ -6348,6 +6485,7 @@
     },
     {
       "grant_id": "101242896",
+      "programme": "HORIZON",
       "acronym": "HE23-24 TOP4",
       "title": "SST Sensors and Processing. Horizon Europe TOP4",
       "topic": "Science & Society",
@@ -6384,6 +6522,7 @@
     },
     {
       "grant_id": "101286541",
+      "programme": "HORIZON",
       "acronym": "HAVEN",
       "title": "Highly Automated and Virtualised ATS Platform for EN-route and TMA Operations",
       "topic": "Science & Society",
@@ -6423,6 +6562,7 @@
     },
     {
       "grant_id": "101135429",
+      "programme": "HORIZON",
       "acronym": "NGI0 Commons Fund",
       "title": "Create, mature and grow internet commons",
       "topic": "Chips, AI & Cyber",
@@ -6461,6 +6601,7 @@
     },
     {
       "grant_id": "101288834",
+      "programme": "HORIZON",
       "acronym": "ARTEMISA",
       "title": "Advancing platforms for en-Route and TMA to support incrEased autoMation, Interoperability and SustAinability",
       "topic": "Chips, AI & Cyber",
@@ -6499,6 +6640,7 @@
     },
     {
       "grant_id": "101175702",
+      "programme": "HORIZON",
       "acronym": "NET4EXA",
       "title": "Network for European Exascale Systems",
       "topic": "Science & Society",
@@ -6533,6 +6675,7 @@
     },
     {
       "grant_id": "101194232",
+      "programme": "HORIZON",
       "acronym": "ACT10",
       "title": "Advanced CMOS Technology for 10 A node",
       "topic": "Chips, AI & Cyber",
@@ -6572,6 +6715,7 @@
     },
     {
       "grant_id": "101082464",
+      "programme": "HORIZON",
       "acronym": "EROSS IOD",
       "title": "European Robotic Orbital Support Services In-Orbit Demonstration",
       "topic": "Space & Satellites",
@@ -6611,6 +6755,7 @@
     },
     {
       "grant_id": "101113078",
+      "programme": "HORIZON",
       "acronym": "Edu Cluster",
       "title": "BUSINESS PLAN 2023-2025 FOR THE CROSS-KIC STRATEGIC EDUCATION CLUSTER",
       "topic": "Science & Society",
@@ -6647,6 +6792,7 @@
     },
     {
       "grant_id": "101140567",
+      "programme": "HORIZON",
       "acronym": "HERFUSE",
       "title": "Hybrid-Electric Regional FUSelage & Empennages",
       "topic": "Transport & Aviation",
@@ -6686,6 +6832,7 @@
     },
     {
       "grant_id": "101270121",
+      "programme": "HORIZON",
       "acronym": "26-28 EntrEduSkills",
       "title": "Cross-KIC EIT Entrepreneurial Education and Skills 2026-2028",
       "topic": "Science & Society",
@@ -6720,6 +6867,7 @@
     },
     {
       "grant_id": "101102008",
+      "programme": "HORIZON",
       "acronym": "TheMa4HERA",
       "title": "Thermal Management for the Hybrid Electric Regional Aircraft",
       "topic": "Transport & Aviation",
@@ -6761,6 +6909,7 @@
     },
     {
       "grant_id": "101125120",
+      "programme": "HORIZON",
       "acronym": "HE_EUSST_SP_TOP4",
       "title": "SST Sensors and Processing. Horizon Europe TOP4",
       "topic": "Science & Society",
@@ -6806,6 +6955,7 @@
     },
     {
       "grant_id": "101114043",
+      "programme": "HORIZON",
       "acronym": "QSNP",
       "title": "Quantum Secure Networks Partnership",
       "topic": "Chips, AI & Cyber",
@@ -6850,6 +7000,7 @@
     },
     {
       "grant_id": "101286304",
+      "programme": "HORIZON",
       "acronym": "SUPREME 1",
       "title": "SUPERCONDUCTING EUROPEAN QUANTUM PILOT LINE",
       "topic": "Chips, AI & Cyber",
@@ -6888,6 +7039,7 @@
     },
     {
       "grant_id": "101295771",
+      "programme": "HORIZON",
       "acronym": "Adapt4EU",
       "title": "Accelerating Climate Resilience Pathways & Implementation of Adaptation Actions through Co-Creation & Next-Generation Services for Europe’s...",
       "topic": "Climate & Nature",
@@ -6926,6 +7078,7 @@
     },
     {
       "grant_id": "101112047",
+      "programme": "HORIZON",
       "acronym": "BalticSeaH2",
       "title": "Cross-border Hydrogen Valley around the Baltic Sea",
       "topic": "Clean Energy",
@@ -6966,6 +7119,7 @@
     },
     {
       "grant_id": "101129751",
+      "programme": "HORIZON",
       "acronym": "OSCARS",
       "title": "O.S.C.A.R.S. - Open Science Clusters’ Action for Research and Society",
       "topic": "Science & Society",
@@ -7009,6 +7163,7 @@
     },
     {
       "grant_id": "101214398",
+      "programme": "HORIZON",
       "acronym": "ELLIOT",
       "title": "European Large Open Multi-Modal Foundation Models For Robust Generalization On Arbitrary Data Streams",
       "topic": "Chips, AI & Cyber",
@@ -7053,6 +7208,7 @@
     },
     {
       "grant_id": "101111927",
+      "programme": "HORIZON",
       "acronym": "NAHV",
       "title": "NORTH ADRIATIC HYDROGEN VALLEY",
       "topic": "Clean Energy",
@@ -7088,6 +7244,7 @@
     },
     {
       "grant_id": "101215427",
+      "programme": "HORIZON",
       "acronym": "EQUIP-G",
       "title": "EQUIP-G - European QUantum Infrastructure Project for Gravimetry",
       "topic": "Chips, AI & Cyber",
@@ -7129,6 +7286,7 @@
     },
     {
       "grant_id": "101291743",
+      "programme": "HORIZON",
       "acronym": "Q-PLANET SGA1",
       "title": "Quantum Pilot Line for production of Advanced chips for Neutral atom European Technologies - Specific Agreement 1",
       "topic": "Chips, AI & Cyber",
@@ -7170,6 +7328,7 @@
     },
     {
       "grant_id": "101288915",
+      "programme": "HORIZON",
       "acronym": "CHAMP-ION SGA1",
       "title": "CHAMPIONING A EUROPEAN ADVANCED MANUFACTURING PILOT LINE OF ION-TRAPS, SPECIFIC GRANT AGREEMENT 1",
       "topic": "Chips, AI & Cyber",
@@ -7206,6 +7365,7 @@
     },
     {
       "grant_id": "101291215",
+      "programme": "HORIZON",
       "acronym": "DIREQT",
       "title": "Diamond for Industry REady Quantum Technologies",
       "topic": "Chips, AI & Cyber",
@@ -7249,6 +7409,7 @@
     },
     {
       "grant_id": "101213369",
+      "programme": "HORIZON",
       "acronym": "DVPS",
       "title": "Diversibus Viis Plurima Solvo",
       "topic": "Chips, AI & Cyber",
@@ -7288,6 +7449,7 @@
     },
     {
       "grant_id": "101174557",
+      "programme": "HORIZON",
       "acronym": "QLSI2",
       "title": "Initiative for european Semiconductor-based Large-scale Quantum computer",
       "topic": "Chips, AI & Cyber",
@@ -7328,6 +7490,7 @@
     },
     {
       "grant_id": "101111948",
+      "programme": "HORIZON",
       "acronym": "14AMI",
       "title": "14 Angstroms Module Integration",
       "topic": "Chips, AI & Cyber",
@@ -7366,6 +7529,7 @@
     },
     {
       "grant_id": "101093968",
+      "programme": "HORIZON",
       "acronym": "RESIST",
       "title": "Regions for climate change resilience through Innovation, Science and Technology",
       "topic": "Climate & Nature",
@@ -7410,6 +7574,7 @@
     },
     {
       "grant_id": "101291189",
+      "programme": "HORIZON",
       "acronym": "P4Q",
       "title": "Photonics for Quantum Pilot Line",
       "topic": "Chips, AI & Cyber",
@@ -7452,6 +7617,7 @@
     },
     {
       "grant_id": "101194170",
+      "programme": "HORIZON",
       "acronym": "STARLight",
       "title": "300mm Silicon Technology for Applications Relying on Light with Photonics Devices",
       "topic": "Chips, AI & Cyber",
@@ -7493,6 +7659,7 @@
     },
     {
       "grant_id": "101288553",
+      "programme": "HORIZON",
       "acronym": "SPINS SGA1",
       "title": "Semiconductor Pilot line for Industrial quantum NanoSystems",
       "topic": "Chips, AI & Cyber",
@@ -7532,6 +7699,7 @@
     },
     {
       "grant_id": "101139666",
+      "programme": "HORIZON",
       "acronym": "MOBILITIES FOR EU",
       "title": "New MOBility solutions for clImate neutraLity in EU cITIES",
       "topic": "Chips, AI & Cyber",
@@ -7571,6 +7739,7 @@
     },
     {
       "grant_id": "101139678",
+      "programme": "HORIZON",
       "acronym": "metaCCAZE",
       "title": "Flexibly adapted MetaInnovations, use cases, collaborative business and governance models to accelerate deployment of smart and shared Zero...",
       "topic": "Transport & Aviation",
@@ -7614,6 +7783,7 @@
     },
     {
       "grant_id": "101194172",
+      "programme": "HORIZON",
       "acronym": "NeAIxt",
       "title": "Next Generation of edge AI crossing technology fields",
       "topic": "Chips, AI & Cyber",
@@ -7658,6 +7828,7 @@
     },
     {
       "grant_id": "101097296",
+      "programme": "HORIZON",
       "acronym": "HICONNECTS",
       "title": "Heterogeneous Integration for Connectivity and Sustainability",
       "topic": "Health & Medicine",
@@ -7703,6 +7874,7 @@
     },
     {
       "grant_id": "101093873",
+      "programme": "HORIZON",
       "acronym": "R4C",
       "title": "Regions4Climate",
       "topic": "Science & Society",
@@ -7746,6 +7918,7 @@
     },
     {
       "grant_id": "101112053",
+      "programme": "HORIZON",
       "acronym": "IMAGIO",
       "title": "IMAGING AND ADVANCED GUIDANCE FOR WORKFLOW OPTIMIZATION IN INTERVENTIONAL ONCOLOGY",
       "topic": "Science & Society",
@@ -7787,6 +7960,7 @@
     },
     {
       "grant_id": "101077587",
+      "programme": "HORIZON",
       "acronym": "ULTIMO",
       "title": "ULTIMO - Advancing Sustainable User-centric Mobility with Automated Vehicles",
       "topic": "Transport & Aviation",
@@ -7827,6 +8001,7 @@
     },
     {
       "grant_id": "101102140",
+      "programme": "HORIZON",
       "acronym": "QIA-Phase1",
       "title": "Quantum Internet Alliance - Phase1",
       "topic": "Chips, AI & Cyber",
@@ -7866,6 +8041,7 @@
     },
     {
       "grant_id": "101157364",
+      "programme": "HORIZON",
       "acronym": "ECHOES",
       "title": "European Cloud for Heritage OpEn Science",
       "topic": "Chips, AI & Cyber",
@@ -7913,6 +8089,7 @@
     },
     {
       "grant_id": "101298858",
+      "programme": "HORIZON",
       "acronym": "EIT Digital 2026-27",
       "title": "EIT Digital 2026-2027 MoC Activities",
       "topic": "Science & Society",
@@ -7947,6 +8124,7 @@
     },
     {
       "grant_id": "101139972",
+      "programme": "HORIZON",
       "acronym": "10ACe",
       "title": "10 Angstrom CMOS exploration",
       "topic": "Chips, AI & Cyber",
@@ -7987,6 +8165,7 @@
     },
     {
       "grant_id": "101139785",
+      "programme": "HORIZON",
       "acronym": "SOIL",
       "title": "Solidify the European FDSOI Ecosystem Accelerating its Industrial Deployment",
       "topic": "Chips, AI & Cyber",
@@ -8026,6 +8205,7 @@
     },
     {
       "grant_id": "101253085",
+      "programme": "HORIZON",
       "acronym": "SEISMIC",
       "title": "SEamless Integration of image guidance to break down the barrierS and enhance the efficiency of Minimally Invasive and hybrid neurosurgical Care.",
       "topic": "Health & Medicine",
@@ -8065,6 +8245,7 @@
     },
     {
       "grant_id": "101251281",
+      "programme": "HORIZON",
       "acronym": "PFAROS",
       "title": "Driving Sustainable Innovation to Minimise PFAS in European Healthcare",
       "topic": "Health & Medicine",
@@ -8111,6 +8292,7 @@
     },
     {
       "grant_id": "101101978",
+      "programme": "HORIZON",
       "acronym": "FASTER-H2",
       "title": "Fuselage, Rear Fuselage and Empennage with Cabin and Cargo Architecture Solution validation and Technologies for H2 integration",
       "topic": "Clean Energy",
@@ -8150,6 +8332,7 @@
     },
     {
       "grant_id": "101092153",
+      "programme": "HORIZON",
       "acronym": "H2GLASS",
       "title": "advancing Hydrogen (H2) technologies and smart production systems TO decarbonise the GLass and Aluminium SectorS",
       "topic": "Clean Energy",
@@ -8189,6 +8372,7 @@
     },
     {
       "grant_id": "101095856",
+      "programme": "HORIZON",
       "acronym": "ZEFES",
       "title": "Zero Emission flexible vehicle platforms with modular powertrains serving the long-haul Freight Eco System",
       "topic": "Transport & Aviation",
@@ -8233,6 +8417,7 @@
     },
     {
       "grant_id": "101189589",
+      "programme": "HORIZON",
       "acronym": "O-CEI",
       "title": "Open CloudEdgeIoT Platform Uptake in Large Scale Cross-Domain Pilots",
       "topic": "Chips, AI & Cyber",
@@ -8282,6 +8467,7 @@
     },
     {
       "grant_id": "101112135",
+      "programme": "HORIZON",
       "acronym": "IDERHA",
       "title": "Integration of heterogeneous Data and Evidence towards Regulatory and HTA Acceptance",
       "topic": "Health & Medicine",
@@ -8324,6 +8510,7 @@
     },
     {
       "grant_id": "101076810",
+      "programme": "HORIZON",
       "acronym": "MODI",
       "title": "A leap towards SAE L4 automated driving features",
       "topic": "Transport & Aviation",
@@ -8362,6 +8549,7 @@
     },
     {
       "grant_id": "101139788",
+      "programme": "HORIZON",
       "acronym": "FastLane",
       "title": "Boosting the European Value Chain for Sustainable Power Electronics",
       "topic": "Science & Society",
@@ -8399,6 +8587,7 @@
     },
     {
       "grant_id": "101095759",
+      "programme": "HORIZON",
       "acronym": "Hexa-X-II",
       "title": "A holistic flagship towards the 6G network platform and system, to inspire digital transformation, for the world to act together in meeting...",
       "topic": "Chips, AI & Cyber",
@@ -8444,6 +8633,7 @@
     },
     {
       "grant_id": "101057619",
+      "programme": "HORIZON",
       "acronym": "REPO4EU",
       "title": "Precision drug REPurpOsing For EUrope and the world",
       "topic": "Health & Medicine",
@@ -8484,6 +8674,7 @@
     },
     {
       "grant_id": "101194187",
+      "programme": "HORIZON",
       "acronym": "E2PACKMAN",
       "title": "European Consortium for Accelerating Innovations in Electronic Packaging Manufacturing",
       "topic": "Science & Society",
@@ -8528,6 +8719,7 @@
     },
     {
       "grant_id": "101252572",
+      "programme": "HORIZON",
       "acronym": "Moore4Power",
       "title": "More than Moore for Disruptive Innovations in Power Electronics",
       "topic": "Science & Society",
@@ -8573,6 +8765,7 @@
     },
     {
       "grant_id": "101095882",
+      "programme": "HORIZON",
       "acronym": "EBRT2030",
       "title": "European Bus Rapid Transit of 2030: electrified, automated, connected",
       "topic": "Transport & Aviation",
@@ -8617,6 +8810,7 @@
     },
     {
       "grant_id": "101113277",
+      "programme": "HORIZON",
       "acronym": "EIT-CKIC BP2023-2024",
       "title": "EIT Climate-KIC Business Plan 2023-2024",
       "topic": "Climate & Nature",
@@ -8648,6 +8842,7 @@
     },
     {
       "grant_id": "101057442",
+      "programme": "HORIZON",
       "acronym": "REMEDi4ALL",
       "title": "BUILDING A SUSTAINABLE EUROPEAN INNOVATION PLATFORM TO ENHANCE THE REPURPOSING OF MEDICINES FOR ALL",
       "topic": "Health & Medicine",
@@ -8690,6 +8885,7 @@
     },
     {
       "grant_id": "101189819",
+      "programme": "HORIZON",
       "acronym": "COP-PILOT",
       "title": "Collaborative Open Platform for PILOTing services across energing smart IoT and Edge computing environments",
       "topic": "Chips, AI & Cyber",
@@ -8732,6 +8928,7 @@
     },
     {
       "grant_id": "101096772",
+      "programme": "HORIZON",
       "acronym": "14ACMOS",
       "title": "14 Anstrom CMOS IC technology",
       "topic": "Chips, AI & Cyber",
@@ -8770,6 +8967,7 @@
     },
     {
       "grant_id": "101102010",
+      "programme": "HORIZON",
       "acronym": "HERWINGT",
       "title": "Hybrid Electric Regional Wing Integration Novel Green Technologies - HERWINGT",
       "topic": "Science & Society",
@@ -8810,6 +9008,7 @@
     },
     {
       "grant_id": "101060212",
+      "programme": "HORIZON",
       "acronym": "Climate Farm Demo",
       "title": "A EUROPEAN-WIDE NETWORK OF PILOT FARMERS IMPLEMENTING AND DEMONSTRATING CLIMATE SMART SOLUTIONS FOR A CARBON NEUTRAL EUROPE",
       "topic": "Climate & Nature",
@@ -8867,6 +9066,7 @@
     },
     {
       "grant_id": "101288499",
+      "programme": "HORIZON",
       "acronym": "NOMAD",
       "title": "Next-Gen Service Oriented Modular ATM Development for Enroute & TMA​",
       "topic": "Science & Society",
@@ -8905,6 +9105,7 @@
     },
     {
       "grant_id": "101234399",
+      "programme": "HORIZON",
       "acronym": "BSC AI Factory",
       "title": "Artificial Intelligence-oriented supercomputing service environment",
       "topic": "Chips, AI & Cyber",
@@ -8939,6 +9140,7 @@
     },
     {
       "grant_id": "101046133",
+      "programme": "HORIZON",
       "acronym": "ISIDORe",
       "title": "Integrated Services for Infectious Disease Outbreak Research",
       "topic": "Health & Medicine",
@@ -9001,6 +9203,7 @@
     },
     {
       "grant_id": "101159520",
+      "programme": "HORIZON",
       "acronym": "EIT CC - BP2024-2025",
       "title": "EIT Culture & Creativity Business Plan 2024-2025",
       "topic": "Climate & Nature",
@@ -9038,6 +9241,7 @@
     },
     {
       "grant_id": "101140638",
+      "programme": "HORIZON",
       "acronym": "TROPHY",
       "title": "Technological Research On Propulsion by HYdrogen",
       "topic": "Transport & Aviation",
@@ -9076,6 +9280,7 @@
     },
     {
       "grant_id": "101253010",
+      "programme": "HORIZON",
       "acronym": "ACCESS AD",
       "title": "Advancing Clinical Care and Equity through Scalable Solutions in Alzheimer’s Disease diagnosis and treatment",
       "topic": "Health & Medicine",
@@ -9119,6 +9324,7 @@
     },
     {
       "grant_id": "101101999",
+      "programme": "HORIZON",
       "acronym": "CONCERTO",
       "title": "Construction Of Novel CERTification methOds and means of compliance for disruptive technologies",
       "topic": "Clean Energy",
@@ -9160,6 +9366,7 @@
     },
     {
       "grant_id": "101291992",
+      "programme": "HORIZON",
       "acronym": "RENEWCHEM",
       "title": "First of a kind industrial facility for bio-based long-chain alcohols",
       "topic": "Industry & Materials",
@@ -9195,6 +9402,7 @@
     },
     {
       "grant_id": "101111899",
+      "programme": "HORIZON",
       "acronym": "HOPE",
       "title": "Hydrogen Offshore Production for Europe",
       "topic": "Clean Energy",
@@ -9231,6 +9439,7 @@
     },
     {
       "grant_id": "101252788",
+      "programme": "HORIZON",
       "acronym": "CHASSIS",
       "title": "Chiplet-based Hardware Architectures for Software-defined Vehicles",
       "topic": "Chips, AI & Cyber",
@@ -9268,6 +9477,7 @@
     },
     {
       "grant_id": "101239031",
+      "programme": "HORIZON",
       "acronym": "LUMI-IQ",
       "title": "LUMI AI Factory - Advanced experimental AI-optimised quantum based platform",
       "topic": "Chips, AI & Cyber",
@@ -9302,6 +9512,7 @@
     },
     {
       "grant_id": "101104445",
+      "programme": "HORIZON",
       "acronym": "UASEEDs",
       "title": "SEEDS OF BRAVERY: supporting Ukraine’s tech start-up scene and bringing it closer to the EU",
       "topic": "Science & Society",
@@ -9346,6 +9557,7 @@
     },
     {
       "grant_id": "101166718",
+      "programme": "HORIZON",
       "acronym": "EURAD-2",
       "title": "European Partnership on Radioactive Waste Management - 2",
       "topic": "Clean Energy",
@@ -9404,6 +9616,7 @@
     },
     {
       "grant_id": "101165375",
+      "programme": "HORIZON",
       "acronym": "CONNECT-NM",
       "title": "Coordination of the European Research Community on Nuclear Materials for Energy Innovation",
       "topic": "Clean Energy",
@@ -9458,6 +9671,7 @@
     },
     {
       "grant_id": "101292918",
+      "programme": "HORIZON",
       "acronym": "PACE",
       "title": "POTATO JUICE TO FATTY ACIDS FOR NEW BIO-BASED VALUE-CHAINS IN EUROPE",
       "topic": "Climate & Nature",
@@ -9495,6 +9709,7 @@
     },
     {
       "grant_id": "101136119",
+      "programme": "HORIZON",
       "acronym": "TwinEU",
       "title": "Digital Twin for Europe",
       "topic": "Clean Energy",
@@ -9540,6 +9755,7 @@
     },
     {
       "grant_id": "101214076",
+      "programme": "HORIZON",
       "acronym": "CERISEA",
       "title": "Competitive production of HMF and derivatives for an Eco-designed and Resilient Industry towards Sustainable European Autonomy",
       "topic": "Food & Farming",
@@ -9575,6 +9791,7 @@
     },
     {
       "grant_id": "101093864",
+      "programme": "HORIZON",
       "acronym": "CLIMAAX",
       "title": "CLIMAte risk and vulnerability Assessment framework and toolboX",
       "topic": "Climate & Nature",
@@ -9617,6 +9834,7 @@
     },
     {
       "grant_id": "101113946",
+      "programme": "HORIZON",
       "acronym": "OpenSuperQPlus100",
       "title": "Open Superconducting Quantum Computers (OpenSuperQPlus)",
       "topic": "Chips, AI & Cyber",
@@ -9658,6 +9876,7 @@
     },
     {
       "grant_id": "101137586",
+      "programme": "HORIZON",
       "acronym": "IMAGHyNE",
       "title": "IMAGHYNE: INVESTMENT TO MAXIMISE THE AMBITION FOR GREEN HYDROGEN IN EUROPE",
       "topic": "Clean Energy",
@@ -9693,6 +9912,7 @@
     },
     {
       "grant_id": "101268805",
+      "programme": "HORIZON",
       "acronym": "EIT INNOBC",
       "title": "INNOVATION AND BUSINESS CREATION XKIC 2026-2028",
       "topic": "Chips, AI & Cyber",
@@ -9727,6 +9947,7 @@
     },
     {
       "grant_id": "101192356",
+      "programme": "HORIZON",
       "acronym": "HI2 Valley",
       "title": "Hydrogen Industrial Inland Valley",
       "topic": "Clean Energy",
@@ -9770,6 +9991,7 @@
     },
     {
       "grant_id": "101137892",
+      "programme": "HORIZON",
       "acronym": "FrHyGe",
       "title": "Full qualification in France of large-scale HYdrogen underground storage and replication from Germany to all European countries",
       "topic": "Clean Energy",
@@ -9804,6 +10026,7 @@
     },
     {
       "grant_id": "101178059",
+      "programme": "HORIZON",
       "acronym": "Theseus",
       "title": "A First of a kind Hub for circularity demonstrator for Attica and peripheral regions",
       "topic": "Science & Society",
@@ -9843,6 +10066,7 @@
     },
     {
       "grant_id": "101095904",
+      "programme": "HORIZON",
       "acronym": "UPPER",
       "title": "UNLEASHING THE POTENTIAL OF PUBLIC TRANSPORT IN EUROPE",
       "topic": "Transport & Aviation",
@@ -9883,6 +10107,7 @@
     },
     {
       "grant_id": "101178798",
+      "programme": "HORIZON",
       "acronym": "United Circles",
       "title": "UNITED CIRCLES: Networked industrial-urban symbiosis value chain demonstrators for biomaterials, C&DW, circular water loops & WWTPs, driven...",
       "topic": "Climate & Nature",
@@ -9928,6 +10153,7 @@
     },
     {
       "grant_id": "101136376",
+      "programme": "HORIZON",
       "acronym": "SmILE",
       "title": "Smart Implants for Life Enrichment",
       "topic": "Health & Medicine",
@@ -9969,6 +10195,7 @@
     },
     {
       "grant_id": "101251448",
+      "programme": "HORIZON",
       "acronym": "LtA",
       "title": "Lighter Than Aire Hydrogen Valley",
       "topic": "Clean Energy",
@@ -10002,6 +10229,7 @@
     },
     {
       "grant_id": "101096571",
+      "programme": "HORIZON",
       "acronym": "ASCEND",
       "title": "Accelerate poSitive Clean ENergy Districts",
       "topic": "Clean Energy",
@@ -10046,6 +10274,7 @@
     },
     {
       "grant_id": "101101409",
+      "programme": "HORIZON",
       "acronym": "BRAVA",
       "title": "Breakthrough Fuel Cell Technologies for Aviation",
       "topic": "Health & Medicine",
@@ -10081,6 +10310,7 @@
     },
     {
       "grant_id": "101114305",
+      "programme": "HORIZON",
       "acronym": "Millenion-SGA1",
       "title": "Modular Industrial Large-scaLE quaNtum computing with trapped IONs, phase 1",
       "topic": "Chips, AI & Cyber",
@@ -10117,6 +10347,7 @@
     },
     {
       "grant_id": "101135156",
+      "programme": "HORIZON",
       "acronym": "ENLIGHTEN-ED",
       "title": "European iNitiative for Low cost, Innovative and Green High Thrust ENgine - Engine Demonstration",
       "topic": "Space & Satellites",
@@ -10153,6 +10384,7 @@
     },
     {
       "grant_id": "101136139",
+      "programme": "HORIZON",
       "acronym": "CRETE VALLEY",
       "title": "Crete Renewable Energy Valley",
       "topic": "Clean Energy",
@@ -10196,6 +10428,7 @@
     },
     {
       "grant_id": "101192848",
+      "programme": "HORIZON",
       "acronym": "FULL-MAP",
       "title": "FULLy integrated, autonomous & chemistry agnostic Materials Acceleration Platform for sustainable batteries",
       "topic": "Clean Energy",
@@ -10241,6 +10474,7 @@
     },
     {
       "grant_id": "101140627",
+      "programme": "HORIZON",
       "acronym": "COMPANION",
       "title": "COMmon Platform and Advanced INstrumentation ReadIness for ultra efficient propulsion demonstratiON",
       "topic": "Transport & Aviation",
@@ -10277,6 +10511,7 @@
     },
     {
       "grant_id": "101138473",
+      "programme": "HORIZON",
       "acronym": "IS2H4C",
       "title": "Sustainable Circular Economy Transition: From Industrial Symbiosis to Hubs for Circularity",
       "topic": "Clean Energy",
@@ -10316,6 +10551,7 @@
     },
     {
       "grant_id": "101214206",
+      "programme": "HORIZON",
       "acronym": "RUNFASTER4EU",
       "title": "RUNFASTER4EU- Flagship demonstRation of Bio-based valUe chaiNs For vAloriSaTion of sustAinable oil cropS for marketable applications",
       "topic": "Clean Energy",
@@ -10356,6 +10592,7 @@
     },
     {
       "grant_id": "101251367",
+      "programme": "HORIZON",
       "acronym": "HiWhyV",
       "title": "High Coast to West Coast Hydrogen Valley",
       "topic": "Clean Energy",
@@ -10392,6 +10629,7 @@
     },
     {
       "grant_id": "101137798",
+      "programme": "HORIZON",
       "acronym": "EUH2STARS",
       "title": "European Underground H2 STorAge Reference System",
       "topic": "Clean Energy",
@@ -10427,6 +10665,7 @@
     },
     {
       "grant_id": "101136211",
+      "programme": "HORIZON",
       "acronym": "REFORMERS",
       "title": "Regional Ecosystems FOR Multiple-Energy Resilient Systems",
       "topic": "Clean Energy",
@@ -10467,6 +10706,7 @@
     },
     {
       "grant_id": "101096753",
+      "programme": "HORIZON",
       "acronym": "NEUTRALPATH",
       "title": "Pathway towards Climate-Neutrality through low risky and fully replicable Positive Clean Energy Districts",
       "topic": "Clean Energy",
@@ -10504,6 +10744,7 @@
     },
     {
       "grant_id": "101192495",
+      "programme": "HORIZON",
       "acronym": "CyLH2Valley",
       "title": "Unlocking the Castilla y León region potential to establish a clean Hydrogen Valley and Economy",
       "topic": "Clean Energy",
@@ -10542,6 +10783,7 @@
     },
     {
       "grant_id": "101112731",
+      "programme": "HORIZON",
       "acronym": "CARDIMED",
       "title": "Climate Adaptation and Resilience Demonstrated In the MEDiterranean region",
       "topic": "Clean Energy",
@@ -10585,6 +10827,7 @@
     },
     {
       "grant_id": "101102000",
+      "programme": "HORIZON",
       "acronym": "CAVENDISH",
       "title": "Consortium for the AdVent of aero-Engine Demonstration and aircraft Integration Strategy with Hydrogen",
       "topic": "Clean Energy",
@@ -10622,6 +10865,7 @@
     },
     {
       "grant_id": "101136122",
+      "programme": "HORIZON",
       "acronym": "Eastern Lights",
       "title": "Development of CO2 transport and storage demo project in Eastern Europe - Eastern Lights",
       "topic": "Clean Energy",
@@ -10660,6 +10904,7 @@
     },
     {
       "grant_id": "101075609",
+      "programme": "HORIZON",
       "acronym": "GSEU",
       "title": "A Geological Service for Europe",
       "topic": "Clean Energy",
@@ -10725,6 +10970,7 @@
     },
     {
       "grant_id": "101138494",
+      "programme": "HORIZON",
       "acronym": "HURRICANE",
       "title": "Sector-coupling hub for circular use of thermal and industrial waste",
       "topic": "Climate & Nature",
@@ -10760,6 +11006,7 @@
     },
     {
       "grant_id": "101113131",
+      "programme": "HORIZON",
       "acronym": "EIT_XKIC_ShS",
       "title": "EIT Cross-KIC Shared Services",
       "topic": "Science & Society",
@@ -10797,6 +11044,7 @@
     },
     {
       "grant_id": "101182917",
+      "programme": "HORIZON",
       "acronym": "PCP WISE",
       "title": "THE CUSTOMISATION/PRE-OPERATIONALISATION OF WATER MANAGEMENT INNOVATIONS FROM SPACE FOR EUROPEAN CLIMATE RESILIENCE",
       "topic": "Climate & Nature",
@@ -10836,6 +11084,7 @@
     },
     {
       "grant_id": "101113983",
+      "programme": "HORIZON",
       "acronym": "Qu-Pilot",
       "title": "Experimental production capabilities for quantum technologies in Europe",
       "topic": "Chips, AI & Cyber",
@@ -10875,6 +11124,7 @@
     },
     {
       "grant_id": "101269286",
+      "programme": "HORIZON",
       "acronym": "NATICA",
       "title": "Next-Generation ATS Platform for Innovative, Climate-Conscious, and Secure Air Traffic Management",
       "topic": "Chips, AI & Cyber",
@@ -10916,6 +11166,7 @@
     },
     {
       "grant_id": "101172728",
+      "programme": "HORIZON",
       "acronym": "POWER-Farm EU",
       "title": "Proving Offshore Wave EneRgy Farms in Europe",
       "topic": "Clean Energy",
@@ -10950,6 +11201,7 @@
     },
     {
       "grant_id": "101172888",
+      "programme": "HORIZON",
       "acronym": "ONDEP",
       "title": "ONdas DE Peniche",
       "topic": "Clean Energy",
@@ -10990,6 +11242,7 @@
     },
     {
       "grant_id": "101287639",
+      "programme": "HORIZON",
       "acronym": "ATMOSPHER",
       "title": "ATM OPERATIONS ON SERVICE PLATFORM FOR HARMONISED INTEROPERABILITY",
       "topic": "Science & Society",
@@ -11036,6 +11289,7 @@
     },
     {
       "grant_id": "101299092",
+      "programme": "HORIZON",
       "acronym": "EIT InnoEnergy 2627",
       "title": "EIT InnoEnergy 2026 - 2027",
       "topic": "Clean Energy",
@@ -11071,6 +11325,7 @@
     },
     {
       "grant_id": "101113901",
+      "programme": "HORIZON",
       "acronym": "Qu-Test",
       "title": "Qu-Test",
       "topic": "Chips, AI & Cyber",
@@ -11111,6 +11366,7 @@
     },
     {
       "grant_id": "101194245",
+      "programme": "HORIZON",
       "acronym": "Shift2SDV",
       "title": "Shift2SDV - a common Software development framework and hardware independent microservice-oriented middleware architecture for the stepwise...",
       "topic": "Chips, AI & Cyber",
@@ -11156,6 +11412,7 @@
     },
     {
       "grant_id": "101194371",
+      "programme": "HORIZON",
       "acronym": "Rigoletto",
       "title": "RISC-V GENERATION OF  HIGH PERFORMANCE AUTOMOTIVE PROCESSORS AND COMPUTING PLATFORMS",
       "topic": "Chips, AI & Cyber",
@@ -11202,6 +11459,7 @@
     },
     {
       "grant_id": "101096256",
+      "programme": "HORIZON",
       "acronym": "SHIFT",
       "title": "Sustainable tecHnologies enablIng Future Telecommunication applications",
       "topic": "Science & Society",
@@ -11240,6 +11498,7 @@
     },
     {
       "grant_id": "101146542",
+      "programme": "HORIZON",
       "acronym": "SYNERGIES",
       "title": "Real and synthetic scenarios generated for the development, training, virtual testing and validation of CCAM systems",
       "topic": "Transport & Aviation",
@@ -11282,6 +11541,7 @@
     },
     {
       "grant_id": "101084179",
+      "programme": "HORIZON",
       "acronym": "ClimateSmartAdvisors",
       "title": "ClimateSmartAdvisors: Connecting and mobilizing the EU agricultural advisory community to support the transition to Climate Smart Farming",
       "topic": "Climate & Nature",
@@ -11339,6 +11599,7 @@
     },
     {
       "grant_id": "101096387",
+      "programme": "HORIZON",
       "acronym": "PowerizeD",
       "title": "Digitalization of Power Electronic Applications within Key Technology Value Chains",
       "topic": "Science & Society",
@@ -11382,6 +11643,7 @@
     },
     {
       "grant_id": "101249073",
+      "programme": "HORIZON",
       "acronym": "MTBVAC-AVANTE",
       "title": "Advancing a Vaccine for Adolescent/Adult and Neonatal TB Epidemic",
       "topic": "Science & Society",
@@ -11418,6 +11680,7 @@
     },
     {
       "grant_id": "101058032",
+      "programme": "HORIZON",
       "acronym": "Plastics2Olefins",
       "title": "Recycling plastic waste into high-value materials- Closing the Loop",
       "topic": "Climate & Nature",
@@ -11455,6 +11718,7 @@
     },
     {
       "grant_id": "101234208",
+      "programme": "HORIZON",
       "acronym": "LAIF Service Center",
       "title": "LUMI AI Factory - Service Center",
       "topic": "Chips, AI & Cyber",
@@ -11491,6 +11755,7 @@
     },
     {
       "grant_id": "101096028",
+      "programme": "HORIZON",
       "acronym": "EMPOWER",
       "title": "Eco-operated, Modular, highly efficient, and flexible multi-POWERtrain for long-haul heavy-duty vehicles",
       "topic": "Transport & Aviation",
@@ -11528,6 +11793,7 @@
     },
     {
       "grant_id": "101136216",
+      "programme": "HORIZON",
       "acronym": "HEDGE-IoT",
       "title": "Holistic Approach towards Empowerment of the DiGitalization of the Energy Ecosystem through adoption of IoT solutions",
       "topic": "Clean Energy",
@@ -11571,6 +11837,7 @@
     },
     {
       "grant_id": "101058657",
+      "programme": "HORIZON",
       "acronym": "FLEX4FACT",
       "title": "Industrial Cluster FLEXibility platform for sustainable FACTories to reduce CO2 emissions and to enable the Energy Transition",
       "topic": "Clean Energy",
@@ -11606,6 +11873,7 @@
     },
     {
       "grant_id": "101112089",
+      "programme": "HORIZON",
       "acronym": "AIMS5.0",
       "title": "Artificial Intelligence in Manufacturing leading to Sustainability and Industry5.0",
       "topic": "Chips, AI & Cyber",
@@ -11648,6 +11916,7 @@
     },
     {
       "grant_id": "101096566",
+      "programme": "HORIZON",
       "acronym": "PUSH-IT",
       "title": "Piloting Underground Storage of Heat In geoThermal reservoirs",
       "topic": "Clean Energy",
@@ -11685,6 +11954,7 @@
     },
     {
       "grant_id": "101136128",
+      "programme": "HORIZON",
       "acronym": "ODEON",
       "title": "federated data and intelligence Orchestration & sharing for the Digital Energy transitiON",
       "topic": "Clean Energy",
@@ -11728,6 +11998,7 @@
     },
     {
       "grant_id": "101251667",
+      "programme": "HORIZON",
       "acronym": "NORHyWAY",
       "title": "Unveiling Mid-Norway Hydrogen Valley",
       "topic": "Clean Energy",
@@ -11764,6 +12035,7 @@
     },
     {
       "grant_id": "101137146",
+      "programme": "HORIZON",
       "acronym": "STAGE",
       "title": "An Integrated Life-Course Approach for Person-Centred Solutions and Care for Ageing with Multi-morbidity in the European Regions - STAGE;...",
       "topic": "Health & Medicine",
@@ -11805,6 +12077,7 @@
     },
     {
       "grant_id": "101112220",
+      "programme": "HORIZON",
       "acronym": "EPHYRA",
       "title": "Establishing European Production of Hydrogen from RenewAble energy and integration into an industrial environment",
       "topic": "Clean Energy",
@@ -11842,6 +12115,7 @@
     },
     {
       "grant_id": "101091456",
+      "programme": "HORIZON",
       "acronym": "HyInHeat",
       "title": "Hydrogen technologies for decarbonization of industrial heating processes",
       "topic": "Clean Energy",
@@ -11884,6 +12158,7 @@
     },
     {
       "grant_id": "101112066",
+      "programme": "HORIZON",
       "acronym": "GUIDE.MRD",
       "title": "GUIding multi-moDal thErapies against MRD by liquid biopsies -  GUIDE.MRD",
       "topic": "Health & Medicine",
@@ -11927,6 +12202,7 @@
     },
     {
       "grant_id": "101295429",
+      "programme": "HORIZON",
       "acronym": "ClimaaxNext",
       "title": "A Community Model Connecting Science, Policy, and Practice in Local and Regional Climate Risk Assessments",
       "topic": "Climate & Nature",
@@ -11964,6 +12240,7 @@
     },
     {
       "grant_id": "101137301",
+      "programme": "HORIZON",
       "acronym": "COMFORTAGE",
       "title": "Prediction, Monitoring and Personalized Recommendations for Prevention and Relief of Dementia and Frailty",
       "topic": "Health & Medicine",
@@ -12006,6 +12283,7 @@
     },
     {
       "grant_id": "101082326",
+      "programme": "HORIZON",
       "acronym": "ENLIGHTEN",
       "title": "European iNitiative for Low cost, Innovative & Green High Thrust ENgine",
       "topic": "Space & Satellites",
@@ -12044,6 +12322,7 @@
     },
     {
       "grant_id": "101112737",
+      "programme": "HORIZON",
       "acronym": "ARCADIA",
       "title": "TrAnsformative climate ResilienCe by nAture-baseD solutions in the contInentAl bio-geographical region",
       "topic": "Climate & Nature",
@@ -12083,6 +12362,7 @@
     },
     {
       "grant_id": "101296508",
+      "programme": "HORIZON",
       "acronym": "EPRIME",
       "title": "European Platform for Robotic In-orbit Modular Experimentation",
       "topic": "Space & Satellites",
@@ -12121,6 +12401,7 @@
     },
     {
       "grant_id": "101112836",
+      "programme": "HORIZON",
       "acronym": "NBRACER",
       "title": "Nature Based Solutions for Atlantic Regional Climate Resilience",
       "topic": "Climate & Nature",
@@ -12159,6 +12440,7 @@
     },
     {
       "grant_id": "101177725",
+      "programme": "HORIZON",
       "acronym": "EMPHATICAL",
       "title": "Efficient Methanol from Pumped Heat and Calcium Looping",
       "topic": "Climate & Nature",
@@ -12200,6 +12482,7 @@
     },
     {
       "grant_id": "101059492",
+      "programme": "HORIZON",
       "acronym": "BGE",
       "title": "Biodiversity Genomics Europe",
       "topic": "Climate & Nature",
@@ -12251,6 +12534,7 @@
     },
     {
       "grant_id": "101139789",
+      "programme": "HORIZON",
       "acronym": "HAL4SDV",
       "title": "Hardware Abstraction Layer for a European Software Defined Vehicle approach",
       "topic": "Chips, AI & Cyber",
@@ -12294,6 +12578,7 @@
     },
     {
       "grant_id": "101156304",
+      "programme": "HORIZON",
       "acronym": "PROACT EU-Response",
       "title": "A European Proactive Adaptive Clinical Trials Network within EU-Response",
       "topic": "Health & Medicine",
@@ -12334,6 +12619,7 @@
     },
     {
       "grant_id": "101296177",
+      "programme": "HORIZON",
       "acronym": "Shared Services",
       "title": "Cross-KIC-SharedServices 2026-2028",
       "topic": "Science & Society",
@@ -12370,6 +12656,7 @@
     },
     {
       "grant_id": "101081775",
+      "programme": "HORIZON",
       "acronym": "CARIOQA-PMP",
       "title": "Cold Atom Rubidium Interferometer in Orbit for Quantum Accelerometry – Pathfinder Mission Preparation",
       "topic": "Space & Satellites",
@@ -12405,6 +12692,7 @@
     },
     {
       "grant_id": "101157359",
+      "programme": "HORIZON",
       "acronym": "CIRCLE",
       "title": "Circular Initiative for Recycling and waste Conversion into Lactate Extracts",
       "topic": "Food & Farming",
@@ -12445,6 +12733,7 @@
     },
     {
       "grant_id": "101289094",
+      "programme": "HORIZON",
       "acronym": "AIRIS",
       "title": "Mechanism-Informed Multimodal Generative AI for Causal and Dynamical Modelling in Biomedical Research",
       "topic": "Health & Medicine",
@@ -12486,6 +12775,7 @@
     },
     {
       "grant_id": "101112972",
+      "programme": "HORIZON",
       "acronym": "DesirMED",
       "title": "Demonstration and mainstrEaming of nature-based Solutions for clImate Resilient transformation in the MEDiterranean",
       "topic": "Climate & Nature",
@@ -12526,6 +12816,7 @@
     },
     {
       "grant_id": "101157635",
+      "programme": "HORIZON",
       "acronym": "TERRIFIC",
       "title": "NEXT GENERATION CIRCULAR BIOBASED FLAGSHIP PACKAGING: A CATALYST FOR THE GREEN TRANSITION",
       "topic": "Food & Farming",
@@ -12565,6 +12856,7 @@
     },
     {
       "grant_id": "101270107",
+      "programme": "HORIZON",
       "acronym": "26-28 XKIC RII",
       "title": "26-28 XKIC Regional Innovation Internationalisation (RII)",
       "topic": "Science & Society",
@@ -12602,6 +12894,7 @@
     },
     {
       "grant_id": "101092257",
+      "programme": "HORIZON",
       "acronym": "THREADING-CO2",
       "title": "VALORISATION OF CO2 WASTE STREAMS INTO POLYESTER FOR A SUSTAINABLE CIRCULAR TEXTILE INDUSTRY",
       "topic": "Climate & Nature",
@@ -12639,6 +12932,7 @@
     },
     {
       "grant_id": "101287214",
+      "programme": "HORIZON",
       "acronym": "AIM-SAFE",
       "title": "A Multi-Agent Framework for Safe, Specialised, and Adaptive Clinical Reasoning",
       "topic": "Health & Medicine",
@@ -12683,6 +12977,7 @@
     },
     {
       "grant_id": "101084409",
+      "programme": "HORIZON",
       "acronym": "WHEEL",
       "title": "Wind Hybrid Evolution for Low-Carbon Solutions",
       "topic": "Clean Energy",
@@ -12720,6 +13015,7 @@
     },
     {
       "grant_id": "101157583",
+      "programme": "HORIZON",
       "acronym": "WOODCELL",
       "title": "WOOD RESIDUES DERIVED MICROCRYSTALLINE CELLULOSE FOR SUSTAINABLE MATERIALS",
       "topic": "Clean Energy",
@@ -12757,6 +13053,7 @@
     },
     {
       "grant_id": "101096598",
+      "programme": "HORIZON",
       "acronym": "ESCALATE",
       "title": "Powering EU Net Zero Future by Escalating Zero Emission HDVs and Logistic Intelligence",
       "topic": "Transport & Aviation",
@@ -12800,6 +13097,7 @@
     },
     {
       "grant_id": "101113690",
+      "programme": "HORIZON",
       "acronym": "PASQuanS2.1",
       "title": "Programmable Atomic Large-scale Quantum Simulation 2 - SGA1",
       "topic": "Chips, AI & Cyber",
@@ -12838,6 +13136,7 @@
     },
     {
       "grant_id": "101194250",
+      "programme": "HORIZON",
       "acronym": "HiPower 5.0",
       "title": "Leading edge Semiconductor, Integration, and Control System Technologies for highly compact and smart eDrive Components towards more...",
       "topic": "Chips, AI & Cyber",
@@ -12879,6 +13178,7 @@
     },
     {
       "grant_id": "101177590",
+      "programme": "HORIZON",
       "acronym": "SEANERGYS",
       "title": "Software for Efficient and Energy-Aware Supercomputers",
       "topic": "Clean Energy",
@@ -12916,6 +13216,7 @@
     },
     {
       "grant_id": "101286662",
+      "programme": "HORIZON",
       "acronym": "HENIPROTECT",
       "title": "EU-HENIpavirus PROTECTion via inhaled antibody solution",
       "topic": "Health & Medicine",
@@ -12954,6 +13255,7 @@
     },
     {
       "grant_id": "101191922",
+      "programme": "HORIZON",
       "acronym": "EXAELIA",
       "title": "EXperimental Aircraft for European Leadership In Aviation",
       "topic": "Transport & Aviation",
@@ -12997,6 +13299,7 @@
     },
     {
       "grant_id": "101295861",
+      "programme": "HORIZON",
       "acronym": "Isla Bonita",
       "title": "Beautiful island: Supporting Managing Authorities to Restore the Oceans and Waters on Islands",
       "topic": "Science & Society",
@@ -13043,6 +13346,7 @@
     },
     {
       "grant_id": "101058174",
+      "programme": "HORIZON",
       "acronym": "TRINEFLEX",
       "title": "Transformation of energy intensive process industries through integration of energy, process, and feedstock flexibility",
       "topic": "Clean Energy",
@@ -13082,6 +13386,7 @@
     },
     {
       "grant_id": "101165889",
+      "programme": "HORIZON",
       "acronym": "PharmEco",
       "title": "Advancing Safe and Sustainable by design Practices in Pharmaceutical Manufacturing",
       "topic": "Health & Medicine",
@@ -13126,6 +13431,7 @@
     },
     {
       "grant_id": "101177493",
+      "programme": "HORIZON",
       "acronym": "REMHub",
       "title": "Rare earth and magnets hub for a resilient Europe",
       "topic": "Science & Society",
@@ -13162,6 +13468,7 @@
     },
     {
       "grant_id": "101178444",
+      "programme": "HORIZON",
       "acronym": "PERMANET",
       "title": "PERmanent MAgnet Network for the European Transition",
       "topic": "Industry & Materials",
@@ -13205,6 +13512,7 @@
     },
     {
       "grant_id": "101084300",
+      "programme": "HORIZON",
       "acronym": "NEXTFLOAT",
       "title": "Next Generation Integrated Floating Wind Optimized for Deep Waters",
       "topic": "Clean Energy",
@@ -13244,6 +13552,7 @@
     },
     {
       "grant_id": "101194414",
+      "programme": "HORIZON",
       "acronym": "MOSAIC",
       "title": "A MOSAIC OF ESSENTIAL ELECTRONIC COMPONENTS AND SYSTEMS (ECS) FOR OUR AUTOMATED DIGITAL FUTURE IN INDUSTRY AND MOBILITY",
       "topic": "Space & Satellites",
@@ -13289,6 +13598,7 @@
     },
     {
       "grant_id": "101111890",
+      "programme": "HORIZON",
       "acronym": "ALL2GaN",
       "title": "Affordable smart GaN IC solutions as enabler of greener applications",
       "topic": "Clean Energy",
@@ -13331,6 +13641,7 @@
     },
     {
       "grant_id": "101345821",
+      "programme": "HORIZON",
       "acronym": "PROSPECT-MRI",
       "title": "Prostate Cancer Diagnostics with Patient-Centred MRI and AI Imaging Governance",
       "topic": "Health & Medicine",
@@ -13368,6 +13679,7 @@
     },
     {
       "grant_id": "101287711",
+      "programme": "HORIZON",
       "acronym": "ResPECT",
       "title": "Generative AI Assistant – A Paradigm Shift in Burden Assessment for Cancer and Mental Health Care",
       "topic": "Health & Medicine",
@@ -13410,6 +13722,7 @@
     },
     {
       "grant_id": "101096803",
+      "programme": "HORIZON",
       "acronym": "Flex2Energy",
       "title": "Automated Manufacturing Production Line for Integrated Printed Organic Photovoltaics",
       "topic": "Clean Energy",
@@ -13448,6 +13761,7 @@
     },
     {
       "grant_id": "101289070",
+      "programme": "HORIZON",
       "acronym": "P-PEAKS UTI",
       "title": "Personalized-Phage Against E. Coli with IV Antibiotic to Knockout Stable Biofilms in Urinary Tract Infections",
       "topic": "Health & Medicine",
@@ -13490,6 +13804,7 @@
     },
     {
       "grant_id": "101084323",
+      "programme": "HORIZON",
       "acronym": "BLOW",
       "title": "Black sea fLoating Offshore Wind",
       "topic": "Clean Energy",
@@ -13531,6 +13846,7 @@
     },
     {
       "grant_id": "101084321",
+      "programme": "HORIZON",
       "acronym": "INFINITE",
       "title": "INnovative oFfshore wInd techNologies In deep waTErs",
       "topic": "Clean Energy",
@@ -13568,6 +13884,7 @@
     },
     {
       "grant_id": "101270147",
+      "programme": "HORIZON",
       "acronym": "FUTURE",
       "title": "FACILITIES FOR UNIFIED NEXT-GENERATION WIND TUNNEL TESTING AND RESEARCH IN EUROPE",
       "topic": "Transport & Aviation",
@@ -13607,6 +13924,7 @@
     },
     {
       "grant_id": "101101962",
+      "programme": "HORIZON",
       "acronym": "FP6 - FutuRe",
       "title": "Europe’s Rail Flagship Project 6 - Delivering Innovative rail services to revitalise capillary lines and Regional rail services",
       "topic": "Transport & Aviation",
@@ -13648,6 +13966,7 @@
     },
     {
       "grant_id": "101059915",
+      "programme": "HORIZON",
       "acronym": "BIOcean5D",
       "title": "MARINE BIODIVERSITY ASSESSMENT AND PREDICTION ACROSS SPATIAL, TEMPORAL AND HUMAN SCALES",
       "topic": "Climate & Nature",
@@ -13689,6 +14008,7 @@
     },
     {
       "grant_id": "101184070",
+      "programme": "HORIZON",
       "acronym": "P2F",
       "title": "PAST TO FUTURE: TOWARDS FULLY PALEO-INFORMED FUTURE CLIMATE PROJECTIONS",
       "topic": "Climate & Nature",
@@ -13729,6 +14049,7 @@
     },
     {
       "grant_id": "101295884",
+      "programme": "HORIZON",
       "acronym": "REMEDIES 5.0",
       "title": "Integrated and People-Centred Waterfront Restoration for a Resilient European Blue Economy",
       "topic": "Climate & Nature",
@@ -13774,6 +14095,7 @@
     },
     {
       "grant_id": "101045989",
+      "programme": "HORIZON",
       "acronym": "VERDI",
       "title": "SARS-coV2 variants Evaluation in pRegnancy and paeDIatrics cohorts",
       "topic": "Health & Medicine",
@@ -13822,6 +14144,7 @@
     },
     {
       "grant_id": "101249063",
+      "programme": "HORIZON",
       "acronym": "ACT-CHIK",
       "title": "Accelerating Clinical Trials for CHIKungunya Vaccine in Africa",
       "topic": "Health & Medicine",
@@ -13859,6 +14182,7 @@
     },
     {
       "grant_id": "101095947",
+      "programme": "HORIZON",
       "acronym": "TRISTAN",
       "title": "Together for RISc-V Technology and ApplicatioNs",
       "topic": "Chips, AI & Cyber",
@@ -13901,6 +14225,7 @@
     },
     {
       "grant_id": "101287159",
+      "programme": "HORIZON",
       "acronym": "REPhRAME",
       "title": "REcurrent urinary tract infection: Efficacy and safety of PHage theRapy and Microbiota transfEr",
       "topic": "Health & Medicine",
@@ -13939,6 +14264,7 @@
     },
     {
       "grant_id": "101253160",
+      "programme": "HORIZON",
       "acronym": "EXIT-CVD",
       "title": "EXIT-CVD",
       "topic": "Health & Medicine",
@@ -13986,6 +14312,7 @@
     },
     {
       "grant_id": "101194780",
+      "programme": "HORIZON",
       "acronym": "INTERCEPT",
       "title": "Verification and validation of a biomarker panel that identifies individuals at high risk to develop Crohn’s disease allowing INTERCEPTION of...",
       "topic": "Health & Medicine",
@@ -14032,6 +14359,7 @@
     },
     {
       "grant_id": "101112876",
+      "programme": "HORIZON",
       "acronym": "MountResilience",
       "title": "Accelerating transformative climate adaptation for higher resilience in European mountain regions",
       "topic": "Climate & Nature",
@@ -14074,6 +14402,7 @@
     },
     {
       "grant_id": "101219389",
+      "programme": "HORIZON",
       "acronym": "CitiesAtHeart",
       "title": "Cities@Heart: City-based Strategies for improving Cardiovascular Health in Europe",
       "topic": "Health & Medicine",
@@ -14117,6 +14446,7 @@
     },
     {
       "grant_id": "101248866",
+      "programme": "HORIZON",
       "acronym": "SPOTLIGHT",
       "title": "Establishing Safety, Potent Immunity & Optimal Tuberculosis Vaccine Dose of H107eV/CAF®10b Including in adolescents and adults in high burden...",
       "topic": "Health & Medicine",
@@ -14152,6 +14482,7 @@
     },
     {
       "grant_id": "101058540",
+      "programme": "HORIZON",
       "acronym": "PLASTICE",
       "title": "New technologies to integrate PLASTIC waste in the Circular Economy",
       "topic": "Climate & Nature",
@@ -14190,6 +14521,7 @@
     },
     {
       "grant_id": "101288304",
+      "programme": "HORIZON",
       "acronym": "ECHoS",
       "title": "Establishing Cancer Mission Hubs: beyond Networks and Synergies",
       "topic": "Health & Medicine",
@@ -14250,6 +14582,7 @@
     },
     {
       "grant_id": "101112859",
+      "programme": "HORIZON",
       "acronym": "NATALIE",
       "title": "Accelerating and mainstreaming transformative NATure-bAsed solutions to enhance resiLIEence to climate change for diverse bio-geographical...",
       "topic": "Chips, AI & Cyber",
@@ -14293,6 +14626,7 @@
     },
     {
       "grant_id": "101075416",
+      "programme": "HORIZON",
       "acronym": "CaLby2030",
       "title": "CALCIUM LOOPING TO CAPTURE CO2 FROM INDUSTRIAL PROCESSES BY 2030",
       "topic": "Clean Energy",
@@ -14333,6 +14667,7 @@
     },
     {
       "grant_id": "101060382",
+      "programme": "HORIZON",
       "acronym": "EU-FarmBook",
       "title": "EU-FarmBook: supporting knowledge exchange between all AKIS actors in the European Union",
       "topic": "Climate & Nature",
@@ -14381,6 +14716,7 @@
     },
     {
       "grant_id": "101060102",
+      "programme": "HORIZON",
       "acronym": "GIMM-CARE",
       "title": "GIMM-CARE: BOOSTING CLINICAL RESEARCH FOR THE BENEFIT OF SOCIETY",
       "topic": "Health & Medicine",
@@ -14413,6 +14749,7 @@
     },
     {
       "grant_id": "101212998",
+      "programme": "HORIZON",
       "acronym": "QuantERA III",
       "title": "QUANTERA III RIA: COFUND IN QUANTUM TECHNOLOGIES",
       "topic": "Chips, AI & Cyber",
@@ -14473,6 +14810,7 @@
     },
     {
       "grant_id": "101250506",
+      "programme": "HORIZON",
       "acronym": "CENNA",
       "title": "Center of Excellence in Nature-Based Solutions and Technologies for Protected Areas",
       "topic": "Climate & Nature",
@@ -14506,6 +14844,7 @@
     },
     {
       "grant_id": "101268687",
+      "programme": "HORIZON",
       "acronym": "Women TechEU 2 EIC",
       "title": "Women TechEU 2 EIC",
       "topic": "Science & Society",
@@ -14556,6 +14895,7 @@
     },
     {
       "grant_id": "101086099",
+      "programme": "HORIZON",
       "acronym": "GN5-IC1",
       "title": "GÉANT Horizon Europe GN5-IC1",
       "topic": "Science & Society",
@@ -14596,6 +14936,7 @@
     },
     {
       "grant_id": "101133528",
+      "programme": "HORIZON",
       "acronym": "Women TechEU",
       "title": "Women Tech Europe Support Scheme",
       "topic": "Science & Society",
@@ -14634,6 +14975,7 @@
     },
     {
       "grant_id": "101250265",
+      "programme": "HORIZON",
       "acronym": "QuRAK",
       "title": "QuRAK Center of Excellence- Quantum Research and Applied Knowledge",
       "topic": "Chips, AI & Cyber",
@@ -14667,6 +15009,7 @@
     },
     {
       "grant_id": "101234269",
+      "programme": "HORIZON",
       "acronym": "Pharos",
       "title": "Pharos: The Greek AI Factory for accelerating AI innovation",
       "topic": "Chips, AI & Cyber",
@@ -14698,6 +15041,7 @@
     },
     {
       "grant_id": "101250339",
+      "programme": "HORIZON",
       "acronym": "ACRE",
       "title": "Agrifood Climate Resilience Excellence Centre",
       "topic": "Health & Medicine",
@@ -14730,6 +15074,7 @@
     },
     {
       "grant_id": "101060011",
+      "programme": "HORIZON",
       "acronym": "TeamPerMed",
       "title": "CENTRE FOR DATA ENRICHED MEDICINE (TEAMPERMED)",
       "topic": "Health & Medicine",
@@ -14763,6 +15108,7 @@
     },
     {
       "grant_id": "101250540",
+      "programme": "HORIZON",
       "acronym": "NOVA_i4SF",
       "title": "NOVA INSTITUTE FOR A SUSTAINABLE FUTURE",
       "topic": "Climate & Nature",
@@ -14795,6 +15141,7 @@
     },
     {
       "grant_id": "101250094",
+      "programme": "HORIZON",
       "acronym": "SPACE-Crete",
       "title": "Cretan Center of Excellence in Emerging Space Technologies",
       "topic": "Chips, AI & Cyber",
@@ -14828,6 +15175,7 @@
     },
     {
       "grant_id": "101250286",
+      "programme": "HORIZON",
       "acronym": "APOLLO CoE",
       "title": "EXTENDED REALITY TECHNOLOGIES RESEARCH AND TRAINING IN HEALTHCARE: APOLLO CENTRE OF EXCELLENCE (CoE)",
       "topic": "Chips, AI & Cyber",
@@ -14861,6 +15209,7 @@
     },
     {
       "grant_id": "101250351",
+      "programme": "HORIZON",
       "acronym": "i3S-HEALTH",
       "title": "Teaming to Drive the Future of Genomic Medicine",
       "topic": "Science & Society",
@@ -14893,6 +15242,7 @@
     },
     {
       "grant_id": "101234224",
+      "programme": "HORIZON",
       "acronym": "IT4LIA",
       "title": "Italy for Artificial Intelligence",
       "topic": "Chips, AI & Cyber",
@@ -14924,6 +15274,7 @@
     },
     {
       "grant_id": "101250418",
+      "programme": "HORIZON",
       "acronym": "UAlgTec Heritage",
       "title": "UAlgTec Heritage Center of Excellence",
       "topic": "Science & Society",
@@ -14957,6 +15308,7 @@
     },
     {
       "grant_id": "101136375",
+      "programme": "HORIZON",
       "acronym": "P4Health",
       "title": "Centre of Excellence for Precise Phenotyping and BioDataBanking",
       "topic": "Chips, AI & Cyber",
@@ -14990,6 +15342,7 @@
     },
     {
       "grant_id": "101136568",
+      "programme": "HORIZON",
       "acronym": "HERON",
       "title": "HERON Center of Excellence in Robotics",
       "topic": "Health & Medicine",
@@ -15023,6 +15376,7 @@
     },
     {
       "grant_id": "101137080",
+      "programme": "HORIZON",
       "acronym": "Astrocent Plus",
       "title": "Astrocent Plus -- Particle Astrophysics Science and Technology Centre",
       "topic": "Chips, AI & Cyber",
@@ -15058,6 +15412,7 @@
     },
     {
       "grant_id": "101250553",
+      "programme": "HORIZON",
       "acronym": "RAPTOR-HF",
       "title": "RAPid TranslatiOnal Research - Heart Failure",
       "topic": "Health & Medicine",
@@ -15091,6 +15446,7 @@
     },
     {
       "grant_id": "101059898",
+      "programme": "HORIZON",
       "acronym": "PHAETHON",
       "title": "PHAETHON Research and Innovation Centre of Excellence for Intelligent, Efficient and Sustainable Energy Solutions",
       "topic": "Clean Energy",
@@ -15124,6 +15480,7 @@
     },
     {
       "grant_id": "101136570",
+      "programme": "HORIZON",
       "acronym": "TRIO-VI CoE",
       "title": "Translational Research and Innovation in Ophthalmology Vision - Centre of Excellence",
       "topic": "Health & Medicine",
@@ -15157,6 +15514,7 @@
     },
     {
       "grant_id": "101253078",
+      "programme": "HORIZON",
       "acronym": "AI-AT",
       "title": "Application for an AI Factory in Austria",
       "topic": "Chips, AI & Cyber",
@@ -15188,6 +15546,7 @@
     },
     {
       "grant_id": "101178351",
+      "programme": "HORIZON",
       "acronym": "StreamSTEP",
       "title": "Streamlining the optimisation of Sustainable Thermal Energy systems and Prototype technologies in process industries",
       "topic": "Clean Energy",
@@ -15227,6 +15586,7 @@
     },
     {
       "grant_id": "101075602",
+      "programme": "HORIZON",
       "acronym": "SCARLET",
       "title": "Superconducting cables for sustainable energy transition",
       "topic": "Clean Energy",
@@ -15264,6 +15624,7 @@
     },
     {
       "grant_id": "101250607",
+      "programme": "HORIZON",
       "acronym": "JARVIS",
       "title": "JUPITER Advanced Research Vehicle for Inference Services",
       "topic": "Transport & Aviation",
@@ -15295,6 +15656,7 @@
     },
     {
       "grant_id": "101059788",
+      "programme": "HORIZON",
       "acronym": "CREATIC",
       "title": "Central European Advanced Therapy and Immunotherapy Centre",
       "topic": "Science & Society",
@@ -15328,6 +15690,7 @@
     },
     {
       "grant_id": "101138392",
+      "programme": "HORIZON",
       "acronym": "ELECTRA",
       "title": "Electrification of high temperature and flexible technologies for transforming cement, lime and pulp industry",
       "topic": "Industry & Materials",
@@ -15367,6 +15730,7 @@
     },
     {
       "grant_id": "101239095",
+      "programme": "HORIZON",
       "acronym": "CORESPACES",
       "title": "COdesign urban REalm & dynamic Spaces management for cognitive & socially connected cities",
       "topic": "Space & Satellites",
@@ -15412,6 +15776,7 @@
     },
     {
       "grant_id": "101190695",
+      "programme": "HORIZON",
       "acronym": "MVC-2G",
       "title": "Optimising a Deployable High Efficacy Multi-Stage Vaccine for Plasmodium falciparum Malaria: 2nd Generation Malaria Vaccine Consortium",
       "topic": "Science & Society",
@@ -15450,6 +15815,7 @@
     },
     {
       "grant_id": "101136607",
+      "programme": "HORIZON",
       "acronym": "CLARA",
       "title": "Center for Artificial Intelligence and Quantum Computing in System Brain Research",
       "topic": "Health & Medicine",
@@ -15483,6 +15849,7 @@
     },
     {
       "grant_id": "101189537",
+      "programme": "HORIZON",
       "acronym": "PHACTORY",
       "title": "PhotonHub Factory for Next-Generation Photonics Innovation Support: Boosting European Industrial Competitiveness and securing Technological...",
       "topic": "Chips, AI & Cyber",
@@ -15528,6 +15895,7 @@
     },
     {
       "grant_id": "101250275",
+      "programme": "HORIZON",
       "acronym": "CECROP",
       "title": "Centre of Excellence for Crop Protection Applications",
       "topic": "Chips, AI & Cyber",
@@ -15561,6 +15929,7 @@
     },
     {
       "grant_id": "101235705",
+      "programme": "HORIZON",
       "acronym": "ATLANTIC",
       "title": "Advancing Technological Leap in the Area of floating offshore wind turbines Needed for a Transition to Innovative Clusters of green energy",
       "topic": "Clean Energy",
@@ -15597,6 +15966,7 @@
     },
     {
       "grant_id": "101187992",
+      "programme": "HORIZON",
       "acronym": "TerraDT",
       "title": "Digital Twin of Earth system for Cryosphere, Land surface and related interactions",
       "topic": "Chips, AI & Cyber",
@@ -15637,6 +16007,7 @@
     },
     {
       "grant_id": "101056723",
+      "programme": "HORIZON",
       "acronym": "SHIP-AH2OY",
       "title": "Development and demonstration of zero-emission propulsion technology on board ships using green hydrogen from liquid organic hydrogen carrier...",
       "topic": "Transport & Aviation",
@@ -15674,6 +16045,7 @@
     },
     {
       "grant_id": "101136349",
+      "programme": "HORIZON",
       "acronym": "MARBLE",
       "title": "Centre of Excellence in Maritime Robotics and Technologies for Sustainable Blue Economy",
       "topic": "Transport & Aviation",
@@ -15707,6 +16079,7 @@
     },
     {
       "grant_id": "101250385",
+      "programme": "HORIZON",
       "acronym": "THERA-BALT",
       "title": "Competence Center for Theranostics and Radiopharmaceutical Excellence in the Baltic Region",
       "topic": "Clean Energy",
@@ -15739,6 +16112,7 @@
     },
     {
       "grant_id": "101136692",
+      "programme": "HORIZON",
       "acronym": "H2START",
       "title": "Green Innovations in Hydrogen for Sustainable Energy Transition",
       "topic": "Health & Medicine",
@@ -15771,6 +16145,7 @@
     },
     {
       "grant_id": "101156116",
+      "programme": "HORIZON",
       "acronym": "SpongeWorks",
       "title": "Co-creating and Upscaling Sponge Landscapes by Working with Natural Water Retention and Sustainable Management",
       "topic": "Climate & Nature",
@@ -15807,6 +16182,7 @@
     },
     {
       "grant_id": "101136903",
+      "programme": "HORIZON",
       "acronym": "INESCTEC.OCEAN",
       "title": "Centre of Excellence in Ocean Research and Engineering",
       "topic": "Climate & Nature",
@@ -15839,6 +16215,7 @@
     },
     {
       "grant_id": "101101358",
+      "programme": "HORIZON",
       "acronym": "RH2IWER",
       "title": "Renewable Hydrogen for Inland Waterway Emission Reduction",
       "topic": "Clean Energy",
@@ -15877,6 +16254,7 @@
     },
     {
       "grant_id": "101299046",
+      "programme": "HORIZON",
       "acronym": "CEREBRA-AI",
       "title": "CEREBRA-AI: A unified framework for continual, explainable and embodied General-Purpose Artificial Intelligence",
       "topic": "Chips, AI & Cyber",
@@ -15921,6 +16299,7 @@
     },
     {
       "grant_id": "101287679",
+      "programme": "HORIZON",
       "acronym": "TWIN-X",
       "title": "Multimodal Digital TWINs with Generative AI for eXplainable Precision Medicine",
       "topic": "Health & Medicine",
@@ -15964,6 +16343,7 @@
     },
     {
       "grant_id": "101239472",
+      "programme": "HORIZON",
       "acronym": "URBAN-FLOW",
       "title": "Enhancing Liveable Cities with Smart Public Space Management and Sustainable Mobility for climate neutrality in urban areas: the URBAN-FLOW...",
       "topic": "Clean Energy",
@@ -16004,6 +16384,7 @@
     },
     {
       "grant_id": "101190747",
+      "programme": "HORIZON",
       "acronym": "PfVIMT",
       "title": "A Multi-stage Malaria Vaccine for Control and Elimination",
       "topic": "Science & Society",
@@ -16044,6 +16425,7 @@
     },
     {
       "grant_id": "101178624",
+      "programme": "HORIZON",
       "acronym": "EEETHOS",
       "title": "Energy Efficiency and Electrification Technologies for Heat Flow Optimization in Process Industries",
       "topic": "Clean Energy",
@@ -16082,6 +16464,7 @@
     },
     {
       "grant_id": "101187947",
+      "programme": "HORIZON",
       "acronym": "WeatherGenerator",
       "title": "WeatherGenerator",
       "topic": "Chips, AI & Cyber",
@@ -16122,6 +16505,7 @@
     },
     {
       "grant_id": "101164810",
+      "programme": "HORIZON",
       "acronym": "EASI-SMR",
       "title": "Ensuring Assessment of Safety Innovations for SMR",
       "topic": "Clean Energy",
@@ -16168,6 +16552,7 @@
     },
     {
       "grant_id": "101250228",
+      "programme": "HORIZON",
       "acronym": "IntegroHEALTH",
       "title": "Centre of Excellence in Integrative One Health Ecosystem",
       "topic": "Health & Medicine",
@@ -16201,6 +16586,7 @@
     },
     {
       "grant_id": "101250390",
+      "programme": "HORIZON",
       "acronym": "RE2C",
       "title": "Center of Excellence for renewable, smart, resilient and self-sufficient energy systems in Outermost territories and non-interconnected areas",
       "topic": "Clean Energy",
@@ -16235,6 +16621,7 @@
     },
     {
       "grant_id": "101060346",
+      "programme": "HORIZON",
       "acronym": "NIMSB",
       "title": "NOVA Institute for Medical Systems Biology",
       "topic": "Health & Medicine",
@@ -16267,6 +16654,7 @@
     },
     {
       "grant_id": "101235735",
+      "programme": "HORIZON",
       "acronym": "VERTI-GO",
       "title": "Demonstration of a VERTIcal-axis floating wind turbine for offshore energy Generation with improved performance and accessibility for...",
       "topic": "Clean Energy",
@@ -16306,6 +16694,7 @@
     },
     {
       "grant_id": "101292578",
+      "programme": "HORIZON",
       "acronym": "SOWISE PLUS",
       "title": "SOWISE+ - Solid Organic Waste Into Sustainable End-products",
       "topic": "Climate & Nature",
@@ -16345,6 +16734,7 @@
     },
     {
       "grant_id": "101177459",
+      "programme": "HORIZON",
       "acronym": "ICO2NIC",
       "title": "Innovative electrochemical CO2 Conversion to Versatile Feedstock",
       "topic": "Food & Farming",
@@ -16382,6 +16772,7 @@
     },
     {
       "grant_id": "101250365",
+      "programme": "HORIZON",
       "acronym": "EXCELY",
       "title": "Excellence Center in Liquid BiopsY in Personalized Medicine (EXCELY)",
       "topic": "Health & Medicine",
@@ -16416,6 +16807,7 @@
     },
     {
       "grant_id": "101194785",
+      "programme": "HORIZON",
       "acronym": "EuroHeartPath",
       "title": "EuroHeartPath: Leading Innovation in Cardiovascular Pathways for Improved Patient Outcomes",
       "topic": "Health & Medicine",
@@ -16456,6 +16848,7 @@
     },
     {
       "grant_id": "101260391",
+      "programme": "HORIZON",
       "acronym": "AI2F",
       "title": "AI Factory France",
       "topic": "Chips, AI & Cyber",
@@ -16487,6 +16880,7 @@
     },
     {
       "grant_id": "101096146",
+      "programme": "HORIZON",
       "acronym": "FIDAL",
       "title": "Field Trials beyond 5G",
       "topic": "Chips, AI & Cyber",
@@ -16525,6 +16919,7 @@
     },
     {
       "grant_id": "101253465",
+      "programme": "HORIZON",
       "acronym": "END2AMR",
       "title": "European Novel Drug research to Address Microbial infections and drug Resistance",
       "topic": "Health & Medicine",
@@ -16562,6 +16957,7 @@
     },
     {
       "grant_id": "101060066",
+      "programme": "HORIZON",
       "acronym": "DIGIBIO",
       "title": "Centre for Digitalisation of Biology Towards the Next-Generation of Biosustainable Products",
       "topic": "Science & Society",
@@ -16594,6 +16990,7 @@
     },
     {
       "grant_id": "101252582",
+      "programme": "HORIZON",
       "acronym": "PreciseOnco",
       "title": "The next leap in cancer care: combining multi-modality and spectral imaging, advanced therapies, robotics and AI to enable standardized,...",
       "topic": "Health & Medicine",
@@ -16630,6 +17027,7 @@
     },
     {
       "grant_id": "101292787",
+      "programme": "HORIZON",
       "acronym": "SOVEREIGN-6G",
       "title": "Unified Service Platform Over multi-VEndor Telco Cloud InfrastRuctures, ExposInG beyond ConNectivity services in 6G networks",
       "topic": "Chips, AI & Cyber",
@@ -16674,6 +17072,7 @@
     },
     {
       "grant_id": "101250232",
+      "programme": "HORIZON",
       "acronym": "IISB",
       "title": "Institute for Integrated Social and Biological Assessment",
       "topic": "Science & Society",
@@ -16707,6 +17106,7 @@
     },
     {
       "grant_id": "101287116",
+      "programme": "HORIZON",
       "acronym": "PHAGE4DAIR",
       "title": "A multicenter, double-blind Phase I/II trial evaluating safety and efficacy of a fixed phage cocktail vs. placebo + DAIR in treating S....",
       "topic": "Health & Medicine",
@@ -16746,6 +17146,7 @@
     },
     {
       "grant_id": "101058620",
+      "programme": "HORIZON",
       "acronym": "canSERV",
       "title": "Providing cutting edge cancer research services across Europe",
       "topic": "Health & Medicine",
@@ -16786,6 +17187,7 @@
     },
     {
       "grant_id": "101091870",
+      "programme": "HORIZON",
       "acronym": "Carbon4Minerals",
       "title": "Transforming CO2 into added-value construction products",
       "topic": "Climate & Nature",
@@ -16823,6 +17225,7 @@
     },
     {
       "grant_id": "101238585",
+      "programme": "HORIZON",
       "acronym": "NEXTLOGIC",
       "title": "NEXT-GEN URBAN FREIGHT LOGISTICS FOR NET ZERO EMISSIONS THROUGH INNOVATIVE SOLUTIONS",
       "topic": "Transport & Aviation",
@@ -16866,6 +17269,7 @@
     },
     {
       "grant_id": "101172825",
+      "programme": "HORIZON",
       "acronym": "UMBRELLA",
       "title": "Unleashing a CoMprehensive, Holistic and Patient Centric Stroke Management for a Better, Rapid, AdvancEd and PersonaLised Stroke Diagnosis,...",
       "topic": "Health & Medicine",
@@ -16908,6 +17312,7 @@
     },
     {
       "grant_id": "101250551",
+      "programme": "HORIZON",
       "acronym": "CERES",
       "title": "Centre of Excellence in Railway Engineering",
       "topic": "Transport & Aviation",
@@ -16942,6 +17347,7 @@
     },
     {
       "grant_id": "101056784",
+      "programme": "HORIZON",
       "acronym": "HELENUS",
       "title": "High Efficiency Low Emission Nautical Solid Oxide Fuel Cell",
       "topic": "Transport & Aviation",
@@ -16978,6 +17384,7 @@
     },
     {
       "grant_id": "101183460",
+      "programme": "HORIZON",
       "acronym": "IM4CA",
       "title": "Investigating Methane for Climate Action",
       "topic": "Climate & Nature",
@@ -17024,6 +17431,7 @@
     },
     {
       "grant_id": "101059552",
+      "programme": "HORIZON",
       "acronym": "LignoSilva",
       "title": "Upgrade of the Centre of Excellence LignoSilva",
       "topic": "Clean Energy",
@@ -17056,6 +17464,7 @@
     },
     {
       "grant_id": "101059903",
+      "programme": "HORIZON",
       "acronym": "SustAInLivWork",
       "title": "Centre of Excellence of AI for Sustainable Living and Working",
       "topic": "Chips, AI & Cyber",
@@ -17089,6 +17498,7 @@
     },
     {
       "grant_id": "101084481",
+      "programme": "HORIZON",
       "acronym": "FORWARDS",
       "title": "The ForestWard Observatory to Secure Resilience of European Forests",
       "topic": "Climate & Nature",
@@ -17130,6 +17540,7 @@
     },
     {
       "grant_id": "101096664",
+      "programme": "HORIZON",
       "acronym": "SPINE",
       "title": "SMART PUBLIC TRANSPORT INITIATIVES FOR CLIMATE-NEUTRAL CITIES IN EUROPE",
       "topic": "Transport & Aviation",
@@ -17176,6 +17587,7 @@
     },
     {
       "grant_id": "101130949",
+      "programme": "HORIZON",
       "acronym": "POLARIN",
       "title": "POLARIN: POLAR RESEARCH INFRASTRUCTURE NETWORK",
       "topic": "Science & Society",
@@ -17231,6 +17643,7 @@
     },
     {
       "grant_id": "101095871",
+      "programme": "HORIZON",
       "acronym": "TrialsNet",
       "title": "TRials supported by Smart Networks beyond 5G",
       "topic": "Health & Medicine",
@@ -17267,6 +17680,7 @@
     },
     {
       "grant_id": "101096923",
+      "programme": "HORIZON",
       "acronym": "SEAMLESS",
       "title": "Safe, Efficient and Autonomous: Multimodal Library of European Shortsea and inland Solutions",
       "topic": "Transport & Aviation",
@@ -17311,6 +17725,7 @@
     },
     {
       "grant_id": "101059999",
+      "programme": "HORIZON",
       "acronym": "QCIRCLE",
       "title": "QCIRCLE Center of Excellence: ACCELERATING QUANTUM IMPACT ON SUSTAINABILITY",
       "topic": "Chips, AI & Cyber",
@@ -17345,6 +17760,7 @@
     },
     {
       "grant_id": "101131928",
+      "programme": "HORIZON",
       "acronym": "ACME",
       "title": "Astrophysics Center for Multimessenger studies in Europe",
       "topic": "Space & Satellites",
@@ -17390,6 +17806,7 @@
     },
     {
       "grant_id": "101130915",
+      "programme": "HORIZON",
       "acronym": "AQUARIUS",
       "title": "Aqua Research Infrastructure Services for the health and protection of our unique, oceans, seas and freshwater ecosystems",
       "topic": "Health & Medicine",
@@ -17438,6 +17855,7 @@
     },
     {
       "grant_id": "101131793",
+      "programme": "HORIZON",
       "acronym": "RISEnergy",
       "title": "Research Infrastructure Services for Renewable Energy",
       "topic": "Clean Energy",
@@ -17487,6 +17905,7 @@
     },
     {
       "grant_id": "101131261",
+      "programme": "HORIZON",
       "acronym": "IRISCC",
       "title": "Integrated Research Infrastructure Services for Climate Change risks",
       "topic": "Climate & Nature",
@@ -17538,6 +17957,7 @@
     },
     {
       "grant_id": "101130652",
+      "programme": "HORIZON",
       "acronym": "RIANA",
       "title": "Research Infrastructure Access in NAnoscience & nanotechnology",
       "topic": "Science & Society",
@@ -17591,6 +18011,7 @@
     },
     {
       "grant_id": "101131818",
+      "programme": "HORIZON",
       "acronym": "MICROBES-4-CLIMATE",
       "title": "Microbial services addressing climate change risks for biodiversity and for agricultural and forestry ecosystems: enabling curiosity-driven...",
       "topic": "Food & Farming",
@@ -17635,6 +18056,7 @@
     },
     {
       "grant_id": "101177608",
+      "programme": "HORIZON",
       "acronym": "PLANETS",
       "title": "Plasticizers, fLame-retardants and surfactANts: new alternatives validating the safE and susTainable by deSign approach",
       "topic": "Climate & Nature",
@@ -17672,6 +18094,7 @@
     },
     {
       "grant_id": "101131822",
+      "programme": "HORIZON",
       "acronym": "INFRACHIP",
       "title": "European Research Infrastructure on Semiconductor Chips",
       "topic": "Chips, AI & Cyber",
@@ -17710,6 +18133,7 @@
     },
     {
       "grant_id": "101136530",
+      "programme": "HORIZON",
       "acronym": "PMPC",
       "title": "Centre of Excellence for Precision Medicine in Pediatric Care",
       "topic": "Health & Medicine",
@@ -17742,6 +18166,7 @@
     },
     {
       "grant_id": "101131765",
+      "programme": "HORIZON",
       "acronym": "EXCITE2",
       "title": "Enhanced X(cross)-disciplinary Community-driven Imaging Technologies for Earth and Environmental material research",
       "topic": "Industry & Materials",
@@ -17786,6 +18211,7 @@
     },
     {
       "grant_id": "101298363",
+      "programme": "HORIZON",
       "acronym": "OPERA",
       "title": "Open Perception, Learning, and Decision-Making Toolbox for General Purpose Robot AI",
       "topic": "Chips, AI & Cyber",
@@ -17827,6 +18253,7 @@
     },
     {
       "grant_id": "101091668",
+      "programme": "HORIZON",
       "acronym": "REDOL",
       "title": "Aragon's REgional Hub for circularity: Demonstration Of Local industrial-urban symbiosis initiatives",
       "topic": "Climate & Nature",
@@ -17869,6 +18296,7 @@
     },
     {
       "grant_id": "101095835",
+      "programme": "HORIZON",
       "acronym": "AGRARSENSE",
       "title": "Smart, digitalized components and systems for data-based Agriculture and Forestry",
       "topic": "Chips, AI & Cyber",
@@ -17914,6 +18342,7 @@
     },
     {
       "grant_id": "101188131",
+      "programme": "HORIZON",
       "acronym": "UrbanAIR",
       "title": "URBAN simulation for AIr quality and heat Resilience strategies",
       "topic": "Climate & Nature",
@@ -17955,6 +18384,7 @@
     },
     {
       "grant_id": "101058020",
+      "programme": "HORIZON",
       "acronym": "AgroServ",
       "title": "Integrated SERvices supporting a sustainable AGROecological transition",
       "topic": "Health & Medicine",
@@ -18009,6 +18439,7 @@
     },
     {
       "grant_id": "101059828",
+      "programme": "HORIZON",
       "acronym": "COPE-Nano",
       "title": "Centre Of Excellence For Organic, Printed Electronics & Nanotechnologies",
       "topic": "Science & Society",
@@ -18042,6 +18473,7 @@
     },
     {
       "grant_id": "101189541",
+      "programme": "HORIZON",
       "acronym": "CARIOQA-PHB",
       "title": "Cold Atom Rubidium Interferometer in Orbit for Quantum Accelerometry – Phase B",
       "topic": "Space & Satellites",
@@ -18077,6 +18509,7 @@
     },
     {
       "grant_id": "101252709",
+      "programme": "HORIZON",
       "acronym": "HospitalAtHome",
       "title": "Hospital@Home: Person-centered Digital Transformation for Integrated Home Care",
       "topic": "Health & Medicine",
@@ -18115,6 +18548,7 @@
     },
     {
       "grant_id": "101057511",
+      "programme": "HORIZON",
       "acronym": "EURO-LABS",
       "title": "EUROpean Laboratories for Accelerator Based  Science",
       "topic": "Science & Society",
@@ -18163,6 +18597,7 @@
     },
     {
       "grant_id": "101058412",
+      "programme": "HORIZON",
       "acronym": "ELECTRO",
       "title": "Electrified conversion of plastic waste into olefins & downstream integration",
       "topic": "Climate & Nature",
@@ -18201,6 +18636,7 @@
     },
     {
       "grant_id": "101253530",
+      "programme": "HORIZON",
       "acronym": "IMPACT-MED",
       "title": "Improving patients' outcomes & fragmented specialized care through a connected & advanced Multidisciplinary-Cardio-Metabolic-Clinic",
       "topic": "Health & Medicine",
@@ -18244,6 +18680,7 @@
     },
     {
       "grant_id": "101131121",
+      "programme": "HORIZON",
       "acronym": "AQUASERV",
       "title": "AQUASERV – RESEARCH INFRASTRUCTURE SERVICES FOR SUSTAINABLE AQUACULTURE, FISHERIES AND THE BLUE ECONOMY",
       "topic": "Food & Farming",
@@ -18290,6 +18727,7 @@
     },
     {
       "grant_id": "101140192",
+      "programme": "HORIZON",
       "acronym": "UNLOOC",
       "title": "Unlocking data content of Organ-On-Chips",
       "topic": "Chips, AI & Cyber",
@@ -18330,6 +18768,7 @@
     },
     {
       "grant_id": "101172788",
+      "programme": "HORIZON",
       "acronym": "Thera4Care",
       "title": "THERANOSTICS ECOSYSTEM FOR PERSONALISED CARE",
       "topic": "Climate & Nature",
@@ -18375,6 +18814,7 @@
     },
     {
       "grant_id": "101059842",
+      "programme": "HORIZON",
       "acronym": "CTGCT",
       "title": "Centre of Excellence for the Technologies of Gene and Cell Therapy",
       "topic": "Health & Medicine",
@@ -18409,6 +18849,7 @@
     },
     {
       "grant_id": "101132946",
+      "programme": "HORIZON",
       "acronym": "GRIPonMASH",
       "title": "GRIP on MASH: Global Research Initiative for Patient Screening on MASH",
       "topic": "Health & Medicine",
@@ -18453,6 +18894,7 @@
     },
     {
       "grant_id": "101059981",
+      "programme": "HORIZON",
       "acronym": "GeneT",
       "title": "The Gene Therapy CoE at the Center of Portugal",
       "topic": "Health & Medicine",
@@ -18486,6 +18928,7 @@
     },
     {
       "grant_id": "101071773",
+      "programme": "HORIZON",
       "acronym": "BIOSFER",
       "title": "Untangling the biologic and social causes of low fertility in modern societies",
       "topic": "Health & Medicine",
@@ -18519,6 +18962,7 @@
     },
     {
       "grant_id": "101225200",
+      "programme": "HORIZON",
       "acronym": "PRECISION ImmunoRad",
       "title": "Personalized molecular reprogramming of the tumor immune microenvironment and engineered adoptive cell transfer in synergy with ion-beam...",
       "topic": "Health & Medicine",
@@ -18552,6 +18996,7 @@
     },
     {
       "grant_id": "101167540",
+      "programme": "HORIZON",
       "acronym": "ATHENS",
       "title": "Active Hybrid Photonic Integrated Circuits for Ultra-Efficient Electro-Optic Conversion and Signal Processing",
       "topic": "Chips, AI & Cyber",
@@ -18584,6 +19029,7 @@
     },
     {
       "grant_id": "101136646",
+      "programme": "HORIZON",
       "acronym": "lorAI",
       "title": "Low Resource Artificial Intelligence",
       "topic": "Chips, AI & Cyber",
@@ -18618,6 +19064,7 @@
     },
     {
       "grant_id": "101219324",
+      "programme": "HORIZON",
       "acronym": "PROBE",
       "title": "Patient Relevant Osteoarthritis endpoints using Big data Evaluation",
       "topic": "Health & Medicine",
@@ -18664,6 +19111,7 @@
     },
     {
       "grant_id": "101224841",
+      "programme": "HORIZON",
       "acronym": "HERON",
       "title": "Opening a new window on the violent Universe with the Hybrid Elevated Radio Observatory for Neutrinos",
       "topic": "Space & Satellites",
@@ -18698,6 +19146,7 @@
     },
     {
       "grant_id": "101227771",
+      "programme": "HORIZON",
       "acronym": "EDITO 2",
       "title": "EUropean DIgital Twin Ocean phase 2",
       "topic": "Chips, AI & Cyber",
@@ -18730,6 +19179,7 @@
     },
     {
       "grant_id": "101203230",
+      "programme": "HORIZON",
       "acronym": "CERTAIN",
       "title": "RESILIENT AND CONTINUOUS SAFETY ASSURANCE METHODOLOGY FOR CCAM AND ITS HMI COMPONENTS",
       "topic": "Transport & Aviation",
@@ -18768,6 +19218,7 @@
     },
     {
       "grant_id": "101166915",
+      "programme": "HORIZON",
       "acronym": "Bright Chips",
       "title": "Light Emitting Silicon Germanium",
       "topic": "Chips, AI & Cyber",
@@ -18800,6 +19251,7 @@
     },
     {
       "grant_id": "101294187",
+      "programme": "HORIZON",
       "acronym": "CircSmeltSteel",
       "title": "Low carbon and circular valorisation of secondary materials in electric furnaces for proving high quality steelmaking with excellent product...",
       "topic": "Climate & Nature",
@@ -18837,6 +19289,7 @@
     },
     {
       "grant_id": "101119142",
+      "programme": "HORIZON",
       "acronym": "TransFORM",
       "title": "Translation in cellular context: Elucidating function, organization and regulation with near-atomic models in whole cells",
       "topic": "Health & Medicine",
@@ -18869,6 +19322,7 @@
     },
     {
       "grant_id": "101308739",
+      "programme": "HORIZON",
       "acronym": "AICYROS",
       "title": "AI-DRIVEN CYBER RISK OPERATIONAL SHIELD",
       "topic": "Chips, AI & Cyber",
@@ -18909,6 +19363,7 @@
     },
     {
       "grant_id": "101309075",
+      "programme": "HORIZON",
       "acronym": "AIGENTIC",
       "title": "BUILDING A TRUSTWORTHY GENERATIVE AI AGENTS ECOSYSTEM FOR EUROPEAN CYBER-RESILIENCE AND COMPLIANCE",
       "topic": "Chips, AI & Cyber",
@@ -18950,6 +19405,7 @@
     },
     {
       "grant_id": "101112434",
+      "programme": "HORIZON",
       "acronym": "SUSTAINEXT",
       "title": "NEXT GENERATION, ZERO-WASTE, DYNAMIC, MULTIVALORIZATION ROUTE BIOREFINERY FOR SUSTAINABLE BOTANICAL INGREDIENTS:SHOWCASING A REPLICABLE AND...",
       "topic": "Climate & Nature",
@@ -18985,6 +19441,7 @@
     },
     {
       "grant_id": "101224374",
+      "programme": "HORIZON",
       "acronym": "LUNANOVA",
       "title": "Laboratory Underground for Nuclear Astrophysics New Observatory for Solar Neutrino Reactions",
       "topic": "Clean Energy",
@@ -19018,6 +19475,7 @@
     },
     {
       "grant_id": "101069740",
+      "programme": "HORIZON",
       "acronym": "DECAGONE",
       "title": "DEmonstrator of industrial CArbon-free power Generation from Orc-based waste-heat-to-Energy systems",
       "topic": "Clean Energy",
@@ -19060,6 +19518,7 @@
     },
     {
       "grant_id": "101071713",
+      "programme": "HORIZON",
       "acronym": "T-SECTOR",
       "title": "Testing solid earth climate connections through mid ocean ridge time series",
       "topic": "Climate & Nature",
@@ -19092,6 +19551,7 @@
     },
     {
       "grant_id": "101095432",
+      "programme": "HORIZON",
       "acronym": "PoCCardio",
       "title": "Personalised Medicine by using an Advanced Point-of-Care Tool for Stratified Treatment in High Risk Cardiovascular Patients (PoCCardio)",
       "topic": "Health & Medicine",
@@ -19130,6 +19590,7 @@
     },
     {
       "grant_id": "101224694",
+      "programme": "HORIZON",
       "acronym": "IDEAA",
       "title": "Imaging the Dynamics of Electrons with Attosecond and Angstrom resolution",
       "topic": "Science & Society",
@@ -19162,6 +19623,7 @@
     },
     {
       "grant_id": "101194246",
+      "programme": "HORIZON",
       "acronym": "GENESIS",
       "title": "GENerate in Europe a Sustainable Industry for Semiconductor",
       "topic": "Chips, AI & Cyber",
@@ -19204,6 +19666,7 @@
     },
     {
       "grant_id": "101224354",
+      "programme": "HORIZON",
       "acronym": "NP-QED",
       "title": "Probing the non-perturbative regime of Quantum Electrodynamics with extreme light",
       "topic": "Clean Energy",
@@ -19239,6 +19702,7 @@
     },
     {
       "grant_id": "101072180",
+      "programme": "HORIZON",
       "acronym": "Green2Ice",
       "title": "When was Greenland ‘green’? – Perspectives from basal ice and sediments from ice cores.",
       "topic": "Climate & Nature",
@@ -19273,6 +19737,7 @@
     },
     {
       "grant_id": "101178148",
+      "programme": "HORIZON",
       "acronym": "RADAR",
       "title": "Renewable and safe Aromatic compounDs As Replacements for substances of concern",
       "topic": "Clean Energy",
@@ -19311,6 +19776,7 @@
     },
     {
       "grant_id": "101058518",
+      "programme": "HORIZON",
       "acronym": "Geo-INQUIRE",
       "title": "Geosphere INfrastructures for QUestions into Integrated REsearch",
       "topic": "Chips, AI & Cyber",
@@ -19355,6 +19821,7 @@
     },
     {
       "grant_id": "101112555",
+      "programme": "HORIZON",
       "acronym": "SYLPLANT",
       "title": "Alternative sources for high added value food and/or feed ingredients",
       "topic": "Food & Farming",
@@ -19391,6 +19858,7 @@
     },
     {
       "grant_id": "101132901",
+      "programme": "HORIZON",
       "acronym": "LIVERAIM",
       "title": "A Biomarker-Based Platform for Early Diagnosis of Chronic Liver Disease to Enable Personalized Therapy",
       "topic": "Health & Medicine",
@@ -19434,6 +19902,7 @@
     },
     {
       "grant_id": "101071643",
+      "programme": "HORIZON",
       "acronym": "BlackHolistic",
       "title": "Colour Movies of Black Holes: Understanding Black Hole Astrophysics from the Event Horizon to Galactic Scales",
       "topic": "Space & Satellites",
@@ -19468,6 +19937,7 @@
     },
     {
       "grant_id": "101224129",
+      "programme": "HORIZON",
       "acronym": "FireSpace",
       "title": "Fire safety in space exploration",
       "topic": "Space & Satellites",
@@ -19502,6 +19972,7 @@
     },
     {
       "grant_id": "101308552",
+      "programme": "HORIZON",
       "acronym": "GENESIS-AI",
       "title": "Self -Improving Generative Intelligence for Cybersecurity in Complex Infrastructures",
       "topic": "Chips, AI & Cyber",
@@ -19542,6 +20013,7 @@
     },
     {
       "grant_id": "101249075",
+      "programme": "HORIZON",
       "acronym": "EAVI",
       "title": "EUROPEAN-AFRICAN VACCINE INITIATIVE (EAVI): ACCELERATING PREVENTIVE MEASURES AGAINST CHIKUNGUNYA VIRUS IN SUB-SAHARAN AFRICA",
       "topic": "Health & Medicine",
@@ -19579,6 +20051,7 @@
     },
     {
       "grant_id": "101225004",
+      "programme": "HORIZON",
       "acronym": "TurPhyCloud",
       "title": "The role of Turbulence in the Physics of Clouds",
       "topic": "Chips, AI & Cyber",
@@ -19612,6 +20085,7 @@
     },
     {
       "grant_id": "101058414",
+      "programme": "HORIZON",
       "acronym": "ReMade-at-ARI",
       "title": "RECYCLABLE MATERIALS DEVELOPMENT at ANALYTICAL RESEARCH INFRASTRUCTURES",
       "topic": "Climate & Nature",
@@ -19662,6 +20136,7 @@
     },
     {
       "grant_id": "101096649",
+      "programme": "HORIZON",
       "acronym": "DIOPTRA",
       "title": "EARLY DYNAMIC SCREENING FOR COLORECTAL CANCER VIA NOVEL PROTEIN BIOMARKERS REFLECTING BIOLOGICAL INITIATION MECHANISMS",
       "topic": "Health & Medicine",
@@ -19708,6 +20183,7 @@
     },
     {
       "grant_id": "101084201",
+      "programme": "HORIZON",
       "acronym": "ECO-READY",
       "title": "Achieving Ecological Resilient Dynamism for the European food system through consumer-driven policies, socio-ecological challenges,...",
       "topic": "Climate & Nature",
@@ -19749,6 +20225,7 @@
     },
     {
       "grant_id": "101194784",
+      "programme": "HORIZON",
       "acronym": "BRECISE",
       "title": "Biomarker Research and Evaluation for Clinical Implementation and Supporting Systems Enhancement",
       "topic": "Health & Medicine",
@@ -19793,6 +20270,7 @@
     },
     {
       "grant_id": "101213916",
+      "programme": "HORIZON",
       "acronym": "PREDI-LYNCH",
       "title": "Validated non-invasive liquid biopsy tests for cancer PREDIction in LYNCH Syndrome",
       "topic": "Health & Medicine",
@@ -19839,6 +20317,7 @@
     },
     {
       "grant_id": "101161155",
+      "programme": "HORIZON",
       "acronym": "ECIV",
       "title": "European Circular Economy Innovation Valley: the European “dance floor” for circular regions",
       "topic": "Climate & Nature",
@@ -19878,6 +20357,7 @@
     },
     {
       "grant_id": "101225127",
+      "programme": "HORIZON",
       "acronym": "HARVEST",
       "title": "Hydrothermal iron from the earth’s interior as fertiliser of photosynthesis in the ocean",
       "topic": "Climate & Nature",
@@ -19909,6 +20389,7 @@
     },
     {
       "grant_id": "101288101",
+      "programme": "HORIZON",
       "acronym": "THANATOS",
       "title": "THERAPEUTIC ANTIBODIES NEUTRALIZING ALL THE ORTHOPOXVIRUS INFECTIOUS FOR HUMANS, INCLUDING SMALLPOX",
       "topic": "Health & Medicine",
@@ -19945,6 +20426,7 @@
     },
     {
       "grant_id": "101194744",
+      "programme": "HORIZON",
       "acronym": "SHERPA",
       "title": "Smart Human-centred Effortless support for Professional clinical Applications",
       "topic": "Health & Medicine",
@@ -19982,6 +20464,7 @@
     },
     {
       "grant_id": "101166850",
+      "programme": "HORIZON",
       "acronym": "MEMELAND",
       "title": "Molecular Ecology of Medieval European Landscapes",
       "topic": "Science & Society",
@@ -20017,6 +20500,7 @@
     },
     {
       "grant_id": "101252456",
+      "programme": "HORIZON",
       "acronym": "TREASURY",
       "title": "Revitalizing European Semiconductor Industry Through Data-enhanced Manufacturing",
       "topic": "Chips, AI & Cyber",
@@ -20060,6 +20544,7 @@
     },
     {
       "grant_id": "101119062",
+      "programme": "HORIZON",
       "acronym": "SWIMS",
       "title": "Stochastic Spiking Wireless Multimodal Sensory Systems",
       "topic": "Chips, AI & Cyber",
@@ -20095,6 +20580,7 @@
     },
     {
       "grant_id": "101172693",
+      "programme": "HORIZON",
       "acronym": "VICT3R",
       "title": "Developing and implementing VIrtual Control groups To reducE animal use in toxicology Research",
       "topic": "Chips, AI & Cyber",
@@ -20138,6 +20624,7 @@
     },
     {
       "grant_id": "101096473",
+      "programme": "HORIZON",
       "acronym": "LUCIA",
       "title": "Understanding Lung Cancer related risk factors and their Impact",
       "topic": "Health & Medicine",
@@ -20177,6 +20664,7 @@
     },
     {
       "grant_id": "101136457",
+      "programme": "HORIZON",
       "acronym": "GreenHer",
       "title": "GreenHer Centre of Excellence: Green Heritage Science",
       "topic": "Science & Society",
@@ -20210,6 +20698,7 @@
     },
     {
       "grant_id": "101138530",
+      "programme": "HORIZON",
       "acronym": "ZEAS",
       "title": "Ferry demonstrator for the switch to safe use of sustainable climate neutral fuels in Adriatic - Zero Emission Adriatic Ship - ZEAS",
       "topic": "Transport & Aviation",
@@ -20247,6 +20736,7 @@
     },
     {
       "grant_id": "101139048",
+      "programme": "HORIZON",
       "acronym": "ENVELOPE",
       "title": "Evaluation and validation of connected mobility in real open systems beyond 5GS",
       "topic": "Chips, AI & Cyber",
@@ -20288,6 +20778,7 @@
     },
     {
       "grant_id": "101196125",
+      "programme": "HORIZON",
       "acronym": "FP2-MORANE-2",
       "title": "Flagship project 2 - MObile radio for RAilway Networks in Europe 2",
       "topic": "Transport & Aviation",
@@ -20335,6 +20826,7 @@
     },
     {
       "grant_id": "101084259",
+      "programme": "HORIZON",
       "acronym": "IBC4EU",
       "title": "Piloting novel cost-competitive bifacial IBC technology for vertical integrated European GW scale PV production value chain",
       "topic": "Clean Energy",
@@ -20376,6 +20868,7 @@
     },
     {
       "grant_id": "101113151",
+      "programme": "HORIZON",
       "acronym": "Strategic Synergies",
       "title": "Strategic Synergies Cluster XKIC BP 23-25 Proposal",
       "topic": "Science & Society",
@@ -20411,6 +20904,7 @@
     },
     {
       "grant_id": "101248792",
+      "programme": "HORIZON",
       "acronym": "SINCEP-Africa",
       "title": "Strengthening Institutional Networks and Building Capacity for Epidemiological Preparedness in Africa (SINCEP-Africa)",
       "topic": "Industry & Materials",
@@ -20458,6 +20952,7 @@
     },
     {
       "grant_id": "101191967",
+      "programme": "HORIZON",
       "acronym": "GREG",
       "title": "Testing, improving, and co-creating Guidance and Tools for Real World Evidence Generation in Europe and use for Decision-Making in Europe: GREG",
       "topic": "Science & Society",
@@ -20505,6 +21000,7 @@
     },
     {
       "grant_id": "101167432",
+      "programme": "HORIZON",
       "acronym": "METRIQS",
       "title": "Metamaterial Interfaces for Quantum Electronics",
       "topic": "Chips, AI & Cyber",
@@ -20537,6 +21033,7 @@
     },
     {
       "grant_id": "101138794",
+      "programme": "HORIZON",
       "acronym": "CITADEL",
       "title": "Substitution of fossil Combustion in Industrial high-Temperature processes by ADvanced ELectrical heating technologies",
       "topic": "Industry & Materials",
@@ -20574,6 +21071,7 @@
     },
     {
       "grant_id": "101290269",
+      "programme": "HORIZON",
       "acronym": "SATURN",
       "title": "Secretome bAsed Therapy for complex perianal fistUlas in CRohN’s disease",
       "topic": "Health & Medicine",
@@ -20609,6 +21107,7 @@
     },
     {
       "grant_id": "101057777",
+      "programme": "HORIZON",
       "acronym": "INSPIRE",
       "title": "Developing novel inhaled bioengineered Extracellular Vesicle RNA based advanced therapeutics, delivered by tailored aerosol delivery...",
       "topic": "Health & Medicine",
@@ -20643,6 +21142,7 @@
     },
     {
       "grant_id": "101139711",
+      "programme": "HORIZON",
       "acronym": "URBREATH",
       "title": "Systemic Integration of Transformative Technical and Nature-based Solutions to Improve Climate Neutrality of European Cities and Regions and...",
       "topic": "Climate & Nature",
