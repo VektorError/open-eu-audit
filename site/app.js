@@ -579,7 +579,7 @@
     let auditData = null;
     if (indexRow && (indexRow.total_audits > 0 || indexRow.has_official_reply || indexRow.has_source_incidents)) {
       try {
-        const aResp = await fetch(`data/audits/${encodeURIComponent(grantId)}.json`);
+        const aResp = await fetch(`data/audits/${encodeURIComponent(grantId)}.json`, { cache: "no-store" });
         if (aResp.ok) auditData = await aResp.json();
       } catch {}
     }
@@ -1173,7 +1173,7 @@
       });
     }
     try {
-      const resp = await fetch("data/site-index.json");
+      const resp = await fetch(`data/site-index.json?t=${Math.floor(Date.now() / 60000)}`, { cache: "no-store" });
       const raw = await resp.json();
       if (raw.format === "columnar_v1" && Array.isArray(raw.cols) && Array.isArray(raw.rows)) {
         const cols = raw.cols;
