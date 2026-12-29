@@ -2,6 +2,10 @@
   let siteIndex = null;
   let activeFilter = "all";
   let readingMode = "plain"; // "plain" | "jargon"
+  let chartMode = "countries"; // "countries" | "orgs"
+  let selectedOrg = "";
+  let currentPage = 1;
+  let pageSize = 25;
   let openGrantId = null;
 
   const COUNTRY_NAMES = {
@@ -71,6 +75,28 @@
     return "Partner";
   }
 
+  function syncUrlState() {
+    const params = new URLSearchParams();
+    if (activeFilter !== "all") params.set("filter", activeFilter);
+    if (readingMode !== "plain") params.set("mode", readingMode);
+    if (chartMode !== "countries") params.set("chart", chartMode);
+    const topic = el("topic-select").value;
+    const country = el("country-select").value;
+    const q = el("search-input").value.trim();
+    const sortBy = el("sort-select").value;
+    if (topic) params.set("topic", topic);
+    if (country) params.set("country", country);
+    if (selectedOrg) params.set("org", selectedOrg);
+    if (q) params.set("q", q);
+    if (sortBy && sortBy !== "status") params.set("sort", sortBy);
+    if (openGrantId && !el("case-modal").classList.contains("hidden")) {
+      params.set("grant", openGrantId);
+    }
+    const qs = params.toString();
+    const nextUrl = qs ? `${window.location.pathname}?${qs}${window.location.hash}` : `${window.location.pathname}${window.location.hash}`;
+    window.history.replaceState(null, "", nextUrl);
+  }
+
   function getFilteredCases() {
     if (!siteIndex) return [];
     const q = el("search-input").value.trim().toLowerCase();
@@ -89,6 +115,7 @@
 
       if (topic && c.topic !== topic) return false;
       if (country && !(c.countries || []).includes(country)) return false;
+      if (selectedOrg && !(c.partner_org_totals && Object.prototype.hasOwnProperty.call(c.partner_org_totals, selectedOrg))) return false;
 
       if (q) {
         const hay = `${c.grant_id} ${c.acronym} ${c.topic || ""} ${c.title} ${c.plain_english_what || ""} ${c.plain_english_summary} ${c.coordinator_name} ${countryName(c.coordinator_country)}`.toLowerCase();
@@ -116,8 +143,9 @@
     let activeAssigned = 0;
     let terminatedTotal = 0;
     let unassignedGap = 0;
-    let red = 0, yellow = 0, green = 0, gray = 0, audits = 0;
+    let red = 0, yellow = 0, green = 0, gray = 0, audits = 0, auditedCases = 0, earlyOrStrong = 0;
     const countryTotals = {};
+    const orgTotals = {};
 
     for (const c of items) {
       totalCeiling += c.eu_grant_ceiling_eur;
@@ -134,9 +162,14 @@
       else if (c.traffic_light === "green") green++;
       else gray++;
       audits += c.total_audits;
+      if (c.total_audits > 0) auditedCases++;
+      if (c.consensus_level === "early_agreement" || c.consensus_level === "strong_consensus") earlyOrStrong++;
 
       for (const [code, eur] of Object.entries(c.partner_country_totals || {})) {
         countryTotals[code] = (countryTotals[code] || 0) + eur;
+      }
+      for (const [org, eur] of Object.entries(c.partner_org_totals || {})) {
+        orgTotals[org] = (orgTotals[org] || 0) + eur;
       }
     }
 
@@ -177,51 +210,130 @@
     el("stat-gray").textContent = gray;
     el("stat-audits").textContent = `${audits} verified AI scorecard${audits === 1 ? "" : "s"}`;
 
-    // Country bar chart (Top 8 countries by listed EU funds)
+    const progressPct = items.length ? Math.round((auditedCases / items.length) * 100) : 0;
+    el("progress-label").textContent = `Collective AI Audit Progress: ${auditedCases} / ${items.length} grants checked (${earlyOrStrong} agreed)`;
+    el("progress-fill").style.width = `${progressPct}%`;
+
+    // Top Countries vs Top Organisations chart
     const selectedCountry = el("country-select").value;
-    el("btn-clear-country").classList.toggle("hidden", !selectedCountry);
+    const hasChartFilter = Boolean(selectedCountry || selectedOrg);
+    el("btn-clear-chart-filter").classList.toggle("hidden", !hasChartFilter);
 
-    const sortedCountries = Object.entries(countryTotals)
-      .filter(([, v]) => v > 0)
-      .sort((a, b) => b[1] - a[1])
-      .slice(0, 8);
-
-    const maxCountryVal = sortedCountries.length ? sortedCountries[0][1] : 1;
-    const chartEl = el("country-chart");
-    if (!sortedCountries.length) {
-      chartEl.innerHTML = `<p class="muted">No partner country totals for this filter.</p>`;
+    const orgBanner = el("active-org-banner");
+    if (selectedOrg) {
+      orgBanner.classList.remove("hidden");
+      orgBanner.innerHTML = `<span>Filtered to organisation: <strong>${escapeHtml(selectedOrg)}</strong></span><button id="btn-clear-org-inline" class="link-btn" type="button">Clear ×</button>`;
+      el("btn-clear-org-inline").addEventListener("click", () => {
+        selectedOrg = "";
+        currentPage = 1;
+        renderTable();
+      });
     } else {
-      chartEl.innerHTML = sortedCountries
-        .map(([code, eur]) => {
-          const pct = Math.max(2, (eur / maxCountryVal) * 100);
-          const isSel = selectedCountry === code ? "selected" : "";
-          return `
-            <div class="bar-row ${isSel}" data-country="${escapeHtml(code)}" title="${escapeHtml(countryName(code))}: ${fmtExactEur(eur)} — click to filter">
-              <span class="bar-name">${escapeHtml(countryName(code))}</span>
-              <div class="bar-track"><div class="bar-fill" style="width:${pct.toFixed(1)}%"></div></div>
-              <span class="bar-val">${fmtShortEur(eur)}</span>
-            </div>
-          `;
-        })
-        .join("");
+      orgBanner.classList.add("hidden");
+      orgBanner.innerHTML = "";
     }
+
+    const chartEl = el("country-chart");
+    if (chartMode === "countries") {
+      el("chart-heading").innerHTML = `Top Countries <span class="muted-inline">(click a bar to filter)</span>`;
+      const sortedCountries = Object.entries(countryTotals)
+        .filter(([, v]) => v > 0)
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 8);
+      const maxVal = sortedCountries.length ? sortedCountries[0][1] : 1;
+      if (!sortedCountries.length) {
+        chartEl.innerHTML = `<p class="muted">No matching grants in the current filter.</p>`;
+      } else {
+        chartEl.innerHTML = sortedCountries
+          .map(([code, eur]) => {
+            const pct = Math.max(2, (eur / maxVal) * 100);
+            const isSel = selectedCountry === code ? "selected" : "";
+            return `
+              <div class="bar-row ${isSel}" data-country="${escapeHtml(code)}" title="${escapeHtml(countryName(code))}: ${fmtExactEur(eur)} — click to filter">
+                <span class="bar-name">${escapeHtml(countryName(code))}</span>
+                <div class="bar-track"><div class="bar-fill" style="width:${pct.toFixed(1)}%"></div></div>
+                <span class="bar-val">${fmtShortEur(eur)}</span>
+              </div>
+            `;
+          })
+          .join("");
+      }
+    } else {
+      el("chart-heading").innerHTML = `Top Organisations <span class="muted-inline">(click a bar to filter)</span>`;
+      const sortedOrgs = Object.entries(orgTotals)
+        .filter(([, v]) => v > 0)
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 8);
+      const maxVal = sortedOrgs.length ? sortedOrgs[0][1] : 1;
+      if (!sortedOrgs.length) {
+        chartEl.innerHTML = `<p class="muted">No matching organisations in the current filter.</p>`;
+      } else {
+        chartEl.innerHTML = sortedOrgs
+          .map(([org, eur]) => {
+            const pct = Math.max(2, (eur / maxVal) * 100);
+            const isSel = selectedOrg === org ? "selected" : "";
+            return `
+              <div class="bar-row ${isSel}" data-org="${escapeHtml(org)}" title="${escapeHtml(org)}: ${fmtExactEur(eur)} — click to filter">
+                <span class="bar-name">${escapeHtml(org)}</span>
+                <div class="bar-track"><div class="bar-fill" style="width:${pct.toFixed(1)}%;background:#0d9488;"></div></div>
+                <span class="bar-val">${fmtShortEur(eur)}</span>
+              </div>
+            `;
+          })
+          .join("");
+      }
+    }
+  }
+
+  function pickNextPriorityGrant() {
+    if (!siteIndex || !siteIndex.cases.length) return null;
+    const ranked = [...siteIndex.cases].sort((a, b) => {
+      const rank = (c) => {
+        if (c.consensus_level === "disputed_new_evidence") return 0;
+        if (c.consensus_level === "disputed") return 1;
+        if ((c.auto_flags || []).length > 0 && c.total_audits < 5) return 2;
+        if (c.total_audits < 5) return 3;
+        return 4;
+      };
+      return (
+        rank(a) - rank(b) ||
+        a.total_audits - b.total_audits ||
+        Math.abs(b.allocation_gap_eur) - Math.abs(a.allocation_gap_eur) ||
+        b.eu_grant_ceiling_eur - a.eu_grant_ceiling_eur
+      );
+    });
+    return ranked[0];
   }
 
   function renderTable() {
     const items = getFilteredCases();
     renderVisualDashboard(items);
 
+    const totalPages = pageSize > 0 ? Math.max(1, Math.ceil(items.length / pageSize)) : 1;
+    if (currentPage > totalPages) currentPage = totalPages;
+    if (currentPage < 1) currentPage = 1;
+    const startIdx = pageSize > 0 ? (currentPage - 1) * pageSize : 0;
+    const pageItems = pageSize > 0 ? items.slice(startIdx, startIdx + pageSize) : items;
+
     el("th-project").textContent = readingMode === "plain" ? "Project (Plain English)" : "Project (Official CORDIS Title)";
     el("th-money").textContent = readingMode === "plain" ? "Money Breakdown" : "ecMaxContribution / Gap";
-    el("results-count").textContent = `Showing ${items.length} of ${siteIndex.cases.length} pilot grants`;
+    el("results-count").textContent = items.length
+      ? `Showing ${startIdx + 1}–${startIdx + pageItems.length} of ${items.length} matching grant${items.length === 1 ? "" : "s"} (${siteIndex.cases.length} total)`
+      : `Showing 0 of ${siteIndex.cases.length} pilot grants`;
+
+    el("page-indicator").textContent = `Page ${currentPage} of ${totalPages}`;
+    el("btn-prev-page").disabled = currentPage <= 1;
+    el("btn-next-page").disabled = currentPage >= totalPages;
+
+    syncUrlState();
 
     const tbody = el("grants-tbody");
-    if (!items.length) {
+    if (!pageItems.length) {
       tbody.innerHTML = `<tr><td colspan="6" class="empty-state">No grants match your current filter.</td></tr>`;
       return;
     }
 
-    tbody.innerHTML = items
+    tbody.innerHTML = pageItems
       .map((c) => {
         const ceiling = Math.max(c.eu_grant_ceiling_eur, 1);
         const isTerm = c.status === "TERMINATED";
@@ -347,6 +459,7 @@
     openGrantId = grantId;
     const modal = el("case-modal");
     modal.classList.remove("hidden");
+    syncUrlState();
     el("modal-body").innerHTML = `<p class="muted">Loading grant #${escapeHtml(grantId)}...</p>`;
 
     try {
@@ -513,6 +626,7 @@
         <div class="modal-toolbar">
           <a class="btn btn-secondary" href="${escapeHtml(c.cordis_url)}" target="_blank" rel="noopener">Official CORDIS Page ↗</a>
           <button id="btn-copy-prompt" class="btn btn-primary" type="button">Copy AI Prompt</button>
+          <button id="btn-copy-link" class="btn btn-secondary" type="button">Copy Share Link</button>
           <a class="btn btn-secondary" href="https://github.com/VektorError/open-eu-audit/issues/new?template=right-of-reply.yml&title=${encodeURIComponent(`[Right of Reply] Grant ID: ${c.grant_id} (${c.acronym})`)}" target="_blank" rel="noopener">Submit Official Right of Reply ↗</a>
         </div>
 
@@ -579,6 +693,16 @@
           el("btn-copy-prompt").textContent = "Copied! Paste into ChatGPT / Claude";
         } catch {
           window.prompt("Copy this prompt:", promptText);
+        }
+      });
+
+      el("btn-copy-link").addEventListener("click", async () => {
+        const shareUrl = window.location.href;
+        try {
+          await navigator.clipboard.writeText(shareUrl);
+          el("btn-copy-link").textContent = "Link Copied!";
+        } catch {
+          window.prompt("Copy link to this grant:", shareUrl);
         }
       });
     } catch (err) {
@@ -649,6 +773,17 @@
 
     const s = siteIndex.summary;
     el("footer-updated").textContent = `CORDIS snapshot ${siteIndex.snapshot?.snapshot_date || ""} · Rebuilt ${siteIndex.generated_utc}`;
+    const healthPill = el("source-health-pill");
+    if (healthPill) {
+      const incCount = Number(s.source_health_incidents_total || 0);
+      if (incCount > 0) {
+        healthPill.className = "health-pill health-warn";
+        healthPill.textContent = `Source Health: ${incCount} CORDIS/source timeout${incCount === 1 ? "" : "s"} logged ↗`;
+      } else {
+        healthPill.className = "health-pill health-ok";
+        healthPill.textContent = "CORDIS & Sources: No timeouts logged";
+      }
+    }
     const aboutSnap = el("about-snapshot-info");
     if (aboutSnap && siteIndex.snapshot?.snapshot_date) {
       const totalAll = Number(siteIndex.snapshot.total_horizon_grants_in_archive || 0).toLocaleString("en-IE");
@@ -696,6 +831,7 @@
         document.querySelectorAll(".pill").forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
         activeFilter = btn.dataset.filter;
+        currentPage = 1;
         if (activeFilter === "unassigned_gaps") el("sort-select").value = "gap_desc";
         else if (activeFilter === "terminated") el("sort-select").value = "ceiling_desc";
         else el("sort-select").value = "status";
@@ -703,23 +839,71 @@
       });
     });
 
-    // Clickable country bars
-    el("country-chart").addEventListener("click", (e) => {
-      const row = e.target.closest(".bar-row[data-country]");
-      if (!row) return;
-      const code = row.dataset.country;
-      el("country-select").value = el("country-select").value === code ? "" : code;
+    // Top Countries vs Top Organisations tabs & clickable bars
+    el("tab-countries").addEventListener("click", () => {
+      chartMode = "countries";
+      el("tab-countries").classList.add("active");
+      el("tab-orgs").classList.remove("active");
       renderTable();
     });
-    el("btn-clear-country").addEventListener("click", () => {
-      el("country-select").value = "";
+    el("tab-orgs").addEventListener("click", () => {
+      chartMode = "orgs";
+      el("tab-orgs").classList.add("active");
+      el("tab-countries").classList.remove("active");
       renderTable();
     });
 
-    el("search-input").addEventListener("input", renderTable);
-    el("topic-select").addEventListener("change", renderTable);
-    el("country-select").addEventListener("change", renderTable);
-    el("sort-select").addEventListener("change", renderTable);
+    el("country-chart").addEventListener("click", (e) => {
+      const ctryRow = e.target.closest(".bar-row[data-country]");
+      if (ctryRow) {
+        const code = ctryRow.dataset.country;
+        el("country-select").value = el("country-select").value === code ? "" : code;
+        currentPage = 1;
+        renderTable();
+        return;
+      }
+      const orgRow = e.target.closest(".bar-row[data-org]");
+      if (orgRow) {
+        const org = orgRow.dataset.org;
+        selectedOrg = selectedOrg === org ? "" : org;
+        currentPage = 1;
+        renderTable();
+      }
+    });
+    el("btn-clear-chart-filter").addEventListener("click", () => {
+      el("country-select").value = "";
+      selectedOrg = "";
+      currentPage = 1;
+      renderTable();
+    });
+
+    // Pick Next Priority Grant
+    el("btn-pick-next").addEventListener("click", () => {
+      const nextGrant = pickNextPriorityGrant();
+      if (nextGrant) openCaseModal(nextGrant.grant_id);
+    });
+
+    // Pagination controls
+    el("btn-prev-page").addEventListener("click", () => {
+      if (currentPage > 1) {
+        currentPage--;
+        renderTable();
+      }
+    });
+    el("btn-next-page").addEventListener("click", () => {
+      currentPage++;
+      renderTable();
+    });
+    el("page-size-select").addEventListener("change", () => {
+      pageSize = Number(el("page-size-select").value);
+      currentPage = 1;
+      renderTable();
+    });
+
+    el("search-input").addEventListener("input", () => { currentPage = 1; renderTable(); });
+    el("topic-select").addEventListener("change", () => { currentPage = 1; renderTable(); });
+    el("country-select").addEventListener("change", () => { currentPage = 1; renderTable(); });
+    el("sort-select").addEventListener("change", () => { currentPage = 1; renderTable(); });
     el("btn-export-csv").addEventListener("click", exportFilteredCsv);
 
     el("grants-tbody").addEventListener("click", (e) => {
@@ -727,8 +911,13 @@
       if (row) openCaseModal(row.dataset.grantId);
     });
 
+    function closeCaseModal() {
+      el("case-modal").classList.add("hidden");
+      openGrantId = null;
+      syncUrlState();
+    }
     document.querySelectorAll("[data-close-modal]").forEach((node) => {
-      node.addEventListener("click", () => el("case-modal").classList.add("hidden"));
+      node.addEventListener("click", closeCaseModal);
     });
     el("btn-how-ai").addEventListener("click", () => el("ai-modal").classList.remove("hidden"));
     const aboutAiBtn = el("btn-about-ai");
@@ -966,12 +1155,44 @@
     });
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
-        el("case-modal").classList.add("hidden");
+        if (!el("case-modal").classList.contains("hidden")) closeCaseModal();
         el("ai-modal").classList.add("hidden");
       }
     });
 
+    // Restore shareable URL query parameters (?grant=..., ?filter=..., ?country=..., ?topic=..., ?org=..., ?q=..., ?mode=...)
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("mode") === "jargon") {
+      readingMode = "jargon";
+      el("mode-jargon").classList.add("active");
+      el("mode-plain").classList.remove("active");
+    }
+    if (params.get("chart") === "orgs") {
+      chartMode = "orgs";
+      el("tab-orgs").classList.add("active");
+      el("tab-countries").classList.remove("active");
+    }
+    const urlFilter = params.get("filter");
+    if (urlFilter) {
+      const pill = document.querySelector(`.pill[data-filter="${CSS.escape(urlFilter)}"]`);
+      if (pill) {
+        document.querySelectorAll(".pill").forEach((b) => b.classList.remove("active"));
+        pill.classList.add("active");
+        activeFilter = urlFilter;
+      }
+    }
+    if (params.get("topic")) el("topic-select").value = params.get("topic");
+    if (params.get("country")) el("country-select").value = params.get("country");
+    if (params.get("org")) selectedOrg = params.get("org");
+    if (params.get("q")) el("search-input").value = params.get("q");
+    if (params.get("sort")) el("sort-select").value = params.get("sort");
+
     renderTable();
+
+    const urlGrant = params.get("grant");
+    if (urlGrant && siteIndex.cases.some((c) => c.grant_id === urlGrant)) {
+      openCaseModal(urlGrant);
+    }
   }
 
   init();

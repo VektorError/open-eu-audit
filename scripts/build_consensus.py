@@ -443,12 +443,15 @@ def rebuild_all() -> dict[str, Any]:
             total_terminated_ceiling_eur += ceiling
 
         partner_country_totals: dict[str, float] = defaultdict(float)
+        partner_org_totals: dict[str, float] = defaultdict(float)
         for p in case_data.get("partners", []):
+            amt = float(p.get("net_ec_contribution_eur", 0.0))
             ctry = (p.get("country") or "").strip().upper()
             if ctry:
-                partner_country_totals[ctry] = round(
-                    partner_country_totals[ctry] + float(p.get("net_ec_contribution_eur", 0.0)), 2
-                )
+                partner_country_totals[ctry] = round(partner_country_totals[ctry] + amt, 2)
+            org_name = (p.get("name") or "").strip()
+            if org_name and amt > 0:
+                partner_org_totals[org_name] = round(partner_org_totals[org_name] + amt, 2)
 
         stats["total_cases"] += 1
         stats[f"light_{consensus['traffic_light']}"] += 1
@@ -479,6 +482,7 @@ def rebuild_all() -> dict[str, Any]:
                 "coordinator_country": case_data["coordinator"]["country"],
                 "countries": case_data.get("countries", []),
                 "partner_country_totals": dict(partner_country_totals),
+                "partner_org_totals": dict(partner_org_totals),
                 "eu_grant_ceiling_eur": ceiling,
                 "sum_partner_allocations_eur": partner_sum,
                 "allocation_gap_eur": gap,
@@ -539,6 +543,8 @@ def rebuild_all() -> dict[str, Any]:
             "countries": sorted(all_countries),
             "topics": sorted(all_topics),
             "ai_brands_active": sorted(all_ai_brands),
+            "cases_with_audits": sum(1 for item in index_items if item["total_audits"] > 0),
+            "source_health_incidents_total": sum(len(v) for v in incidents_by_grant.values()),
         },
         "cases": index_items,
     }

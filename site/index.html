@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>open-eu-audit — Follow EU Grant Money in Plain English</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261229" />
 </head>
 <body>
   <header class="site-header">
@@ -37,6 +37,7 @@
       <button class="tip-btn" type="button" data-tip="The maximum amount the EU agreed to pay — like a credit limit, not necessarily cash already spent.">?</button>
       not matching listed partners is <strong>not</strong> proof of missing funds or wrongdoing.
       Any listed organisation may post an official explanation via <em>Right of Reply</em>.
+      <a href="#false-alarms-guide" class="banner-link">30-Second Guide: False Alarms vs. Red Flags ↓</a>
     </div>
   </div>
 
@@ -87,6 +88,16 @@
           </div>
         </div>
 
+        <div class="progress-block">
+          <div class="progress-head">
+            <span id="progress-label">Collective AI Audit Progress: 0 / 100 grants checked</span>
+            <button id="btn-pick-next" class="btn btn-primary btn-sm" type="button">Pick Next Priority Grant →</button>
+          </div>
+          <div class="progress-track" aria-label="Collective AI audit progress">
+            <div id="progress-fill" class="progress-fill" style="width:0%"></div>
+          </div>
+        </div>
+
         <div class="mini-consensus-strip">
           <span class="mini-stat"><span class="dot dot-red"></span><strong id="stat-red">0</strong> Agreed Anomaly</span>
           <span class="mini-stat"><span class="dot dot-yellow"></span><strong id="stat-yellow">0</strong> Disputed</span>
@@ -100,11 +111,18 @@
         <div class="viz-head">
           <div>
             <span class="viz-eyebrow">Where Is the Money Going?</span>
-            <h2>Top Countries <span class="muted-inline">(click a bar to filter)</span></h2>
+            <h2 id="chart-heading">Top Countries <span class="muted-inline">(click a bar to filter)</span></h2>
           </div>
-          <button id="btn-clear-country" class="link-btn hidden" type="button">Clear country</button>
+          <div class="chart-head-right">
+            <div class="mini-switch" role="group" aria-label="Breakdown chart mode">
+              <button id="tab-countries" class="mini-switch-btn active" type="button">Countries</button>
+              <button id="tab-orgs" class="mini-switch-btn" type="button">Organisations</button>
+            </div>
+            <button id="btn-clear-chart-filter" class="link-btn hidden" type="button">Clear filter</button>
+          </div>
         </div>
-        <div id="country-chart" class="bar-chart" aria-label="Top countries receiving EU grant funds"></div>
+        <div id="active-org-banner" class="active-chip hidden"></div>
+        <div id="country-chart" class="bar-chart" aria-label="Top countries or organisations receiving EU grant funds"></div>
       </div>
     </section>
 
@@ -163,6 +181,53 @@
           <tr><td colspan="6" class="empty-state">Loading official CORDIS pilot data...</td></tr>
         </tbody>
       </table>
+      <div id="pagination-bar" class="pagination-bar">
+        <div class="pagination-controls">
+          <button id="btn-prev-page" class="btn btn-secondary btn-sm" type="button">← Previous</button>
+          <span id="page-indicator" class="muted">Page 1 of 1</span>
+          <button id="btn-next-page" class="btn btn-secondary btn-sm" type="button">Next →</button>
+        </div>
+        <div class="page-size-wrap">
+          <label for="page-size-select" class="muted">Per page:</label>
+          <select id="page-size-select" aria-label="Grants per page">
+            <option value="25" selected>25</option>
+            <option value="50">50</option>
+            <option value="0">All</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- 30-Second Guide: False Alarms vs Real Red Flags -->
+    <section id="false-alarms-guide" class="guide-section" aria-labelledby="guide-heading">
+      <div class="guide-header">
+        <div>
+          <span class="viz-eyebrow">30-Second Guide</span>
+          <h2 id="guide-heading">How to Read EU Grant Money: 3 Common False Alarms vs. Real Red Flags</h2>
+        </div>
+      </div>
+      <div class="guide-grid">
+        <div class="guide-card guide-normal">
+          <span class="guide-tag tag-normal">Usually Normal</span>
+          <h3>1. Grant Ceiling ≠ Cash Spent</h3>
+          <p>The big EU number is a <strong>maximum credit limit</strong>, not a wire transfer. Cancelled projects often show a €50M ceiling even if only a fraction was actually paid out.</p>
+        </div>
+        <div class="guide-card guide-normal">
+          <span class="guide-tag tag-normal">Usually Normal</span>
+          <h3>2. "€0 EU" Partners (Switzerland / UK)</h3>
+          <p>Associated partners in non-EU countries like Switzerland or the UK show <strong>€0 EU funding</strong> because their own national government pays their share directly.</p>
+        </div>
+        <div class="guide-card guide-normal">
+          <span class="guide-tag tag-normal">Usually Normal</span>
+          <h3>3. Tiny Gaps on Giant Grants</h3>
+          <p>A 0.2% unassigned gap on a 194-partner project usually means one partner exited or restructured and the public EU spreadsheet hasn't caught up with the signed amendment yet.</p>
+        </div>
+        <div class="guide-card guide-flag">
+          <span class="guide-tag tag-flag">Worth Checking</span>
+          <h3>4. What Deserves a Closer Look</h3>
+          <p>Large unassigned gaps (5%–20%+) with <strong>no public partner exit or insolvency record</strong>, cancelled grants with no public reason, or <strong>Yellow (Disputed)</strong> cases where AIs found conflicting evidence.</p>
+        </div>
+      </div>
     </section>
 
     <!-- About Section -->
@@ -292,10 +357,13 @@ Pick 5 unchecked or disputed EU grants, verify their numbers against official pu
   <footer class="site-footer">
     <div class="container footer-inner">
       <span><strong>open-eu-audit</strong> · MIT Open Source · Official source: European Commission CORDIS</span>
-      <span id="footer-updated"></span>
+      <div class="footer-right">
+        <a id="source-health-pill" class="health-pill health-ok" href="https://github.com/VektorError/open-eu-audit/blob/main/data/source_health_log.json" target="_blank" rel="noopener">CORDIS &amp; Sources: No timeouts logged</a>
+        <span id="footer-updated"></span>
+      </div>
     </div>
   </footer>
 
-  <script src="app.js"></script>
+  <script src="app.js?v=20261229"></script>
 </body>
 </html>

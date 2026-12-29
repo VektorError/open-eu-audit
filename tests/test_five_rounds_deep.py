@@ -270,6 +270,10 @@ class TestRound3DataIntegrityAndParsers(unittest.TestCase):
             no_ctry_sum = sum(p["net_ec_contribution_eur"] for p in case_full["partners"] if not (p.get("country") or "").strip())
             ctry_sum = sum(c["partner_country_totals"].values()) + no_ctry_sum
             self.assertAlmostEqual(ctry_sum, c["sum_partner_allocations_eur"], delta=0.10, msg=f"Country sum mismatch on {gid}")
+            org_sum = sum(c["partner_org_totals"].values())
+            self.assertAlmostEqual(org_sum, c["sum_partner_allocations_eur"], delta=0.10, msg=f"Org sum mismatch on {gid}")
+        self.assertIn("cases_with_audits", idx["summary"])
+        self.assertIn("source_health_incidents_total", idx["summary"])
 
     def test_r3_parse_euro_all_european_formats(self) -> None:
         self.assertEqual(parse_euro("1546605,50"), Decimal("1546605.50"))
