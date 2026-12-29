@@ -24,7 +24,7 @@
     "status": "insufficient_evidence",
     "category": "grant_amendment_or_unused_ceiling",
     "confidence": "medium",
-    "summary": "Official EU CORDIS records for Horizon Europe Coordination and Support Action 101294242 (AMBIENT — Advanced Materials for NEB-Inspired Environmental Public Procurement, coordinated by Science & Innovation Link Office SL, 2026-06-01 to 2028-05-31) list a maximum EU grant ceiling of €1,971,586.46, while the 13 listed partner rows sum to €1,921,711.46, reproducing an exact allocation gap of €49,875.00 (2.53%). Official partner documentation (InnoRenew CoE) confirms AMBIENT is an active, newly launched New European Bauhaus initiative connecting public procurers and materials experts with no termination or ended participations listed. Because CORDIS does not publish detailed grant agreement budget annexes or early amendment logs, it is not possible from public records alone to confirm whether the €49,875.00 gap represents an unallocated ceiling reserve, an omitted affiliated entity, or a pending partner update. Headline ceilings do not represent cash disbursed.",
+    "summary": "Official EU CORDIS records for Horizon Europe Coordination and Support Action 101294242 (AMBIENT — Advanced Materials for NEB-Inspired Environmental Public Procurement, coordinated by Science & Innovation Link Office SL, 2026-06-01 to 2028-05-31) list a maximum EU grant ceiling of €1,971,586.46, while the 13 listed partner rows sum to €1,921,711.46, reproducing an exact allocation gap of €49,875.00 (2.53%). Official CORDIS records confirm AMBIENT is an active, newly launched New European Bauhaus initiative connecting public procurers and materials experts with no termination or ended participations listed. Because CORDIS does not publish detailed grant agreement budget annexes or early amendment logs, it is not possible from public records alone to confirm whether the €49,875.00 gap represents an unallocated ceiling reserve, an omitted affiliated entity, or a pending partner update. Headline ceilings do not represent cash disbursed.",
     "limitations": "As a newly signed grant starting June 2026, AMBIENT has no published periodic reports, grant amendments, or Annex 2 budget tables on CORDIS to reconcile the exact €49,875.00 unassigned ceiling."
   },
   "plain_english": {
@@ -37,12 +37,6 @@
       "url": "https://cordis.europa.eu/project/id/101294242/en",
       "title": "CORDIS Official Project Fact Sheet — AMBIENT (101294242)",
       "source_type": "official_eu",
-      "accessed_date": "2026-12-29"
-    },
-    {
-      "url": "https://innorenew.eu/project/advanced-materials-neb-inspired-environmental-public-procurement-ambient/",
-      "title": "InnoRenew CoE Partner Page — AMBIENT Project Overview",
-      "source_type": "official_external_record",
       "accessed_date": "2026-12-29"
     }
   ]
