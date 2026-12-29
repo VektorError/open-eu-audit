@@ -631,6 +631,11 @@
 
     const s = siteIndex.summary;
     el("footer-updated").textContent = `CORDIS snapshot ${siteIndex.snapshot?.snapshot_date || ""} · Rebuilt ${siteIndex.generated_utc}`;
+    const aboutSnap = el("about-snapshot-info");
+    if (aboutSnap && siteIndex.snapshot?.snapshot_date) {
+      const totalAll = Number(siteIndex.snapshot.total_horizon_grants_in_archive || 0).toLocaleString("en-IE");
+      aboutSnap.textContent = `snapshot ${siteIndex.snapshot.snapshot_date}, ${s.total_cases} pilot grants sampled from ${totalAll} official Horizon Europe records`;
+    }
 
     const topicSel = el("topic-select");
     (s.topics || []).forEach((t) => {
@@ -707,6 +712,8 @@
       node.addEventListener("click", () => el("case-modal").classList.add("hidden"));
     });
     el("btn-how-ai").addEventListener("click", () => el("ai-modal").classList.remove("hidden"));
+    const aboutAiBtn = el("btn-about-ai");
+    if (aboutAiBtn) aboutAiBtn.addEventListener("click", () => el("ai-modal").classList.remove("hidden"));
     document.querySelectorAll("[data-close-ai]").forEach((node) => {
       node.addEventListener("click", () => el("ai-modal").classList.add("hidden"));
     });

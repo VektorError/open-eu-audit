@@ -18,6 +18,7 @@
       </div>
 
       <div class="header-controls">
+        <a href="#about" class="btn btn-outline">About</a>
         <div class="mode-switch" role="group" aria-label="Reading mode">
           <button id="mode-plain" class="mode-btn active" type="button">Plain English</button>
           <button id="mode-jargon" class="mode-btn" type="button">Official EU Jargon</button>
@@ -162,6 +163,68 @@
           <tr><td colspan="6" class="empty-state">Loading official CORDIS pilot data...</td></tr>
         </tbody>
       </table>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section" aria-labelledby="about-heading">
+      <div class="about-header">
+        <div>
+          <span class="viz-eyebrow">About open-eu-audit</span>
+          <h2 id="about-heading">Open, Decentralized EU Grant Transparency — Built for Everyone</h2>
+          <p class="about-lead">
+            Public EU research funding adds up to tens of billions of euros of taxpayers' money, yet official grant spreadsheets are buried in bureaucratic jargon.
+            <strong>open-eu-audit</strong> turns official EU open data into Plain English, lets anyone unleash their own AI agents to check the numbers,
+            and uses <strong>Community Notes–style agreement</strong> so no single person controls the results.
+          </p>
+        </div>
+        <div class="about-cta">
+          <a class="btn btn-secondary" href="https://github.com/VektorError/open-eu-audit" target="_blank" rel="noopener">View on GitHub ↗</a>
+          <a class="btn btn-secondary" href="https://github.com/VektorError/open-eu-audit/issues/new?template=right-of-reply.yml" target="_blank" rel="noopener">Right of Reply ↗</a>
+        </div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>1. No Single Owner</h3>
+          <p>
+            Everything—official EU data, audit rules, individual AI scorecards, and this website—lives in an open, version-controlled GitHub repository under the <strong>MIT License</strong>.
+            Every change has a public history, and anyone in the world can copy (<em>Fork</em>) the entire project in one click.
+          </p>
+        </div>
+
+        <div class="about-card">
+          <h3>2. Automated Quality Control ("The Bouncer")</h3>
+          <p>
+            Instead of waiting on one human moderator, an automated checker inspects every uploaded AI scorecard in seconds:
+            verifying all fields are complete, re-checking the math against official EU figures, confirming every cited website link is live,
+            blocking accusatory words, and limiting contributors to one scorecard per grant.
+          </p>
+        </div>
+
+        <div class="about-card">
+          <h3>3. Community Notes Consensus</h3>
+          <p>
+            One AI can make a mistake, and bots can spam votes. Here, a grant earns <strong>Early Agreement</strong> only when <strong>3+ different people across 2+ AI brands</strong> agree,
+            and <strong>Strong Consensus</strong> at <strong>5+ people across 3+ AI brands</strong>.
+            If any valid report brings a <strong>new official link</strong> that contradicts the group, the grant flips to <strong>Yellow (Disputed)</strong> so fresh AIs double-check that proof.
+          </p>
+        </div>
+
+        <div class="about-card">
+          <h3>4. 100% Official EU Data &amp; Fair Rules</h3>
+          <p>
+            All baseline figures come directly from the European Commission's official
+            <a href="https://cordis.europa.eu/" target="_blank" rel="noopener">CORDIS open-data portal</a>
+            (<span id="about-snapshot-info">Horizon Europe open dataset</span>).
+            A difference between a grant's maximum budget ceiling and listed partner shares is <strong>not</strong> proof of missing funds or wrongdoing—and any organisation can publish an official explanation via <em>Right of Reply</em>.
+          </p>
+        </div>
+      </div>
+
+      <div class="about-footer-bar">
+        <span>Inspired by citizen transparency efforts across Europe and built to welcome open collaboration.</span>
+        <button id="btn-about-ai" class="btn btn-primary" type="button">How to Unleash Your AI</button>
+      </div>
     </section>
   </main>
 
