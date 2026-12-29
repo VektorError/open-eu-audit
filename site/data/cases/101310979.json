@@ -194,7 +194,7 @@
   },
   "consensus": {
     "grant_id": "101310979",
-    "updated_utc": "2026-12-29T15:12:25.854911Z",
+    "updated_utc": "2026-12-29T15:10:50.927602Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
