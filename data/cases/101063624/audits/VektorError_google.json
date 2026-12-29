@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101063624",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:09:52Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 266684.16,
+    "sum_partner_allocations_eur": 266684.16,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-GF grant 101063624 (Hephaestus — Investigation of the ignition of a wall-impinging jet on a hot surface: fuel jet and liquid gas jet, coordinated by VON KARMAN INSTITUTE FOR FLUID DYNAMICS, scheduled 2022-10-01 to 2025-09-30) reproduce an exact arithmetic match between the maximum EU grant ceiling (€266,684.16) and the sum of allocations across all 2 listed partner row(s) (€266,684.16, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 30 March 2025. A CORDIS Periodic Report summarizes partial scientific work performed before closure, but does not state why the grant terminated early. Partner metadata also notes 1 Associated Partner row(s) at €0 EU contribution. Crucially, €266,684.16 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 30 March 2025 for grant 101063624 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A global postdoctoral research fellowship studying investigation of the ignition of a wall-impinging jet on a hot surface: fuel jet and liquid gas jet.",
+    "whats_the_issue": "All 2 partner allocations match the €266,684 EU ceiling to the cent, but the grant was officially terminated early on 30 March 2025.",
+    "why_might_that_happen": "Official EU records confirm the early termination date and partial progress summary, but do not publish the specific reason the grant ended or the final cash amount paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101063624/en",
+      "title": "CORDIS Official Project Fact Sheet — Hephaestus (101063624)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
