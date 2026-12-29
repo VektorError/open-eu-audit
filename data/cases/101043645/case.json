@@ -1,0 +1,54 @@
+{
+  "grant_id": "101043645",
+  "programme": "HORIZON",
+  "acronym": "TRANSCEND",
+  "title": "Translational specialization of cellular identity in embryonic development and disease",
+  "status": "SIGNED",
+  "start_date": "2023-03-01",
+  "end_date": "2028-02-29",
+  "ec_signature_date": "2022-08-10",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-ERC",
+  "topics": "ERC-2021-COG",
+  "cordis_url": "https://cordis.europa.eu/project/id/101043645/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "JOHANN WOLFGANG GOETHE-UNIVERSITAET FRANKFURT AM MAIN",
+    "country": "DE",
+    "organisation_id": "999978724"
+  },
+  "countries": [
+    "DE"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 1981555.0,
+    "total_cost_eur": 1981555.0,
+    "sum_partner_allocations_eur": 1801739.92,
+    "allocation_gap_eur": 179815.08,
+    "allocation_gap_pct": 9.07,
+    "partner_row_count": 1,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [
+      "allocation_gap"
+    ],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "999978724",
+      "name": "JOHANN WOLFGANG GOETHE-UNIVERSITAET FRANKFURT AM MAIN",
+      "short_name": "GUF",
+      "country": "DE",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1801739.92,
+      "ec_contribution_eur": 1801739.92,
+      "total_cost_eur": 1801739.92,
+      "organization_url": "http://www.uni-frankfurt.de"
+    }
+  ],
+  "pilot_bucket": "math_gap"
+}

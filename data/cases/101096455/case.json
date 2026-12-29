@@ -1,0 +1,54 @@
+{
+  "grant_id": "101096455",
+  "programme": "HORIZON",
+  "acronym": "ADVANCE-AD",
+  "title": "Novel biomarkers for improving diagnostics, prognostics, and treatments of Alzheimer’s disease",
+  "status": "TERMINATED",
+  "start_date": "2024-01-01",
+  "end_date": "2028-12-31",
+  "ec_signature_date": "2023-09-25",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-ERC",
+  "topics": "ERC-2022-ADG",
+  "cordis_url": "https://cordis.europa.eu/project/id/101096455/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "LUNDS UNIVERSITET",
+    "country": "SE",
+    "organisation_id": "999901318"
+  },
+  "countries": [
+    "SE"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 2500000.0,
+    "total_cost_eur": 2500000.0,
+    "sum_partner_allocations_eur": 2500000.0,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 1,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [
+      "terminated"
+    ],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "999901318",
+      "name": "LUNDS UNIVERSITET",
+      "short_name": "",
+      "country": "SE",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 2500000.0,
+      "ec_contribution_eur": 2500000.0,
+      "total_cost_eur": 2500000.0,
+      "organization_url": "http://www.lu.se"
+    }
+  ],
+  "pilot_bucket": "terminated"
+}

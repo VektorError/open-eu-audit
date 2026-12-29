@@ -1,0 +1,54 @@
+{
+  "grant_id": "101088955",
+  "programme": "HORIZON",
+  "acronym": "NEUROFASCIA",
+  "title": "Neuronal control of fascia",
+  "status": "SIGNED",
+  "start_date": "2023-07-01",
+  "end_date": "2028-06-30",
+  "ec_signature_date": "2023-06-19",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-ERC",
+  "topics": "ERC-2022-COG",
+  "cordis_url": "https://cordis.europa.eu/project/id/101088955/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "TEL AVIV UNIVERSITY",
+    "country": "IL",
+    "organisation_id": "999901609"
+  },
+  "countries": [
+    "IL"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 2000000.0,
+    "total_cost_eur": 2000000.0,
+    "sum_partner_allocations_eur": 1897200.0,
+    "allocation_gap_eur": 102800.0,
+    "allocation_gap_pct": 5.14,
+    "partner_row_count": 1,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [
+      "allocation_gap"
+    ],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "999901609",
+      "name": "TEL AVIV UNIVERSITY",
+      "short_name": "TAU",
+      "country": "IL",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1897200.0,
+      "ec_contribution_eur": 1897200.0,
+      "total_cost_eur": 1897200.0,
+      "organization_url": "http://www.tau.ac.il/"
+    }
+  ],
+  "pilot_bucket": "math_gap"
+}

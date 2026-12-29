@@ -1,0 +1,204 @@
+{
+  "grant_id": "101138842",
+  "programme": "HORIZON",
+  "acronym": "ALABAMA",
+  "title": "Adaptive Laser Beam for additive manufacturing",
+  "status": "SIGNED",
+  "start_date": "2024-01-01",
+  "end_date": "2027-12-31",
+  "ec_signature_date": "2023-12-07",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-IA",
+  "topics": "HORIZON-CL4-2023-TWIN-TRANSITION-01-02",
+  "cordis_url": "https://cordis.europa.eu/project/id/101138842/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "SINTEF AS",
+    "country": "NO",
+    "organisation_id": "910945140"
+  },
+  "countries": [
+    "DE",
+    "ES",
+    "IE",
+    "IT",
+    "NO",
+    "SE",
+    "UK"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 6000000.0,
+    "total_cost_eur": 0.0,
+    "sum_partner_allocations_eur": 6000000.0,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 13,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 1
+  },
+  "auto_screening": {
+    "flags": [],
+    "notes": [
+      "1 associated partner(s) listed at €0 EU contribution (typically nationally funded)"
+    ]
+  },
+  "partners": [
+    {
+      "organisation_id": "999876874",
+      "name": "LULEA TEKNISKA UNIVERSITET",
+      "short_name": "LTU",
+      "country": "SE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 455000.0,
+      "ec_contribution_eur": 455000.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.ltu.se"
+    },
+    {
+      "organisation_id": "952984358",
+      "name": "IRIS SRL",
+      "short_name": "",
+      "country": "IT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 410000.0,
+      "ec_contribution_eur": 410000.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.irissrl.org"
+    },
+    {
+      "organisation_id": "882152921",
+      "name": "TECHNOVATIVE SOLUTIONS LIMITED",
+      "short_name": "",
+      "country": "IE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 400000.0,
+      "ec_contribution_eur": 400000.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999992886",
+      "name": "CENTRO RICERCHE FIAT SCPA",
+      "short_name": "CENTRO RICERCHE FIAT",
+      "country": "IT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 335000.0,
+      "ec_contribution_eur": 335000.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.crf.it"
+    },
+    {
+      "organisation_id": "958320425",
+      "name": "FLOWPHYS AS",
+      "short_name": "",
+      "country": "NO",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 500000.0,
+      "ec_contribution_eur": 500000.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999984059",
+      "name": "FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWANDTEN FORSCHUNG EV",
+      "short_name": "Fraunhofer",
+      "country": "DE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1176000.0,
+      "ec_contribution_eur": 1176000.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "https://www.fraunhofer.de"
+    },
+    {
+      "organisation_id": "876206239",
+      "name": "DIGIPRODPASS LIMITED",
+      "short_name": "DIGIPRODPASS LIMITED",
+      "country": "UK",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "894332047",
+      "name": "MANUFACTURING TECHNOLOGY NORWEGIANCATAPULT AS",
+      "short_name": "",
+      "country": "NO",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 45000.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "910945140",
+      "name": "SINTEF AS",
+      "short_name": "SINTEF",
+      "country": "NO",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1200000.0,
+      "ec_contribution_eur": 1245000.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.sintef.no"
+    },
+    {
+      "organisation_id": "892351695",
+      "name": "AEROBASE INNOVATIONS AB",
+      "short_name": "AEROBASE",
+      "country": "SE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 550000.0,
+      "ec_contribution_eur": 550000.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999984641",
+      "name": "GKN AEROSPACE SWEDEN AB",
+      "short_name": "",
+      "country": "SE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 400000.0,
+      "ec_contribution_eur": 400000.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.gknaerospace.com"
+    },
+    {
+      "organisation_id": "928030235",
+      "name": "FUNDACIO EURECAT",
+      "short_name": "EURECAT",
+      "country": "ES",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 400000.0,
+      "ec_contribution_eur": 400000.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.eurecat.org/"
+    },
+    {
+      "organisation_id": "881032862",
+      "name": "NORDIC ADDITIVE MANUFACTURING AS",
+      "short_name": "",
+      "country": "NO",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 129000.0,
+      "ec_contribution_eur": 129000.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    }
+  ],
+  "pilot_bucket": "clean_control"
+}

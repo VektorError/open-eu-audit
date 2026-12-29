@@ -1,0 +1,205 @@
+{
+  "case": {
+    "grant_id": "101099654",
+    "programme": "HORIZON",
+    "acronym": "RT-SuperES",
+    "title": "Real-Time high-content Super-Resolution Imaging of ES Cell States",
+    "status": "SIGNED",
+    "start_date": "2023-07-01",
+    "end_date": "2027-06-30",
+    "ec_signature_date": "2022-12-22",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-EIC",
+    "topics": "HORIZON-EIC-2022-PATHFINDEROPEN-01-01",
+    "cordis_url": "https://cordis.europa.eu/project/id/101099654/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "THE HEBREW UNIVERSITY OF JERUSALEM",
+      "country": "IL",
+      "organisation_id": "999975038"
+    },
+    "countries": [
+      "DE",
+      "FR",
+      "IL",
+      "PT"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 3488483.0,
+      "total_cost_eur": 3488483.13,
+      "sum_partner_allocations_eur": 3488483.0,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 10,
+      "ended_participations": 2,
+      "zero_eu_associated_partners": 0
+    },
+    "auto_screening": {
+      "flags": [],
+      "notes": [
+        "2 organisation entry marked endOfParticipation=true"
+      ]
+    },
+    "partners": [
+      {
+        "organisation_id": "915723748",
+        "name": "BEN HORIN & ALEXANDROVITZ STRATEGY AND COMMUNICATION LTD",
+        "short_name": "",
+        "country": "IL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 218750.0,
+        "ec_contribution_eur": 218750.0,
+        "total_cost_eur": 218750.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999988230",
+        "name": "EUROPEAN MOLECULAR BIOLOGY LABORATORY",
+        "short_name": "EMBL",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 218750.0,
+        "ec_contribution_eur": 218750.0,
+        "total_cost_eur": 218750.0,
+        "organization_url": "http://www.embl.org"
+      },
+      {
+        "organisation_id": "999455894",
+        "name": "FUNDACAO CALOUSTE GULBENKIAN",
+        "short_name": "",
+        "country": "PT",
+        "role": "participant",
+        "end_of_participation": true,
+        "net_ec_contribution_eur": 67808.65,
+        "ec_contribution_eur": 67808.65,
+        "total_cost_eur": 67808.65,
+        "organization_url": "http://www.igc.gulbenkian.pt"
+      },
+      {
+        "organisation_id": "877027732",
+        "name": "FUNDACAO GIMM - GULBENKIAN INSTITUTE FOR MOLECULAR MEDICINE",
+        "short_name": "FUNDACAO GIMM",
+        "country": "PT",
+        "role": "participant",
+        "end_of_participation": true,
+        "net_ec_contribution_eur": 8475.0,
+        "ec_contribution_eur": 8475.0,
+        "total_cost_eur": 8475.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "960782479",
+        "name": "UNIVERSIDADE NOVA DE LISBOA",
+        "short_name": "UNL",
+        "country": "PT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 417466.35,
+        "ec_contribution_eur": 417466.35,
+        "total_cost_eur": 417466.35,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999896759",
+        "name": "INSTITUT CURIE",
+        "short_name": "INSTITUT CURIE FONDATION",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 548770.0,
+        "ec_contribution_eur": 548770.0,
+        "total_cost_eur": 548770.0,
+        "organization_url": "http://www.curie.fr"
+      },
+      {
+        "organisation_id": "897067059",
+        "name": "UNIVERSITE PARIS-SACLAY",
+        "short_name": "",
+        "country": "FR",
+        "role": "thirdParty",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 18250.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999975038",
+        "name": "THE HEBREW UNIVERSITY OF JERUSALEM",
+        "short_name": "THE HEBREW UNIVERSITY OF JERUSALEM",
+        "country": "IL",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 651500.0,
+        "ec_contribution_eur": 651500.0,
+        "total_cost_eur": 651500.0,
+        "organization_url": "http://www.huji.ac.il"
+      },
+      {
+        "organisation_id": "999997930",
+        "name": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS",
+        "short_name": "CNRS",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 788713.0,
+        "ec_contribution_eur": 806963.0,
+        "total_cost_eur": 806963.13,
+        "organization_url": "http://www.cnrs.fr"
+      },
+      {
+        "organisation_id": "915824143",
+        "name": "ABBELIGHT",
+        "short_name": "ABBELIGHT",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 550000.0,
+        "ec_contribution_eur": 550000.0,
+        "total_cost_eur": 550000.0,
+        "organization_url": ""
+      }
+    ],
+    "pilot_bucket": "clean_control"
+  },
+  "consensus": {
+    "grant_id": "101099654",
+    "updated_utc": "2026-12-29T14:30:34.289799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

@@ -1,0 +1,155 @@
+{
+  "grant_id": "101086178",
+  "programme": "HORIZON",
+  "acronym": "INNMEDSCAN",
+  "title": "Innovative Photodetector Module for advanced Hybrid “Magnetic Resonance Imaging/Positron Emission Tomography” Scanners for Nuclear Medicine",
+  "status": "SIGNED",
+  "start_date": "2023-03-01",
+  "end_date": "2027-02-28",
+  "ec_signature_date": "2022-11-09",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-TMA-MSCA-SE",
+  "topics": "HORIZON-MSCA-2021-SE-01-01",
+  "cordis_url": "https://cordis.europa.eu/project/id/101086178/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "COFAC COOPERATIVA DE FORMACAO E ANIMACAO CULTURAL CRL",
+    "country": "PT",
+    "organisation_id": "997605425"
+  },
+  "countries": [
+    "AZ",
+    "CZ",
+    "PL",
+    "PT",
+    "TR",
+    "UA"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 1458200.0,
+    "total_cost_eur": 0.0,
+    "sum_partner_allocations_eur": 1458200.0,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 9,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 2
+  },
+  "auto_screening": {
+    "flags": [],
+    "notes": [
+      "2 associated partner(s) listed at €0 EU contribution (typically nationally funded)"
+    ]
+  },
+  "partners": [
+    {
+      "organisation_id": "984280341",
+      "name": "Institute for Nuclear Research of NAS of Ukraine",
+      "short_name": "INR NASU",
+      "country": "UA",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 73600.0,
+      "ec_contribution_eur": 73600.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "888300975",
+      "name": "CASCATACHUVA LDA",
+      "short_name": "",
+      "country": "PT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 345000.0,
+      "ec_contribution_eur": 345000.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "887202935",
+      "name": "NANOMATERIALS RESEARCH & DEVELOPMENT SP. Z.O.O",
+      "short_name": "",
+      "country": "PL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 156400.0,
+      "ec_contribution_eur": 156400.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "997605425",
+      "name": "COFAC COOPERATIVA DE FORMACAO E ANIMACAO CULTURAL CRL",
+      "short_name": "ULusofona",
+      "country": "PT",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 289800.0,
+      "ec_contribution_eur": 289800.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "https://www.ulusofona.pt"
+    },
+    {
+      "organisation_id": "998345341",
+      "name": "BOLU ABANT IZZET BAYSAL UNIVERSITESI",
+      "short_name": "BAIBU",
+      "country": "TR",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 345000.0,
+      "ec_contribution_eur": 345000.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "900483496",
+      "name": "NATIONAL NUCLEAR RESEARCH CENTER CJSC UNDER MINISTRY OF TRANSPORT, COMMUNICATIONS AND HIGH TECHNOLOGIES OF THE REPUBLIC OF AZERBAIJAN",
+      "short_name": "NNRC",
+      "country": "AZ",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999848744",
+      "name": "CESKE VYSOKE UCENI TECHNICKE V PRAZE",
+      "short_name": "CVUT",
+      "country": "CZ",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 128800.0,
+      "ec_contribution_eur": 128800.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.cvut.cz"
+    },
+    {
+      "organisation_id": "888724671",
+      "name": "RADIASIYA PROLEMLERI INSTITUTU AZERBAYCAN MILLIELMLER AKADEMIYASI",
+      "short_name": "INSTITUTE OF RADIATION PROBLEMS OF THEAZERBAIJAN NATIONAL ACAD OF SCIENCE",
+      "country": "AZ",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999843894",
+      "name": "ZAPADOCESKA UNIVERZITA V PLZNI",
+      "short_name": "UNIVERSITY OF WEST BOHEMIA IN PILSEN",
+      "country": "CZ",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 119600.0,
+      "ec_contribution_eur": 119600.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.zcu.cz"
+    }
+  ],
+  "pilot_bucket": "clean_control"
+}

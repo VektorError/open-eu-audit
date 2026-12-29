@@ -1,0 +1,420 @@
+#!/usr/bin/env python3
+"""
+The Automatic Bouncer for open-eu-audit.
+
+Validates one or more submitted scorecard JSON files against:
+  1. Completeness & strict schema rules
+  2. Exact arithmetic verification against official EU CORDIS case.json
+  3. Safe, factual-only wording (blocks accusatory/defamatory terms)
+  4. Live source URL verification (HTTP status < 400)
+  5. Anti-spam rules (1 scorecard per contributor per grant; optional PR handle + GitHub account age check)
+
+Zero external dependencies (Python 3 standard library only).
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+CASES_DIR = ROOT_DIR / "data" / "cases"
+
+VALID_PROGRAMMES = {"HORIZON", "H2020", "FP7", "FP6", "FP5", "ECA_TRANSPORT"}
+VALID_SUBMISSION_METHODS = {"ai_auditor_cli", "web_paste_tool", "manual_pr"}
+VALID_AI_BRANDS = {
+    "openai",
+    "anthropic",
+    "google",
+    "xai",
+    "mistral",
+    "meta_llama",
+    "deepseek",
+    "qwen",
+    "other",
+}
+VALID_MATH_VERDICTS = {"reproduced", "disputed", "not_applicable"}
+VALID_STATUSES = {"explained", "unexplained_anomaly", "insufficient_evidence"}
+VALID_CATEGORIES = {
+    "clean_match",
+    "associated_partner_zero_eu",
+    "coordinator_change_or_insolvency",
+    "grant_amendment_or_unused_ceiling",
+    "terminated_with_public_reason",
+    "unexplained_allocation_gap",
+    "unexplained_termination",
+    "missing_or_incomplete_data",
+    "other_documented_factor",
+}
+VALID_CONFIDENCE = {"low", "medium", "high"}
+VALID_SOURCE_TYPES = {"official_eu", "official_external_record", "news_or_third_party"}
+
+EXPLAINED_ONLY_CATEGORIES = {
+    "clean_match",
+    "associated_partner_zero_eu",
+    "terminated_with_public_reason",
+}
+ANOMALY_ONLY_CATEGORIES = {
+    "unexplained_allocation_gap",
+    "unexplained_termination",
+}
+
+HANDLE_RE = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?$")
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+# Strictly block accusatory / defamatory terms to keep all public records factual and legally safe.
+BLOCKED_WORDS_RE = re.compile(
+    r"\b("
+    r"fraud|fraudulent|scam|scammer|embezzle|embezzled|embezzlement|"
+    r"stolen|steal|stealing|theft|thief|thieves|corrupt|corruption|"
+    r"criminal|criminals|bribe|bribery|kickback|kickbacks|"
+    r"money\s+laundering|laundered|crook|crooks|racket|illegal\s+scheme"
+    r")\b",
+    re.IGNORECASE,
+)
+
+OFFICIAL_EU_DOMAINS = (
+    "europa.eu",
+    "cordis.europa.eu",
+    "ec.europa.eu",
+    "eca.europa.eu",
+    "data.europa.eu",
+)
+
+
+def is_official_eu_url(url: str) -> bool:
+    try:
+        host = (urllib.parse.urlparse(url).hostname or "").lower()
+    except ValueError:
+        return False
+    return any(host == d or host.endswith("." + d) for d in OFFICIAL_EU_DOMAINS)
+
+
+def check_url_live(url: str, timeout: int = 12) -> tuple[bool, str]:
+    headers = {
+        "User-Agent": "open-eu-audit-bouncer/1.0 (+https://github.com/open-eu-audit)",
+        "Accept": "text/html,application/json,*/*;q=0.8",
+    }
+    for method in ("HEAD", "GET"):
+        req = urllib.request.Request(url, headers=headers, method=method)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                code = getattr(resp, "status", 200)
+                if 200 <= code < 400:
+                    return True, f"HTTP {code}"
+                return False, f"HTTP {code}"
+        except urllib.error.HTTPError as exc:
+            # Some servers reject HEAD with 405/403 but succeed on GET
+            if method == "HEAD" and exc.code in (403, 405, 501):
+                continue
+            return False, f"HTTP {exc.code}"
+        except Exception as exc:
+            if method == "HEAD":
+                continue
+            return False, str(exc)
+    return False, "Unreachable"
+
+
+def check_github_account_age(handle: str, min_days: int) -> tuple[bool, str]:
+    url = f"https://api.github.com/users/{urllib.parse.quote(handle)}"
+    headers = {
+        "User-Agent": "open-eu-audit-bouncer/1.0",
+        "Accept": "application/vnd.github+json",
+    }
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(url, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=12) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        created_at = data.get("created_at")
+        if not created_at:
+            return False, "GitHub API did not return created_at for contributor handle"
+        created_dt = datetime.fromisoformat(created_at.replace("Z", "+00:00"))
+        age_days = (datetime.now(timezone.utc) - created_dt).days
+        if age_days < min_days:
+            return False, f"GitHub account '@{handle}' is {age_days} days old (minimum required: {min_days} days)"
+        return True, f"Account age OK ({age_days} days)"
+    except Exception as exc:
+        return False, f"Could not verify GitHub account age for '@{handle}': {exc}"
+
+
+def validate_scorecard_file(
+    scorecard_path: Path,
+    *,
+    skip_network: bool = False,
+    pr_author: str | None = None,
+    min_account_age_days: int = 0,
+) -> list[str]:
+    errors: list[str] = []
+    scorecard_path = scorecard_path.resolve()
+
+    if not scorecard_path.exists():
+        return [f"File does not exist: {scorecard_path}"]
+
+    try:
+        data: dict[str, Any] = json.loads(scorecard_path.read_text(encoding="utf-8"))
+    except Exception as exc:
+        return [f"Invalid JSON: {exc}"]
+
+    if not isinstance(data, dict):
+        return ["Scorecard root must be a JSON object"]
+
+    # 1. Required top-level keys
+    required_top = [
+        "schema_version",
+        "grant_id",
+        "programme",
+        "snapshot_date",
+        "submitted_at",
+        "contributor",
+        "ai",
+        "math_check",
+        "assessment",
+        "sources",
+    ]
+    for key in required_top:
+        if key not in data:
+            errors.append(f"Missing required field: '{key}'")
+    if errors:
+        return errors
+
+    if data["schema_version"] != "1.0":
+        errors.append(f"Unsupported schema_version '{data['schema_version']}' (expected '1.0')")
+
+    grant_id = str(data["grant_id"]).strip()
+    if data["programme"] not in VALID_PROGRAMMES:
+        errors.append(f"Invalid programme '{data['programme']}'")
+    if not isinstance(data["snapshot_date"], str) or not DATE_RE.match(data["snapshot_date"]):
+        errors.append("snapshot_date must be YYYY-MM-DD")
+
+    # Verify folder placement: data/cases/<grant_id>/audits/<file>.json
+    expected_audits_dir = (CASES_DIR / grant_id / "audits").resolve()
+    if scorecard_path.parent != expected_audits_dir:
+        errors.append(
+            f"Scorecard must be placed inside data/cases/{grant_id}/audits/ (found in {scorecard_path.parent})"
+        )
+
+    case_path = CASES_DIR / grant_id / "case.json"
+    if not case_path.exists():
+        errors.append(f"Grant '{grant_id}' does not exist in data/cases/{grant_id}/case.json")
+        return errors
+
+    case_data = json.loads(case_path.read_text(encoding="utf-8"))
+
+    # 2. Contributor validation + anti-spam
+    contributor = data.get("contributor", {})
+    handle = contributor.get("github_handle", "")
+    if not isinstance(handle, str) or not HANDLE_RE.match(handle):
+        errors.append(f"Invalid contributor.github_handle: '{handle}'")
+    if contributor.get("submission_method") not in VALID_SUBMISSION_METHODS:
+        errors.append(f"Invalid contributor.submission_method: '{contributor.get('submission_method')}'")
+
+    if pr_author and handle.lower() != pr_author.lower():
+        errors.append(
+            f"Contributor handle '@{handle}' must match the Pull Request author '@{pr_author}'"
+        )
+
+    # Anti-spam: Max 1 scorecard per contributor per grant
+    if expected_audits_dir.exists() and isinstance(handle, str) and handle:
+        for existing_file in expected_audits_dir.glob("*.json"):
+            if existing_file.resolve() == scorecard_path:
+                continue
+            try:
+                existing_data = json.loads(existing_file.read_text(encoding="utf-8"))
+                existing_handle = existing_data.get("contributor", {}).get("github_handle", "")
+                if existing_handle.lower() == handle.lower():
+                    errors.append(
+                        f"Duplicate submission: '@{handle}' already submitted a scorecard for grant {grant_id} ({existing_file.name}). "
+                        "Update your existing file instead of adding a second scorecard."
+                    )
+            except Exception:
+                continue
+
+    if min_account_age_days > 0 and not skip_network and isinstance(handle, str) and HANDLE_RE.match(handle):
+        ok_age, msg_age = check_github_account_age(handle, min_account_age_days)
+        if not ok_age:
+            errors.append(msg_age)
+
+    # 3. AI metadata validation
+    ai = data.get("ai", {})
+    if ai.get("brand") not in VALID_AI_BRANDS:
+        errors.append(f"Invalid ai.brand '{ai.get('brand')}' (must be one of {sorted(VALID_AI_BRANDS)})")
+    model = ai.get("model", "")
+    if not isinstance(model, str) or not (2 <= len(model.strip()) <= 80):
+        errors.append("ai.model must be a string between 2 and 80 characters")
+    if not isinstance(ai.get("prompt_version"), str) or not ai.get("prompt_version").strip():
+        errors.append("ai.prompt_version is required")
+
+    # 4. Deterministic Math Re-Verification against official EU case.json
+    mc = data.get("math_check", {})
+    verdict = mc.get("verdict")
+    if verdict not in VALID_MATH_VERDICTS:
+        errors.append(f"Invalid math_check.verdict '{verdict}'")
+
+    try:
+        reported_ceiling = float(mc["eu_grant_ceiling_eur"])
+        reported_sum = float(mc["sum_partner_allocations_eur"])
+        reported_gap = float(mc["allocation_gap_eur"])
+        reported_count = int(mc["partner_row_count"])
+    except (KeyError, TypeError, ValueError):
+        errors.append("math_check numeric fields (eu_grant_ceiling_eur, sum_partner_allocations_eur, allocation_gap_eur, partner_row_count) must be valid numbers")
+        reported_ceiling = reported_sum = reported_gap = 0.0
+        reported_count = -1
+
+    if reported_count >= 0:
+        # Internal arithmetic check
+        if abs((reported_ceiling - reported_sum) - reported_gap) > 0.05:
+            errors.append(
+                f"Internal math error: eu_grant_ceiling_eur ({reported_ceiling:.2f}) - "
+                f"sum_partner_allocations_eur ({reported_sum:.2f}) != allocation_gap_eur ({reported_gap:.2f})"
+            )
+
+        official = case_data["financials"]
+        if verdict == "reproduced":
+            if abs(reported_ceiling - official["eu_grant_ceiling_eur"]) > 0.05:
+                errors.append(
+                    f"Math mismatch: reported ceiling €{reported_ceiling:,.2f} != official EU ceiling €{official['eu_grant_ceiling_eur']:,.2f}"
+                )
+            if abs(reported_sum - official["sum_partner_allocations_eur"]) > 0.05:
+                errors.append(
+                    f"Math mismatch: reported partner sum €{reported_sum:,.2f} != official EU partner sum €{official['sum_partner_allocations_eur']:,.2f}"
+                )
+            if abs(reported_gap - official["allocation_gap_eur"]) > 0.05:
+                errors.append(
+                    f"Math mismatch: reported allocation gap €{reported_gap:,.2f} != official EU gap €{official['allocation_gap_eur']:,.2f}"
+                )
+            if reported_count != official["partner_row_count"]:
+                errors.append(
+                    f"Partner count mismatch: reported {reported_count} != official {official['partner_row_count']}"
+                )
+
+    # 5. Assessment completeness, logical consistency & legal-safety filter
+    assessment = data.get("assessment", {})
+    status = assessment.get("status")
+    category = assessment.get("category")
+    confidence = assessment.get("confidence")
+    summary = assessment.get("summary", "")
+    limitations = assessment.get("limitations", "")
+
+    if status not in VALID_STATUSES:
+        errors.append(f"Invalid assessment.status '{status}'")
+    if category not in VALID_CATEGORIES:
+        errors.append(f"Invalid assessment.category '{category}'")
+    if confidence not in VALID_CONFIDENCE:
+        errors.append(f"Invalid assessment.confidence '{confidence}'")
+
+    if status == "unexplained_anomaly" and category in EXPLAINED_ONLY_CATEGORIES:
+        errors.append(f"Inconsistent assessment: category '{category}' cannot have status 'unexplained_anomaly'")
+    if status == "explained" and category in ANOMALY_ONLY_CATEGORIES:
+        errors.append(f"Inconsistent assessment: category '{category}' cannot have status 'explained'")
+
+    if not isinstance(summary, str) or not (80 <= len(summary.strip()) <= 3500):
+        errors.append("assessment.summary must be 80–3,500 characters")
+    if not isinstance(limitations, str) or not (20 <= len(limitations.strip()) <= 1000):
+        errors.append("assessment.limitations must be 20–1,000 characters")
+
+    # Legal-safety factual wording check
+    for field_name, text_val in (("assessment.summary", summary), ("assessment.limitations", limitations)):
+        if isinstance(text_val, str):
+            found = BLOCKED_WORDS_RE.findall(text_val)
+            if found:
+                unique_words = sorted({w.lower() for w in found})
+                errors.append(
+                    f"Blocked accusatory term(s) in {field_name}: {unique_words}. "
+                    "Keep scorecards strictly factual (describe arithmetic differences, amendments, or missing public records—never accuse anyone of fraud or illegal conduct)."
+                )
+
+    # 6. Sources validation & live link checks
+    sources = data.get("sources")
+    if not isinstance(sources, list) or not (1 <= len(sources) <= 15):
+        errors.append("sources must be a list of 1 to 15 source objects")
+    else:
+        has_official_eu = False
+        seen_urls: set[str] = set()
+        for idx, src in enumerate(sources):
+            if not isinstance(src, dict):
+                errors.append(f"sources[{idx}] must be an object")
+                continue
+            url = (src.get("url") or "").strip()
+            title = (src.get("title") or "").strip()
+            stype = src.get("source_type")
+            accessed = src.get("accessed_date", "")
+
+            if not url.startswith("https://"):
+                errors.append(f"sources[{idx}].url must start with https:// (got '{url}')")
+            if url in seen_urls:
+                errors.append(f"Duplicate URL in sources: '{url}'")
+            seen_urls.add(url)
+
+            if len(title) < 3 or len(title) > 200:
+                errors.append(f"sources[{idx}].title must be 3–200 characters")
+            if stype not in VALID_SOURCE_TYPES:
+                errors.append(f"sources[{idx}].source_type invalid: '{stype}'")
+            if not isinstance(accessed, str) or not DATE_RE.match(accessed):
+                errors.append(f"sources[{idx}].accessed_date must be YYYY-MM-DD")
+
+            if stype == "official_eu":
+                if not is_official_eu_url(url):
+                    errors.append(
+                        f"sources[{idx}] is marked 'official_eu' but URL '{url}' is not on an official europa.eu domain"
+                    )
+                else:
+                    has_official_eu = True
+
+            if not skip_network and url.startswith("https://"):
+                ok_url, msg_url = check_url_live(url)
+                if not ok_url:
+                    errors.append(f"sources[{idx}].url failed live link check ({msg_url}): {url}")
+
+        if not has_official_eu:
+            errors.append("At least one official_eu source on europa.eu (e.g., the CORDIS grant page) is required")
+
+    return errors
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Automatic Bouncer: validate open-eu-audit scorecards.")
+    parser.add_argument("files", nargs="*", help="Specific scorecard JSON file(s) to validate. If omitted, validates all audits.")
+    parser.add_argument("--skip-network", action="store_true", help="Skip live HTTP link and GitHub account-age checks (for offline testing).")
+    parser.add_argument("--pr-author", default=None, help="GitHub username of the Pull Request author (enforces handle match).")
+    parser.add_argument("--min-account-age", type=int, default=0, help="Minimum GitHub account age in days (set 30 for public repo).")
+    args = parser.parse_args()
+
+    targets = [Path(f) for f in args.files] if args.files else sorted(CASES_DIR.glob("*/audits/*.json"))
+    if not targets:
+        print("No scorecard files found to validate.")
+        return 0
+
+    failed = 0
+    for path in targets:
+        errs = validate_scorecard_file(
+            path,
+            skip_network=args.skip_network,
+            pr_author=args.pr_author,
+            min_account_age_days=args.min_account_age,
+        )
+        if errs:
+            failed += 1
+            print(f"[REJECTED] {path}")
+            for e in errs:
+                print(f"   - {e}")
+        else:
+            print(f"[PASSED]   {path}")
+
+    print(f"\nBouncer summary: {len(targets) - failed}/{len(targets)} scorecard(s) passed.")
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,158 @@
+{
+  "case": {
+    "grant_id": "101058391",
+    "programme": "HORIZON",
+    "acronym": "HSbooster.eu",
+    "title": "Standardisation Booster for H2020 & HE research results",
+    "status": "SIGNED",
+    "start_date": "2022-04-01",
+    "end_date": "2025-03-31",
+    "ec_signature_date": "2022-04-05",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-CSA",
+    "topics": "HORIZON-WIDERA-2021-ERA-01-32",
+    "cordis_url": "https://cordis.europa.eu/project/id/101058391/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "COMMPLA SRL",
+      "country": "IT",
+      "organisation_id": "951678738"
+    },
+    "countries": [
+      "DK",
+      "ES",
+      "IE",
+      "IT",
+      "RS"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 2000000.0,
+      "total_cost_eur": 2000000.0,
+      "sum_partner_allocations_eur": 1784062.62,
+      "allocation_gap_eur": 215937.38,
+      "allocation_gap_pct": 10.8,
+      "partner_row_count": 6,
+      "ended_participations": 0,
+      "zero_eu_associated_partners": 0
+    },
+    "auto_screening": {
+      "flags": [
+        "allocation_gap"
+      ],
+      "notes": []
+    },
+    "partners": [
+      {
+        "organisation_id": "999892588",
+        "name": "DUBLIN CITY UNIVERSITY",
+        "short_name": "DCU",
+        "country": "IE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 317081.25,
+        "ec_contribution_eur": 317081.25,
+        "total_cost_eur": 317081.25,
+        "organization_url": "http://www.dcu.ie"
+      },
+      {
+        "organisation_id": "906664821",
+        "name": "TRUST-IT SERVICES SRL",
+        "short_name": "Trust-IT",
+        "country": "IT",
+        "role": "thirdParty",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 421975.45,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "880433305",
+        "name": "SGS BRIGHTSIGHT BARCELONA SL",
+        "short_name": "SGS BRIGHTSIGHT",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 30412.48,
+        "ec_contribution_eur": 30412.48,
+        "total_cost_eur": 30412.48,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999835649",
+        "name": "UNIVERZITET U BEOGRADU - FAKULTET ORGANIZACIONIH NAUKA",
+        "short_name": "UNIVERSITY OF BELGRADE - FACULTY OF ORGANIZATIONALSCIENCES",
+        "country": "RS",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 146230.0,
+        "ec_contribution_eur": 146230.0,
+        "total_cost_eur": 146230.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "951678738",
+        "name": "COMMPLA SRL",
+        "short_name": "Commpla Srl",
+        "country": "IT",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 540862.5,
+        "ec_contribution_eur": 962837.95,
+        "total_cost_eur": 962837.95,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "951792131",
+        "name": "FONDEN DANSK STANDARD",
+        "short_name": "DS",
+        "country": "DK",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 327500.94,
+        "ec_contribution_eur": 327500.94,
+        "total_cost_eur": 327500.94,
+        "organization_url": "http://www.ds.dk"
+      }
+    ],
+    "pilot_bucket": "math_gap"
+  },
+  "consensus": {
+    "grant_id": "101058391",
+    "updated_utc": "2026-12-29T14:30:34.259799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

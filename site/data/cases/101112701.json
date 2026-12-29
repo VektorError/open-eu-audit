@@ -1,0 +1,173 @@
+{
+  "case": {
+    "grant_id": "101112701",
+    "programme": "HORIZON",
+    "acronym": "EIT-H2CITIES",
+    "title": "EIT Hydrogen Cities",
+    "status": "TERMINATED",
+    "start_date": "2023-01-01",
+    "end_date": "2025-10-31",
+    "ec_signature_date": "2023-06-01",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-EIT-KIC",
+    "topics": "HORIZON-EIT-2023-25-TI",
+    "cordis_url": "https://cordis.europa.eu/project/id/101112701/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "EIT KIC URBAN MOBILITY SL",
+      "country": "ES",
+      "organisation_id": "897707744"
+    },
+    "countries": [
+      "CZ",
+      "DE",
+      "ES",
+      "HU",
+      "IT",
+      "NL"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 4056412.63,
+      "total_cost_eur": 5806125.0,
+      "sum_partner_allocations_eur": 4056412.63,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 7,
+      "ended_participations": 0,
+      "zero_eu_associated_partners": 1
+    },
+    "auto_screening": {
+      "flags": [
+        "terminated"
+      ],
+      "notes": [
+        "1 associated partner(s) listed at €0 EU contribution (typically nationally funded)"
+      ]
+    },
+    "partners": [
+      {
+        "organisation_id": "971382445",
+        "name": "ALKE SRL",
+        "short_name": "ALKE",
+        "country": "IT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 417439.61,
+        "ec_contribution_eur": 417439.61,
+        "total_cost_eur": 597500.0,
+        "organization_url": "https://www.alke.com"
+      },
+      {
+        "organisation_id": "895913341",
+        "name": "EIT URBAN MOBILITY INNOVATION HUBEAST S.R.O.",
+        "short_name": "",
+        "country": "CZ",
+        "role": "thirdParty",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 177280.84,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "878875582",
+        "name": "STICHTING CLIMATE-KIC INTERNATIONAL FOUNDATION",
+        "short_name": "Climate KIC",
+        "country": "NL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 507389.98,
+        "ec_contribution_eur": 507389.98,
+        "total_cost_eur": 726250.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "896668680",
+        "name": "EIT MANUFACTURING CENTRAL GGMBH",
+        "short_name": "",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 960635.08,
+        "ec_contribution_eur": 960635.08,
+        "total_cost_eur": 1375000.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "883573583",
+        "name": "KONTAKT - ELEKTRO IPARI,KERESKEDELMI KFT",
+        "short_name": "",
+        "country": "HU",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 768508.07,
+        "ec_contribution_eur": 768508.07,
+        "total_cost_eur": 1100000.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "897707744",
+        "name": "EIT KIC URBAN MOBILITY SL",
+        "short_name": "",
+        "country": "ES",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 1225159.05,
+        "ec_contribution_eur": 1402439.89,
+        "total_cost_eur": 2007375.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999437852",
+        "name": "BAYERISCHE MOTOREN WERKE AKTIENGESELLSCHAFT",
+        "short_name": "BMW GROUP",
+        "country": "DE",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      }
+    ],
+    "pilot_bucket": "terminated"
+  },
+  "consensus": {
+    "grant_id": "101112701",
+    "updated_utc": "2026-12-29T14:30:34.294799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

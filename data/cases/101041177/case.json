@@ -1,0 +1,54 @@
+{
+  "grant_id": "101041177",
+  "programme": "HORIZON",
+  "acronym": "DecipherHSV",
+  "title": "Deciphering cellular and viral determinants of lytic HSV-1 infection, latency and reactivation",
+  "status": "SIGNED",
+  "start_date": "2022-05-01",
+  "end_date": "2028-04-30",
+  "ec_signature_date": "2022-04-27",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-ERC",
+  "topics": "ERC-2021-COG",
+  "cordis_url": "https://cordis.europa.eu/project/id/101041177/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "MEDIZINISCHE HOCHSCHULE HANNOVER",
+    "country": "DE",
+    "organisation_id": "999878426"
+  },
+  "countries": [
+    "DE"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 1998008.75,
+    "total_cost_eur": 1998008.75,
+    "sum_partner_allocations_eur": 1421349.82,
+    "allocation_gap_eur": 576658.93,
+    "allocation_gap_pct": 28.86,
+    "partner_row_count": 1,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [
+      "allocation_gap"
+    ],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "999878426",
+      "name": "MEDIZINISCHE HOCHSCHULE HANNOVER",
+      "short_name": "MHH",
+      "country": "DE",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1421349.82,
+      "ec_contribution_eur": 1421349.82,
+      "total_cost_eur": 1421349.82,
+      "organization_url": "http://www.mh-hannover.de"
+    }
+  ],
+  "pilot_bucket": "math_gap"
+}

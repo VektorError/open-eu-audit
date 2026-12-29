@@ -1,0 +1,178 @@
+{
+  "grant_id": "101296478",
+  "programme": "HORIZON",
+  "acronym": "POSEIDON",
+  "title": "Pollution Observation from Space: Environmental Imaging for Detections in Oceans & Nearshore (POSEIDON)",
+  "status": "SIGNED",
+  "start_date": "2026-06-01",
+  "end_date": "2029-05-31",
+  "ec_signature_date": "2026-05-27",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-IA",
+  "topics": "HORIZON-CL4-2025-02-SPACE-46",
+  "cordis_url": "https://cordis.europa.eu/project/id/101296478/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "KONGSBERG SATELLITE SERVICES AS",
+    "country": "NO",
+    "organisation_id": "999740492"
+  },
+  "countries": [
+    "CA",
+    "DE",
+    "EL",
+    "KR",
+    "MV",
+    "NL",
+    "NO"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 4985991.0,
+    "total_cost_eur": 0.0,
+    "sum_partner_allocations_eur": 4985991.0,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 11,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "873426413",
+      "name": "SEOUL NATIONAL UNIVERSITY R&DB FOUNDATION",
+      "short_name": "",
+      "country": "KR",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 5000.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "887894642",
+      "name": "Korea Institute of Ocean Science and Technology",
+      "short_name": "Korea Institute of Ocean Science and Technology",
+      "country": "KR",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 200000.0,
+      "ec_contribution_eur": 200000.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999577532",
+      "name": "HELLENIC CENTRE FOR MARINE RESEARCH",
+      "short_name": "",
+      "country": "EL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 318817.2,
+      "ec_contribution_eur": 318817.2,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.hcmr.gr"
+    },
+    {
+      "organisation_id": "997332079",
+      "name": "EOMAP GMBH & CO KG",
+      "short_name": "EOMAP",
+      "country": "DE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 544075.0,
+      "ec_contribution_eur": 544075.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "https://www.eomap.de"
+    },
+    {
+      "organisation_id": "996466063",
+      "name": "SEOUL NATIONAL UNIVERSITY",
+      "short_name": "SNU",
+      "country": "KR",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 295024.63,
+      "ec_contribution_eur": 300024.63,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999455603",
+      "name": "INSTITUTT FOR ENERGITEKNIKK STI",
+      "short_name": "IFE",
+      "country": "NO",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 652658.36,
+      "ec_contribution_eur": 652658.36,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.ife.no"
+    },
+    {
+      "organisation_id": "871964817",
+      "name": "FUGRO NV",
+      "short_name": "FUGRO",
+      "country": "NL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 99773.65,
+      "ec_contribution_eur": 99773.65,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "878869859",
+      "name": "GHGSAT INCORPORATED",
+      "short_name": "GHGSAT",
+      "country": "CA",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 620035.6,
+      "ec_contribution_eur": 620035.6,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "879319551",
+      "name": "MALDIVES SPACE RESEARCH ORGANISATION",
+      "short_name": "MSRO",
+      "country": "MV",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 499335.39,
+      "ec_contribution_eur": 499335.39,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "869009518",
+      "name": "CLEAN OCEANS",
+      "short_name": "CLEAN OCEANS",
+      "country": "NO",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 227480.6,
+      "ec_contribution_eur": 227480.6,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999740492",
+      "name": "KONGSBERG SATELLITE SERVICES AS",
+      "short_name": "KSAT",
+      "country": "NO",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1523790.57,
+      "ec_contribution_eur": 1523790.57,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    }
+  ],
+  "pilot_bucket": "clean_control"
+}

@@ -1,0 +1,220 @@
+{
+  "case": {
+    "grant_id": "101138031",
+    "programme": "HORIZON",
+    "acronym": "REBORN",
+    "title": "Reusable battery module and management system development for reliable 2nd life",
+    "status": "SIGNED",
+    "start_date": "2025-01-01",
+    "end_date": "2028-12-31",
+    "ec_signature_date": "2024-11-25",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-IA",
+    "topics": "HORIZON-CL5-2023-D2-01-04",
+    "cordis_url": "https://cordis.europa.eu/project/id/101138031/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "VRIJE UNIVERSITEIT BRUSSEL",
+      "country": "BE",
+      "organisation_id": "999902094"
+    },
+    "countries": [
+      "BE",
+      "CH",
+      "DE",
+      "ES",
+      "FR",
+      "IT",
+      "TR"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 7477609.93,
+      "total_cost_eur": 0.0,
+      "sum_partner_allocations_eur": 7477609.93,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 11,
+      "ended_participations": 0,
+      "zero_eu_associated_partners": 2
+    },
+    "auto_screening": {
+      "flags": [],
+      "notes": [
+        "2 associated partner(s) listed at €0 EU contribution (typically nationally funded)"
+      ]
+    },
+    "partners": [
+      {
+        "organisation_id": "917939810",
+        "name": "FONDAZIONE ICONS",
+        "short_name": "ICONS",
+        "country": "IT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 449375.0,
+        "ec_contribution_eur": 449375.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999958839",
+        "name": "CSEM CENTRE SUISSE D'ELECTRONIQUE ET DE MICROTECHNIQUE SA - RECHERCHE ET DEVELOPPEMENT",
+        "short_name": "CSEM",
+        "country": "CH",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.csem.ch"
+      },
+      {
+        "organisation_id": "986080370",
+        "name": "TECHNISCHE HOCHSCHULE INGOLSTADT",
+        "short_name": "THI",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 819028.13,
+        "ec_contribution_eur": 819028.13,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.haw-ingolstadt.de"
+      },
+      {
+        "organisation_id": "999992401",
+        "name": "COMMISSARIAT A L ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES",
+        "short_name": "CEA",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 1090285.28,
+        "ec_contribution_eur": 1090285.28,
+        "total_cost_eur": 0.0,
+        "organization_url": "https://www.cea.fr"
+      },
+      {
+        "organisation_id": "999902094",
+        "name": "VRIJE UNIVERSITEIT BRUSSEL",
+        "short_name": "VUB",
+        "country": "BE",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 1773338.39,
+        "ec_contribution_eur": 1773338.39,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.vub.ac.be"
+      },
+      {
+        "organisation_id": "965138070",
+        "name": "EVE SYSTEM",
+        "short_name": "EVE",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 587465.64,
+        "ec_contribution_eur": 587465.64,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.eve-system.com"
+      },
+      {
+        "organisation_id": "996435993",
+        "name": "FUNDACIO INSTITUT DE RECERCA EN ENERGIA DE CATALUNYA",
+        "short_name": "IREC-CERCA",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 649562.5,
+        "ec_contribution_eur": 649562.5,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.irec.cat"
+      },
+      {
+        "organisation_id": "886924545",
+        "name": "SIRO SILK ROAD TEMIZ ENERJI DEPOLAMA TEKNOLOJILERI SANAYI VE TICARET ANONIM SIRKETI",
+        "short_name": "SIRO SILK ROAD CLEAN ENERGY STORAGE TECHNOLOGIES",
+        "country": "TR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 1401824.99,
+        "ec_contribution_eur": 1401824.99,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999926441",
+        "name": "ETRA INVESTIGACION Y DESARROLLO SA",
+        "short_name": "",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 387581.25,
+        "ec_contribution_eur": 387581.25,
+        "total_cost_eur": 0.0,
+        "organization_url": "https://www.grupoetra.com"
+      },
+      {
+        "organisation_id": "998886116",
+        "name": "ACONDICIONAMIENTO TARRASENSE ASSOCIACION",
+        "short_name": "LEITAT",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 319148.75,
+        "ec_contribution_eur": 319148.75,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.leitat.org"
+      },
+      {
+        "organisation_id": "999992304",
+        "name": "JRC -JOINT RESEARCH CENTRE- EUROPEAN COMMISSION",
+        "short_name": "JRC",
+        "country": "BE",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.jrc.ec.europa.eu"
+      }
+    ],
+    "pilot_bucket": "clean_control"
+  },
+  "consensus": {
+    "grant_id": "101138031",
+    "updated_utc": "2026-12-29T14:30:34.316799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

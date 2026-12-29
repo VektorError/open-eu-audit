@@ -1,0 +1,212 @@
+{
+  "grant_id": "101182350",
+  "programme": "HORIZON",
+  "acronym": "ReBoat",
+  "title": "CIRCULAR SYSTEMIC SOLUTION FOR SUSTAINABLE TOURISM IN EUROPEAN ISLANDS BY MOVABLE PLANT ON A BOAT AND CO-CREATION WITH ISLAND STAKEHOLDERS",
+  "status": "SIGNED",
+  "start_date": "2025-01-01",
+  "end_date": "2028-06-30",
+  "ec_signature_date": "2024-10-11",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-IA",
+  "topics": "HORIZON-CL6-2024-CircBio-01-4",
+  "cordis_url": "https://cordis.europa.eu/project/id/101182350/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "POLITECNICO DI MILANO",
+    "country": "IT",
+    "organisation_id": "999879881"
+  },
+  "countries": [
+    "BE",
+    "DE",
+    "EL",
+    "IT",
+    "LT"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 4998325.0,
+    "total_cost_eur": 5923562.5,
+    "sum_partner_allocations_eur": 4998325.0,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 14,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "889431607",
+      "name": "SYXIS VSI",
+      "short_name": "",
+      "country": "LT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 426250.0,
+      "ec_contribution_eur": 426250.0,
+      "total_cost_eur": 426250.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "892158762",
+      "name": "ORIGONI E STEINER ARCHITETTI ASSOCIATI",
+      "short_name": "ORIGONI STEINER",
+      "country": "IT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 239312.5,
+      "ec_contribution_eur": 239312.5,
+      "total_cost_eur": 341875.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "914580506",
+      "name": "PERIFEREIA IONION NISON",
+      "short_name": "REGION OF IONIAN ISLANDS",
+      "country": "EL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 128375.0,
+      "ec_contribution_eur": 128375.0,
+      "total_cost_eur": 128375.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "998592982",
+      "name": "CENTRO TESSILE COTONIERO E ABBIGLIAMENTO SPA",
+      "short_name": "CENTROCOT",
+      "country": "IT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 556062.5,
+      "ec_contribution_eur": 556062.5,
+      "total_cost_eur": 794375.0,
+      "organization_url": "https://www.centrocot.it"
+    },
+    {
+      "organisation_id": "882435676",
+      "name": "FIBEREUSE TECH S.R.L.",
+      "short_name": "",
+      "country": "IT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 346325.0,
+      "ec_contribution_eur": 346325.0,
+      "total_cost_eur": 494750.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "878513093",
+      "name": "ASSOCIAZIONE EOLIAN REGENERATION",
+      "short_name": "Eolian Regeneration",
+      "country": "IT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 120875.0,
+      "ec_contribution_eur": 120875.0,
+      "total_cost_eur": 120875.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "879101107",
+      "name": "GREENING THE ISLANDS FOUNDATION ENTE DEL TERZO SETTORE",
+      "short_name": "Greening the Islands Foundation",
+      "country": "IT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 254375.0,
+      "ec_contribution_eur": 254375.0,
+      "total_cost_eur": 254375.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999879881",
+      "name": "POLITECNICO DI MILANO",
+      "short_name": "POLIMI",
+      "country": "IT",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 845750.0,
+      "ec_contribution_eur": 845750.0,
+      "total_cost_eur": 845750.0,
+      "organization_url": "http://www.polimi.it"
+    },
+    {
+      "organisation_id": "969050177",
+      "name": "EUROPEAN PUBLIC LAW ORGANIZATION",
+      "short_name": "EPLO",
+      "country": "EL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 268125.0,
+      "ec_contribution_eur": 268125.0,
+      "total_cost_eur": 268125.0,
+      "organization_url": "https://www.eplo.eu"
+    },
+    {
+      "organisation_id": "964912351",
+      "name": "VELTHA IVZW",
+      "short_name": "VELTHA",
+      "country": "BE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 234500.0,
+      "ec_contribution_eur": 234500.0,
+      "total_cost_eur": 234500.0,
+      "organization_url": "https://www.veltha.eu"
+    },
+    {
+      "organisation_id": "999654356",
+      "name": "EREVNITIKO PANEPISTIMIAKO INSTITOUTO SYSTIMATON EPIKOINONION KAI YPOLOGISTON",
+      "short_name": "RESEARCH UNIVERSITY INSTITUTE OF COMMUNICATION AND COMPUTER SYSTEMS",
+      "country": "EL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 561187.5,
+      "ec_contribution_eur": 561187.5,
+      "total_cost_eur": 561187.5,
+      "organization_url": "http://www.iccs.gr"
+    },
+    {
+      "organisation_id": "878645595",
+      "name": "KOSMOS ETAIREIA PERIVALLONTOLOGIKON MELETON KAI TECHNIKON ERGON ANONYMI ETAIREIA",
+      "short_name": "",
+      "country": "EL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 303625.0,
+      "ec_contribution_eur": 303625.0,
+      "total_cost_eur": 433750.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "952850110",
+      "name": "R2M SOLUTION SRL",
+      "short_name": "",
+      "country": "IT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 351750.0,
+      "ec_contribution_eur": 351750.0,
+      "total_cost_eur": 502500.0,
+      "organization_url": "https://www.r2msolution.com"
+    },
+    {
+      "organisation_id": "927231634",
+      "name": "EDAG ENGINEERING GMBH",
+      "short_name": "EDAG",
+      "country": "DE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 361812.5,
+      "ec_contribution_eur": 361812.5,
+      "total_cost_eur": 516875.0,
+      "organization_url": ""
+    }
+  ],
+  "pilot_bucket": "clean_control"
+}

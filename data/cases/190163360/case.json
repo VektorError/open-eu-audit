@@ -1,0 +1,54 @@
+{
+  "grant_id": "190163360",
+  "programme": "HORIZON",
+  "acronym": "Alvus",
+  "title": "A complete biomethane set, from agricultural byproducts to energy, a new concept for the exploitation of agricultural residues.",
+  "status": "TERMINATED",
+  "start_date": "2023-09-01",
+  "end_date": "2025-08-31",
+  "ec_signature_date": "2023-05-23",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-EIC-ACC-BF",
+  "topics": "HORIZON-EIC-2022-ACCELERATORCHALLENGES-02",
+  "cordis_url": "https://cordis.europa.eu/project/id/190163360/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "ALVUS SRL",
+    "country": "IT",
+    "organisation_id": "891185561"
+  },
+  "countries": [
+    "IT"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 2500000.0,
+    "total_cost_eur": 4063983.94,
+    "sum_partner_allocations_eur": 2500000.0,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 1,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [
+      "terminated"
+    ],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "891185561",
+      "name": "ALVUS SRL",
+      "short_name": "",
+      "country": "IT",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 2500000.0,
+      "ec_contribution_eur": 2500000.0,
+      "total_cost_eur": 4063983.94,
+      "organization_url": ""
+    }
+  ],
+  "pilot_bucket": "terminated"
+}

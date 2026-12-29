@@ -1,0 +1,54 @@
+{
+  "grant_id": "190111595",
+  "programme": "HORIZON",
+  "acronym": "EUROZIP",
+  "title": "EUROZIP: European Zinc-Ion Plant",
+  "status": "TERMINATED",
+  "start_date": "2024-01-01",
+  "end_date": "2025-12-31",
+  "ec_signature_date": "2023-12-07",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-EIC-ACC-BF",
+  "topics": "HORIZON-EIC-2023-ACCELERATORCHALLENGES-03",
+  "cordis_url": "https://cordis.europa.eu/project/id/190111595/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "ENERPOLY AB",
+    "country": "SE",
+    "organisation_id": "902726621"
+  },
+  "countries": [
+    "SE"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 2500000.0,
+    "total_cost_eur": 16768157.5,
+    "sum_partner_allocations_eur": 2500000.0,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 1,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [
+      "terminated"
+    ],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "902726621",
+      "name": "ENERPOLY AB",
+      "short_name": "",
+      "country": "SE",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 2500000.0,
+      "ec_contribution_eur": 2500000.0,
+      "total_cost_eur": 16768157.5,
+      "organization_url": ""
+    }
+  ],
+  "pilot_bucket": "terminated"
+}

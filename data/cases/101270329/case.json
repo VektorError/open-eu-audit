@@ -1,0 +1,179 @@
+{
+  "grant_id": "101270329",
+  "programme": "HORIZON",
+  "acronym": "EIT HEI",
+  "title": "EIT Higher Education Initiative - Scaling Europe’s Innovation Ecosystems",
+  "status": "SIGNED",
+  "start_date": "2026-01-01",
+  "end_date": "2028-12-31",
+  "ec_signature_date": "2025-12-11",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-EIT-KIC",
+  "topics": "HORIZON-EIT-2025-KIC-IBA-HEI",
+  "cordis_url": "https://cordis.europa.eu/project/id/101270329/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "EIT RAW MATERIALS GMBH",
+    "country": "DE",
+    "organisation_id": "916867863"
+  },
+  "countries": [
+    "BE",
+    "DE",
+    "ES",
+    "FR",
+    "IT",
+    "NL"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 129999002.0,
+    "total_cost_eur": 129999002.0,
+    "sum_partner_allocations_eur": 129999002.0,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 11,
+    "ended_participations": 2,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [],
+    "notes": [
+      "2 organisation entry marked endOfParticipation=true"
+    ]
+  },
+  "partners": [
+    {
+      "organisation_id": "877066823",
+      "name": "EIT CULTURE AND CREATIVITY SOUTH WEST SL",
+      "short_name": "",
+      "country": "ES",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 348750.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "898679684",
+      "name": "EIT MANUFACTURING ASBL",
+      "short_name": "EIT MANUFACTURING ASBL",
+      "country": "FR",
+      "role": "participant",
+      "end_of_participation": true,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "913861251",
+      "name": "EIT FOOD",
+      "short_name": "",
+      "country": "BE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 15429121.0,
+      "ec_contribution_eur": 15429121.0,
+      "total_cost_eur": 15429121.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "878875582",
+      "name": "STICHTING CLIMATE-KIC INTERNATIONAL FOUNDATION",
+      "short_name": "Climate KIC",
+      "country": "NL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 12008067.57,
+      "ec_contribution_eur": 12008067.57,
+      "total_cost_eur": 12008067.57,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "881532024",
+      "name": "EIT CULTURE & CREATIVITY GMBH",
+      "short_name": "",
+      "country": "DE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 16829420.0,
+      "ec_contribution_eur": 17528170.0,
+      "total_cost_eur": 17528170.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "916867863",
+      "name": "EIT RAW MATERIALS GMBH",
+      "short_name": "",
+      "country": "DE",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 40446451.11,
+      "ec_contribution_eur": 40446451.11,
+      "total_cost_eur": 40446451.11,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "890606180",
+      "name": "EIT HEALTH EV",
+      "short_name": "",
+      "country": "DE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 16791765.0,
+      "ec_contribution_eur": 16791765.0,
+      "total_cost_eur": 16791765.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "897707744",
+      "name": "EIT KIC URBAN MOBILITY SL",
+      "short_name": "",
+      "country": "ES",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 19591385.0,
+      "ec_contribution_eur": 19591385.0,
+      "total_cost_eur": 19591385.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "876957989",
+      "name": "EIT CULTURE & CREATIVITY SOUTH SRL",
+      "short_name": "",
+      "country": "IT",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 350000.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "905520609",
+      "name": "EIT FOOD CLC SOUTH S.L.",
+      "short_name": "",
+      "country": "ES",
+      "role": "thirdParty",
+      "end_of_participation": true,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "954616286",
+      "name": "28DIGITAL",
+      "short_name": "",
+      "country": "BE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 8204042.32,
+      "ec_contribution_eur": 8204042.32,
+      "total_cost_eur": 8204042.32,
+      "organization_url": ""
+    }
+  ],
+  "pilot_bucket": "top_budget"
+}

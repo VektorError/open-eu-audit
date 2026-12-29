@@ -1,0 +1,243 @@
+{
+  "grant_id": "101135639",
+  "programme": "HORIZON",
+  "acronym": "Nautical SUNRISE",
+  "title": "Survivability assessment, cost redUction pathways and eNvironmental evaluation of offshoRe Installed floating Solar energy farms",
+  "status": "TERMINATED",
+  "start_date": "2023-12-01",
+  "end_date": "2027-11-30",
+  "ec_signature_date": "2023-11-21",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-IA",
+  "topics": "HORIZON-CL5-2023-D3-01-03",
+  "cordis_url": "https://cordis.europa.eu/project/id/101135639/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "STICHTING DUTCH MARINE ENERGY CENTRE",
+    "country": "NL",
+    "organisation_id": "984748172"
+  },
+  "countries": [
+    "BE",
+    "DE",
+    "ES",
+    "IT",
+    "NL",
+    "NO",
+    "PT",
+    "UK"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 6803003.95,
+    "total_cost_eur": 8084918.05,
+    "sum_partner_allocations_eur": 6803003.95,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 16,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 1
+  },
+  "auto_screening": {
+    "flags": [
+      "terminated"
+    ],
+    "notes": [
+      "1 associated partner(s) listed at €0 EU contribution (typically nationally funded)"
+    ]
+  },
+  "partners": [
+    {
+      "organisation_id": "999874934",
+      "name": "UNIVERSITEIT HASSELT",
+      "short_name": "UHASSELT",
+      "country": "BE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 150093.75,
+      "ec_contribution_eur": 150093.75,
+      "total_cost_eur": 150093.75,
+      "organization_url": "http://www.uhasselt.be"
+    },
+    {
+      "organisation_id": "984748172",
+      "name": "STICHTING DUTCH MARINE ENERGY CENTRE",
+      "short_name": "DMEC",
+      "country": "NL",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 786017.5,
+      "ec_contribution_eur": 786017.5,
+      "total_cost_eur": 786017.5,
+      "organization_url": "https://www.dutchmarineenergy.com"
+    },
+    {
+      "organisation_id": "883697937",
+      "name": "RWE OFFSHORE WIND GMBH",
+      "short_name": "",
+      "country": "DE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 404669.13,
+      "ec_contribution_eur": 404669.13,
+      "total_cost_eur": 578098.75,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "997806603",
+      "name": "SINTEF OCEAN AS",
+      "short_name": "SO",
+      "country": "NO",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 467281.25,
+      "ec_contribution_eur": 467281.25,
+      "total_cost_eur": 467281.88,
+      "organization_url": "http://www.sintef.no/ocean"
+    },
+    {
+      "organisation_id": "999513706",
+      "name": "INESC TEC - INSTITUTO DE ENGENHARIADE SISTEMAS E COMPUTADORES, TECNOLOGIA E CIENCIA",
+      "short_name": "INESC TEC",
+      "country": "PT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 118781.25,
+      "ec_contribution_eur": 118781.25,
+      "total_cost_eur": 118781.25,
+      "organization_url": "http://www.inesctec.pt"
+    },
+    {
+      "organisation_id": "895949328",
+      "name": "SOLARDUCK B.V.",
+      "short_name": "",
+      "country": "NL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 2005088.75,
+      "ec_contribution_eur": 2005088.75,
+      "total_cost_eur": 2864412.5,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "881309118",
+      "name": "BLUSOLAR SERVIZI S.R.L.",
+      "short_name": "",
+      "country": "IT",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 31529.16,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "996435993",
+      "name": "FUNDACIO INSTITUT DE RECERCA EN ENERGIA DE CATALUNYA",
+      "short_name": "IREC-CERCA",
+      "country": "ES",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 271781.25,
+      "ec_contribution_eur": 271781.25,
+      "total_cost_eur": 271781.25,
+      "organization_url": "http://www.irec.cat"
+    },
+    {
+      "organisation_id": "910945140",
+      "name": "SINTEF AS",
+      "short_name": "SINTEF",
+      "country": "NO",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 411772.5,
+      "ec_contribution_eur": 411772.5,
+      "total_cost_eur": 411772.5,
+      "organization_url": "http://www.sintef.no"
+    },
+    {
+      "organisation_id": "908626840",
+      "name": "BEKAERT WIRE ROPE INDUSTRY NV",
+      "short_name": "",
+      "country": "BE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 10551.0,
+      "ec_contribution_eur": 10551.0,
+      "total_cost_eur": 15072.85,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999543485",
+      "name": "WAVEC/OFFSHORE RENEWABLES - CENTRO DE ENERGIA OFFSHORE",
+      "short_name": "WavEC Offshore Renewables",
+      "country": "PT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 928750.0,
+      "ec_contribution_eur": 928750.0,
+      "total_cost_eur": 928750.0,
+      "organization_url": "http://www.wave-energy-centre.org"
+    },
+    {
+      "organisation_id": "903974914",
+      "name": "OXFORD PV GERMANY GMBH",
+      "short_name": "",
+      "country": "DE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 300453.0,
+      "ec_contribution_eur": 300453.0,
+      "total_cost_eur": 429218.75,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999520302",
+      "name": "STICHTING DELTARES",
+      "short_name": "Deltares",
+      "country": "NL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 533000.0,
+      "ec_contribution_eur": 533000.0,
+      "total_cost_eur": 590460.0,
+      "organization_url": "http://www.deltares.nl"
+    },
+    {
+      "organisation_id": "916743994",
+      "name": "BRIDON INTERNATIONAL LTD",
+      "short_name": "",
+      "country": "UK",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999991334",
+      "name": "KATHOLIEKE UNIVERSITEIT LEUVEN",
+      "short_name": "KU Leuven",
+      "country": "BE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 278468.75,
+      "ec_contribution_eur": 278468.75,
+      "total_cost_eur": 278468.75,
+      "organization_url": "http://www.kuleuven.be"
+    },
+    {
+      "organisation_id": "881253828",
+      "name": "BLUNOVA SPA",
+      "short_name": "",
+      "country": "IT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 104766.66,
+      "ec_contribution_eur": 136295.82,
+      "total_cost_eur": 194708.32,
+      "organization_url": ""
+    }
+  ],
+  "pilot_bucket": "terminated"
+}

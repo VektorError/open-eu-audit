@@ -1,0 +1,157 @@
+{
+  "case": {
+    "grant_id": "101101946",
+    "programme": "HORIZON",
+    "acronym": "fLHYing tank",
+    "title": "flight demonstration of a Liquid HYdrogen load-bearing tank in an unmanned cargo platform",
+    "status": "TERMINATED",
+    "start_date": "2023-01-01",
+    "end_date": "2025-12-31",
+    "ec_signature_date": "2022-12-09",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-JU-IA",
+    "topics": "HORIZON-JU-CLEAN-AVIATION-2022-01-HPA-04",
+    "cordis_url": "https://cordis.europa.eu/project/id/101101946/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "PIPISTREL VERTICAL SOLUTIONS DOO PODJETJE ZA NAPREDNE LETALSKE RESITVE",
+      "country": "SI",
+      "organisation_id": "909090015"
+    },
+    "countries": [
+      "AT",
+      "BE",
+      "EL",
+      "SI"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 2998491.25,
+      "total_cost_eur": 3947691.25,
+      "sum_partner_allocations_eur": 2998491.25,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 6,
+      "ended_participations": 0,
+      "zero_eu_associated_partners": 0
+    },
+    "auto_screening": {
+      "flags": [
+        "terminated"
+      ],
+      "notes": []
+    },
+    "partners": [
+      {
+        "organisation_id": "884822361",
+        "name": "TEST-FUCHS AEROSPACE SYSTEMS GMBH",
+        "short_name": "",
+        "country": "AT",
+        "role": "thirdParty",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 281937.6,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "909090015",
+        "name": "PIPISTREL VERTICAL SOLUTIONS DOO PODJETJE ZA NAPREDNE LETALSKE RESITVE",
+        "short_name": "PIPISTREL VERTICAL SOLUTIONS d.o.o.",
+        "country": "SI",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 751590.0,
+        "ec_contribution_eur": 751590.0,
+        "total_cost_eur": 1073700.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "918538203",
+        "name": "PEAK TECHNOLOGY GMBH",
+        "short_name": "",
+        "country": "AT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 813312.5,
+        "ec_contribution_eur": 813312.5,
+        "total_cost_eur": 1161875.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999698006",
+        "name": "VON KARMAN INSTITUTE FOR FLUID DYNAMICS",
+        "short_name": "VON KARMAN INSTITUTE FOR FLUID DYNAMICS- VKI",
+        "country": "BE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 449941.25,
+        "ec_contribution_eur": 449941.25,
+        "total_cost_eur": 449941.25,
+        "organization_url": "http://www.vki.ac.be"
+      },
+      {
+        "organisation_id": "999894528",
+        "name": "PANEPISTIMIO PATRON",
+        "short_name": "UNIVERSITY OF PATRAS",
+        "country": "EL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 333750.0,
+        "ec_contribution_eur": 333750.0,
+        "total_cost_eur": 333750.0,
+        "organization_url": "http://www.upatras.gr"
+      },
+      {
+        "organisation_id": "986072319",
+        "name": "TEST-FUCHS GmbH",
+        "short_name": "TEST-FUCHS GmbH",
+        "country": "AT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 367959.9,
+        "ec_contribution_eur": 649897.5,
+        "total_cost_eur": 928425.0,
+        "organization_url": ""
+      }
+    ],
+    "pilot_bucket": "terminated"
+  },
+  "consensus": {
+    "grant_id": "101101946",
+    "updated_utc": "2026-12-29T14:30:34.291798Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

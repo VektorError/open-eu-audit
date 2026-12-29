@@ -1,0 +1,105 @@
+{
+  "grant_id": "101194393",
+  "programme": "HORIZON",
+  "acronym": "HAETAE",
+  "title": "Heterogeneously integrated Multi- material Photonic Chiplets for Neuromorphic Photonic Transfer Learning AI Engines",
+  "status": "SIGNED",
+  "start_date": "2024-10-01",
+  "end_date": "2027-09-30",
+  "ec_signature_date": "2024-10-04",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-JU-RIA",
+  "topics": "HORIZON-JU-Chips-2024-3-RIA",
+  "cordis_url": "https://cordis.europa.eu/project/id/101194393/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "ARISTOTELIO PANEPISTIMIO THESSALONIKIS",
+    "country": "EL",
+    "organisation_id": "999895692"
+  },
+  "countries": [
+    "BE",
+    "DE",
+    "EL",
+    "KR"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 1499956.0,
+    "total_cost_eur": 1499956.0,
+    "sum_partner_allocations_eur": 1499956.0,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 5,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 2
+  },
+  "auto_screening": {
+    "flags": [],
+    "notes": [
+      "2 associated partner(s) listed at €0 EU contribution (typically nationally funded)"
+    ]
+  },
+  "partners": [
+    {
+      "organisation_id": "885958716",
+      "name": "AKHETONICS GMBH",
+      "short_name": "AKHETONICS",
+      "country": "DE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 250000.0,
+      "ec_contribution_eur": 250000.0,
+      "total_cost_eur": 250000.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999895692",
+      "name": "ARISTOTELIO PANEPISTIMIO THESSALONIKIS",
+      "short_name": "ARISTOTLE UNIVERSITY OF THESSALONIKI",
+      "country": "EL",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 600000.0,
+      "ec_contribution_eur": 600000.0,
+      "total_cost_eur": 600000.0,
+      "organization_url": "http://www.auth.gr"
+    },
+    {
+      "organisation_id": "999981149",
+      "name": "INTERUNIVERSITAIR MICRO-ELECTRONICA CENTRUM",
+      "short_name": "IMEC",
+      "country": "BE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 649956.0,
+      "ec_contribution_eur": 649956.0,
+      "total_cost_eur": 649956.0,
+      "organization_url": "http://www.imec.be"
+    },
+    {
+      "organisation_id": "997863930",
+      "name": "KOREA ADVANCED INSTITUTE OF SCIENCE AND TECHNOLOGY",
+      "short_name": "KAIST",
+      "country": "KR",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.kaist.ac.kr"
+    },
+    {
+      "organisation_id": "888307668",
+      "name": "Daegu Gyeongbuk Institute of Science & Technology",
+      "short_name": "",
+      "country": "KR",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    }
+  ],
+  "pilot_bucket": "clean_control"
+}

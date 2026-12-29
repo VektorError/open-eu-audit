@@ -1,0 +1,346 @@
+{
+  "case": {
+    "grant_id": "101122332",
+    "programme": "HORIZON",
+    "acronym": "RETRIEVE",
+    "title": "Reintegration of photovoltaic panel waste back into manufacturing as high value products",
+    "status": "TERMINATED",
+    "start_date": "2023-10-01",
+    "end_date": "2027-03-31",
+    "ec_signature_date": "2023-08-21",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-IA",
+    "topics": "HORIZON-CL5-2022-D3-03-09",
+    "cordis_url": "https://cordis.europa.eu/project/id/101122332/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "INSTITUTT FOR ENERGITEKNIKK STI",
+      "country": "NO",
+      "organisation_id": "999455603"
+    },
+    "countries": [
+      "BE",
+      "CH",
+      "DE",
+      "ES",
+      "FR",
+      "LT",
+      "NO",
+      "RO",
+      "TR",
+      "UA"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 6943801.55,
+      "total_cost_eur": 0.0,
+      "sum_partner_allocations_eur": 6943801.55,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 21,
+      "ended_participations": 3,
+      "zero_eu_associated_partners": 1
+    },
+    "auto_screening": {
+      "flags": [
+        "terminated"
+      ],
+      "notes": [
+        "1 associated partner(s) listed at €0 EU contribution (typically nationally funded)",
+        "3 organisation entry marked endOfParticipation=true"
+      ]
+    },
+    "partners": [
+      {
+        "organisation_id": "884035982",
+        "name": "ROSI ALPES",
+        "short_name": "ROSI ALPES",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 453884.38,
+        "ec_contribution_eur": 453884.38,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "937257554",
+        "name": "UAB SOLI TEK R&D",
+        "short_name": "UAB SOLI TEK R&D",
+        "country": "LT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 273122.0,
+        "ec_contribution_eur": 273122.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999645238",
+        "name": "VLAAMSE INSTELLING VOOR TECHNOLOGISCH ONDERZOEK N.V.",
+        "short_name": "VITO",
+        "country": "BE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 576750.0,
+        "ec_contribution_eur": 576750.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.vito.be"
+      },
+      {
+        "organisation_id": "999980470",
+        "name": "FORSCHUNGSZENTRUM JULICH GMBH",
+        "short_name": "FZJ",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 349300.0,
+        "ec_contribution_eur": 349300.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.fz-juelich.de"
+      },
+      {
+        "organisation_id": "888088642",
+        "name": "TOTALENERGIES ONETECH",
+        "short_name": "TEOT",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 175875.0,
+        "ec_contribution_eur": 175875.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "952612460",
+        "name": "NORSUN AS",
+        "short_name": "NORSUN AS",
+        "country": "NO",
+        "role": "participant",
+        "end_of_participation": true,
+        "net_ec_contribution_eur": 24936.0,
+        "ec_contribution_eur": 24936.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.norsuncorp.no"
+      },
+      {
+        "organisation_id": "999623995",
+        "name": "BERNER FACHHOCHSCHULE",
+        "short_name": "BFH",
+        "country": "CH",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.bfh.ch"
+      },
+      {
+        "organisation_id": "999984059",
+        "name": "FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWANDTEN FORSCHUNG EV",
+        "short_name": "Fraunhofer",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 563465.0,
+        "ec_contribution_eur": 563465.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "https://www.fraunhofer.de"
+      },
+      {
+        "organisation_id": "999992401",
+        "name": "COMMISSARIAT A L ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES",
+        "short_name": "CEA",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 211458.8,
+        "ec_contribution_eur": 211458.8,
+        "total_cost_eur": 0.0,
+        "organization_url": "https://www.cea.fr"
+      },
+      {
+        "organisation_id": "998885340",
+        "name": "IBERDROLA SA",
+        "short_name": "IBERDROLA",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 123375.0,
+        "ec_contribution_eur": 123375.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.iberdrola.es"
+      },
+      {
+        "organisation_id": "897420139",
+        "name": "UAB VALOE CELLS",
+        "short_name": "",
+        "country": "LT",
+        "role": "participant",
+        "end_of_participation": true,
+        "net_ec_contribution_eur": 6002.99,
+        "ec_contribution_eur": 6002.99,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999455603",
+        "name": "INSTITUTT FOR ENERGITEKNIKK STI",
+        "short_name": "IFE",
+        "country": "NO",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 2426670.24,
+        "ec_contribution_eur": 2426670.24,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.ife.no"
+      },
+      {
+        "organisation_id": "881918569",
+        "name": "FERIMET SL",
+        "short_name": "",
+        "country": "ES",
+        "role": "thirdParty",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 377270.25,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "984098466",
+        "name": "AGENCIA PER A LA COMPETITIVITAT DE LA EMPRESA",
+        "short_name": "ACCIO",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 193125.0,
+        "ec_contribution_eur": 193125.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.acc10.cat"
+      },
+      {
+        "organisation_id": "966418470",
+        "name": "TURKIYE SISE VE CAM FABRIKALARI AS",
+        "short_name": "",
+        "country": "TR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 279387.5,
+        "ec_contribution_eur": 279387.5,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "912955562",
+        "name": "CELSA OPCO, SA",
+        "short_name": "",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 291812.5,
+        "ec_contribution_eur": 669082.75,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "881844364",
+        "name": "ROMANIAN PHOTOVOLTAIC INDUSTRY ASSOCIATION",
+        "short_name": "",
+        "country": "RO",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 208500.0,
+        "ec_contribution_eur": 208500.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "891751362",
+        "name": "SOLAR ENERGY ASSOCIATION OF UKRAINE",
+        "short_name": "ASEU",
+        "country": "UA",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 133125.0,
+        "ec_contribution_eur": 133125.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "992356076",
+        "name": "REC SOLAR NORWAY AS",
+        "short_name": "",
+        "country": "NO",
+        "role": "participant",
+        "end_of_participation": true,
+        "net_ec_contribution_eur": 28179.39,
+        "ec_contribution_eur": 28179.39,
+        "total_cost_eur": 0.0,
+        "organization_url": "https://www.elkem.com"
+      },
+      {
+        "organisation_id": "884964175",
+        "name": "INSTITUTE OF HIGHER EDUCATION KING DANYLO UNIVERSITY",
+        "short_name": "KDU",
+        "country": "UA",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 194187.5,
+        "ec_contribution_eur": 194187.5,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "886191516",
+        "name": "IFE INVEST AS",
+        "short_name": "IFE INVEST",
+        "country": "NO",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 53375.0,
+        "ec_contribution_eur": 53375.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      }
+    ],
+    "pilot_bucket": "terminated"
+  },
+  "consensus": {
+    "grant_id": "101122332",
+    "updated_utc": "2026-12-29T14:30:34.304799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

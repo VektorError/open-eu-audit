@@ -1,0 +1,234 @@
+{
+  "case": {
+    "grant_id": "101316812",
+    "programme": "HORIZON",
+    "acronym": "DECIDE FSTP",
+    "title": "Democratizing European Chip Innovation and Design Ecosystem",
+    "status": "SIGNED",
+    "start_date": "2026-09-01",
+    "end_date": "2029-08-31",
+    "ec_signature_date": "2026-11-04",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-JU-IA",
+    "topics": "HORIZON-JU-CHIPS-2025-IA-SUP-IBA",
+    "cordis_url": "https://cordis.europa.eu/project/id/101316812/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "INTERUNIVERSITAIR MICRO-ELECTRONICA CENTRUM",
+      "country": "BE",
+      "organisation_id": "999981149"
+    },
+    "countries": [
+      "AT",
+      "BE",
+      "CZ",
+      "DE",
+      "ES",
+      "FI",
+      "FR",
+      "IT",
+      "NL",
+      "PL",
+      "PT"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 219995348.75,
+      "total_cost_eur": 219995348.75,
+      "sum_partner_allocations_eur": 219995348.75,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 12,
+      "ended_participations": 0,
+      "zero_eu_associated_partners": 0
+    },
+    "auto_screening": {
+      "flags": [],
+      "notes": []
+    },
+    "partners": [
+      {
+        "organisation_id": "999844573",
+        "name": "AKADEMIA GORNICZO-HUTNICZA IM. STANISLAWA STASZICA W KRAKOWIE",
+        "short_name": "AGH University of Krakow",
+        "country": "PL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.agh.edu.pl/en"
+      },
+      {
+        "organisation_id": "999606438",
+        "name": "IHP GMBH - LEIBNIZ INSTITUTE FOR HIGH PERFORMANCE MICROELECTRONICS",
+        "short_name": "LEIBNIZ-INSTITUT FUR INNOVATIVE MIKROELEKTRONIK",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999984059",
+        "name": "FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWANDTEN FORSCHUNG EV",
+        "short_name": "Fraunhofer",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "https://www.fraunhofer.de"
+      },
+      {
+        "organisation_id": "999992401",
+        "name": "COMMISSARIAT A L ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES",
+        "short_name": "CEA",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 440450.0,
+        "ec_contribution_eur": 440450.0,
+        "total_cost_eur": 440450.0,
+        "organization_url": "https://www.cea.fr"
+      },
+      {
+        "organisation_id": "999981149",
+        "name": "INTERUNIVERSITAIR MICRO-ELECTRONICA CENTRUM",
+        "short_name": "IMEC",
+        "country": "BE",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 218466148.75,
+        "ec_contribution_eur": 218466148.75,
+        "total_cost_eur": 218466148.75,
+        "organization_url": "http://www.imec.be"
+      },
+      {
+        "organisation_id": "999991722",
+        "name": "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS",
+        "short_name": "CSIC",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 306875.0,
+        "ec_contribution_eur": 306875.0,
+        "total_cost_eur": 306875.0,
+        "organization_url": "http://www.csic.es"
+      },
+      {
+        "organisation_id": "878999548",
+        "name": "CENTRO ITALIANO PER IL DESIGN DEI CIRCUITI INTEGRATI A SEMICONDUTTORE",
+        "short_name": "FOUNDATION CHIPS-IT",
+        "country": "IT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 426250.0,
+        "ec_contribution_eur": 426250.0,
+        "total_cost_eur": 426250.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "902999288",
+        "name": "TAMPEREEN KORKEAKOULUSAATIO SR",
+        "short_name": "TAMPERE UNIVERSITY",
+        "country": "FI",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 28125.0,
+        "ec_contribution_eur": 28125.0,
+        "total_cost_eur": 28125.0,
+        "organization_url": "http://www.tuni.fi"
+      },
+      {
+        "organisation_id": "901837907",
+        "name": "SILICON AUSTRIA LABS GMBH",
+        "short_name": "SAL",
+        "country": "AT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999848744",
+        "name": "CESKE VYSOKE UCENI TECHNICKE V PRAZE",
+        "short_name": "CVUT",
+        "country": "CZ",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.cvut.cz"
+      },
+      {
+        "organisation_id": "999977269",
+        "name": "TECHNISCHE UNIVERSITEIT EINDHOVEN",
+        "short_name": "TU/e",
+        "country": "NL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.tue.nl/en"
+      },
+      {
+        "organisation_id": "988145985",
+        "name": "INTERNATIONAL IBERIAN NANOTECHNOLOGY LABORATORY",
+        "short_name": "LABORATORIO IBERICO INTERNACIONAL DE NANOTECNOLOGIA LIN",
+        "country": "PT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 327500.0,
+        "ec_contribution_eur": 327500.0,
+        "total_cost_eur": 327500.0,
+        "organization_url": "http://www.inl.int"
+      }
+    ],
+    "pilot_bucket": "top_budget"
+  },
+  "consensus": {
+    "grant_id": "101316812",
+    "updated_utc": "2026-12-29T14:30:34.358799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

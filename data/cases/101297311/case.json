@@ -1,0 +1,130 @@
+{
+  "grant_id": "101297311",
+  "programme": "HORIZON",
+  "acronym": "SLDAR",
+  "title": "Speckle-free Photonics Integrated Circuit based Light Engine Using Superluminescent Diodes for Next-generation Augmented Reality Glasses",
+  "status": "SIGNED",
+  "start_date": "2026-07-01",
+  "end_date": "2029-12-31",
+  "ec_signature_date": "2026-05-13",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-RIA",
+  "topics": "HORIZON-CL4-2025-03-HUMAN-14",
+  "cordis_url": "https://cordis.europa.eu/project/id/101297311/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "UNIVERSITY COLLEGE CORK -  NATIONAL UNIVERSITY OF IRELAND, CORK",
+    "country": "IE",
+    "organisation_id": "999975717"
+  },
+  "countries": [
+    "CH",
+    "DE",
+    "ES",
+    "FI",
+    "IE",
+    "NL",
+    "PL"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 5996482.5,
+    "total_cost_eur": 5996482.5,
+    "sum_partner_allocations_eur": 5996482.5,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 7,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "915168714",
+      "name": "DISPELIX OY",
+      "short_name": "",
+      "country": "FI",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 505000.0,
+      "ec_contribution_eur": 505000.0,
+      "total_cost_eur": 505000.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "934766594",
+      "name": "CARL ZEISS VISION INTERNATIONAL GMBH",
+      "short_name": "CARL ZEISS VISION INTERNATIONAL GMBH",
+      "country": "DE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 430875.0,
+      "ec_contribution_eur": 430875.0,
+      "total_cost_eur": 430875.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "952410118",
+      "name": "FUNDACION IBERCIVIS",
+      "short_name": "",
+      "country": "ES",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 178750.0,
+      "ec_contribution_eur": 178750.0,
+      "total_cost_eur": 178750.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999614683",
+      "name": "INSTYTUT WYSOKICH CISNIEN POLSKIEJ AKADEMII NAUK",
+      "short_name": "IWC PAN",
+      "country": "PL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 594500.0,
+      "ec_contribution_eur": 594500.0,
+      "total_cost_eur": 594500.0,
+      "organization_url": "http://www.unipress.waw.pl"
+    },
+    {
+      "organisation_id": "883053469",
+      "name": "ALUVIA PHOTONICS B.V.",
+      "short_name": "Aluvia Photonics",
+      "country": "NL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1300000.0,
+      "ec_contribution_eur": 1300000.0,
+      "total_cost_eur": 1300000.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999975717",
+      "name": "UNIVERSITY COLLEGE CORK -  NATIONAL UNIVERSITY OF IRELAND, CORK",
+      "short_name": "UCC",
+      "country": "IE",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1292357.5,
+      "ec_contribution_eur": 1292357.5,
+      "total_cost_eur": 1292357.5,
+      "organization_url": "http://www.ucc.ie"
+    },
+    {
+      "organisation_id": "904139038",
+      "name": "CREAL SA",
+      "short_name": "CREAL",
+      "country": "CH",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1695000.0,
+      "ec_contribution_eur": 1695000.0,
+      "total_cost_eur": 1695000.0,
+      "organization_url": ""
+    }
+  ],
+  "pilot_bucket": "clean_control"
+}

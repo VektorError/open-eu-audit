@@ -1,0 +1,90 @@
+{
+  "grant_id": "101249031",
+  "programme": "HORIZON",
+  "acronym": "IDM-Africa",
+  "title": "Strategic Training Hub for Infectious Disease Modelling in Sub Saharan Africa",
+  "status": "SIGNED",
+  "start_date": "2026-08-01",
+  "end_date": "2031-07-31",
+  "ec_signature_date": "2026-06-15",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-JU-CSA",
+  "topics": "HORIZON-JU-GH-EDCTP3-2025-02-FELLOW-01-two-stage",
+  "cordis_url": "https://cordis.europa.eu/project/id/101249031/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "EUROPEAN & DEVELOPING COUNTRIES CLINICAL TRIALS PARTNERSHIP",
+    "country": "NL",
+    "organisation_id": "929737435"
+  },
+  "countries": [
+    "ML",
+    "NL",
+    "UG"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 1300370.9,
+    "total_cost_eur": 0.0,
+    "sum_partner_allocations_eur": 1300370.9,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 4,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "954303946",
+      "name": "UNIVERSITE DES SCIENCES DES TECHNIQUES ET DES TECHNOLOGIES DE BAMAKO",
+      "short_name": "USTTB",
+      "country": "ML",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 301813.77,
+      "ec_contribution_eur": 301813.77,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "883862061",
+      "name": "THE INFECTIOUS DISEASES INSTITUTE LIMITED",
+      "short_name": "",
+      "country": "UG",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 698550.36,
+      "ec_contribution_eur": 698550.36,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "929737435",
+      "name": "EUROPEAN & DEVELOPING COUNTRIES CLINICAL TRIALS PARTNERSHIP",
+      "short_name": "EDCTP Association",
+      "country": "NL",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1.0,
+      "ec_contribution_eur": 1.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "919322739",
+      "name": "STICHTING AMSTERDAM UMC",
+      "short_name": "",
+      "country": "NL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 300005.77,
+      "ec_contribution_eur": 300005.77,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.vumc.nl"
+    }
+  ],
+  "pilot_bucket": "clean_control"
+}

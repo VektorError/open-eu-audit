@@ -1,0 +1,146 @@
+{
+  "grant_id": "101113259",
+  "programme": "HORIZON",
+  "acronym": "EITM BP 2023-2025",
+  "title": "EIT Manufacturing Business Plan 2023-2025",
+  "status": "TERMINATED",
+  "start_date": "2023-01-01",
+  "end_date": "2025-12-31",
+  "ec_signature_date": "2023-03-31",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-EIT-KIC",
+  "topics": "HORIZON-EIT-2023-25-KIC-EITMANUFACTURING",
+  "cordis_url": "https://cordis.europa.eu/project/id/101113259/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "EIT MANUFACTURING ASBL",
+    "country": "FR",
+    "organisation_id": "898679684"
+  },
+  "countries": [
+    "AT",
+    "DE",
+    "EL",
+    "ES",
+    "FR",
+    "IT",
+    "SE"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 119780232.74,
+    "total_cost_eur": 119780232.74,
+    "sum_partner_allocations_eur": 119780232.74,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 8,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 1
+  },
+  "auto_screening": {
+    "flags": [
+      "terminated"
+    ],
+    "notes": [
+      "1 associated partner(s) listed at €0 EU contribution (typically nationally funded)"
+    ]
+  },
+  "partners": [
+    {
+      "organisation_id": "895840203",
+      "name": "EIT Manufacturing North AB",
+      "short_name": "EIT MANUFACTURING NORTH AB",
+      "country": "SE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 2106625.25,
+      "ec_contribution_eur": 2106625.25,
+      "total_cost_eur": 2106625.25,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "896554802",
+      "name": "EIT MANUFACTURING WEST SL",
+      "short_name": "EIT MANUFACTURING WEST",
+      "country": "ES",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 2780445.65,
+      "ec_contribution_eur": 2780445.65,
+      "total_cost_eur": 2780445.65,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "898679684",
+      "name": "EIT MANUFACTURING ASBL",
+      "short_name": "EIT MANUFACTURING ASBL",
+      "country": "FR",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 106472649.34,
+      "ec_contribution_eur": 106472649.34,
+      "total_cost_eur": 106472649.34,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "895367716",
+      "name": "EIT MANUFACTURING SOUTH SRL",
+      "short_name": "EIT MANUFACTURING SOUTH",
+      "country": "IT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 2237205.0,
+      "ec_contribution_eur": 2237205.0,
+      "total_cost_eur": 2237205.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "890003907",
+      "name": "MANUFACTURING SASU",
+      "short_name": "Manufacturing SASU",
+      "country": "FR",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "896668680",
+      "name": "EIT MANUFACTURING CENTRAL GGMBH",
+      "short_name": "",
+      "country": "DE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1857088.75,
+      "ec_contribution_eur": 1857088.75,
+      "total_cost_eur": 1857088.75,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "895670744",
+      "name": "EIT MANUFACTURING EAST GMBH",
+      "short_name": "EIT Manufacturing East Gmbh",
+      "country": "AT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 2944468.75,
+      "ec_contribution_eur": 2944468.75,
+      "total_cost_eur": 2944468.75,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "886729478",
+      "name": "EVROPAIKO INSTITOUTO TECHNOLOGIAS KAI KAINOTOMIAS VIOMICHANIKIS PARAGOGIS NOTIOANATOLIKIS EVROPIS MONOPROSOPI I.K.E.",
+      "short_name": "EIT MANUFACTURING SOUTH EAST SINGLE MEMBER P.C.",
+      "country": "EL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1381750.0,
+      "ec_contribution_eur": 1381750.0,
+      "total_cost_eur": 1381750.0,
+      "organization_url": ""
+    }
+  ],
+  "pilot_bucket": "terminated"
+}

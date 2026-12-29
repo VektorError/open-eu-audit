@@ -1,0 +1,357 @@
+{
+  "case": {
+    "grant_id": "101120301",
+    "programme": "HORIZON",
+    "acronym": "CoCoGel",
+    "title": "Controlling Colloidal Gels for Novel Sustainable Materials",
+    "status": "SIGNED",
+    "start_date": "2024-01-01",
+    "end_date": "2027-12-31",
+    "ec_signature_date": "2023-07-14",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-TMA-MSCA-DN-ID",
+    "topics": "HORIZON-MSCA-2022-DN-01-01",
+    "cordis_url": "https://cordis.europa.eu/project/id/101120301/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "IDRYMA TECHNOLOGIAS KAI EREVNAS",
+      "country": "EL",
+      "organisation_id": "999995893"
+    },
+    "countries": [
+      "AT",
+      "BE",
+      "CH",
+      "DE",
+      "DK",
+      "EL",
+      "ES",
+      "FR",
+      "NL",
+      "UK",
+      "US"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 3409898.4,
+      "total_cost_eur": 0.0,
+      "sum_partner_allocations_eur": 3409898.4,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 22,
+      "ended_participations": 1,
+      "zero_eu_associated_partners": 11
+    },
+    "auto_screening": {
+      "flags": [],
+      "notes": [
+        "11 associated partner(s) listed at €0 EU contribution (typically nationally funded)",
+        "1 organisation entry marked endOfParticipation=true"
+      ]
+    },
+    "partners": [
+      {
+        "organisation_id": "999856116",
+        "name": "HEINRICH-HEINE-UNIVERSITAET DUESSELDORF",
+        "short_name": "UDUS",
+        "country": "DE",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.uni-duesseldorf.de"
+      },
+      {
+        "organisation_id": "986070476",
+        "name": "GEORGETOWN UNIVERSITY NON PROFIT CORPORATION",
+        "short_name": "GEORGETOWN UNIVERSITY",
+        "country": "US",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.georgetown.edu"
+      },
+      {
+        "organisation_id": "918624727",
+        "name": "INPROCESS-LSP BV",
+        "short_name": "",
+        "country": "NL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 274370.4,
+        "ec_contribution_eur": 274370.4,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999866883",
+        "name": "UNIVERSITAT WIEN",
+        "short_name": "UNIVIE",
+        "country": "AT",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.univie.ac.at"
+      },
+      {
+        "organisation_id": "985804405",
+        "name": "ECOLE NORMALE SUPERIEURE DE LYON",
+        "short_name": "ENS DE LYON",
+        "country": "FR",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999882015",
+        "name": "UNIVERSIDAD DE GRANADA",
+        "short_name": "UGR",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 251971.2,
+        "ec_contribution_eur": 251971.2,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.ugr.es"
+      },
+      {
+        "organisation_id": "999968830",
+        "name": "UNILEVER INNOVATION CENTRE WAGENINGEN BV",
+        "short_name": "UNILEVER",
+        "country": "NL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 274370.4,
+        "ec_contribution_eur": 274370.4,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.unilever.com"
+      },
+      {
+        "organisation_id": "996187964",
+        "name": "SCHLUMBERGER CAMBRIDGE RESEARCH LIMITED",
+        "short_name": "SCR",
+        "country": "UK",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "https://www.slb.com"
+      },
+      {
+        "organisation_id": "999995893",
+        "name": "IDRYMA TECHNOLOGIAS KAI EREVNAS",
+        "short_name": "FOUNDATION FOR RESEARCH AND TECHNOLOGYHELLAS",
+        "country": "EL",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 720295.2,
+        "ec_contribution_eur": 720295.2,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.forth.gr"
+      },
+      {
+        "organisation_id": "987516067",
+        "name": "SUNLIGHT GROUP SYSTIMATA APOTHIKEFSIS ENERGEIAS VIOMICHANIKI KAI EMPORIKI ANONYMI ETAIRIA",
+        "short_name": "SUNLIGHT GROUPENERGY STORAGE SYSTEMS INDUSTRIAL",
+        "country": "EL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 240098.4,
+        "ec_contribution_eur": 240098.4,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999588978",
+        "name": "PANEPISTIMIO KRITIS",
+        "short_name": "UNIVERSITY OF CRETE",
+        "country": "EL",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.uoc.gr"
+      },
+      {
+        "organisation_id": "983106447",
+        "name": "HOLCIM INNOVATION CENTER SAS",
+        "short_name": "HIC",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 282693.6,
+        "ec_contribution_eur": 282693.6,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "928624457",
+        "name": "NANOGETIC SOCIEDAD LIMITADA",
+        "short_name": "",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 251971.2,
+        "ec_contribution_eur": 251971.2,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999979015",
+        "name": "EIDGENOESSISCHE TECHNISCHE HOCHSCHULE ZUERICH",
+        "short_name": "ETH Zürich",
+        "country": "CH",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "https://www.ethz.ch"
+      },
+      {
+        "organisation_id": "999985805",
+        "name": "UNIVERSITEIT UTRECHT",
+        "short_name": "UU",
+        "country": "NL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 274370.4,
+        "ec_contribution_eur": 274370.4,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.uu.nl"
+      },
+      {
+        "organisation_id": "996841356",
+        "name": "ADVENT TECHNOLOGIES AS",
+        "short_name": "",
+        "country": "DK",
+        "role": "participant",
+        "end_of_participation": true,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.serenergy.dk"
+      },
+      {
+        "organisation_id": "999997930",
+        "name": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS",
+        "short_name": "CNRS",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 565387.2,
+        "ec_contribution_eur": 565387.2,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.cnrs.fr"
+      },
+      {
+        "organisation_id": "999991334",
+        "name": "KATHOLIEKE UNIVERSITEIT LEUVEN",
+        "short_name": "KU Leuven",
+        "country": "BE",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.kuleuven.be"
+      },
+      {
+        "organisation_id": "999917517",
+        "name": "UNILEVER U.K. CENTRAL RESOURCES LIMITED",
+        "short_name": "",
+        "country": "UK",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.unilever.com"
+      },
+      {
+        "organisation_id": "999974941",
+        "name": "THE UNIVERSITY OF EDINBURGH",
+        "short_name": "UEDIN",
+        "country": "UK",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.ed.ac.uk/home"
+      },
+      {
+        "organisation_id": "999977366",
+        "name": "TECHNISCHE UNIVERSITEIT DELFT",
+        "short_name": "TU Delft",
+        "country": "NL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 274370.4,
+        "ec_contribution_eur": 274370.4,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.tudelft.nl"
+      },
+      {
+        "organisation_id": "999985708",
+        "name": "UNIVERSITEIT VAN AMSTERDAM",
+        "short_name": "UvA",
+        "country": "NL",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "https://worldsoflithium.eu/"
+      }
+    ],
+    "pilot_bucket": "clean_control"
+  },
+  "consensus": {
+    "grant_id": "101120301",
+    "updated_utc": "2026-12-29T14:30:34.303799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

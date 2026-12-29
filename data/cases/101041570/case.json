@@ -1,0 +1,54 @@
+{
+  "grant_id": "101041570",
+  "programme": "HORIZON",
+  "acronym": "DaVinci-Switches",
+  "title": "Designing Allosteric Protein Switches by In Vivo Directed Evolution and Computational Inference",
+  "status": "SIGNED",
+  "start_date": "2022-09-01",
+  "end_date": "2027-08-31",
+  "ec_signature_date": "2022-04-05",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-ERC",
+  "topics": "ERC-2021-STG",
+  "cordis_url": "https://cordis.europa.eu/project/id/101041570/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "RUPRECHT-KARLS-UNIVERSITAET HEIDELBERG",
+    "country": "DE",
+    "organisation_id": "999987648"
+  },
+  "countries": [
+    "DE"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 1619687.0,
+    "total_cost_eur": 1619687.0,
+    "sum_partner_allocations_eur": 1371987.86,
+    "allocation_gap_eur": 247699.14,
+    "allocation_gap_pct": 15.29,
+    "partner_row_count": 1,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [
+      "allocation_gap"
+    ],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "999987648",
+      "name": "RUPRECHT-KARLS-UNIVERSITAET HEIDELBERG",
+      "short_name": "UHEI",
+      "country": "DE",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1371987.86,
+      "ec_contribution_eur": 1371987.86,
+      "total_cost_eur": 1371987.86,
+      "organization_url": "http://www.uni-heidelberg.de"
+    }
+  ],
+  "pilot_bucket": "math_gap"
+}

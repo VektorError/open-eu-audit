@@ -1,0 +1,206 @@
+{
+  "case": {
+    "grant_id": "101046458",
+    "programme": "HORIZON",
+    "acronym": "TECHNO-CLS",
+    "title": "Emerging technologies for crystal-based gamma-ray light sources",
+    "status": "SIGNED",
+    "start_date": "2022-06-01",
+    "end_date": "2027-05-31",
+    "ec_signature_date": "2022-04-22",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-EIC",
+    "topics": "HORIZON-EIC-2021-PATHFINDEROPEN-01-01",
+    "cordis_url": "https://cordis.europa.eu/project/id/101046458/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "MBN RESEARCH CENTER GGMBH",
+      "country": "DE",
+      "organisation_id": "937624020"
+    },
+    "countries": [
+      "DE",
+      "EL",
+      "FR",
+      "IT",
+      "UK"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 2643187.5,
+      "total_cost_eur": 2643187.5,
+      "sum_partner_allocations_eur": 2643187.5,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 10,
+      "ended_participations": 0,
+      "zero_eu_associated_partners": 3
+    },
+    "auto_screening": {
+      "flags": [],
+      "notes": [
+        "3 associated partner(s) listed at €0 EU contribution (typically nationally funded)"
+      ]
+    },
+    "partners": [
+      {
+        "organisation_id": "999978627",
+        "name": "JOHANNES GUTENBERG-UNIVERSITAT MAINZ",
+        "short_name": "",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 379750.0,
+        "ec_contribution_eur": 379750.0,
+        "total_cost_eur": 379750.0,
+        "organization_url": "http://www.uni-mainz.de"
+      },
+      {
+        "organisation_id": "937624020",
+        "name": "MBN RESEARCH CENTER GGMBH",
+        "short_name": "",
+        "country": "DE",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 728250.0,
+        "ec_contribution_eur": 728250.0,
+        "total_cost_eur": 728250.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999484121",
+        "name": "EUROPEAN SYNCHROTRON RADIATION FACILITY",
+        "short_name": "INSTALLATION EUROPEENNE DE RAYONNEMENT SYNCHROTON",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 290500.0,
+        "ec_contribution_eur": 290500.0,
+        "total_cost_eur": 290500.0,
+        "organization_url": "http://www.esrf.fr"
+      },
+      {
+        "organisation_id": "999995602",
+        "name": "UNIVERSITA DEGLI STUDI DI PADOVA",
+        "short_name": "UNIPD",
+        "country": "IT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 223437.5,
+        "ec_contribution_eur": 223437.5,
+        "total_cost_eur": 223437.5,
+        "organization_url": "http://www.unipd.it"
+      },
+      {
+        "organisation_id": "999841275",
+        "name": "UNIVERSITY OF KENT",
+        "short_name": "UNIKENT",
+        "country": "UK",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "https://www.kent.ac.uk"
+      },
+      {
+        "organisation_id": "902855437",
+        "name": "FIZ Frankfurter Innovationszentrum Biotechnologie GmbH",
+        "short_name": "FIZ Frankfurter Innovationszentrum Biotechnologie GmbH",
+        "country": "DE",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "924659485",
+        "name": "ELEMENT SIX (UK) LIMITED",
+        "short_name": "Element Six (UK) Limited",
+        "country": "UK",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "899132771",
+        "name": "ELLINIKO MESOGEIAKO PANEPISTIMIO",
+        "short_name": "HELLENIC MEDITERRANEAN UNIVERSITY",
+        "country": "EL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 321250.0,
+        "ec_contribution_eur": 321250.0,
+        "total_cost_eur": 321250.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999839626",
+        "name": "UNIVERSITA DEGLI STUDI DI FERRARA",
+        "short_name": "Unife",
+        "country": "IT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 350000.0,
+        "ec_contribution_eur": 350000.0,
+        "total_cost_eur": 350000.0,
+        "organization_url": "http://www.unife.it"
+      },
+      {
+        "organisation_id": "999992789",
+        "name": "ISTITUTO NAZIONALE DI FISICA NUCLEARE",
+        "short_name": "INFN",
+        "country": "IT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 350000.0,
+        "ec_contribution_eur": 350000.0,
+        "total_cost_eur": 350000.0,
+        "organization_url": "http://www.infn.it"
+      }
+    ],
+    "pilot_bucket": "clean_control"
+  },
+  "consensus": {
+    "grant_id": "101046458",
+    "updated_utc": "2026-12-29T14:30:34.243798Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

@@ -1,0 +1,282 @@
+{
+  "case": {
+    "grant_id": "101072717",
+    "programme": "HORIZON",
+    "acronym": "GlycoNoVi",
+    "title": "Understanding the Role of Glycans in Human Norovirus Infection: a Key to Unlock New Therapies",
+    "status": "SIGNED",
+    "start_date": "2023-01-01",
+    "end_date": "2027-06-30",
+    "ec_signature_date": "2022-06-28",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-TMA-MSCA-DN",
+    "topics": "HORIZON-MSCA-2021-DN-01-01",
+    "cordis_url": "https://cordis.europa.eu/project/id/101072717/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "UNIVERSITA DEGLI STUDI DI FIRENZE",
+      "country": "IT",
+      "organisation_id": "999895789"
+    },
+    "countries": [
+      "BE",
+      "DE",
+      "DK",
+      "ES",
+      "FR",
+      "IT",
+      "NL",
+      "UK"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 2412295.2,
+      "total_cost_eur": 0.0,
+      "sum_partner_allocations_eur": 2412295.2,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 16,
+      "ended_participations": 1,
+      "zero_eu_associated_partners": 8
+    },
+    "auto_screening": {
+      "flags": [],
+      "notes": [
+        "8 associated partner(s) listed at €0 EU contribution (typically nationally funded)",
+        "1 organisation entry marked endOfParticipation=true"
+      ]
+    },
+    "partners": [
+      {
+        "organisation_id": "999985611",
+        "name": "UNIVERSITY OF EAST ANGLIA",
+        "short_name": "UEA",
+        "country": "UK",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.uea.ac.uk"
+      },
+      {
+        "organisation_id": "999903840",
+        "name": "THE UNIVERSITY OF MANCHESTER",
+        "short_name": "UNIVERSITY OF MANCHESTER",
+        "country": "UK",
+        "role": "associatedPartner",
+        "end_of_participation": true,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.manchester.ac.uk"
+      },
+      {
+        "organisation_id": "999986096",
+        "name": "UNIVERSITEIT GENT",
+        "short_name": "UGent",
+        "country": "BE",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.ugent.be"
+      },
+      {
+        "organisation_id": "951059975",
+        "name": "INBIOSE",
+        "short_name": "",
+        "country": "BE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 262620.0,
+        "ec_contribution_eur": 262620.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "915816383",
+        "name": "REACT4LIFE SPA",
+        "short_name": "R4L",
+        "country": "IT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 259437.6,
+        "ec_contribution_eur": 259437.6,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999895789",
+        "name": "UNIVERSITA DEGLI STUDI DI FIRENZE",
+        "short_name": "UNIFI",
+        "country": "IT",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 518875.2,
+        "ec_contribution_eur": 518875.2,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.unifi.it/"
+      },
+      {
+        "organisation_id": "999991722",
+        "name": "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS",
+        "short_name": "CSIC",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 251971.2,
+        "ec_contribution_eur": 251971.2,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.csic.es"
+      },
+      {
+        "organisation_id": "897379108",
+        "name": "UNIVERSITE GRENOBLE ALPES",
+        "short_name": "UGA",
+        "country": "FR",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999990655",
+        "name": "DANMARKS TEKNISKE UNIVERSITET",
+        "short_name": "TECHNICAL UNIVERSITY OF DENMARK DTU",
+        "country": "DK",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.dtu.dk"
+      },
+      {
+        "organisation_id": "968176401",
+        "name": "GLYCOM AS",
+        "short_name": "",
+        "country": "DK",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 301788.0,
+        "ec_contribution_eur": 301788.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999923531",
+        "name": "UNIVERSITA' DEGLI STUDI DI MILANO-BICOCCA",
+        "short_name": "UNIMIB",
+        "country": "IT",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.unimib.it"
+      },
+      {
+        "organisation_id": "999988424",
+        "name": "ERASMUS UNIVERSITAIR MEDISCH CENTRUM ROTTERDAM",
+        "short_name": "ERASMUS MC",
+        "country": "NL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 274370.4,
+        "ec_contribution_eur": 274370.4,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.erasmusmc.nl"
+      },
+      {
+        "organisation_id": "999997930",
+        "name": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS",
+        "short_name": "CNRS",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 282693.6,
+        "ec_contribution_eur": 282693.6,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.cnrs.fr"
+      },
+      {
+        "organisation_id": "999857765",
+        "name": "UNIVERSITAET zu LUEBECK",
+        "short_name": "UZL",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 260539.2,
+        "ec_contribution_eur": 260539.2,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.uni-luebeck.de/"
+      },
+      {
+        "organisation_id": "918806990",
+        "name": "ICENI GLYCOSCIENCE LIMITED",
+        "short_name": "ICENI GLYCOSCIENCE LIMITED",
+        "country": "UK",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999862518",
+        "name": "UNIVERSIDAD DE SEVILLA",
+        "short_name": "USE",
+        "country": "ES",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.us.es"
+      }
+    ],
+    "pilot_bucket": "clean_control"
+  },
+  "consensus": {
+    "grant_id": "101072717",
+    "updated_utc": "2026-12-29T14:30:34.268799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

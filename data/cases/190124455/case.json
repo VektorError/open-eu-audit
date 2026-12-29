@@ -1,0 +1,54 @@
+{
+  "grant_id": "190124455",
+  "programme": "HORIZON",
+  "acronym": "OVAL",
+  "title": "The OVAL study for VB-111 treatment of platinum-resistant ovarian cancer",
+  "status": "TERMINATED",
+  "start_date": "2022-04-01",
+  "end_date": "2024-03-31",
+  "ec_signature_date": "2022-09-02",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-EIC-ACC-BF",
+  "topics": "HORIZON-EIC-2021-ACCELERATOROPEN-01",
+  "cordis_url": "https://cordis.europa.eu/project/id/190124455/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "VASCULAR BIOGENICS LTD",
+    "country": "IL",
+    "organisation_id": "895423588"
+  },
+  "countries": [
+    "IL"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 2500000.0,
+    "total_cost_eur": 7037500.0,
+    "sum_partner_allocations_eur": 2500000.0,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 1,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [
+      "terminated"
+    ],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "895423588",
+      "name": "VASCULAR BIOGENICS LTD",
+      "short_name": "VBL Therapeutics",
+      "country": "IL",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 2500000.0,
+      "ec_contribution_eur": 2500000.0,
+      "total_cost_eur": 7037500.0,
+      "organization_url": ""
+    }
+  ],
+  "pilot_bucket": "terminated"
+}

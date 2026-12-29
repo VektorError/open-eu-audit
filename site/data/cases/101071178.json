@@ -1,0 +1,232 @@
+{
+  "case": {
+    "grant_id": "101071178",
+    "programme": "HORIZON",
+    "acronym": "CAVAA",
+    "title": "Counterfactual Assessment and Valuation for Awareness Architecture",
+    "status": "SIGNED",
+    "start_date": "2022-10-01",
+    "end_date": "2026-09-30",
+    "ec_signature_date": "2022-06-23",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-EIC",
+    "topics": "HORIZON-EIC-2021-PATHFINDERCHALLENGES-01-01",
+    "cordis_url": "https://cordis.europa.eu/project/id/101071178/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "UNIVERSIDAD MIGUEL HERNANDEZ DE ELCHE",
+      "country": "ES",
+      "organisation_id": "999851363"
+    },
+    "countries": [
+      "DE",
+      "EL",
+      "ES",
+      "FR",
+      "NL",
+      "SE",
+      "UK"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 3132460.0,
+      "total_cost_eur": 3132460.0,
+      "sum_partner_allocations_eur": 3132460.0,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 12,
+      "ended_participations": 0,
+      "zero_eu_associated_partners": 2
+    },
+    "auto_screening": {
+      "flags": [],
+      "notes": [
+        "2 associated partner(s) listed at €0 EU contribution (typically nationally funded)"
+      ]
+    },
+    "partners": [
+      {
+        "organisation_id": "998018645",
+        "name": "ROBOTNIK AUTOMATION SL",
+        "short_name": "",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 314375.0,
+        "ec_contribution_eur": 314375.0,
+        "total_cost_eur": 314375.0,
+        "organization_url": "http://www.robotnik.es"
+      },
+      {
+        "organisation_id": "998802502",
+        "name": "ETHNIKO KENTRO EREVNAS KAI TECHNOLOGIKIS ANAPTYXIS",
+        "short_name": "CENTRE FOR RESEARCH AND TECHNOLOGY HELLAS CERTH",
+        "country": "EL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 310000.0,
+        "ec_contribution_eur": 310000.0,
+        "total_cost_eur": 310000.0,
+        "organization_url": "https://www.certh.gr"
+      },
+      {
+        "organisation_id": "999976881",
+        "name": "THE UNIVERSITY OF SHEFFIELD",
+        "short_name": "USFD",
+        "country": "UK",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.shef.ac.uk"
+      },
+      {
+        "organisation_id": "999992110",
+        "name": "STICHTING RADBOUD UNIVERSITEIT",
+        "short_name": "",
+        "country": "NL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 670000.0,
+        "ec_contribution_eur": 670000.0,
+        "total_cost_eur": 670000.0,
+        "organization_url": "http://www.radboudumc.nl"
+      },
+      {
+        "organisation_id": "999694126",
+        "name": "TP21 GMBH",
+        "short_name": "TP21",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 178750.0,
+        "ec_contribution_eur": 178750.0,
+        "total_cost_eur": 178750.0,
+        "organization_url": "http://www.tp21.com"
+      },
+      {
+        "organisation_id": "999985029",
+        "name": "UPPSALA UNIVERSITET",
+        "short_name": "UU",
+        "country": "SE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 400000.0,
+        "ec_contribution_eur": 400000.0,
+        "total_cost_eur": 400000.0,
+        "organization_url": "http://www.uu.se"
+      },
+      {
+        "organisation_id": "931664437",
+        "name": "EODYNE SYSTEMS SL",
+        "short_name": "",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 302500.0,
+        "ec_contribution_eur": 302500.0,
+        "total_cost_eur": 302500.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999877844",
+        "name": "TECHNISCHE UNIVERSITAET CHEMNITZ",
+        "short_name": "",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 406875.0,
+        "ec_contribution_eur": 406875.0,
+        "total_cost_eur": 406875.0,
+        "organization_url": "http://www.tu-chemnitz.de"
+      },
+      {
+        "organisation_id": "999984350",
+        "name": "THE CHANCELLOR, MASTERS AND SCHOLARS OF THE UNIVERSITY OF OXFORD",
+        "short_name": "UOXF",
+        "country": "UK",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.ox.ac.uk"
+      },
+      {
+        "organisation_id": "999851363",
+        "name": "UNIVERSIDAD MIGUEL HERNANDEZ DE ELCHE",
+        "short_name": "UMH",
+        "country": "ES",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 75000.0,
+        "ec_contribution_eur": 75000.0,
+        "total_cost_eur": 75000.0,
+        "organization_url": "https://www.umh.es"
+      },
+      {
+        "organisation_id": "999997930",
+        "name": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS",
+        "short_name": "CNRS",
+        "country": "FR",
+        "role": "thirdParty",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 62500.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.cnrs.fr"
+      },
+      {
+        "organisation_id": "909875521",
+        "name": "SORBONNE UNIVERSITE",
+        "short_name": "",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 412460.0,
+        "ec_contribution_eur": 474960.0,
+        "total_cost_eur": 474960.0,
+        "organization_url": "http://www.sorbonne-universite.fr"
+      }
+    ],
+    "pilot_bucket": "clean_control"
+  },
+  "consensus": {
+    "grant_id": "101071178",
+    "updated_utc": "2026-12-29T14:30:34.267799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

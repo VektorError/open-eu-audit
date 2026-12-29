@@ -1,0 +1,259 @@
+{
+  "grant_id": "101096329",
+  "programme": "HORIZON",
+  "acronym": "ThermoBreast",
+  "title": "An innovative non-contact and harmless screening modality set to change the course of breast cancer detection and patient monitoring",
+  "status": "TERMINATED",
+  "start_date": "2023-01-01",
+  "end_date": "2026-12-31",
+  "ec_signature_date": "2022-11-28",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-RIA",
+  "topics": "HORIZON-MISS-2021-CANCER-02-01",
+  "cordis_url": "https://cordis.europa.eu/project/id/101096329/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "THERMOMIND LTD",
+    "country": "IL",
+    "organisation_id": "886537224"
+  },
+  "countries": [
+    "BE",
+    "CH",
+    "DE",
+    "FR",
+    "IE",
+    "IL",
+    "IT",
+    "LT",
+    "NL",
+    "SI",
+    "US"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 11432043.75,
+    "total_cost_eur": 11432044.75,
+    "sum_partner_allocations_eur": 11432043.75,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 17,
+    "ended_participations": 2,
+    "zero_eu_associated_partners": 2
+  },
+  "auto_screening": {
+    "flags": [
+      "terminated"
+    ],
+    "notes": [
+      "2 associated partner(s) listed at €0 EU contribution (typically nationally funded)",
+      "2 organisation entry marked endOfParticipation=true"
+    ]
+  },
+  "partners": [
+    {
+      "organisation_id": "999454924",
+      "name": "INSTITUT GUSTAVE ROUSSY",
+      "short_name": "",
+      "country": "FR",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 571367.25,
+      "ec_contribution_eur": 571367.25,
+      "total_cost_eur": 571367.5,
+      "organization_url": "http://www.igr.fr"
+    },
+    {
+      "organisation_id": "951934333",
+      "name": "ASSUTA MEDICAL CENTERS LTD",
+      "short_name": "Assuta Medical Centers",
+      "country": "IL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 531987.0,
+      "ec_contribution_eur": 531987.0,
+      "total_cost_eur": 531987.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999977463",
+      "name": "TECHNISCHE UNIVERSITAET MUENCHEN",
+      "short_name": "TUM",
+      "country": "DE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 607725.0,
+      "ec_contribution_eur": 607725.0,
+      "total_cost_eur": 607725.0,
+      "organization_url": "http://www.tu-muenchen.de"
+    },
+    {
+      "organisation_id": "999902094",
+      "name": "VRIJE UNIVERSITEIT BRUSSEL",
+      "short_name": "VUB",
+      "country": "BE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 407562.5,
+      "ec_contribution_eur": 407562.5,
+      "total_cost_eur": 407562.5,
+      "organization_url": "http://www.vub.ac.be"
+    },
+    {
+      "organisation_id": "999914801",
+      "name": "ACADEMISCH ZIEKENHUIS GRONINGEN",
+      "short_name": "UNIVERSITAIR MEDISCH CENTRUM GRONINGEN",
+      "country": "NL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 491875.0,
+      "ec_contribution_eur": 491875.0,
+      "total_cost_eur": 491875.0,
+      "organization_url": "http://www.umcg.nl"
+    },
+    {
+      "organisation_id": "923616832",
+      "name": "LIETUVOS SVEIKATOS MOKSLU UNIVERSITETO LIGONINE KAUNO KLINIKOS",
+      "short_name": "HOSPITAL OF LITHUANIAN UNIVERSITY OF HEALTH SCIENCE KAUNO KLINIKOS",
+      "country": "LT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 317500.0,
+      "ec_contribution_eur": 317500.0,
+      "total_cost_eur": 317500.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "886495223",
+      "name": "CYBER ONE GMBH",
+      "short_name": "",
+      "country": "DE",
+      "role": "participant",
+      "end_of_participation": true,
+      "net_ec_contribution_eur": 1187500.0,
+      "ec_contribution_eur": 1187500.0,
+      "total_cost_eur": 1187500.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "998129904",
+      "name": "MEDICAL RESEARCH INFRASTRUCTURE DEVELOPMENT AND HEALTH SERVICES FUND BY THE SHEBA MEDICAL CENTER",
+      "short_name": "Sheba Research Fund",
+      "country": "IL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 197500.0,
+      "ec_contribution_eur": 197500.0,
+      "total_cost_eur": 197500.0,
+      "organization_url": "http://www.sheba.co.il"
+    },
+    {
+      "organisation_id": "999582188",
+      "name": "Univerzitetni klinicni center Maribor",
+      "short_name": "SB MARIBOR",
+      "country": "SI",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 297875.0,
+      "ec_contribution_eur": 297875.0,
+      "total_cost_eur": 297875.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "886537224",
+      "name": "THERMOMIND LTD",
+      "short_name": "",
+      "country": "IL",
+      "role": "coordinator",
+      "end_of_participation": true,
+      "net_ec_contribution_eur": 3643125.0,
+      "ec_contribution_eur": 3643125.0,
+      "total_cost_eur": 3643125.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "889529965",
+      "name": "The University of Texas MD Anderson Cancer Center",
+      "short_name": "The University of Texas MD Anderson Cancer Center",
+      "country": "US",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999841081",
+      "name": "UNIVERSITATSKLINIKUM HEIDELBERG",
+      "short_name": "UKHD",
+      "country": "DE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1167389.0,
+      "ec_contribution_eur": 1167389.0,
+      "total_cost_eur": 1167389.0,
+      "organization_url": "http://www.klinikum.uni-heidelberg.de"
+    },
+    {
+      "organisation_id": "951542259",
+      "name": "AZIENDA OSPEDALIERA CITTA DELLA SALUTE E DELLA SCIENZA DI TORINO",
+      "short_name": "",
+      "country": "IT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 411875.0,
+      "ec_contribution_eur": 411875.0,
+      "total_cost_eur": 411875.0,
+      "organization_url": "http://www.cittadellasalute.to.it"
+    },
+    {
+      "organisation_id": "999907720",
+      "name": "TECHNION - ISRAEL INSTITUTE OF TECHNOLOGY",
+      "short_name": "",
+      "country": "IL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 663075.0,
+      "ec_contribution_eur": 663075.0,
+      "total_cost_eur": 663075.0,
+      "organization_url": "http://www.technion.ac.il"
+    },
+    {
+      "organisation_id": "998454369",
+      "name": "ACCELOPMENT SCHWEIZ AG",
+      "short_name": "accelCH",
+      "country": "CH",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.accelopment.com"
+    },
+    {
+      "organisation_id": "999975717",
+      "name": "UNIVERSITY COLLEGE CORK -  NATIONAL UNIVERSITY OF IRELAND, CORK",
+      "short_name": "UCC",
+      "country": "IE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 691938.0,
+      "ec_contribution_eur": 691938.0,
+      "total_cost_eur": 691938.75,
+      "organization_url": "http://www.ucc.ie"
+    },
+    {
+      "organisation_id": "886604930",
+      "name": "CANCER PATIENTS EUROPE",
+      "short_name": "",
+      "country": "BE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 243750.0,
+      "ec_contribution_eur": 243750.0,
+      "total_cost_eur": 243750.0,
+      "organization_url": ""
+    }
+  ],
+  "pilot_bucket": "terminated"
+}

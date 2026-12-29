@@ -1,0 +1,241 @@
+{
+  "grant_id": "101227458",
+  "programme": "HORIZON",
+  "acronym": "CHIRALNANOMAT",
+  "title": "Chiral Nanocluster Materials",
+  "status": "SIGNED",
+  "start_date": "2025-11-01",
+  "end_date": "2029-10-31",
+  "ec_signature_date": "2025-06-30",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-TMA-MSCA-DN",
+  "topics": "HORIZON-MSCA-2024-DN-01-01",
+  "cordis_url": "https://cordis.europa.eu/project/id/101227458/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "POLITECHNIKA WROCLAWSKA",
+    "country": "PL",
+    "organisation_id": "999845931"
+  },
+  "countries": [
+    "AT",
+    "BE",
+    "CH",
+    "FR",
+    "HU",
+    "IT",
+    "NL",
+    "PL"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 3464356.68,
+    "total_cost_eur": 0.0,
+    "sum_partner_allocations_eur": 3464356.68,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 16,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 9
+  },
+  "auto_screening": {
+    "flags": [],
+    "notes": [
+      "9 associated partner(s) listed at €0 EU contribution (typically nationally funded)"
+    ]
+  },
+  "partners": [
+    {
+      "organisation_id": "902452693",
+      "name": "INVISIBLE-LIGHT LABS GMBH",
+      "short_name": "",
+      "country": "AT",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999979888",
+      "name": "TECHNISCHE UNIVERSITAET WIEN",
+      "short_name": "TU WIEN",
+      "country": "AT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 605085.84,
+      "ec_contribution_eur": 605085.84,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.tuwien.ac.at"
+    },
+    {
+      "organisation_id": "999842051",
+      "name": "UNIVERSITA DEGLI STUDI DI TRIESTE",
+      "short_name": "UNITS",
+      "country": "IT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 281755.08,
+      "ec_contribution_eur": 281755.08,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.units.it"
+    },
+    {
+      "organisation_id": "999902579",
+      "name": "UNIVERSITE LYON 1 CLAUDE BERNARD",
+      "short_name": "",
+      "country": "FR",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.univ-Iyon1.fr"
+    },
+    {
+      "organisation_id": "954530344",
+      "name": "STICHTING VU",
+      "short_name": "",
+      "country": "NL",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.vu.nl"
+    },
+    {
+      "organisation_id": "999974650",
+      "name": "UNIVERSITE DE GENEVE",
+      "short_name": "UNIGE",
+      "country": "CH",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.unige.ch"
+    },
+    {
+      "organisation_id": "999667936",
+      "name": "PROCHIMIA SURFACES SP. Z O.O.",
+      "short_name": "ProChimia Surfaces Sp. z o.o.",
+      "country": "PL",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "https://www.prochimia.com"
+    },
+    {
+      "organisation_id": "999786955",
+      "name": "ICONS SRL",
+      "short_name": "iCons",
+      "country": "IT",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.icons.it"
+    },
+    {
+      "organisation_id": "999862712",
+      "name": "UNIVERSITA DI PISA",
+      "short_name": "UNIPI",
+      "country": "IT",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "https://www.unipi.it"
+    },
+    {
+      "organisation_id": "999979500",
+      "name": "CONSIGLIO NAZIONALE DELLE RICERCHE",
+      "short_name": "CNR",
+      "country": "IT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 563510.16,
+      "ec_contribution_eur": 563510.16,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.cnr.it"
+    },
+    {
+      "organisation_id": "998282485",
+      "name": "SOFTWARE FOR CHEMISTRY & MATERIALS BV",
+      "short_name": "SCM",
+      "country": "NL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 305285.76,
+      "ec_contribution_eur": 305285.76,
+      "total_cost_eur": 0.0,
+      "organization_url": "https://www.scm.com"
+    },
+    {
+      "organisation_id": "881397485",
+      "name": "NanoExpo spolka z ograniczona odpowiedzialnoscia",
+      "short_name": "",
+      "country": "PL",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999997930",
+      "name": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS",
+      "short_name": "CNRS",
+      "country": "FR",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 629338.32,
+      "ec_contribution_eur": 629338.32,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.cnrs.fr"
+    },
+    {
+      "organisation_id": "999991334",
+      "name": "KATHOLIEKE UNIVERSITEIT LEUVEN",
+      "short_name": "KU Leuven",
+      "country": "BE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 577080.0,
+      "ec_contribution_eur": 577080.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.kuleuven.be"
+    },
+    {
+      "organisation_id": "999845931",
+      "name": "POLITECHNIKA WROCLAWSKA",
+      "short_name": "PWR",
+      "country": "PL",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 502301.52,
+      "ec_contribution_eur": 502301.52,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.pwr.wroc.pl"
+    },
+    {
+      "organisation_id": "923479189",
+      "name": "FURUKAWA ELECTRIC TECHNOLOGIAI INTEZET KORLATOLT FELELOSSEGU TARSASAG",
+      "short_name": "",
+      "country": "HU",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    }
+  ],
+  "pilot_bucket": "clean_control"
+}

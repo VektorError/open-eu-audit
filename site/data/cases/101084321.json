@@ -1,0 +1,208 @@
+{
+  "case": {
+    "grant_id": "101084321",
+    "programme": "HORIZON",
+    "acronym": "INFINITE",
+    "title": "INnovative oFfshore wInd techNologies In deep waTErs",
+    "status": "TERMINATED",
+    "start_date": "2022-11-01",
+    "end_date": "2025-05-31",
+    "ec_signature_date": "2022-10-20",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-IA",
+    "topics": "HORIZON-CL5-2021-D3-03-12",
+    "cordis_url": "https://cordis.europa.eu/project/id/101084321/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "BLUENEWABLES SL",
+      "country": "ES",
+      "organisation_id": "894753512"
+    },
+    "countries": [
+      "EL",
+      "ES",
+      "FR",
+      "PT",
+      "UK"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 15455944.89,
+      "total_cost_eur": 22398250.0,
+      "sum_partner_allocations_eur": 15455944.89,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 10,
+      "ended_participations": 0,
+      "zero_eu_associated_partners": 1
+    },
+    "auto_screening": {
+      "flags": [
+        "terminated"
+      ],
+      "notes": [
+        "1 associated partner(s) listed at €0 EU contribution (typically nationally funded)"
+      ]
+    },
+    "partners": [
+      {
+        "organisation_id": "946800220",
+        "name": "ACSM SHIPPING CO SOCIEDAD LIMITADA",
+        "short_name": "",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 3228087.63,
+        "ec_contribution_eur": 3228087.63,
+        "total_cost_eur": 5307275.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "996284091",
+        "name": "ACCIONA GENERACION RENOVABLE SA",
+        "short_name": "",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 2275087.5,
+        "ec_contribution_eur": 2275087.5,
+        "total_cost_eur": 3250125.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "888799749",
+        "name": "GMC LIMITED",
+        "short_name": "",
+        "country": "UK",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "897359223",
+        "name": "LONDON OFFSHORE CONSULTANTS (FRANCE)",
+        "short_name": "LOC PARIS",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 263900.88,
+        "ec_contribution_eur": 263900.88,
+        "total_cost_eur": 377001.25,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "908014964",
+        "name": "FULGOR MONOPROSOPI ANONYMI ETERIA ELLINIKI VIOMIXANIA KALODION",
+        "short_name": "FULGOR A.E.",
+        "country": "EL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 1266545.0,
+        "ec_contribution_eur": 1266545.0,
+        "total_cost_eur": 1809350.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999543485",
+        "name": "WAVEC/OFFSHORE RENEWABLES - CENTRO DE ENERGIA OFFSHORE",
+        "short_name": "WavEC Offshore Renewables",
+        "country": "PT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 525687.5,
+        "ec_contribution_eur": 525687.5,
+        "total_cost_eur": 525687.5,
+        "organization_url": "http://www.wave-energy-centre.org"
+      },
+      {
+        "organisation_id": "999745342",
+        "name": "FUNDACION CENER",
+        "short_name": "CENTRO NACIONAL DE ENERGIAS RENOVABLES CENER",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 354895.0,
+        "ec_contribution_eur": 354895.0,
+        "total_cost_eur": 354895.0,
+        "organization_url": "http://www.cener.com"
+      },
+      {
+        "organisation_id": "894753512",
+        "name": "BLUENEWABLES SL",
+        "short_name": "",
+        "country": "ES",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 419503.88,
+        "ec_contribution_eur": 419503.88,
+        "total_cost_eur": 599291.25,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "885124322",
+        "name": "AVOS - ADDED VALUE OFFSHORE SYSTEMS",
+        "short_name": "AVOS",
+        "country": "PT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 21525.0,
+        "ec_contribution_eur": 21525.0,
+        "total_cost_eur": 30750.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999812854",
+        "name": "ACCIONA CONSTRUCCION IBERIA SA",
+        "short_name": "",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 7100712.5,
+        "ec_contribution_eur": 7100712.5,
+        "total_cost_eur": 10143875.0,
+        "organization_url": ""
+      }
+    ],
+    "pilot_bucket": "terminated"
+  },
+  "consensus": {
+    "grant_id": "101084321",
+    "updated_utc": "2026-12-29T14:30:34.272799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

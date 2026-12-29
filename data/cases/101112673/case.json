@@ -1,0 +1,128 @@
+{
+  "grant_id": "101112673",
+  "programme": "HORIZON",
+  "acronym": "EITUM-BP23-25",
+  "title": "EIT Urban Mobility Business Plan 2023-2025",
+  "status": "SIGNED",
+  "start_date": "2023-01-01",
+  "end_date": "2025-12-31",
+  "ec_signature_date": "2023-03-10",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-EIT-KIC",
+  "topics": "HORIZON-EIT-2023-25-KIC-EITURBANMOBILITY",
+  "cordis_url": "https://cordis.europa.eu/project/id/101112673/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "EIT KIC URBAN MOBILITY SL",
+    "country": "ES",
+    "organisation_id": "897707744"
+  },
+  "countries": [
+    "CZ",
+    "DE",
+    "DK",
+    "ES",
+    "NL"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 152112559.91,
+    "total_cost_eur": 152112559.91,
+    "sum_partner_allocations_eur": 152112559.91,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 7,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "895913341",
+      "name": "EIT URBAN MOBILITY INNOVATION HUBEAST S.R.O.",
+      "short_name": "",
+      "country": "CZ",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 3966491.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "895936427",
+      "name": "EIT URBAN MOBILITY INNOVATION HUB WEST BV",
+      "short_name": "",
+      "country": "NL",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 3250288.75,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "882621237",
+      "name": "EIT URBAN MOBILITY FOUNDATION",
+      "short_name": "",
+      "country": "ES",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1946220.0,
+      "ec_contribution_eur": 1946220.0,
+      "total_cost_eur": 1946220.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "895844471",
+      "name": "EIT URBAN MOBILITY INNOVATION HUB NORTH APS",
+      "short_name": "EIT Urban Mobility North",
+      "country": "DK",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 3715943.75,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "894717719",
+      "name": "EIT URBAN MOBILITY INNOVATION HUB C",
+      "short_name": "EIT Urban Mobility Innovation Hub Central",
+      "country": "DE",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 4508766.25,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "895462873",
+      "name": "EIT URBAN MOBILITY INNOVATION HUB SOUTH SL",
+      "short_name": "EIT URBAN MOBILITY INNOVATION HUB SOUTH",
+      "country": "ES",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 2990878.75,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "897707744",
+      "name": "EIT KIC URBAN MOBILITY SL",
+      "short_name": "",
+      "country": "ES",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 131733971.41,
+      "ec_contribution_eur": 150166339.91,
+      "total_cost_eur": 150166339.91,
+      "organization_url": ""
+    }
+  ],
+  "pilot_bucket": "top_budget"
+}

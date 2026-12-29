@@ -1,0 +1,154 @@
+{
+  "grant_id": "101235382",
+  "programme": "HORIZON",
+  "acronym": "LUMENS",
+  "title": "Leading Utility-scale RES Market Expansion towards Next-generation Energy Systems",
+  "status": "SIGNED",
+  "start_date": "2025-10-01",
+  "end_date": "2028-09-30",
+  "ec_signature_date": "2025-08-22",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-CSA",
+  "topics": "HORIZON-CL5-2024-D3-02-10",
+  "cordis_url": "https://cordis.europa.eu/project/id/101235382/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "FUNDACION CIRCE CENTRO DE INVESTIGACION DE RECURSOS Y CONSUMOS ENERGETICOS",
+    "country": "ES",
+    "organisation_id": "999516907"
+  },
+  "countries": [
+    "BE",
+    "EL",
+    "ES",
+    "IT",
+    "PL",
+    "PT",
+    "SI"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 1999506.25,
+    "total_cost_eur": 0.0,
+    "sum_partner_allocations_eur": 1999506.25,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 9,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "999516907",
+      "name": "FUNDACION CIRCE CENTRO DE INVESTIGACION DE RECURSOS Y CONSUMOS ENERGETICOS",
+      "short_name": "CIRCE",
+      "country": "ES",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 483500.0,
+      "ec_contribution_eur": 483500.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.fcirce.es"
+    },
+    {
+      "organisation_id": "882717170",
+      "name": "CLERENS",
+      "short_name": "CLERENS",
+      "country": "BE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 198875.0,
+      "ec_contribution_eur": 198875.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "953382543",
+      "name": "WHITE RESEARCH SRL",
+      "short_name": "",
+      "country": "BE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 249443.75,
+      "ec_contribution_eur": 249443.75,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "933299857",
+      "name": "CNET CENTRE FOR NEW ENERGY TECHNOLOGIES SA",
+      "short_name": "EDP CNET",
+      "country": "PT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 265000.0,
+      "ec_contribution_eur": 265000.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "902763190",
+      "name": "ELLINIKO HRIMATISTIRIO ENERGEIAS",
+      "short_name": "HELLENIC ENERGY EXCHANGE",
+      "country": "EL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 149687.5,
+      "ec_contribution_eur": 149687.5,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "998750316",
+      "name": "INSTYTUT OCHRONY SRODOWISKA - PANSTWOWY INSTYTUT BADAWCZY",
+      "short_name": "INSTITUTE OFENVIRONMENTAL PROTECTION-NATIONALRESEARCH INSTITUTE IOS PIEP",
+      "country": "PL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 166562.5,
+      "ec_contribution_eur": 166562.5,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.ios.edu.pl"
+    },
+    {
+      "organisation_id": "875093455",
+      "name": "ERG SPA",
+      "short_name": "",
+      "country": "IT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 165937.5,
+      "ec_contribution_eur": 165937.5,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "892107449",
+      "name": "ENGREEN SRL",
+      "short_name": "",
+      "country": "IT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 149875.0,
+      "ec_contribution_eur": 149875.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "998079755",
+      "name": "ELES DOO OPERATER KOMBINIRANEGA PRENOSNEGA IN DISTRIBUCIJSKEGA ELEKTROENERGETSKEGA OMREZJA",
+      "short_name": "ELES, d.o.o.",
+      "country": "SI",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 170625.0,
+      "ec_contribution_eur": 170625.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "https://www.eles.si"
+    }
+  ],
+  "pilot_bucket": "clean_control"
+}

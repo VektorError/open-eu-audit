@@ -1,0 +1,247 @@
+{
+  "case": {
+    "grant_id": "101294242",
+    "programme": "HORIZON",
+    "acronym": "AMBIENT",
+    "title": "Advanced Materials for NEB-Inspired Environmental Public Procurement",
+    "status": "SIGNED",
+    "start_date": "2026-06-01",
+    "end_date": "2028-05-31",
+    "ec_signature_date": "2026-03-26",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-CSA",
+    "topics": "HORIZON-CL4-INDUSTRY-2025-01-MATERIALS-44",
+    "cordis_url": "https://cordis.europa.eu/project/id/101294242/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "SCIENCE & INNOVATION LINK OFFICE SL",
+      "country": "ES",
+      "organisation_id": "892413775"
+    },
+    "countries": [
+      "BE",
+      "DE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "NL",
+      "NO",
+      "PT",
+      "SI"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 1971586.46,
+      "total_cost_eur": 0.0,
+      "sum_partner_allocations_eur": 1921711.46,
+      "allocation_gap_eur": 49875.0,
+      "allocation_gap_pct": 2.53,
+      "partner_row_count": 13,
+      "ended_participations": 0,
+      "zero_eu_associated_partners": 0
+    },
+    "auto_screening": {
+      "flags": [
+        "allocation_gap"
+      ],
+      "notes": []
+    },
+    "partners": [
+      {
+        "organisation_id": "892413775",
+        "name": "SCIENCE & INNOVATION LINK OFFICE SL",
+        "short_name": "SILO",
+        "country": "ES",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 301250.0,
+        "ec_contribution_eur": 301250.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "996395641",
+        "name": "FUNDACION IMDEA MATERIALES",
+        "short_name": "IMDEA Materials",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 124665.55,
+        "ec_contribution_eur": 124665.55,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.materials.imdea.org"
+      },
+      {
+        "organisation_id": "927684430",
+        "name": "GEMEENTE HAARLEM",
+        "short_name": "",
+        "country": "NL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 146782.5,
+        "ec_contribution_eur": 146782.5,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999984059",
+        "name": "FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWANDTEN FORSCHUNG EV",
+        "short_name": "Fraunhofer",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 133765.13,
+        "ec_contribution_eur": 133765.13,
+        "total_cost_eur": 0.0,
+        "organization_url": "https://www.fraunhofer.de"
+      },
+      {
+        "organisation_id": "883781648",
+        "name": "METABUILDING ASBL",
+        "short_name": "",
+        "country": "BE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 149242.5,
+        "ec_contribution_eur": 149242.5,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "869977578",
+        "name": "ZAVOD ZA OBNOVU DUBROVNIKA",
+        "short_name": "",
+        "country": "HR",
+        "role": "thirdParty",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "910945140",
+        "name": "SINTEF AS",
+        "short_name": "SINTEF",
+        "country": "NO",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 198795.64,
+        "ec_contribution_eur": 198795.64,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.sintef.no"
+      },
+      {
+        "organisation_id": "885203086",
+        "name": "MUNICIPIO DA HORTA",
+        "short_name": "HORTA CITY HALL",
+        "country": "PT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 130000.0,
+        "ec_contribution_eur": 130000.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "998802793",
+        "name": "UNIVERZA NA PRIMORSKEM UNIVERSITA DEL LITORALE",
+        "short_name": "UP",
+        "country": "SI",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 142500.0,
+        "ec_contribution_eur": 142500.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.upr.si"
+      },
+      {
+        "organisation_id": "998341364",
+        "name": "ICLEI EUROPEAN SECRETARIAT GMBH (ICLEI EUROPASEKRETARIAT GMBH)",
+        "short_name": "ICLEI EURO",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 231250.0,
+        "ec_contribution_eur": 231250.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.iclei-europe.org"
+      },
+      {
+        "organisation_id": "928407953",
+        "name": "DIMOS KATERINIS",
+        "short_name": "Municipality of Katerini",
+        "country": "EL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 124375.0,
+        "ec_contribution_eur": 124375.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "866142392",
+        "name": "SAMIRA BOUSSETTA CONSULTING",
+        "short_name": "ALTAEE",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 170335.14,
+        "ec_contribution_eur": 170335.14,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "972014400",
+        "name": "DUBROVACKA RAZVOJNA AGENCIJA DURA DOO ZA PROMICANJE LOKALNOG RAZVOJA",
+        "short_name": "DUBROVNIK DEVELOPMENT AGENCY DURA LTD",
+        "country": "HR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 68750.0,
+        "ec_contribution_eur": 118625.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      }
+    ],
+    "pilot_bucket": "math_gap"
+  },
+  "consensus": {
+    "grant_id": "101294242",
+    "updated_utc": "2026-12-29T14:30:34.352799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

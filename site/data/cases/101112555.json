@@ -1,0 +1,289 @@
+{
+  "case": {
+    "grant_id": "101112555",
+    "programme": "HORIZON",
+    "acronym": "SYLPLANT",
+    "title": "Alternative sources for high added value food and/or feed ingredients",
+    "status": "TERMINATED",
+    "start_date": "2023-06-01",
+    "end_date": "2026-05-31",
+    "ec_signature_date": "2023-05-15",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-JU-IA",
+    "topics": "HORIZON-JU-CBE-2022-IAFlag-02",
+    "cordis_url": "https://cordis.europa.eu/project/id/101112555/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "BIOECONOMY FOR CHANGE",
+      "country": "FR",
+      "organisation_id": "995548055"
+    },
+    "countries": [
+      "DE",
+      "EE",
+      "FR",
+      "NO"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 13909015.08,
+      "total_cost_eur": 22736733.46,
+      "sum_partner_allocations_eur": 13909015.08,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 17,
+      "ended_participations": 0,
+      "zero_eu_associated_partners": 0
+    },
+    "auto_screening": {
+      "flags": [
+        "terminated"
+      ],
+      "notes": []
+    },
+    "partners": [
+      {
+        "organisation_id": "999690440",
+        "name": "CENTIV GMBH",
+        "short_name": "CENTIV",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 181875.0,
+        "ec_contribution_eur": 181875.0,
+        "total_cost_eur": 303125.0,
+        "organization_url": "http://www.centiv.de"
+      },
+      {
+        "organisation_id": "890171329",
+        "name": "BEL",
+        "short_name": "",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 130425.0,
+        "ec_contribution_eur": 130425.0,
+        "total_cost_eur": 217375.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "992344048",
+        "name": "PNO CONSULTANTS",
+        "short_name": "PNO FR",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 62250.0,
+        "ec_contribution_eur": 62250.0,
+        "total_cost_eur": 103750.0,
+        "organization_url": "https://www.pnoconsultants.com"
+      },
+      {
+        "organisation_id": "995548055",
+        "name": "BIOECONOMY FOR CHANGE",
+        "short_name": "B4C",
+        "country": "FR",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 240250.0,
+        "ec_contribution_eur": 240250.0,
+        "total_cost_eur": 240250.0,
+        "organization_url": "http://www.iar-pole.com"
+      },
+      {
+        "organisation_id": "926361932",
+        "name": "EUROFINS LABORATOIRES DE MICROBIOLO",
+        "short_name": "",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 79935.75,
+        "ec_contribution_eur": 79935.75,
+        "total_cost_eur": 133226.25,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999455700",
+        "name": "BIOZOON GMBH",
+        "short_name": "",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 188250.0,
+        "ec_contribution_eur": 188250.0,
+        "total_cost_eur": 313750.0,
+        "organization_url": "http://www.biozoon.de"
+      },
+      {
+        "organisation_id": "999703826",
+        "name": "IFEU - INSTITUT FUR ENERGIE- UND UMWELTFORSCHUNG HEIDELBERG GGMBH",
+        "short_name": "IFEU",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 427187.5,
+        "ec_contribution_eur": 427187.5,
+        "total_cost_eur": 427187.5,
+        "organization_url": "https://www.ifeu.de"
+      },
+      {
+        "organisation_id": "915822979",
+        "name": "ARBIOM",
+        "short_name": "",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 11056446.28,
+        "ec_contribution_eur": 11056446.28,
+        "total_cost_eur": 18427410.46,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "997169410",
+        "name": "SATT SAYENS",
+        "short_name": "SATT SAYENS",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 123750.0,
+        "ec_contribution_eur": 123750.0,
+        "total_cost_eur": 206250.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "884951759",
+        "name": "SOCIETE VITREENNE D'ABATTAGE JEAN ROZE",
+        "short_name": "SVA JEAN ROZE",
+        "country": "FR",
+        "role": "thirdParty",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 68250.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "884942932",
+        "name": "BIOMAR AS",
+        "short_name": "",
+        "country": "NO",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 218250.0,
+        "ec_contribution_eur": 218250.0,
+        "total_cost_eur": 363750.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "884952050",
+        "name": "MOULIN DE LA MARCHE",
+        "short_name": "",
+        "country": "FR",
+        "role": "thirdParty",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 80250.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "907300268",
+        "name": "FIBENOL IMAVERE OU",
+        "short_name": "",
+        "country": "EE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 713250.0,
+        "ec_contribution_eur": 713250.0,
+        "total_cost_eur": 1188750.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "951216242",
+        "name": "CENTRE DE RECHERCHE DE L'INSTITUT LYFE",
+        "short_name": "LYFE",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 191895.0,
+        "ec_contribution_eur": 191895.0,
+        "total_cost_eur": 319825.0,
+        "organization_url": "https://www.institutpaulbocuse.com"
+      },
+      {
+        "organisation_id": "885699241",
+        "name": "AGROMOUSQUETAIRES",
+        "short_name": "",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 35250.0,
+        "ec_contribution_eur": 234750.0,
+        "total_cost_eur": 391250.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "884952729",
+        "name": "AGROM SERVICES",
+        "short_name": "",
+        "country": "FR",
+        "role": "thirdParty",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 51000.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "885078926",
+        "name": "LA NORMANDISE",
+        "short_name": "",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 60500.55,
+        "ec_contribution_eur": 60500.55,
+        "total_cost_eur": 100834.25,
+        "organization_url": ""
+      }
+    ],
+    "pilot_bucket": "terminated"
+  },
+  "consensus": {
+    "grant_id": "101112555",
+    "updated_utc": "2026-12-29T14:30:34.292799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

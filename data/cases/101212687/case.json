@@ -1,0 +1,77 @@
+{
+  "grant_id": "101212687",
+  "programme": "HORIZON",
+  "acronym": "SIGHTED",
+  "title": "reStoring sIGHt wiTh a neuroprosthEsis for the blinD",
+  "status": "SIGNED",
+  "start_date": "2025-05-01",
+  "end_date": "2027-10-31",
+  "ec_signature_date": "2025-04-29",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-EIC",
+  "topics": "HORIZON-EIC-2024-TRANSITIONOPEN-01",
+  "cordis_url": "https://cordis.europa.eu/project/id/101212687/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "SORBONNE UNIVERSITE",
+    "country": "FR",
+    "organisation_id": "909875521"
+  },
+  "countries": [
+    "FR",
+    "NL"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 2499749.37,
+    "total_cost_eur": 0.0,
+    "sum_partner_allocations_eur": 2499749.37,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 3,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "995316031",
+      "name": "Fondation Institut de la Vision",
+      "short_name": "Fondation Institut de la Vision",
+      "country": "FR",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 21624.37,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.inserm.fr"
+    },
+    {
+      "organisation_id": "898109712",
+      "name": "PHOSPHOENIX BV",
+      "short_name": "PHOSPHOENIX",
+      "country": "NL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1701250.0,
+      "ec_contribution_eur": 1701250.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "909875521",
+      "name": "SORBONNE UNIVERSITE",
+      "short_name": "",
+      "country": "FR",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 776875.0,
+      "ec_contribution_eur": 798499.37,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.sorbonne-universite.fr"
+    }
+  ],
+  "pilot_bucket": "clean_control"
+}

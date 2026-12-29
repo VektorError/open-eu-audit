@@ -1,0 +1,285 @@
+{
+  "case": {
+    "grant_id": "101069740",
+    "programme": "HORIZON",
+    "acronym": "DECAGONE",
+    "title": "DEmonstrator of industrial CArbon-free power Generation from Orc-based waste-heat-to-Energy systems",
+    "status": "TERMINATED",
+    "start_date": "2022-06-01",
+    "end_date": "2026-05-31",
+    "ec_signature_date": "2022-06-15",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-IA",
+    "topics": "HORIZON-CL5-2021-D4-01-05",
+    "cordis_url": "https://cordis.europa.eu/project/id/101069740/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "ENERTIME SA",
+      "country": "FR",
+      "organisation_id": "958808432"
+    },
+    "countries": [
+      "BE",
+      "CH",
+      "CZ",
+      "DE",
+      "EL",
+      "FI",
+      "FR",
+      "NO",
+      "SK",
+      "TN"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 13986960.0,
+      "total_cost_eur": 18313657.5,
+      "sum_partner_allocations_eur": 13986960.0,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 16,
+      "ended_participations": 0,
+      "zero_eu_associated_partners": 1
+    },
+    "auto_screening": {
+      "flags": [
+        "terminated"
+      ],
+      "notes": [
+        "1 associated partner(s) listed at €0 EU contribution (typically nationally funded)"
+      ]
+    },
+    "partners": [
+      {
+        "organisation_id": "889117715",
+        "name": "ENERGIE CIRCULAIRE",
+        "short_name": "",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 128460.5,
+        "ec_contribution_eur": 128460.5,
+        "total_cost_eur": 183515.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "893987212",
+        "name": "SOCIETE TUNISIENNE D ELECTRICITE ET DE GAZ",
+        "short_name": "STEG",
+        "country": "TN",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 160781.25,
+        "ec_contribution_eur": 160781.25,
+        "total_cost_eur": 229687.5,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999513221",
+        "name": "SINTEF ENERGI AS",
+        "short_name": "",
+        "country": "NO",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 810237.5,
+        "ec_contribution_eur": 810237.5,
+        "total_cost_eur": 810237.5,
+        "organization_url": "http://www.sintef.no"
+      },
+      {
+        "organisation_id": "999976105",
+        "name": "UNIVERSITE DE LIEGE",
+        "short_name": "ULIEGE",
+        "country": "BE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 687977.5,
+        "ec_contribution_eur": 687977.5,
+        "total_cost_eur": 687977.5,
+        "organization_url": "http://www.ulg.ac.be"
+      },
+      {
+        "organisation_id": "893057467",
+        "name": "ENERGETIKA TRINEC, A.S.",
+        "short_name": "",
+        "country": "CZ",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 317887.5,
+        "ec_contribution_eur": 317887.5,
+        "total_cost_eur": 454125.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999978142",
+        "name": "ETHNICON METSOVION POLYTECHNION",
+        "short_name": "NATIONAL TECHNICAL UNIVERSITY OF ATHENS - NTUA",
+        "country": "EL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 429875.0,
+        "ec_contribution_eur": 429875.0,
+        "total_cost_eur": 429875.0,
+        "organization_url": "http://www.ntua.gr"
+      },
+      {
+        "organisation_id": "999977463",
+        "name": "TECHNISCHE UNIVERSITAET MUENCHEN",
+        "short_name": "TUM",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 583032.5,
+        "ec_contribution_eur": 583032.5,
+        "total_cost_eur": 583032.5,
+        "organization_url": "http://www.tu-muenchen.de"
+      },
+      {
+        "organisation_id": "999992401",
+        "name": "COMMISSARIAT A L ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES",
+        "short_name": "CEA",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 967085.0,
+        "ec_contribution_eur": 967085.0,
+        "total_cost_eur": 967085.0,
+        "organization_url": "https://www.cea.fr"
+      },
+      {
+        "organisation_id": "940140394",
+        "name": "EURONOVIA",
+        "short_name": "Euronovia",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 137681.25,
+        "ec_contribution_eur": 137681.25,
+        "total_cost_eur": 196687.5,
+        "organization_url": "http://www.euronovia-conseil.eu"
+      },
+      {
+        "organisation_id": "891987557",
+        "name": "POLENERGIE",
+        "short_name": "POLENERGIE",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 413125.0,
+        "ec_contribution_eur": 413125.0,
+        "total_cost_eur": 413125.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "887685316",
+        "name": "E.MCC ENERGY SRO",
+        "short_name": "EMCC",
+        "country": "SK",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 1286687.5,
+        "ec_contribution_eur": 1286687.5,
+        "total_cost_eur": 1838125.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "958808432",
+        "name": "ENERTIME SA",
+        "short_name": "ENERTIME",
+        "country": "FR",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 7332979.5,
+        "ec_contribution_eur": 7332979.5,
+        "total_cost_eur": 10475685.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999479659",
+        "name": "HAUTE ECOLE SPECIALISEE DE SUISSE OCCIDENTALE",
+        "short_name": "HES-SO",
+        "country": "CH",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "https://www.hes-so.ch"
+      },
+      {
+        "organisation_id": "983298410",
+        "name": "MOTOR OIL (HELLAS) DIILISTIRIA KORINTHOU A.E.",
+        "short_name": "MOTOR OIL",
+        "country": "EL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 357437.5,
+        "ec_contribution_eur": 357437.5,
+        "total_cost_eur": 510625.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "893979743",
+        "name": "PNO INNOVATION GMBH",
+        "short_name": "",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 88200.0,
+        "ec_contribution_eur": 88200.0,
+        "total_cost_eur": 126000.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "909676574",
+        "name": "SpinDrive Oy",
+        "short_name": "",
+        "country": "FI",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 285512.5,
+        "ec_contribution_eur": 285512.5,
+        "total_cost_eur": 407875.0,
+        "organization_url": ""
+      }
+    ],
+    "pilot_bucket": "terminated"
+  },
+  "consensus": {
+    "grant_id": "101069740",
+    "updated_utc": "2026-12-29T14:30:34.263799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

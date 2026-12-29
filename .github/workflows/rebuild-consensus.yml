@@ -1,0 +1,60 @@
+name: Rebuild Community Notes Consensus & Publish Site
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "data/cases/**"
+      - "scripts/build_consensus.py"
+      - "site/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Recompute tiered Community Notes consensus & site index
+        run: python3 scripts/build_consensus.py
+
+      - name: Commit updated consensus & site data if changed
+        run: |
+          git config user.name "open-eu-audit-bot"
+          git config user.email "bot@open-eu-audit.local"
+          git add data/cases/*/consensus.json data/site-index.json site/data/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: rebuild consensus and site index"
+            git push
+          else
+            echo "No consensus changes to commit."
+          fi
+
+      - name: Upload GitHub Pages artifact (active once repo is public or GitHub Pro)
+        if: github.event.repository.private == false
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "site"
+
+  deploy-pages:
+    needs: rebuild
+    if: github.event.repository.private == false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,94 @@
+{
+  "case": {
+    "grant_id": "101116227",
+    "programme": "HORIZON",
+    "acronym": "2P-BRAINSCOPY",
+    "title": "A two-photon compound fiberscope to study the brain at all spatial and temporal scales.",
+    "status": "SIGNED",
+    "start_date": "2024-01-01",
+    "end_date": "2028-12-31",
+    "ec_signature_date": "2023-11-10",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-ERC",
+    "topics": "ERC-2023-STG",
+    "cordis_url": "https://cordis.europa.eu/project/id/101116227/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "FUNDACIO INSTITUT DE BIOENGINYERIA DE CATALUNYA",
+      "country": "ES",
+      "organisation_id": "999528450"
+    },
+    "countries": [
+      "ES"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 1708614.0,
+      "total_cost_eur": 1708614.01,
+      "sum_partner_allocations_eur": 1666199.62,
+      "allocation_gap_eur": 42414.38,
+      "allocation_gap_pct": 2.48,
+      "partner_row_count": 1,
+      "ended_participations": 0,
+      "zero_eu_associated_partners": 0
+    },
+    "auto_screening": {
+      "flags": [
+        "allocation_gap"
+      ],
+      "notes": []
+    },
+    "partners": [
+      {
+        "organisation_id": "999528450",
+        "name": "FUNDACIO INSTITUT DE BIOENGINYERIA DE CATALUNYA",
+        "short_name": "IBEC-CERCA",
+        "country": "ES",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 1666199.62,
+        "ec_contribution_eur": 1666199.62,
+        "total_cost_eur": 1666199.63,
+        "organization_url": "http://www.ibecbarcelona.eu"
+      }
+    ],
+    "pilot_bucket": "math_gap"
+  },
+  "consensus": {
+    "grant_id": "101116227",
+    "updated_utc": "2026-12-29T14:30:34.300799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

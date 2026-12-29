@@ -1,0 +1,339 @@
+{
+  "case": {
+    "grant_id": "101140638",
+    "programme": "HORIZON",
+    "acronym": "TROPHY",
+    "title": "Technological Research On Propulsion by HYdrogen",
+    "status": "TERMINATED",
+    "start_date": "2024-01-01",
+    "end_date": "2026-12-31",
+    "ec_signature_date": "2023-12-12",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-JU-IA",
+    "topics": "HORIZON-JU-CLEAN-AVIATION-2023-02-HPA-01",
+    "cordis_url": "https://cordis.europa.eu/project/id/101140638/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "SAFRAN AIRCRAFT ENGINES",
+      "country": "FR",
+      "organisation_id": "999987163"
+    },
+    "countries": [
+      "BE",
+      "DE",
+      "FR",
+      "IT",
+      "PL",
+      "TR"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 20599024.07,
+      "total_cost_eur": 29012882.57,
+      "sum_partner_allocations_eur": 20599024.07,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 21,
+      "ended_participations": 0,
+      "zero_eu_associated_partners": 0
+    },
+    "auto_screening": {
+      "flags": [
+        "terminated"
+      ],
+      "notes": []
+    },
+    "partners": [
+      {
+        "organisation_id": "997757424",
+        "name": "SAFRAN AEROTECHNICS",
+        "short_name": "INTERTECHNIQUE",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 175000.0,
+        "ec_contribution_eur": 175000.0,
+        "total_cost_eur": 250000.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "997752574",
+        "name": "SAFRAN VENTILATION SYSTEMS",
+        "short_name": "TECHNOFAN",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 941281.25,
+        "ec_contribution_eur": 941281.25,
+        "total_cost_eur": 1344687.5,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999963010",
+        "name": "AIRBUS SAS",
+        "short_name": "",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 917262.5,
+        "ec_contribution_eur": 917262.5,
+        "total_cost_eur": 1310375.0,
+        "organization_url": "http://www.airbus.com"
+      },
+      {
+        "organisation_id": "885830191",
+        "name": "JPR",
+        "short_name": "",
+        "country": "FR",
+        "role": "thirdParty",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 27183.8,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999987163",
+        "name": "SAFRAN AIRCRAFT ENGINES",
+        "short_name": "",
+        "country": "FR",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 4509259.6,
+        "ec_contribution_eur": 4509259.6,
+        "total_cost_eur": 6441799.43,
+        "organization_url": "https://www.safran-aircraft-engines.com"
+      },
+      {
+        "organisation_id": "987110025",
+        "name": "OMB SALERI SPA",
+        "short_name": "",
+        "country": "IT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 208195.32,
+        "ec_contribution_eur": 208195.32,
+        "total_cost_eur": 297421.88,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "991247948",
+        "name": "AIRBUS OPERATIONS SAS",
+        "short_name": "AIRBUS OPERATIONS",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 5832750.0,
+        "ec_contribution_eur": 5832750.0,
+        "total_cost_eur": 8332500.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "997831144",
+        "name": "PFW AEROSPACE GMBH",
+        "short_name": "",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 150500.0,
+        "ec_contribution_eur": 302633.8,
+        "total_cost_eur": 432334.0,
+        "organization_url": "https://www.pfw.aero"
+      },
+      {
+        "organisation_id": "905771160",
+        "name": "FLUID ACTUATION & CONTROL TOULOUSE",
+        "short_name": "FACT",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 101715.25,
+        "ec_contribution_eur": 101715.25,
+        "total_cost_eur": 145307.5,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "992390026",
+        "name": "GE AEROSPACE POLAND SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA",
+        "short_name": "",
+        "country": "PL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 465891.72,
+        "ec_contribution_eur": 465891.72,
+        "total_cost_eur": 665559.6,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "885830094",
+        "name": "ESPA",
+        "short_name": "ESPA",
+        "country": "FR",
+        "role": "thirdParty",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 74987.5,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "997768482",
+        "name": "SAFRAN FILTRATION SYSTEMS",
+        "short_name": "",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 52526.45,
+        "ec_contribution_eur": 52526.45,
+        "total_cost_eur": 75037.79,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "998836743",
+        "name": "CENTRE TECHNIQUE DES INDUSTRIES MECANIQUES",
+        "short_name": "CETIM",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 966687.5,
+        "ec_contribution_eur": 966687.5,
+        "total_cost_eur": 966687.5,
+        "organization_url": "http://www.cetim.fr"
+      },
+      {
+        "organisation_id": "950043221",
+        "name": "GE AVIO SRL",
+        "short_name": "GE AVIO SRL",
+        "country": "IT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 638930.31,
+        "ec_contribution_eur": 638930.31,
+        "total_cost_eur": 912757.58,
+        "organization_url": "https://www.avioaero.com"
+      },
+      {
+        "organisation_id": "952948177",
+        "name": "SOGECLAIR AEROSPACE SAS",
+        "short_name": "",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 82665.63,
+        "ec_contribution_eur": 82665.63,
+        "total_cost_eur": 118093.75,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999957093",
+        "name": "SAFRAN AERO BOOSTERS",
+        "short_name": "",
+        "country": "BE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 837244.63,
+        "ec_contribution_eur": 837244.63,
+        "total_cost_eur": 1196063.75,
+        "organization_url": "https://www.safran-aero-boosters.com"
+      },
+      {
+        "organisation_id": "998850614",
+        "name": "GE MARMARA TECHNOLOGY CENTER MUHENDISLIK HIZMETLERI LIMITED SIRKETI",
+        "short_name": "GEMTC",
+        "country": "TR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 2727414.76,
+        "ec_contribution_eur": 2727414.76,
+        "total_cost_eur": 3896306.8,
+        "organization_url": "http://www.geae.com"
+      },
+      {
+        "organisation_id": "885831452",
+        "name": "SENIOR AEROSPACE ERMETO SAS",
+        "short_name": "",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 567146.13,
+        "ec_contribution_eur": 567146.13,
+        "total_cost_eur": 810208.75,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "990434021",
+        "name": "GENERAL ELECTRIC DEUTSCHLAND HOLDING GMBH",
+        "short_name": "",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 1017724.22,
+        "ec_contribution_eur": 1017724.22,
+        "total_cost_eur": 1453891.74,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "885830385",
+        "name": "JEHIER",
+        "short_name": "",
+        "country": "FR",
+        "role": "thirdParty",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 49962.5,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999955444",
+        "name": "SAFRAN ELECTRICAL & POWER",
+        "short_name": "",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 254695.0,
+        "ec_contribution_eur": 254695.0,
+        "total_cost_eur": 363850.0,
+        "organization_url": "https://www.labinal.com"
+      }
+    ],
+    "pilot_bucket": "terminated"
+  },
+  "consensus": {
+    "grant_id": "101140638",
+    "updated_utc": "2026-12-29T14:30:34.319799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

@@ -1,0 +1,170 @@
+{
+  "case": {
+    "grant_id": "101113034",
+    "programme": "HORIZON",
+    "acronym": "EIT RM BP23-25",
+    "title": "EIT RawMatrials Business Plan 2023-2025",
+    "status": "SIGNED",
+    "start_date": "2023-01-01",
+    "end_date": "2025-12-31",
+    "ec_signature_date": "2023-04-04",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-EIT-KIC",
+    "topics": "HORIZON-EIT-2023-25-KIC-EITRAWMATERIALS",
+    "cordis_url": "https://cordis.europa.eu/project/id/101113034/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "EIT RAW MATERIALS GMBH",
+      "country": "DE",
+      "organisation_id": "916867863"
+    },
+    "countries": [
+      "BE",
+      "DE",
+      "FI",
+      "FR",
+      "IT",
+      "PL",
+      "SE"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 155517769.0,
+      "total_cost_eur": 155517769.0,
+      "sum_partner_allocations_eur": 155517769.0,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 7,
+      "ended_participations": 0,
+      "zero_eu_associated_partners": 0
+    },
+    "auto_screening": {
+      "flags": [],
+      "notes": []
+    },
+    "partners": [
+      {
+        "organisation_id": "890882824",
+        "name": "EIT RAWMATERIALS CLC WEST",
+        "short_name": "EIT RAWMATERIALS WEST",
+        "country": "BE",
+        "role": "thirdParty",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 1758020.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "884124931",
+        "name": "EIT RAWMATERIALS NORTH AB",
+        "short_name": "",
+        "country": "SE",
+        "role": "thirdParty",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 783035.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "884132109",
+        "name": "EIT RAWMATERIALS CLC BALTIC SEA OY",
+        "short_name": "",
+        "country": "FI",
+        "role": "thirdParty",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 2303775.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "890855858",
+        "name": "EIT RAWMATERIALS CLC SOUTH SRL",
+        "short_name": "EIT RAWMATERIALS",
+        "country": "IT",
+        "role": "thirdParty",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 1649878.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "884123379",
+        "name": "EIT RAWMATERIALS CLC CENTRAL",
+        "short_name": "",
+        "country": "FR",
+        "role": "thirdParty",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 1108625.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "890839756",
+        "name": "EIT RAWMATERIALS CLC EAST SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA",
+        "short_name": "EIT RAWMATERIALS CLC EAST LIMITED COMPANY",
+        "country": "PL",
+        "role": "thirdParty",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 2050062.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "916867863",
+        "name": "EIT RAW MATERIALS GMBH",
+        "short_name": "",
+        "country": "DE",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 145864374.0,
+        "ec_contribution_eur": 155517769.0,
+        "total_cost_eur": 155517769.0,
+        "organization_url": ""
+      }
+    ],
+    "pilot_bucket": "top_budget"
+  },
+  "consensus": {
+    "grant_id": "101113034",
+    "updated_utc": "2026-12-29T14:30:34.297799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

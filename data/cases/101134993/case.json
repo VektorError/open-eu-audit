@@ -1,0 +1,119 @@
+{
+  "grant_id": "101134993",
+  "programme": "HORIZON",
+  "acronym": "NGI TRANSOCEANIC",
+  "title": "NGI platform for coordinated EU-US Open Calls for networking, research, and innovation",
+  "status": "TERMINATED",
+  "start_date": "2024-01-01",
+  "end_date": "2027-12-31",
+  "ec_signature_date": "2023-11-17",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-RIA",
+  "topics": "HORIZON-CL4-2023-HUMAN-01-13",
+  "cordis_url": "https://cordis.europa.eu/project/id/101134993/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "SOUTH EAST TECHNOLOGICAL UNIVERSITY",
+    "country": "IE",
+    "organisation_id": "886107126"
+  },
+  "countries": [
+    "DE",
+    "IE",
+    "IT",
+    "US"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 4000000.0,
+    "total_cost_eur": 4000000.0,
+    "sum_partner_allocations_eur": 4000000.0,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 6,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 2
+  },
+  "auto_screening": {
+    "flags": [
+      "terminated"
+    ],
+    "notes": [
+      "2 associated partner(s) listed at €0 EU contribution (typically nationally funded)"
+    ]
+  },
+  "partners": [
+    {
+      "organisation_id": "886107126",
+      "name": "SOUTH EAST TECHNOLOGICAL UNIVERSITY",
+      "short_name": "",
+      "country": "IE",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 3578062.5,
+      "ec_contribution_eur": 3578062.5,
+      "total_cost_eur": 3578062.5,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "906664821",
+      "name": "TRUST-IT SERVICES SRL",
+      "short_name": "Trust-IT",
+      "country": "IT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 168875.0,
+      "ec_contribution_eur": 248437.5,
+      "total_cost_eur": 248437.5,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999573264",
+      "name": "THE UNIVERSITY OF NORTH CAROLINA AT CHAPEL HILL",
+      "short_name": "UNC",
+      "country": "US",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "https://www.unc.edu"
+    },
+    {
+      "organisation_id": "951678738",
+      "name": "COMMPLA SRL",
+      "short_name": "Commpla Srl",
+      "country": "IT",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 79562.5,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999912279",
+      "name": "EURESCOM-EUROPEAN INSTITUTE FOR RESEARCH AND STRATEGIC STUDIES IN TELECOMMUNICATIONS GMBH",
+      "short_name": "EURESCOM",
+      "country": "DE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 173500.0,
+      "ec_contribution_eur": 173500.0,
+      "total_cost_eur": 173500.0,
+      "organization_url": "https://www.eurescom.eu"
+    },
+    {
+      "organisation_id": "999882403",
+      "name": "RUTGERS, THE STATE UNIVERSITY OF NEW JERSEY",
+      "short_name": "RUTGERS",
+      "country": "US",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    }
+  ],
+  "pilot_bucket": "terminated"
+}

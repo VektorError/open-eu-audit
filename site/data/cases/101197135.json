@@ -1,0 +1,92 @@
+{
+  "case": {
+    "grant_id": "101197135",
+    "programme": "HORIZON",
+    "acronym": "SGA2",
+    "title": "COST: Europe's most empowering research programme Strengthening science and innovation through research networking",
+    "status": "SIGNED",
+    "start_date": "2024-11-01",
+    "end_date": "2026-10-31",
+    "ec_signature_date": "2024-11-17",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-CSA",
+    "topics": "HORIZON-WIDERA-2024-COST-SGA",
+    "cordis_url": "https://cordis.europa.eu/project/id/101197135/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "COST ASSOCIATION",
+      "country": "BE",
+      "organisation_id": "948759523"
+    },
+    "countries": [
+      "BE"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 120000000.0,
+      "total_cost_eur": 120000000.0,
+      "sum_partner_allocations_eur": 120000000.0,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 1,
+      "ended_participations": 0,
+      "zero_eu_associated_partners": 0
+    },
+    "auto_screening": {
+      "flags": [],
+      "notes": []
+    },
+    "partners": [
+      {
+        "organisation_id": "948759523",
+        "name": "COST ASSOCIATION",
+        "short_name": "CA",
+        "country": "BE",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 120000000.0,
+        "ec_contribution_eur": 120000000.0,
+        "total_cost_eur": 120000000.0,
+        "organization_url": ""
+      }
+    ],
+    "pilot_bucket": "top_budget"
+  },
+  "consensus": {
+    "grant_id": "101197135",
+    "updated_utc": "2026-12-29T14:30:34.332799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

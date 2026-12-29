@@ -1,0 +1,94 @@
+{
+  "case": {
+    "grant_id": "101115253",
+    "programme": "HORIZON",
+    "acronym": "HYPERION",
+    "title": "Proof of concept of affordable and scalable DNA data storage by developing a writing technology based on enzymatic DNA synthesis with a very dense semiconductor integrated circuit (CMOS chip)",
+    "status": "TERMINATED",
+    "start_date": "2023-09-01",
+    "end_date": "2027-08-31",
+    "ec_signature_date": "2023-06-19",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-EIC",
+    "topics": "HORIZON-EIC-2022-PATHFINDERCHALLENGES-01-05",
+    "cordis_url": "https://cordis.europa.eu/project/id/101115253/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "DNA SCRIPT SAS",
+      "country": "FR",
+      "organisation_id": "912702392"
+    },
+    "countries": [
+      "FR"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 4000000.0,
+      "total_cost_eur": 5082663.75,
+      "sum_partner_allocations_eur": 4000000.0,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 1,
+      "ended_participations": 0,
+      "zero_eu_associated_partners": 0
+    },
+    "auto_screening": {
+      "flags": [
+        "terminated"
+      ],
+      "notes": []
+    },
+    "partners": [
+      {
+        "organisation_id": "912702392",
+        "name": "DNA SCRIPT SAS",
+        "short_name": "",
+        "country": "FR",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 4000000.0,
+        "ec_contribution_eur": 4000000.0,
+        "total_cost_eur": 5082663.75,
+        "organization_url": ""
+      }
+    ],
+    "pilot_bucket": "terminated"
+  },
+  "consensus": {
+    "grant_id": "101115253",
+    "updated_utc": "2026-12-29T14:30:34.299799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

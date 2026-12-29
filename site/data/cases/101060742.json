@@ -1,0 +1,207 @@
+{
+  "case": {
+    "grant_id": "101060742",
+    "programme": "HORIZON",
+    "acronym": "BioGov.net",
+    "title": "Mobilizing European Communities of Practice in bio-based systems for better governance and skills development networks in bioeconomy",
+    "status": "SIGNED",
+    "start_date": "2022-06-01",
+    "end_date": "2025-05-31",
+    "ec_signature_date": "2022-05-05",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-CSA",
+    "topics": "HORIZON-CL6-2021-GOVERNANCE-01-08",
+    "cordis_url": "https://cordis.europa.eu/project/id/101060742/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "CIVITTA AS",
+      "country": "EE",
+      "organisation_id": "949542216"
+    },
+    "countries": [
+      "CZ",
+      "DE",
+      "EE",
+      "EL",
+      "IT",
+      "NL",
+      "PT",
+      "SK"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 2499167.5,
+      "total_cost_eur": 2499167.5,
+      "sum_partner_allocations_eur": 2499167.5,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 10,
+      "ended_participations": 0,
+      "zero_eu_associated_partners": 0
+    },
+    "auto_screening": {
+      "flags": [],
+      "notes": []
+    },
+    "partners": [
+      {
+        "organisation_id": "953067681",
+        "name": "STICHTING AVANS",
+        "short_name": "AVANS HOGESCHOOL",
+        "country": "NL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 371912.5,
+        "ec_contribution_eur": 371912.5,
+        "total_cost_eur": 371912.5,
+        "organization_url": "https://www.avans.nl"
+      },
+      {
+        "organisation_id": "999568608",
+        "name": "Q-PLAN INTERNATIONAL ADVISORS PC",
+        "short_name": "Q-PLAN INTERNATIONAL",
+        "country": "EL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 228062.5,
+        "ec_contribution_eur": 228062.5,
+        "total_cost_eur": 228062.5,
+        "organization_url": "http://www.qplanng.gr"
+      },
+      {
+        "organisation_id": "983211983",
+        "name": "GLOBAZ SA",
+        "short_name": "LOBA",
+        "country": "PT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 203687.5,
+        "ec_contribution_eur": 203687.5,
+        "total_cost_eur": 203687.5,
+        "organization_url": "http://www.globazgrupo.com"
+      },
+      {
+        "organisation_id": "950224126",
+        "name": "PEDAL CONSULTING SRO",
+        "short_name": "PEDAL",
+        "country": "SK",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 219312.5,
+        "ec_contribution_eur": 219312.5,
+        "total_cost_eur": 219312.5,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "949542216",
+        "name": "CIVITTA AS",
+        "short_name": "CIVITTA ESTONIA LTD",
+        "country": "EE",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 255062.5,
+        "ec_contribution_eur": 255062.5,
+        "total_cost_eur": 255062.5,
+        "organization_url": "https://www.civitta.ee"
+      },
+      {
+        "organisation_id": "998165018",
+        "name": "FVA SAS DI LOUIS FERRINI & C",
+        "short_name": "FVA new media research",
+        "country": "IT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 214250.0,
+        "ec_contribution_eur": 214250.0,
+        "total_cost_eur": 214250.0,
+        "organization_url": "http://www.fvaweb.it"
+      },
+      {
+        "organisation_id": "999993953",
+        "name": "ALMA MATER STUDIORUM - UNIVERSITA DI BOLOGNA",
+        "short_name": "UNIBO",
+        "country": "IT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 206187.5,
+        "ec_contribution_eur": 206187.5,
+        "total_cost_eur": 206187.5,
+        "organization_url": "http://www.unibo.it"
+      },
+      {
+        "organisation_id": "997917280",
+        "name": "WISSENSCHAFTSLADEN BONN EV",
+        "short_name": "",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 256067.5,
+        "ec_contribution_eur": 256067.5,
+        "total_cost_eur": 256067.5,
+        "organization_url": "http://www.wilabonn.de"
+      },
+      {
+        "organisation_id": "999744081",
+        "name": "B.T.G. BIOMASS TECHNOLOGY GROUP BV",
+        "short_name": "BTG",
+        "country": "NL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 351812.5,
+        "ec_contribution_eur": 351812.5,
+        "total_cost_eur": 351812.5,
+        "organization_url": "https://www.btgworld.com"
+      },
+      {
+        "organisation_id": "928273123",
+        "name": "ZEMEDELSKY VYZKUM, SPOL SRO",
+        "short_name": "AGRICULTURAL RESEARCH, LTD",
+        "country": "CZ",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 192812.5,
+        "ec_contribution_eur": 192812.5,
+        "total_cost_eur": 192812.5,
+        "organization_url": ""
+      }
+    ],
+    "pilot_bucket": "clean_control"
+  },
+  "consensus": {
+    "grant_id": "101060742",
+    "updated_utc": "2026-12-29T14:30:34.261799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

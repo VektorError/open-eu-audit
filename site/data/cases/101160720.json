@@ -1,0 +1,308 @@
+{
+  "case": {
+    "grant_id": "101160720",
+    "programme": "HORIZON",
+    "acronym": "ENERGENIUS",
+    "title": "leveraging the energy transition by gamified learning and AI, guided by cross sectoral integrated services and digital twin models to foster accessible and human-centered energy saving experiences",
+    "status": "SIGNED",
+    "start_date": "2024-09-01",
+    "end_date": "2028-02-29",
+    "ec_signature_date": "2024-05-27",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-IA",
+    "topics": "HORIZON-CL5-2023-D3-03-04",
+    "cordis_url": "https://cordis.europa.eu/project/id/101160720/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "MY ENERGIA ONER SL",
+      "country": "ES",
+      "organisation_id": "916895993"
+    },
+    "countries": [
+      "CH",
+      "DE",
+      "EE",
+      "EL",
+      "ES",
+      "IT",
+      "NL",
+      "RO",
+      "RS",
+      "UA"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 3999783.88,
+      "total_cost_eur": 5214701.83,
+      "sum_partner_allocations_eur": 3999783.88,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 18,
+      "ended_participations": 1,
+      "zero_eu_associated_partners": 2
+    },
+    "auto_screening": {
+      "flags": [],
+      "notes": [
+        "2 associated partner(s) listed at €0 EU contribution (typically nationally funded)",
+        "1 organisation entry marked endOfParticipation=true"
+      ]
+    },
+    "partners": [
+      {
+        "organisation_id": "900017508",
+        "name": "ASOCIATIA TRANSILVANIA IT",
+        "short_name": "TRANSILVANIA IT CLUSTER",
+        "country": "RO",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 270250.0,
+        "ec_contribution_eur": 270250.0,
+        "total_cost_eur": 270250.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "901438364",
+        "name": "DIGITALTWIN TECHNOLOGY GMBH",
+        "short_name": "",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 356020.0,
+        "ec_contribution_eur": 356020.0,
+        "total_cost_eur": 508600.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "903625714",
+        "name": "KAINOTOMIA IDIOTIKI KEFALAIOUCHIKI ETAIREIA",
+        "short_name": "INNOVATIO PRIVATE COMPANY",
+        "country": "EL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 501375.0,
+        "ec_contribution_eur": 501375.0,
+        "total_cost_eur": 716250.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "880420307",
+        "name": "SERVITLY SRL",
+        "short_name": "",
+        "country": "IT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 192937.5,
+        "ec_contribution_eur": 192937.5,
+        "total_cost_eur": 275625.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "903985584",
+        "name": "RHOE",
+        "short_name": "Rhoé",
+        "country": "EL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 229970.13,
+        "ec_contribution_eur": 229970.13,
+        "total_cost_eur": 328539.33,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "916895993",
+        "name": "MY ENERGIA ONER SL",
+        "short_name": "Voltiva Energy",
+        "country": "ES",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 390250.0,
+        "ec_contribution_eur": 390250.0,
+        "total_cost_eur": 557500.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "881410095",
+        "name": "EDENTIFY FOUNDATION MTU",
+        "short_name": "",
+        "country": "EE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 311250.0,
+        "ec_contribution_eur": 311250.0,
+        "total_cost_eur": 311250.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999926441",
+        "name": "ETRA INVESTIGACION Y DESARROLLO SA",
+        "short_name": "",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 320906.25,
+        "ec_contribution_eur": 320906.25,
+        "total_cost_eur": 458437.5,
+        "organization_url": "https://www.grupoetra.com"
+      },
+      {
+        "organisation_id": "999879881",
+        "name": "POLITECNICO DI MILANO",
+        "short_name": "POLIMI",
+        "country": "IT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 195000.0,
+        "ec_contribution_eur": 195000.0,
+        "total_cost_eur": 195000.0,
+        "organization_url": "http://www.polimi.it"
+      },
+      {
+        "organisation_id": "999839335",
+        "name": "ERASMUS UNIVERSITEIT ROTTERDAM",
+        "short_name": "EUR",
+        "country": "NL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 267250.0,
+        "ec_contribution_eur": 267250.0,
+        "total_cost_eur": 267250.0,
+        "organization_url": "http://www.eur.nl"
+      },
+      {
+        "organisation_id": "986348284",
+        "name": "STATE HIGHER EDUCATIONAL INSTITUTION PRYDNIPROVSKA STATE ACADEMY OF CIVIL ENGINEERING AND ARCHITECTURE",
+        "short_name": "PSACEA",
+        "country": "UA",
+        "role": "participant",
+        "end_of_participation": true,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "898982906",
+        "name": "PRIVREDNO DRUSTVO ZENTRIX LAB DRUSTVO SA OGRANICENOM ODGOVORNOSCU PANCEVO",
+        "short_name": "COMPANY ZENTRIX LAB LLC PANCEVO",
+        "country": "RS",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 220325.0,
+        "ec_contribution_eur": 220325.0,
+        "total_cost_eur": 314750.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999587620",
+        "name": "SCUOLA UNIVERSITARIA PROFESSIONALE DELLA SVIZZERA ITALIANA",
+        "short_name": "SUPSI",
+        "country": "CH",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.supsi.ch"
+      },
+      {
+        "organisation_id": "889269132",
+        "name": "EVIDENZE HEALTH ESPANA S.L.",
+        "short_name": "",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 264250.0,
+        "ec_contribution_eur": 264250.0,
+        "total_cost_eur": 377500.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "972702324",
+        "name": "WEBRATIO SRL",
+        "short_name": "",
+        "country": "IT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 136500.0,
+        "ec_contribution_eur": 136500.0,
+        "total_cost_eur": 195000.0,
+        "organization_url": "https://www.webratio.com"
+      },
+      {
+        "organisation_id": "999907138",
+        "name": "EIDGENOSSISCHE MATERIALPRUFUNGS- UND FORSCHUNGSANSTALT",
+        "short_name": "EMPA",
+        "country": "CH",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.empa.ch"
+      },
+      {
+        "organisation_id": "893949964",
+        "name": "AQVISER DIGITAL SRL",
+        "short_name": "AQVISER DIGITAL SRL",
+        "country": "RO",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 222250.0,
+        "ec_contribution_eur": 222250.0,
+        "total_cost_eur": 317500.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "888284000",
+        "name": "UKRAINIAN STATE UNIVERSITY OF SCIENCE AND TECHNOLOGIES",
+        "short_name": "USUST",
+        "country": "UA",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 121250.0,
+        "ec_contribution_eur": 121250.0,
+        "total_cost_eur": 121250.0,
+        "organization_url": ""
+      }
+    ],
+    "pilot_bucket": "clean_control"
+  },
+  "consensus": {
+    "grant_id": "101160720",
+    "updated_utc": "2026-12-29T14:30:34.323799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

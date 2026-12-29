@@ -1,0 +1,106 @@
+{
+  "grant_id": "101094685",
+  "programme": "HORIZON",
+  "acronym": "LEAPS",
+  "title": "Integrating Multi-Disciplinary Expertise in a Learning and Adaptive European Pandemic Preparedness System",
+  "status": "SIGNED",
+  "start_date": "2023-10-01",
+  "end_date": "2027-09-30",
+  "ec_signature_date": "2023-10-09",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-RIA",
+  "topics": "HORIZON-HLTH-2022-DISEASE-07-02",
+  "cordis_url": "https://cordis.europa.eu/project/id/101094685/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "KATHOLIEKE UNIVERSITEIT LEUVEN",
+    "country": "BE",
+    "organisation_id": "999991334"
+  },
+  "countries": [
+    "BE",
+    "CH",
+    "DK",
+    "EL",
+    "FR"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 2999600.0,
+    "total_cost_eur": 2999600.0,
+    "sum_partner_allocations_eur": 2999600.0,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 5,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 1
+  },
+  "auto_screening": {
+    "flags": [],
+    "notes": [
+      "1 associated partner(s) listed at €0 EU contribution (typically nationally funded)"
+    ]
+  },
+  "partners": [
+    {
+      "organisation_id": "999937402",
+      "name": "STATENS SERUM INSTITUT",
+      "short_name": "SSI",
+      "country": "DK",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 526875.0,
+      "ec_contribution_eur": 526875.0,
+      "total_cost_eur": 526875.0,
+      "organization_url": "http://www.ssi.dk"
+    },
+    {
+      "organisation_id": "999461714",
+      "name": "HELLENIC PASTEUR INSTITUTE",
+      "short_name": "",
+      "country": "EL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 499000.0,
+      "ec_contribution_eur": 499000.0,
+      "total_cost_eur": 499000.0,
+      "organization_url": "http://www.pasteur.gr"
+    },
+    {
+      "organisation_id": "999585874",
+      "name": "UNIVERSITA DELLA SVIZZERA ITALIANA",
+      "short_name": "USI",
+      "country": "CH",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.usi.ch"
+    },
+    {
+      "organisation_id": "999993080",
+      "name": "INSTITUT PASTEUR",
+      "short_name": "IP",
+      "country": "FR",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 499980.0,
+      "ec_contribution_eur": 499980.0,
+      "total_cost_eur": 499980.0,
+      "organization_url": "http://www.pasteur.fr"
+    },
+    {
+      "organisation_id": "999991334",
+      "name": "KATHOLIEKE UNIVERSITEIT LEUVEN",
+      "short_name": "KU Leuven",
+      "country": "BE",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1473745.0,
+      "ec_contribution_eur": 1473745.0,
+      "total_cost_eur": 1473745.0,
+      "organization_url": "http://www.kuleuven.be"
+    }
+  ],
+  "pilot_bucket": "clean_control"
+}

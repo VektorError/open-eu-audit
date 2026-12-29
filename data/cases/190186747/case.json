@@ -1,0 +1,54 @@
+{
+  "grant_id": "190186747",
+  "programme": "HORIZON",
+  "acronym": "Nexdiag",
+  "title": "Revolutionising allergies diagnostics with the next generation of ultra-sensitive highly multiplexed diagnostic tests based on micro-pearls",
+  "status": "TERMINATED",
+  "start_date": "2023-05-01",
+  "end_date": "2026-07-31",
+  "ec_signature_date": "2023-04-05",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-EIC-ACC-BF",
+  "topics": "HORIZON-EIC-2022-ACCELERATOROPEN-01",
+  "cordis_url": "https://cordis.europa.eu/project/id/190186747/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "NEXDOT",
+    "country": "FR",
+    "organisation_id": "945310009"
+  },
+  "countries": [
+    "FR"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 2500000.0,
+    "total_cost_eur": 3628125.0,
+    "sum_partner_allocations_eur": 2500000.0,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 1,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [
+      "terminated"
+    ],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "945310009",
+      "name": "NEXDOT",
+      "short_name": "",
+      "country": "FR",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 2500000.0,
+      "ec_contribution_eur": 2500000.0,
+      "total_cost_eur": 3628125.0,
+      "organization_url": ""
+    }
+  ],
+  "pilot_bucket": "terminated"
+}

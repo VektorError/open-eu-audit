@@ -1,0 +1,73 @@
+name: Automatic Bouncer (Validate & Auto-Merge Scorecards)
+
+on:
+  pull_request:
+    paths:
+      - "data/cases/*/audits/*.json"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  bouncer:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR branch
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Verify PR only modifies scorecard files under data/cases/*/audits/
+        id: changed
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          CHANGED_FILES=$(git diff --name-only "$BASE_SHA" "$HEAD_SHA")
+          echo "Changed files:"
+          echo "$CHANGED_FILES"
+          SCORE_FILES=""
+          NON_SCORECARD=0
+          while IFS= read -r file; do
+            [ -z "$file" ] && continue
+            if [[ "$file" =~ ^data/cases/[A-Za-z0-9_-]+/audits/[A-Za-z0-9._-]+\.json$ ]]; then
+              SCORE_FILES="$SCORE_FILES $file"
+            else
+              echo "::error::Non-scorecard file modified in scorecard PR: $file"
+              NON_SCORECARD=1
+            fi
+          done <<< "$CHANGED_FILES"
+          if [ "$NON_SCORECARD" -ne 0 ]; then
+            echo "Scorecard auto-merge PRs may ONLY add/update files in data/cases/<grant-id>/audits/*.json."
+            exit 1
+          fi
+          echo "files=$SCORE_FILES" >> "$GITHUB_OUTPUT"
+
+      - name: Run Automatic Bouncer checks (completeness, math, live links, legal safety, anti-spam)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          REPO_PRIVATE: ${{ github.event.repository.private }}
+        run: |
+          MIN_AGE=0
+          if [ "$REPO_PRIVATE" = "false" ]; then
+            MIN_AGE=30
+          fi
+          python3 scripts/validate_scorecard.py \
+            --pr-author "$PR_AUTHOR" \
+            --min-account-age "$MIN_AGE" \
+            ${{ steps.changed.outputs.files }}
+
+      - name: Auto-merge clean scorecard PR (when PR is from same repo or enabled by maintainers)
+        if: success() && github.event.pull_request.draft == false
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          gh pr merge "$PR_NUMBER" --squash --auto || echo "Auto-merge skipped (enable 'Allow auto-merge' in GitHub Repo Settings to merge automatically)."

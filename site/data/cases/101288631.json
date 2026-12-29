@@ -1,0 +1,296 @@
+{
+  "case": {
+    "grant_id": "101288631",
+    "programme": "HORIZON",
+    "acronym": "COLiBRI",
+    "title": "Collaborative Crop Breeding Research and Innovation for a Green Europe",
+    "status": "SIGNED",
+    "start_date": "2026-06-01",
+    "end_date": "2028-11-30",
+    "ec_signature_date": "2026-04-28",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-CSA",
+    "topics": "HORIZON-CL6-2025-02-FARM2FORK-09",
+    "cordis_url": "https://cordis.europa.eu/project/id/101288631/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "JULIUS KUHN-INSTITUT BUNDESFORSCHUNGSINSTITUT FUR KULTURPFLANZEN",
+      "country": "DE",
+      "organisation_id": "999494015"
+    },
+    "countries": [
+      "AT",
+      "BE",
+      "DE",
+      "DK",
+      "ES",
+      "FR",
+      "HU",
+      "IT",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "UA"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 2999945.98,
+      "total_cost_eur": 0.0,
+      "sum_partner_allocations_eur": 2999945.98,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 17,
+      "ended_participations": 0,
+      "zero_eu_associated_partners": 0
+    },
+    "auto_screening": {
+      "flags": [],
+      "notes": []
+    },
+    "partners": [
+      {
+        "organisation_id": "999997736",
+        "name": "AARHUS UNIVERSITET",
+        "short_name": "AU",
+        "country": "DK",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 515267.09,
+        "ec_contribution_eur": 515267.09,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.au.dk"
+      },
+      {
+        "organisation_id": "998463196",
+        "name": "EUROPESE ORGANISATIE VOOR WETENSCHAPPELIJK PLANTENONDERZOEK E.P.S.O. IVZW",
+        "short_name": "EPSO",
+        "country": "BE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 222250.0,
+        "ec_contribution_eur": 222250.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "https://www.epsoweb.org"
+      },
+      {
+        "organisation_id": "999977948",
+        "name": "TECHNISCHE UNIVERSITAET GRAZ",
+        "short_name": "TU GRAZ",
+        "country": "AT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 233880.63,
+        "ec_contribution_eur": 233880.63,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.tugraz.at"
+      },
+      {
+        "organisation_id": "999494015",
+        "name": "JULIUS KUHN-INSTITUT BUNDESFORSCHUNGSINSTITUT FUR KULTURPFLANZEN",
+        "short_name": "JKI",
+        "country": "DE",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 251936.77,
+        "ec_contribution_eur": 251936.77,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.jki.bund.de"
+      },
+      {
+        "organisation_id": "907606885",
+        "name": "FORUMUL AGRICULTORILOR SI PROCESATORILOR PROFESIONISTI DIN ROMANIA",
+        "short_name": "FAPPR",
+        "country": "RO",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 54920.0,
+        "ec_contribution_eur": 54920.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999650476",
+        "name": "NACIONALNI INSTITUT ZA BIOLOGIJO",
+        "short_name": "NATIONAL INSTITUTE OF BIOLOGY",
+        "country": "SI",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 46670.0,
+        "ec_contribution_eur": 46670.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.nib.si"
+      },
+      {
+        "organisation_id": "997713483",
+        "name": "Mediterranean Agronomic Institute of Zaragoza / International Centre for Advanced Mediterranean Agronomic Studies",
+        "short_name": "IAMZ - CIHEAM",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 91801.43,
+        "ec_contribution_eur": 91801.43,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.iamz.ciheam.org"
+      },
+      {
+        "organisation_id": "910121610",
+        "name": "PLANTS FOR THE FUTURE EUROPEAN TECHNOLOGY PLATFORM",
+        "short_name": "",
+        "country": "BE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 278175.0,
+        "ec_contribution_eur": 278175.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "927919946",
+        "name": "CENTRALNY OSRODEK BADANIA ODMIAN ROSLIN UPRAWNYCH",
+        "short_name": "RESEARCH CENTRE FOR CULTIVAR TESTING",
+        "country": "PL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 43113.38,
+        "ec_contribution_eur": 43113.38,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "907718532",
+        "name": "POLSKA IZBA NASIENNA",
+        "short_name": "POLISH SEED TRADE ASSOCIATION",
+        "country": "PL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 36281.25,
+        "ec_contribution_eur": 36281.25,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "998025241",
+        "name": "INTERNATIONAL PLANT GENETIC RESOURCES INSTITUTE",
+        "short_name": "IPGRI",
+        "country": "IT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 241281.25,
+        "ec_contribution_eur": 241281.25,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "932281454",
+        "name": "EUROSEEDS",
+        "short_name": "",
+        "country": "BE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 282627.37,
+        "ec_contribution_eur": 282627.37,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999981634",
+        "name": "WAGENINGEN UNIVERSITY",
+        "short_name": "WU",
+        "country": "NL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 176716.2,
+        "ec_contribution_eur": 176716.2,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.wageningenur.nl/nl.htm"
+      },
+      {
+        "organisation_id": "999993274",
+        "name": "INSTITUT NATIONAL DE RECHERCHE POUR L'AGRICULTURE, L'ALIMENTATION ET L'ENVIRONNEMENT",
+        "short_name": "INRAE",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 240611.25,
+        "ec_contribution_eur": 240611.25,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.inra.fr"
+      },
+      {
+        "organisation_id": "986225967",
+        "name": "STATE INSTITUTION INSTITUTE OF FOOD BIOTECHNOLOGY AND GENOMICS OF THE NATIONAL ACADEMY OF SCIENCES OF UKRAINE",
+        "short_name": "IFBG",
+        "country": "UA",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 33853.75,
+        "ec_contribution_eur": 33853.75,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "951242626",
+        "name": "OKOLOGIAI MEZOGAZDASAGI KUTATOINTEZET KOZHASZNU NONPROFIT KFT",
+        "short_name": "OMKI",
+        "country": "HU",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 67687.5,
+        "ec_contribution_eur": 67687.5,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.biokutatas.hu"
+      },
+      {
+        "organisation_id": "999547365",
+        "name": "STICHTING WAGENINGEN RESEARCH",
+        "short_name": "WR",
+        "country": "NL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 182873.11,
+        "ec_contribution_eur": 182873.11,
+        "total_cost_eur": 0.0,
+        "organization_url": "https://www.wur.nl/en/research-results/research-institutes/food-safety-research.htm"
+      }
+    ],
+    "pilot_bucket": "clean_control"
+  },
+  "consensus": {
+    "grant_id": "101288631",
+    "updated_utc": "2026-12-29T14:30:34.349799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

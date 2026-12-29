@@ -1,0 +1,52 @@
+{
+  "grant_id": "101052416",
+  "programme": "HORIZON",
+  "acronym": "SGA1-HE",
+  "title": "COST: Europe's most empowering research programme Strengthening science and innovation through research networking",
+  "status": "SIGNED",
+  "start_date": "2021-11-01",
+  "end_date": "2024-10-31",
+  "ec_signature_date": "2021-11-25",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-CSA",
+  "topics": "HORIZON-WIDERA-2021-COST-SGA",
+  "cordis_url": "https://cordis.europa.eu/project/id/101052416/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "COST ASSOCIATION",
+    "country": "BE",
+    "organisation_id": "948759523"
+  },
+  "countries": [
+    "BE"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 153000000.0,
+    "total_cost_eur": 153000000.0,
+    "sum_partner_allocations_eur": 153000000.0,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 1,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "948759523",
+      "name": "COST ASSOCIATION",
+      "short_name": "CA",
+      "country": "BE",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 153000000.0,
+      "ec_contribution_eur": 153000000.0,
+      "total_cost_eur": 153000000.0,
+      "organization_url": ""
+    }
+  ],
+  "pilot_bucket": "top_budget"
+}

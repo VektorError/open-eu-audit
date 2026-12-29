@@ -1,0 +1,221 @@
+{
+  "case": {
+    "grant_id": "101145822",
+    "programme": "HORIZON",
+    "acronym": "IMCI-PLUS",
+    "title": "POINT OF CARE ULTRASOUND FOR PEDIATRIC LOWER RESPIRATORY TRACT INFECTIONS IN SUB-SAHARAN AFRICA",
+    "status": "SIGNED",
+    "start_date": "2024-04-01",
+    "end_date": "2028-09-30",
+    "ec_signature_date": "2024-03-05",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-JU-RIA",
+    "topics": "HORIZON-JU-GH-EDCTP3-2023-01-03",
+    "cordis_url": "https://cordis.europa.eu/project/id/101145822/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "WITS HEALTH CONSORTIUM (PTY) LTD",
+      "country": "ZA",
+      "organisation_id": "997899432"
+    },
+    "countries": [
+      "CH",
+      "NL",
+      "RW",
+      "SN",
+      "TZ",
+      "US",
+      "ZA"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 4371990.0,
+      "total_cost_eur": 4371990.0,
+      "sum_partner_allocations_eur": 4371990.0,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 11,
+      "ended_participations": 1,
+      "zero_eu_associated_partners": 4
+    },
+    "auto_screening": {
+      "flags": [],
+      "notes": [
+        "4 associated partner(s) listed at €0 EU contribution (typically nationally funded)",
+        "1 organisation entry marked endOfParticipation=true"
+      ]
+    },
+    "partners": [
+      {
+        "organisation_id": "998552533",
+        "name": "MUHIMBILI UNIVERSITY OF HEALTH AND ALLIED SCIENCES",
+        "short_name": "MUHAS",
+        "country": "TZ",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 773673.75,
+        "ec_contribution_eur": 773673.75,
+        "total_cost_eur": 773673.75,
+        "organization_url": "http://www.muchs.ac.tz"
+      },
+      {
+        "organisation_id": "997899432",
+        "name": "WITS HEALTH CONSORTIUM (PTY) LTD",
+        "short_name": "WHC",
+        "country": "ZA",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 1279857.5,
+        "ec_contribution_eur": 1279857.5,
+        "total_cost_eur": 1279857.5,
+        "organization_url": "https://www.witshealth.co.za"
+      },
+      {
+        "organisation_id": "999976493",
+        "name": "UNIVERSITAET BERN",
+        "short_name": "",
+        "country": "CH",
+        "role": "associatedPartner",
+        "end_of_participation": true,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.unibe.ch"
+      },
+      {
+        "organisation_id": "992656000",
+        "name": "THE REGISTERED TRUSTEES OF THE IFAKARA HEALTH INSTITUTE",
+        "short_name": "IFAKARA HEALTH INSTITUTE (IHI)",
+        "country": "TZ",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 471222.5,
+        "ec_contribution_eur": 471222.5,
+        "total_cost_eur": 471222.5,
+        "organization_url": "http://www.ihi.or.tz/"
+      },
+      {
+        "organisation_id": "999973971",
+        "name": "ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE",
+        "short_name": "EPFL",
+        "country": "CH",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.epfl.ch"
+      },
+      {
+        "organisation_id": "998518583",
+        "name": "SCHWEIZERISCHES TROPEN UND PUBLIC HEALTH INSTITUT",
+        "short_name": "SWISS TPH SWISS TROPICAL AND PUBLIC HEALTH INSTITUTE",
+        "country": "CH",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.swisstph.ch"
+      },
+      {
+        "organisation_id": "885411345",
+        "name": "AFRICAN INSTITUTE FOR MATHEMATICALSCIENCES-NEXT EINSTEIN INITIATIVE FOUNDATION",
+        "short_name": "AIMS NEI",
+        "country": "RW",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 267500.0,
+        "ec_contribution_eur": 267500.0,
+        "total_cost_eur": 267500.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999988424",
+        "name": "ERASMUS UNIVERSITAIR MEDISCH CENTRUM ROTTERDAM",
+        "short_name": "ERASMUS MC",
+        "country": "NL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 128437.5,
+        "ec_contribution_eur": 128437.5,
+        "total_cost_eur": 128437.5,
+        "organization_url": "http://www.erasmusmc.nl"
+      },
+      {
+        "organisation_id": "879861781",
+        "name": "Bfly Operations, Inc",
+        "short_name": "",
+        "country": "US",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999844185",
+        "name": "UNIVERSITE CHEIKH ANTA DIOP DE DAKAR",
+        "short_name": "UCAD",
+        "country": "SN",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 518937.5,
+        "ec_contribution_eur": 518937.5,
+        "total_cost_eur": 518937.5,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999877359",
+        "name": "STELLENBOSCH UNIVERSITY",
+        "short_name": "SU UNIVERSITY OF STELLENBOSCH",
+        "country": "ZA",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 932361.25,
+        "ec_contribution_eur": 932361.25,
+        "total_cost_eur": 932361.25,
+        "organization_url": ""
+      }
+    ],
+    "pilot_bucket": "clean_control"
+  },
+  "consensus": {
+    "grant_id": "101145822",
+    "updated_utc": "2026-12-29T14:30:34.320799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

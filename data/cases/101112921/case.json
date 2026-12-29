@@ -1,0 +1,217 @@
+{
+  "grant_id": "101112921",
+  "programme": "HORIZON",
+  "acronym": "HORIZONEIT2022HEALTH",
+  "title": "EIT Health Business Plan 2023-2025",
+  "status": "SIGNED",
+  "start_date": "2023-01-01",
+  "end_date": "2025-12-31",
+  "ec_signature_date": "2023-06-02",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-EIT-KIC",
+  "topics": "HORIZON-EIT-2023-25-KIC-EITHEALTH",
+  "cordis_url": "https://cordis.europa.eu/project/id/101112921/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "EIT HEALTH EV",
+    "country": "DE",
+    "organisation_id": "890606180"
+  },
+  "countries": [
+    "AT",
+    "DE",
+    "ES",
+    "FR",
+    "IE",
+    "NL",
+    "SE"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 127958957.55,
+    "total_cost_eur": 127958957.55,
+    "sum_partner_allocations_eur": 127958957.55,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 14,
+    "ended_participations": 2,
+    "zero_eu_associated_partners": 1
+  },
+  "auto_screening": {
+    "flags": [],
+    "notes": [
+      "1 associated partner(s) listed at €0 EU contribution (typically nationally funded)",
+      "2 organisation entry marked endOfParticipation=true"
+    ]
+  },
+  "partners": [
+    {
+      "organisation_id": "877629908",
+      "name": "FUNDACION EIT HEALTH SPAIN",
+      "short_name": "",
+      "country": "ES",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 776242.27,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "892458589",
+      "name": "EIT HEALTH SCANDINAVIAN CLC",
+      "short_name": "",
+      "country": "SE",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1843938.8,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "890166867",
+      "name": "ASOCIACION INNOLIFE SPAIN",
+      "short_name": "",
+      "country": "ES",
+      "role": "thirdParty",
+      "end_of_participation": true,
+      "net_ec_contribution_eur": 883368.3,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "883661174",
+      "name": "EIT HEALTH CLC FRANCE",
+      "short_name": "",
+      "country": "FR",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 2271821.04,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "883828305",
+      "name": "EIT HEALTH GERMANY-SWITZERLAND CLC GMBH",
+      "short_name": "",
+      "country": "DE",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1435038.66,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "881993453",
+      "name": "WorkInHealth Foundation",
+      "short_name": "",
+      "country": "FR",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "889354395",
+      "name": "VERENIGING EIT HEALTH BELGIE-NEDERLAND",
+      "short_name": "",
+      "country": "NL",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1586626.84,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "886358841",
+      "name": "EIT HEALTH AUSTRIA GMBH",
+      "short_name": "EIT Health Austria GmbH (ATU78032558)",
+      "country": "AT",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1526192.73,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "890606180",
+      "name": "EIT HEALTH EV",
+      "short_name": "",
+      "country": "DE",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 99293665.74,
+      "ec_contribution_eur": 127958957.55,
+      "total_cost_eur": 127958957.55,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "894699386",
+      "name": "EIT HEALTH HUB FRANCE",
+      "short_name": "",
+      "country": "FR",
+      "role": "thirdParty",
+      "end_of_participation": true,
+      "net_ec_contribution_eur": 119557.51,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "912334762",
+      "name": "EIT HEALTH INNOSTARS EV",
+      "short_name": "",
+      "country": "DE",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 13184798.21,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "884105434",
+      "name": "EUROPEAN INSTITUTE FOR TALENT SKILLING INTELLIGENCE",
+      "short_name": "",
+      "country": "FR",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 622335.7,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "883590752",
+      "name": "EIT HEALTH IRELAND COMPANY LIMITED BY GUARANTEE",
+      "short_name": "",
+      "country": "IE",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1658399.19,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "890517328",
+      "name": "EIT HEALTH SI GMBH",
+      "short_name": "EIT Health SI GmbH",
+      "country": "DE",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 2756972.56,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    }
+  ],
+  "pilot_bucket": "top_budget"
+}

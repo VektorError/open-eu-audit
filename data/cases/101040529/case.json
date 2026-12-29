@@ -1,0 +1,54 @@
+{
+  "grant_id": "101040529",
+  "programme": "HORIZON",
+  "acronym": "PECAN",
+  "title": "Exploring the Prokaryotic-Eukaryotic Conservation of Antiviral immunity: from bacterial immune systems to novel antiviral drugs",
+  "status": "SIGNED",
+  "start_date": "2022-10-01",
+  "end_date": "2027-09-30",
+  "ec_signature_date": "2022-04-22",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-ERC",
+  "topics": "ERC-2021-STG",
+  "cordis_url": "https://cordis.europa.eu/project/id/101040529/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "INSTITUT PASTEUR",
+    "country": "FR",
+    "organisation_id": "999993080"
+  },
+  "countries": [
+    "FR"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 1496500.0,
+    "total_cost_eur": 1496500.0,
+    "sum_partner_allocations_eur": 1251212.46,
+    "allocation_gap_eur": 245287.54,
+    "allocation_gap_pct": 16.39,
+    "partner_row_count": 1,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [
+      "allocation_gap"
+    ],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "999993080",
+      "name": "INSTITUT PASTEUR",
+      "short_name": "IP",
+      "country": "FR",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1251212.46,
+      "ec_contribution_eur": 1251212.46,
+      "total_cost_eur": 1251212.46,
+      "organization_url": "http://www.pasteur.fr"
+    }
+  ],
+  "pilot_bucket": "math_gap"
+}

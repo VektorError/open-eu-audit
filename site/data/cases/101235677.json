@@ -1,0 +1,232 @@
+{
+  "case": {
+    "grant_id": "101235677",
+    "programme": "HORIZON",
+    "acronym": "BioSMART",
+    "title": "BIO-BASED FUELS AND SUSTAINABLE MATERIALS FROM ADVANCED RENEWABLE TECHNOLOGIES",
+    "status": "SIGNED",
+    "start_date": "2025-11-01",
+    "end_date": "2029-10-31",
+    "ec_signature_date": "2025-09-29",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-RIA",
+    "topics": "HORIZON-CL5-2024-D3-02-03",
+    "cordis_url": "https://cordis.europa.eu/project/id/101235677/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "TECHNISCHE UNIVERSITEIT EINDHOVEN",
+      "country": "NL",
+      "organisation_id": "999977269"
+    },
+    "countries": [
+      "DE",
+      "ES",
+      "IN",
+      "NL",
+      "SI",
+      "UK"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 3693982.45,
+      "total_cost_eur": 3693982.5,
+      "sum_partner_allocations_eur": 3693982.45,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 12,
+      "ended_participations": 1,
+      "zero_eu_associated_partners": 2
+    },
+    "auto_screening": {
+      "flags": [],
+      "notes": [
+        "2 associated partner(s) listed at €0 EU contribution (typically nationally funded)",
+        "1 organisation entry marked endOfParticipation=true"
+      ]
+    },
+    "partners": [
+      {
+        "organisation_id": "894515280",
+        "name": "AVANTIUM RENEWABLE POLYMERS BV",
+        "short_name": "ARNP",
+        "country": "NL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 107187.5,
+        "ec_contribution_eur": 107187.5,
+        "total_cost_eur": 107187.5,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "901625477",
+        "name": "INDIAN INSTITUTE OF TECHNOLOGY JODHPUR",
+        "short_name": "INDIAN INSTITUTE OF TECHNOLOGY JODHPUR",
+        "country": "IN",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999988909",
+        "name": "NEDERLANDSE ORGANISATIE VOOR TOEGEPAST NATUURWETENSCHAPPELIJK ONDERZOEK TNO",
+        "short_name": "TNO",
+        "country": "NL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 160266.25,
+        "ec_contribution_eur": 160266.25,
+        "total_cost_eur": 160266.25,
+        "organization_url": "http://www.tno.nl"
+      },
+      {
+        "organisation_id": "870972022",
+        "name": "HONEYWELL CT UK LIMITED",
+        "short_name": "",
+        "country": "UK",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 561908.75,
+        "ec_contribution_eur": 561908.75,
+        "total_cost_eur": 561908.75,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "998756718",
+        "name": "KEMIJSKI INSTITUT",
+        "short_name": "NATIONAL INSTITUTE OF CHEMISTRY",
+        "country": "SI",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 398583.75,
+        "ec_contribution_eur": 398583.75,
+        "total_cost_eur": 398583.75,
+        "organization_url": "http://www.ki.si"
+      },
+      {
+        "organisation_id": "999991722",
+        "name": "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS",
+        "short_name": "CSIC",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 630412.5,
+        "ec_contribution_eur": 630412.5,
+        "total_cost_eur": 630412.5,
+        "organization_url": "http://www.csic.es"
+      },
+      {
+        "organisation_id": "990797674",
+        "name": "KARLSRUHER INSTITUT FUER TECHNOLOGIE",
+        "short_name": "KIT",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 485250.0,
+        "ec_contribution_eur": 485250.0,
+        "total_cost_eur": 485250.0,
+        "organization_url": "https://www.kit.edu"
+      },
+      {
+        "organisation_id": "999447649",
+        "name": "THE ENERGY AND RESOURCES INSTITUTE",
+        "short_name": "TERI",
+        "country": "IN",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.teriin.org"
+      },
+      {
+        "organisation_id": "999977269",
+        "name": "TECHNISCHE UNIVERSITEIT EINDHOVEN",
+        "short_name": "TU/e",
+        "country": "NL",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 724653.7,
+        "ec_contribution_eur": 724653.7,
+        "total_cost_eur": 724653.75,
+        "organization_url": "http://www.tue.nl/en"
+      },
+      {
+        "organisation_id": "892006666",
+        "name": "PERSEO BIOTECHNOLOGY S.L.",
+        "short_name": "",
+        "country": "ES",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 182307.5,
+        "ec_contribution_eur": 182307.5,
+        "total_cost_eur": 182307.5,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999947102",
+        "name": "JOHNSON MATTHEY PLC",
+        "short_name": "",
+        "country": "UK",
+        "role": "participant",
+        "end_of_participation": true,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.matthey.com"
+      },
+      {
+        "organisation_id": "999547365",
+        "name": "STICHTING WAGENINGEN RESEARCH",
+        "short_name": "WR",
+        "country": "NL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 443412.5,
+        "ec_contribution_eur": 443412.5,
+        "total_cost_eur": 443412.5,
+        "organization_url": "https://www.wur.nl/en/research-results/research-institutes/food-safety-research.htm"
+      }
+    ],
+    "pilot_bucket": "clean_control"
+  },
+  "consensus": {
+    "grant_id": "101235677",
+    "updated_utc": "2026-12-29T14:30:34.337799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

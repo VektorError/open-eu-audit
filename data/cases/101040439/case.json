@@ -1,0 +1,54 @@
+{
+  "grant_id": "101040439",
+  "programme": "HORIZON",
+  "acronym": "REASONS F1RST",
+  "title": "The Structure of Normativity",
+  "status": "SIGNED",
+  "start_date": "2022-10-01",
+  "end_date": "2027-09-30",
+  "ec_signature_date": "2022-03-24",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-ERC",
+  "topics": "ERC-2021-STG",
+  "cordis_url": "https://cordis.europa.eu/project/id/101040439/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "UNIVERSITAET BIELEFELD",
+    "country": "DE",
+    "organisation_id": "999854370"
+  },
+  "countries": [
+    "DE"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 1499477.5,
+    "total_cost_eur": 1499477.5,
+    "sum_partner_allocations_eur": 1449115.0,
+    "allocation_gap_eur": 50362.5,
+    "allocation_gap_pct": 3.36,
+    "partner_row_count": 1,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [
+      "allocation_gap"
+    ],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "999854370",
+      "name": "UNIVERSITAET BIELEFELD",
+      "short_name": "UNIBI",
+      "country": "DE",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1449115.0,
+      "ec_contribution_eur": 1449115.0,
+      "total_cost_eur": 1449115.0,
+      "organization_url": "http://www.uni-bielefeld.de"
+    }
+  ],
+  "pilot_bucket": "math_gap"
+}

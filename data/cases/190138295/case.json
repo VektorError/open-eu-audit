@@ -1,0 +1,54 @@
+{
+  "grant_id": "190138295",
+  "programme": "HORIZON",
+  "acronym": "DOWN-AUTONOMY",
+  "title": "LCTB-21: A DYRK1A protein kinase inhibitor for treatment of cognitive decline in Down Syndrome.",
+  "status": "TERMINATED",
+  "start_date": "2022-06-01",
+  "end_date": "2026-06-30",
+  "ec_signature_date": "2022-11-16",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-EIC-ACC-BF",
+  "topics": "HORIZON-EIC-2022-ACCELERATOROPEN-01",
+  "cordis_url": "https://cordis.europa.eu/project/id/190138295/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "PERHA PHARMACEUTICALS SAS",
+    "country": "FR",
+    "organisation_id": "898431655"
+  },
+  "countries": [
+    "FR"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 2500000.0,
+    "total_cost_eur": 11359709.0,
+    "sum_partner_allocations_eur": 2500000.0,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 1,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [
+      "terminated"
+    ],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "898431655",
+      "name": "PERHA PHARMACEUTICALS SAS",
+      "short_name": "",
+      "country": "FR",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 2500000.0,
+      "ec_contribution_eur": 2500000.0,
+      "total_cost_eur": 11359709.0,
+      "organization_url": ""
+    }
+  ],
+  "pilot_bucket": "terminated"
+}

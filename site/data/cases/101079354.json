@@ -1,0 +1,118 @@
+{
+  "case": {
+    "grant_id": "101079354",
+    "programme": "HORIZON",
+    "acronym": "CiRCLETECH",
+    "title": "CiRCLETECH – Twinning partnership to deliver enhanced networking for circular technological and socio-economic impact, raising research excellence and strengthening management capacity",
+    "status": "SIGNED",
+    "start_date": "2022-10-01",
+    "end_date": "2025-12-31",
+    "ec_signature_date": "2022-07-19",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-CSA",
+    "topics": "HORIZON-WIDERA-2021-ACCESS-03-01",
+    "cordis_url": "https://cordis.europa.eu/project/id/101079354/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "MISKOLCI EGYETEM",
+      "country": "HU",
+      "organisation_id": "999451432"
+    },
+    "countries": [
+      "FI",
+      "HU",
+      "NL"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 1498200.0,
+      "total_cost_eur": 1498200.0,
+      "sum_partner_allocations_eur": 1498200.0,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 3,
+      "ended_participations": 0,
+      "zero_eu_associated_partners": 0
+    },
+    "auto_screening": {
+      "flags": [],
+      "notes": []
+    },
+    "partners": [
+      {
+        "organisation_id": "999451432",
+        "name": "MISKOLCI EGYETEM",
+        "short_name": "UNIVERSITY OF MISKOLC",
+        "country": "HU",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 678700.0,
+        "ec_contribution_eur": 678700.0,
+        "total_cost_eur": 678700.0,
+        "organization_url": "http://www.uni-miskolc.hu"
+      },
+      {
+        "organisation_id": "999977366",
+        "name": "TECHNISCHE UNIVERSITEIT DELFT",
+        "short_name": "TU Delft",
+        "country": "NL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 409937.5,
+        "ec_contribution_eur": 409937.5,
+        "total_cost_eur": 409937.5,
+        "organization_url": "http://www.tudelft.nl"
+      },
+      {
+        "organisation_id": "999591209",
+        "name": "LAPPEENRANNAN-LAHDEN TEKNILLINEN YLIOPISTO LUT",
+        "short_name": "LUT University",
+        "country": "FI",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 409562.5,
+        "ec_contribution_eur": 409562.5,
+        "total_cost_eur": 409562.5,
+        "organization_url": "http://www.lut.fi"
+      }
+    ],
+    "pilot_bucket": "clean_control"
+  },
+  "consensus": {
+    "grant_id": "101079354",
+    "updated_utc": "2026-12-29T14:30:34.269799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

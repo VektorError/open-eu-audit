@@ -1,0 +1,103 @@
+{
+  "grant_id": "101269771",
+  "programme": "HORIZON",
+  "acronym": "EITFood BP26-28",
+  "title": "EIT Food Business Plan 2026-2028",
+  "status": "SIGNED",
+  "start_date": "2026-01-01",
+  "end_date": "2028-12-31",
+  "ec_signature_date": "2026-04-07",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-EIT-KIC",
+  "topics": "HORIZON-EIT-2025-KIC-IBA-F",
+  "cordis_url": "https://cordis.europa.eu/project/id/101269771/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "EIT FOOD",
+    "country": "BE",
+    "organisation_id": "913861251"
+  },
+  "countries": [
+    "BE",
+    "DE",
+    "ES",
+    "PL"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 125269968.53,
+    "total_cost_eur": 125269968.53,
+    "sum_partner_allocations_eur": 125269968.53,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 5,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "913861251",
+      "name": "EIT FOOD",
+      "short_name": "",
+      "country": "BE",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 109428583.54,
+      "ec_contribution_eur": 125269968.53,
+      "total_cost_eur": 125269968.53,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "896506205",
+      "name": "EIT FOOD CLC NORTH-EAST SP ZOO",
+      "short_name": "",
+      "country": "PL",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 5923659.23,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "888432216",
+      "name": "EIT FOOD CLC CENTRAL GMBH",
+      "short_name": "EIT Food Central",
+      "country": "DE",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 2381176.05,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "879407530",
+      "name": "AGRIFOODINVEST",
+      "short_name": "",
+      "country": "BE",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1327688.18,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "905520609",
+      "name": "EIT FOOD CLC SOUTH S.L.",
+      "short_name": "",
+      "country": "ES",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 6208861.53,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    }
+  ],
+  "pilot_bucket": "top_budget"
+}

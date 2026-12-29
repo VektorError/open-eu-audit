@@ -1,0 +1,320 @@
+{
+  "case": {
+    "grant_id": "101168438",
+    "programme": "HORIZON",
+    "acronym": "INTACT",
+    "title": "“integrated software toolbox for secure IoT-to-Cloud computing” (INTACT)",
+    "status": "SIGNED",
+    "start_date": "2024-10-01",
+    "end_date": "2027-09-30",
+    "ec_signature_date": "2024-07-15",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-IA",
+    "topics": "HORIZON-CL3-2023-CS-01-01",
+    "cordis_url": "https://cordis.europa.eu/project/id/101168438/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "INNOVATION COMMERCIAL PATHWAYS COMPANY LIMITED BY GUARANTEE",
+      "country": "IE",
+      "organisation_id": "893373008"
+    },
+    "countries": [
+      "AT",
+      "BG",
+      "CH",
+      "CY",
+      "DE",
+      "EL",
+      "FR",
+      "IE",
+      "RO",
+      "SI",
+      "UK"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 5644566.75,
+      "total_cost_eur": 7080270.0,
+      "sum_partner_allocations_eur": 5644566.75,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 19,
+      "ended_participations": 0,
+      "zero_eu_associated_partners": 2
+    },
+    "auto_screening": {
+      "flags": [],
+      "notes": [
+        "2 associated partner(s) listed at €0 EU contribution (typically nationally funded)"
+      ]
+    },
+    "partners": [
+      {
+        "organisation_id": "991750020",
+        "name": "5 YGIONOMIKI PERIFERIA THESSALIAS & STEREAS ELLADAS",
+        "short_name": "5 TH YPE",
+        "country": "EL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 112500.0,
+        "ec_contribution_eur": 112500.0,
+        "total_cost_eur": 112500.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "952774935",
+        "name": "AIRBUS CYBERSECURITY SAS",
+        "short_name": "ACS",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 405650.0,
+        "ec_contribution_eur": 405650.0,
+        "total_cost_eur": 579500.0,
+        "organization_url": "http://www.cassidian.com"
+      },
+      {
+        "organisation_id": "953556755",
+        "name": "SIEMENS SRL",
+        "short_name": "SIEMENS",
+        "country": "RO",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 294437.5,
+        "ec_contribution_eur": 294437.5,
+        "total_cost_eur": 420625.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999984059",
+        "name": "FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWANDTEN FORSCHUNG EV",
+        "short_name": "Fraunhofer",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 394967.5,
+        "ec_contribution_eur": 394967.5,
+        "total_cost_eur": 394967.5,
+        "organization_url": "https://www.fraunhofer.de"
+      },
+      {
+        "organisation_id": "999971934",
+        "name": "THALES SIX GTS FRANCE SAS",
+        "short_name": "THALES SIX GTS France",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 390062.75,
+        "ec_contribution_eur": 390062.75,
+        "total_cost_eur": 557232.5,
+        "organization_url": "http://www.thalesgroup.com"
+      },
+      {
+        "organisation_id": "924773848",
+        "name": "POLYTECHNEIO KRITIS",
+        "short_name": "TECHNICAL UNIVERSITY OF CRETE",
+        "country": "EL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 342500.0,
+        "ec_contribution_eur": 342500.0,
+        "total_cost_eur": 342500.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999716242",
+        "name": "MONTIMAGE EURL",
+        "short_name": "MI",
+        "country": "FR",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 339675.0,
+        "ec_contribution_eur": 339675.0,
+        "total_cost_eur": 485250.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "926362126",
+        "name": "UBITECH LIMITED",
+        "short_name": "",
+        "country": "CY",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 339500.0,
+        "ec_contribution_eur": 339500.0,
+        "total_cost_eur": 485000.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "888443662",
+        "name": "BEYOND SEMICONDUCTOR, RAZISKAVE IN RAZVOJ, D.O.O.",
+        "short_name": "",
+        "country": "SI",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 330099.0,
+        "ec_contribution_eur": 330099.0,
+        "total_cost_eur": 471570.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "905140563",
+        "name": "K3Y",
+        "short_name": "",
+        "country": "BG",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 266000.0,
+        "ec_contribution_eur": 266000.0,
+        "total_cost_eur": 380000.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999978239",
+        "name": "NATIONAL CENTER FOR SCIENTIFIC RESEARCH \"\"DEMOKRITOS\"\"\"\"",
+        "short_name": "NCSR \"\"D\"\"\"\"",
+        "country": "EL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 317000.0,
+        "ec_contribution_eur": 317000.0,
+        "total_cost_eur": 317000.0,
+        "organization_url": "http://www.demokritos.gr"
+      },
+      {
+        "organisation_id": "999840984",
+        "name": "UNIVERSITY OF LANCASTER",
+        "short_name": "Lancaster University",
+        "country": "UK",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "https://www.lancaster.ac.uk"
+      },
+      {
+        "organisation_id": "999952243",
+        "name": "AVL LIST GMBH",
+        "short_name": "AVL",
+        "country": "AT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 302050.0,
+        "ec_contribution_eur": 302050.0,
+        "total_cost_eur": 431500.0,
+        "organization_url": "http://www.avl.com"
+      },
+      {
+        "organisation_id": "911867804",
+        "name": "AEGIS IT RESEARCH GMBH",
+        "short_name": "",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 341775.0,
+        "ec_contribution_eur": 341775.0,
+        "total_cost_eur": 488250.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "893373008",
+        "name": "INNOVATION COMMERCIAL PATHWAYS COMPANY LIMITED BY GUARANTEE",
+        "short_name": "",
+        "country": "IE",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 477125.0,
+        "ec_contribution_eur": 477125.0,
+        "total_cost_eur": 477125.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "894850318",
+        "name": "AXON LOGIC IDIOTIKI KEFALAIOUXIKI ETAIREIA",
+        "short_name": "AXON LOGIC IKE",
+        "country": "EL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 340725.0,
+        "ec_contribution_eur": 340725.0,
+        "total_cost_eur": 486750.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "899132771",
+        "name": "ELLINIKO MESOGEIAKO PANEPISTIMIO",
+        "short_name": "HELLENIC MEDITERRANEAN UNIVERSITY",
+        "country": "EL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 327500.0,
+        "ec_contribution_eur": 327500.0,
+        "total_cost_eur": 327500.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "952628368",
+        "name": "SBA RESEARCH GEMEINNUTZIGE GMBH",
+        "short_name": "SBA",
+        "country": "AT",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 323000.0,
+        "ec_contribution_eur": 323000.0,
+        "total_cost_eur": 323000.0,
+        "organization_url": "https://www.sba-research.org"
+      },
+      {
+        "organisation_id": "897171237",
+        "name": "DIGITAL FOR PLANET-D4P",
+        "short_name": "D4P",
+        "country": "CH",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      }
+    ],
+    "pilot_bucket": "clean_control"
+  },
+  "consensus": {
+    "grant_id": "101168438",
+    "updated_utc": "2026-12-29T14:30:34.324799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

@@ -1,0 +1,191 @@
+{
+  "grant_id": "101310979",
+  "programme": "HORIZON",
+  "acronym": "METAMORPH",
+  "title": "The doctoral network for cell METAbolism and MORPHology interplay in cortical malformation-associated neurodevelopmental disorders",
+  "status": "SIGNED",
+  "start_date": "2027-02-01",
+  "end_date": "2031-01-31",
+  "ec_signature_date": "2026-07-08",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-TMA-MSCA-DN",
+  "topics": "HORIZON-MSCA-2025-DN-01-01",
+  "cordis_url": "https://cordis.europa.eu/project/id/101310979/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "HELSINGIN YLIOPISTO",
+    "country": "FI",
+    "organisation_id": "999994535"
+  },
+  "countries": [
+    "DE",
+    "FI",
+    "FR",
+    "HR",
+    "IT",
+    "UK"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 3855103.56,
+    "total_cost_eur": 0.0,
+    "sum_partner_allocations_eur": 3855103.56,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 12,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 6
+  },
+  "auto_screening": {
+    "flags": [],
+    "notes": [
+      "6 associated partner(s) listed at €0 EU contribution (typically nationally funded)"
+    ]
+  },
+  "partners": [
+    {
+      "organisation_id": "932462747",
+      "name": "UNIVERSITA HUMANITAS",
+      "short_name": "HUMANITAS UNIVERSITY",
+      "country": "IT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 563510.16,
+      "ec_contribution_eur": 563510.16,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.hunimed.eu"
+    },
+    {
+      "organisation_id": "999994535",
+      "name": "HELSINGIN YLIOPISTO",
+      "short_name": "",
+      "country": "FI",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 629049.6,
+      "ec_contribution_eur": 629049.6,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.helsinki.fi/university/"
+    },
+    {
+      "organisation_id": "952799379",
+      "name": "STEMCELL TECHNOLOGIES SARL",
+      "short_name": "",
+      "country": "FR",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999997833",
+      "name": "INSTITUT NATIONAL DE LA SANTE ET DE LA RECHERCHE MEDICALE",
+      "short_name": "INSERM",
+      "country": "FR",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 1258676.64,
+      "ec_contribution_eur": 1258676.64,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.inserm.fr"
+    },
+    {
+      "organisation_id": "879123320",
+      "name": "ASTREMIHA THERAPEUTICS",
+      "short_name": "ASTREMIHA Therapeutics",
+      "country": "FR",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "986084250",
+      "name": "GENOS DOO ZA VJESTACENJE I ANALIZU",
+      "short_name": "GENOS",
+      "country": "HR",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 259812.36,
+      "ec_contribution_eur": 259812.36,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.genos.hr"
+    },
+    {
+      "organisation_id": "940156593",
+      "name": "STEMCELL TECHNOLOGIES UK LTD",
+      "short_name": "STEMCELL TECHNOLOGIES UK LTD",
+      "country": "UK",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "897691060",
+      "name": "UNIVERSITE PARIS CITE",
+      "short_name": "UPCité",
+      "country": "FR",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "975276413",
+      "name": "SVEUCILISTE U ZAGREBU FARMACEUTSKO-BIOKEMIJSKI FAKULTET",
+      "short_name": "UNIVERSITY OF ZAGREB FACULTY OF PHARMACY AND BIOCHEMISTRY",
+      "country": "HR",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "909875521",
+      "name": "SORBONNE UNIVERSITE",
+      "short_name": "",
+      "country": "FR",
+      "role": "associatedPartner",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.sorbonne-universite.fr"
+    },
+    {
+      "organisation_id": "999897729",
+      "name": "TECHNISCHE UNIVERSITAET DRESDEN",
+      "short_name": "TUD",
+      "country": "DE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 580544.64,
+      "ec_contribution_eur": 580544.64,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://tu-dresden.de"
+    },
+    {
+      "organisation_id": "895748732",
+      "name": "FONDAZIONE HUMAN TECHNOPOLE",
+      "short_name": "",
+      "country": "IT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 563510.16,
+      "ec_contribution_eur": 563510.16,
+      "total_cost_eur": 0.0,
+      "organization_url": ""
+    }
+  ],
+  "pilot_bucket": "clean_control"
+}

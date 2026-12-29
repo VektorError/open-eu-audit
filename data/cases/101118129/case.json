@@ -1,0 +1,253 @@
+{
+  "grant_id": "101118129",
+  "programme": "HORIZON",
+  "acronym": "PHOTOSINT",
+  "title": "PHOTOelectrocatalytic systems for Solar fuels energy INTegration into the industry with local resources",
+  "status": "SIGNED",
+  "start_date": "2023-09-01",
+  "end_date": "2027-08-31",
+  "ec_signature_date": "2023-06-20",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-RIA",
+  "topics": "HORIZON-CL5-2022-D3-02-06",
+  "cordis_url": "https://cordis.europa.eu/project/id/101118129/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "IDENER RESEARCH & DEVELOPMENT AIE",
+    "country": "ES",
+    "organisation_id": "901322643"
+  },
+  "countries": [
+    "EE",
+    "EL",
+    "ES",
+    "FR",
+    "IT",
+    "RO",
+    "SE",
+    "SI"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 4993752.5,
+    "total_cost_eur": 4993752.51,
+    "sum_partner_allocations_eur": 4993752.5,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 17,
+    "ended_participations": 2,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [],
+    "notes": [
+      "2 organisation entry marked endOfParticipation=true"
+    ]
+  },
+  "partners": [
+    {
+      "organisation_id": "887279953",
+      "name": "AZOMURES SA",
+      "short_name": "",
+      "country": "RO",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 119375.0,
+      "ec_contribution_eur": 119375.0,
+      "total_cost_eur": 119375.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999548044",
+      "name": "FUNDACIO INSTITUT CATALA D'INVESTIGACIO QUIMICA",
+      "short_name": "ICIQ-CERCA",
+      "country": "ES",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 467812.5,
+      "ec_contribution_eur": 467812.5,
+      "total_cost_eur": 467812.5,
+      "organization_url": "http://www.iciq.es"
+    },
+    {
+      "organisation_id": "883665442",
+      "name": "REDOXME AB",
+      "short_name": "",
+      "country": "SE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 474950.0,
+      "ec_contribution_eur": 474950.0,
+      "total_cost_eur": 474950.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "998081016",
+      "name": "HYSYTECH SRL",
+      "short_name": "HYSYTECH",
+      "country": "IT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 359125.0,
+      "ec_contribution_eur": 359125.0,
+      "total_cost_eur": 359125.0,
+      "organization_url": "https://www.hysytech.com"
+    },
+    {
+      "organisation_id": "998756718",
+      "name": "KEMIJSKI INSTITUT",
+      "short_name": "NATIONAL INSTITUTE OF CHEMISTRY",
+      "country": "SI",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 399066.25,
+      "ec_contribution_eur": 399066.25,
+      "total_cost_eur": 399066.25,
+      "organization_url": "http://www.ki.si"
+    },
+    {
+      "organisation_id": "936881582",
+      "name": "KNEIA SL",
+      "short_name": "",
+      "country": "ES",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 322083.75,
+      "ec_contribution_eur": 322083.75,
+      "total_cost_eur": 322083.75,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999991722",
+      "name": "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS",
+      "short_name": "CSIC",
+      "country": "ES",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 339200.0,
+      "ec_contribution_eur": 339200.0,
+      "total_cost_eur": 339200.0,
+      "organization_url": "http://www.csic.es"
+    },
+    {
+      "organisation_id": "901322643",
+      "name": "IDENER RESEARCH & DEVELOPMENT AIE",
+      "short_name": "",
+      "country": "ES",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 754375.0,
+      "ec_contribution_eur": 754375.0,
+      "total_cost_eur": 754375.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999857280",
+      "name": "EESTI MAAULIKOOL",
+      "short_name": "ESTONIAN UNIVERSITY OF LIFE SCIENCES EMU",
+      "country": "EE",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 128250.0,
+      "ec_contribution_eur": 128250.0,
+      "total_cost_eur": 128250.0,
+      "organization_url": "http://www.emu.ee"
+    },
+    {
+      "organisation_id": "960970465",
+      "name": "TORRECID SA",
+      "short_name": "",
+      "country": "ES",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 229687.5,
+      "ec_contribution_eur": 229687.5,
+      "total_cost_eur": 229687.5,
+      "organization_url": "http://www.torrecid.com"
+    },
+    {
+      "organisation_id": "896379523",
+      "name": "STEKLARNA HRASTNIK DRUZBA ZA PROIZVPROIZVODNJO STEKLENIH IZDELKOV DOO",
+      "short_name": "",
+      "country": "SI",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 424687.5,
+      "ec_contribution_eur": 424687.5,
+      "total_cost_eur": 424687.5,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "897691060",
+      "name": "UNIVERSITE PARIS CITE",
+      "short_name": "UPCité",
+      "country": "FR",
+      "role": "participant",
+      "end_of_participation": true,
+      "net_ec_contribution_eur": 122984.33,
+      "ec_contribution_eur": 122984.33,
+      "total_cost_eur": 122984.33,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "909465405",
+      "name": "MITSIOLIDIS - MITSOPOULOS - BOZATZIDIS TZIAKAS SA",
+      "short_name": "",
+      "country": "EL",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 218000.0,
+      "ec_contribution_eur": 218000.0,
+      "total_cost_eur": 218000.0,
+      "organization_url": ""
+    },
+    {
+      "organisation_id": "999997930",
+      "name": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS",
+      "short_name": "CNRS",
+      "country": "FR",
+      "role": "thirdParty",
+      "end_of_participation": true,
+      "net_ec_contribution_eur": 0.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.cnrs.fr"
+    },
+    {
+      "organisation_id": "999997930",
+      "name": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS",
+      "short_name": "CNRS",
+      "country": "FR",
+      "role": "thirdParty",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 37500.0,
+      "ec_contribution_eur": 0.0,
+      "total_cost_eur": 0.0,
+      "organization_url": "http://www.cnrs.fr"
+    },
+    {
+      "organisation_id": "909875521",
+      "name": "SORBONNE UNIVERSITE",
+      "short_name": "",
+      "country": "FR",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 248530.67,
+      "ec_contribution_eur": 286030.67,
+      "total_cost_eur": 286030.68,
+      "organization_url": "http://www.sorbonne-universite.fr"
+    },
+    {
+      "organisation_id": "998453011",
+      "name": "RINA CONSULTING - CENTRO SVILUPPO MATERIALI SPA",
+      "short_name": "CSM SPA",
+      "country": "IT",
+      "role": "participant",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 348125.0,
+      "ec_contribution_eur": 348125.0,
+      "total_cost_eur": 348125.0,
+      "organization_url": "http://www.c-s-m.it"
+    }
+  ],
+  "pilot_bucket": "clean_control"
+}

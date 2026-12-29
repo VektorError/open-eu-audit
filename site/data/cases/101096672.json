@@ -1,0 +1,294 @@
+{
+  "case": {
+    "grant_id": "101096672",
+    "programme": "HORIZON",
+    "acronym": "2LIPP",
+    "title": "2nd Life for Power Plants",
+    "status": "TERMINATED",
+    "start_date": "2023-01-01",
+    "end_date": "2027-09-30",
+    "ec_signature_date": "2022-12-13",
+    "framework_programme": "HORIZON",
+    "funding_scheme": "HORIZON-IA",
+    "topics": "HORIZON-CL5-2022-D3-01-11",
+    "cordis_url": "https://cordis.europa.eu/project/id/101096672/en",
+    "snapshot_date": "2026-12-29",
+    "coordinator": {
+      "name": "ENERGY CLUSTER DENMARK",
+      "country": "DK",
+      "organisation_id": "893465449"
+    },
+    "countries": [
+      "BE",
+      "DE",
+      "DK",
+      "NL",
+      "PL",
+      "SE"
+    ],
+    "financials": {
+      "eu_grant_ceiling_eur": 7984492.5,
+      "total_cost_eur": 11681389.1,
+      "sum_partner_allocations_eur": 7984492.5,
+      "allocation_gap_eur": 0.0,
+      "allocation_gap_pct": 0.0,
+      "partner_row_count": 17,
+      "ended_participations": 1,
+      "zero_eu_associated_partners": 2
+    },
+    "auto_screening": {
+      "flags": [
+        "terminated"
+      ],
+      "notes": [
+        "2 associated partner(s) listed at €0 EU contribution (typically nationally funded)",
+        "1 organisation entry marked endOfParticipation=true"
+      ]
+    },
+    "partners": [
+      {
+        "organisation_id": "882232752",
+        "name": "ENERGY DIRECTOR AB",
+        "short_name": "",
+        "country": "SE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 593730.0,
+        "ec_contribution_eur": 593730.0,
+        "total_cost_eur": 1032573.8,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "974542317",
+        "name": "ERNST-ABBE-HOCHSCHULE JENA",
+        "short_name": "EAH JENA",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 44250.0,
+        "ec_contribution_eur": 44250.0,
+        "total_cost_eur": 44250.0,
+        "organization_url": "http://www.eah-jena.de"
+      },
+      {
+        "organisation_id": "904023220",
+        "name": "QUINTEQ ENERGY B.V.",
+        "short_name": "",
+        "country": "NL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 1055053.0,
+        "ec_contribution_eur": 1055053.0,
+        "total_cost_eur": 1834875.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999984059",
+        "name": "FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWANDTEN FORSCHUNG EV",
+        "short_name": "Fraunhofer",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 240375.0,
+        "ec_contribution_eur": 240375.0,
+        "total_cost_eur": 240375.0,
+        "organization_url": "https://www.fraunhofer.de"
+      },
+      {
+        "organisation_id": "999460356",
+        "name": "TEKNOLOGISK INSTITUT",
+        "short_name": "DANISH TECHNOLOGICAL INSTITUTE",
+        "country": "DK",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 660287.5,
+        "ec_contribution_eur": 660287.5,
+        "total_cost_eur": 660287.5,
+        "organization_url": "http://www.teknologisk.dk"
+      },
+      {
+        "organisation_id": "886708235",
+        "name": "PLS-ENERGY SYSTEMS I HESTRA AB",
+        "short_name": "",
+        "country": "SE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 519227.0,
+        "ec_contribution_eur": 519227.0,
+        "total_cost_eur": 903003.75,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "886651393",
+        "name": "HYME STORAGE APS",
+        "short_name": "",
+        "country": "DK",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 1792188.0,
+        "ec_contribution_eur": 1792188.0,
+        "total_cost_eur": 2785495.74,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "898174508",
+        "name": "WOJEWODZTWO POMORSKIE",
+        "short_name": "POMORSKIE VOIVODESHIP",
+        "country": "PL",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "893465449",
+        "name": "ENERGY CLUSTER DENMARK",
+        "short_name": "",
+        "country": "DK",
+        "role": "coordinator",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 460193.12,
+        "ec_contribution_eur": 460193.12,
+        "total_cost_eur": 460193.13,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "989884031",
+        "name": "EUROHEAT & POWER",
+        "short_name": "EHP",
+        "country": "BE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 54525.0,
+        "ec_contribution_eur": 54525.0,
+        "total_cost_eur": 54525.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999990655",
+        "name": "DANMARKS TEKNISKE UNIVERSITET",
+        "short_name": "TECHNICAL UNIVERSITY OF DENMARK DTU",
+        "country": "DK",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 631250.0,
+        "ec_contribution_eur": 631250.0,
+        "total_cost_eur": 631250.0,
+        "organization_url": "http://www.dtu.dk"
+      },
+      {
+        "organisation_id": "895220955",
+        "name": "BORNHOLMS EL PRODUKTION AS",
+        "short_name": "Bornholms El-Produktion A/S",
+        "country": "DK",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 1379308.0,
+        "ec_contribution_eur": 1379308.0,
+        "total_cost_eur": 2398796.25,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "886685052",
+        "name": "PINI SVERIGE AB",
+        "short_name": "PINI SVERIGE AB",
+        "country": "SE",
+        "role": "participant",
+        "end_of_participation": true,
+        "net_ec_contribution_eur": 51596.88,
+        "ec_contribution_eur": 51596.88,
+        "total_cost_eur": 89732.68,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999518750",
+        "name": "VGBE ENERGY EV",
+        "short_name": "",
+        "country": "DE",
+        "role": "associatedPartner",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 0.0,
+        "ec_contribution_eur": 0.0,
+        "total_cost_eur": 0.0,
+        "organization_url": "http://www.vgb.org"
+      },
+      {
+        "organisation_id": "886342448",
+        "name": "NETZGESELLSCHAFT EISENBERG MBH",
+        "short_name": "",
+        "country": "DE",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 30763.0,
+        "ec_contribution_eur": 30763.0,
+        "total_cost_eur": 53500.0,
+        "organization_url": ""
+      },
+      {
+        "organisation_id": "999588784",
+        "name": "POLITECHNIKA GDANSKA",
+        "short_name": "GDANSK UNIVERSITY OF TECHNOLOGY",
+        "country": "PL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 443625.0,
+        "ec_contribution_eur": 443625.0,
+        "total_cost_eur": 443625.0,
+        "organization_url": "http://www.pg.gda.pl"
+      },
+      {
+        "organisation_id": "886620159",
+        "name": "MIEJSKIE PRZEDSIEBIORSTWO CIEPLOWNICZO-KOMUNALNE KOKSIK  - SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA",
+        "short_name": "",
+        "country": "PL",
+        "role": "participant",
+        "end_of_participation": false,
+        "net_ec_contribution_eur": 28121.0,
+        "ec_contribution_eur": 28121.0,
+        "total_cost_eur": 48906.25,
+        "organization_url": ""
+      }
+    ],
+    "pilot_bucket": "terminated"
+  },
+  "consensus": {
+    "grant_id": "101096672",
+    "updated_utc": "2026-12-29T14:30:34.287799Z",
+    "traffic_light": "gray",
+    "consensus_level": "needs_checks",
+    "label": "Needs Checks",
+    "reason": "No AI scorecards submitted yet.",
+    "leading_status": null,
+    "top_category": null,
+    "total_audits": 0,
+    "unique_contributors": 0,
+    "unique_ai_brands": 0,
+    "ai_brands_used": [],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0
+  },
+  "audits": [],
+  "replies": []
+}

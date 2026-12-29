@@ -1,0 +1,54 @@
+{
+  "grant_id": "101043957",
+  "programme": "HORIZON",
+  "acronym": "TuneInt2Quantum",
+  "title": "Tunable Interactions in 2-dimensional Materials for Quantum Matter and Light",
+  "status": "TERMINATED",
+  "start_date": "2023-11-01",
+  "end_date": "2028-10-31",
+  "ec_signature_date": "2022-12-20",
+  "framework_programme": "HORIZON",
+  "funding_scheme": "HORIZON-ERC",
+  "topics": "ERC-2021-COG",
+  "cordis_url": "https://cordis.europa.eu/project/id/101043957/en",
+  "snapshot_date": "2026-12-29",
+  "coordinator": {
+    "name": "MAX-PLANCK-GESELLSCHAFT ZUR FORDERUNG DER WISSENSCHAFTEN EV",
+    "country": "DE",
+    "organisation_id": "999990267"
+  },
+  "countries": [
+    "DE"
+  ],
+  "financials": {
+    "eu_grant_ceiling_eur": 2597500.0,
+    "total_cost_eur": 2597500.0,
+    "sum_partner_allocations_eur": 2597500.0,
+    "allocation_gap_eur": 0.0,
+    "allocation_gap_pct": 0.0,
+    "partner_row_count": 1,
+    "ended_participations": 0,
+    "zero_eu_associated_partners": 0
+  },
+  "auto_screening": {
+    "flags": [
+      "terminated"
+    ],
+    "notes": []
+  },
+  "partners": [
+    {
+      "organisation_id": "999990267",
+      "name": "MAX-PLANCK-GESELLSCHAFT ZUR FORDERUNG DER WISSENSCHAFTEN EV",
+      "short_name": "MPG",
+      "country": "DE",
+      "role": "coordinator",
+      "end_of_participation": false,
+      "net_ec_contribution_eur": 2597500.0,
+      "ec_contribution_eur": 2597500.0,
+      "total_cost_eur": 2597500.0,
+      "organization_url": "http://www.mpg.de"
+    }
+  ],
+  "pilot_bucket": "terminated"
+}
