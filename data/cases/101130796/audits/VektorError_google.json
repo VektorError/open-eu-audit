@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101130796",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:17:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 148488.0,
+    "sum_partner_allocations_eur": 148488.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101130796 (CaMeRoofs — The Canopy of Heaven under a Microscope: Cataloguing Medieval Roofs (CaMeRoofs). Italy: the roofs of churches in the Veneto hinterland between the 5th and 15th centuries, coordinated by UNIVERSITY OF CYPRUS, scheduled 2023-11-01 to 2025-10-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€148,488.00) and the sum of allocations across all 1 listed partner row(s) (€148,488.00, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 21 September 2023. No CORDIS Periodic Report or public termination notice is published explaining why the grant ended early. Crucially, €148,488.00 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 21 September 2023 for grant 101130796 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying the Canopy of Heaven under a Microscope: Cataloguing Medieval Roofs (CaMeRoofs). Italy: the roofs of churches in the Veneto hinterland between the 5th and 15th centuries.",
+    "whats_the_issue": "The sole beneficiary matches the €148,488 EU ceiling to the cent, but the grant was officially terminated early on 21 September 2023.",
+    "why_might_that_happen": "Official EU records confirm the early termination date, but no public report or legal notice states why the grant stopped or how much of the maximum ceiling was actually spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101130796/en",
+      "title": "CORDIS Official Project Fact Sheet — CaMeRoofs (101130796)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
