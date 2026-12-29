@@ -1,0 +1,107 @@
+{
+  "grant_id": "101105874",
+  "consensus": {
+    "grant_id": "101105874",
+    "updated_utc": "2026-12-29T22:10:28.400704Z",
+    "traffic_light": "blue",
+    "consensus_level": "in_progress",
+    "label": "In Progress (1 AI check)",
+    "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+    "leading_status": "unexplained_anomaly",
+    "top_category": "unexplained_termination",
+    "total_audits": 1,
+    "unique_contributors": 1,
+    "unique_ai_brands": 1,
+    "ai_brands_used": [
+      "google"
+    ],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 1,
+        "unique_contributors": 1,
+        "unique_ai_brands": 1
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0,
+    "auto_plain_english": {
+      "source": "auto_from_eu_data",
+      "topic": "Science & Society",
+      "what_is_this": "Emotional modelling to enhance learning in games",
+      "who_got_the_money": "Up to €250k promised across 3 organisation(s) in 2 country/countries, led by TAMPEREEN KORKEAKOULUSAATIO SR (Finland).",
+      "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €250k).",
+      "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    },
+    "ai_plain_english": {
+      "source": "ai_scorecard",
+      "contributor": "VektorError",
+      "ai_brand": "google",
+      "ai_model": "Gemini Pro",
+      "status": "unexplained_anomaly",
+      "what_is_this": "A European postdoctoral research fellowship studying emotional modelling to enhance learning in games.",
+      "whats_the_issue": "All 3 partner allocations match the €249,618 EU ceiling to the cent, but the grant was officially terminated early on 31 December 2024.",
+      "why_might_that_happen": "Official EU records confirm the early termination date and partial progress summary, but do not publish the specific reason the grant ended or the final cash amount paid."
+    },
+    "disputed_plain_english": null
+  },
+  "audits": [
+    {
+      "schema_version": "1.0",
+      "grant_id": "101105874",
+      "programme": "HORIZON",
+      "snapshot_date": "2026-12-29",
+      "submitted_at": "2026-12-29T22:09:55Z",
+      "contributor": {
+        "github_handle": "VektorError",
+        "submission_method": "manual_pr"
+      },
+      "ai": {
+        "brand": "google",
+        "model": "Gemini Pro",
+        "prompt_version": "1.0"
+      },
+      "math_check": {
+        "eu_grant_ceiling_eur": 249618.0,
+        "sum_partner_allocations_eur": 249618.0,
+        "allocation_gap_eur": 0.0,
+        "partner_row_count": 3,
+        "verdict": "reproduced"
+      },
+      "assessment": {
+        "status": "unexplained_anomaly",
+        "category": "unexplained_termination",
+        "confidence": "high",
+        "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101105874 (AMELIA — Emotional modelling to enhance learning in games, coordinated by TAMPEREEN KORKEAKOULUSAATIO SR, scheduled 2023-09-01 to 2026-02-28) reproduce an exact arithmetic match between the maximum EU grant ceiling (€249,618.00) and the sum of allocations across all 3 listed partner row(s) (€249,618.00, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 31 December 2024. A CORDIS Periodic Report summarizes partial scientific work performed before closure, but does not state why the grant terminated early. Partner metadata also notes 2 Associated Partner row(s) at €0 EU contribution. Crucially, €249,618.00 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+        "limitations": "CORDIS confirms termination on 31 December 2024 for grant 101105874 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+      },
+      "plain_english": {
+        "what_is_this": "A European postdoctoral research fellowship studying emotional modelling to enhance learning in games.",
+        "whats_the_issue": "All 3 partner allocations match the €249,618 EU ceiling to the cent, but the grant was officially terminated early on 31 December 2024.",
+        "why_might_that_happen": "Official EU records confirm the early termination date and partial progress summary, but do not publish the specific reason the grant ended or the final cash amount paid."
+      },
+      "sources": [
+        {
+          "url": "https://cordis.europa.eu/project/id/101105874/en",
+          "title": "CORDIS Official Project Fact Sheet — AMELIA (101105874)",
+          "source_type": "official_eu",
+          "accessed_date": "2026-12-29"
+        }
+      ]
+    }
+  ],
+  "replies": [],
+  "source_incidents": []
+}

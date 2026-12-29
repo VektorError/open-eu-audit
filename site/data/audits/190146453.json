@@ -1,0 +1,107 @@
+{
+  "grant_id": "190146453",
+  "consensus": {
+    "grant_id": "190146453",
+    "updated_utc": "2026-12-29T22:10:28.417663Z",
+    "traffic_light": "blue",
+    "consensus_level": "in_progress",
+    "label": "In Progress (1 AI check)",
+    "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+    "leading_status": "unexplained_anomaly",
+    "top_category": "unexplained_termination",
+    "total_audits": 1,
+    "unique_contributors": 1,
+    "unique_ai_brands": 1,
+    "ai_brands_used": [
+      "google"
+    ],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 1,
+        "unique_contributors": 1,
+        "unique_ai_brands": 1
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0,
+    "auto_plain_english": {
+      "source": "auto_from_eu_data",
+      "topic": "Clean Energy",
+      "what_is_this": "Scaling Minima ultra-low energy computing technology to make intelligent wireless devices energy efficient",
+      "who_got_the_money": "Up to €2.45M promised across 1 organisation(s) in 1 country/countries, led by MINIMA PROCESSOR OY (Finland).",
+      "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €2.45M).",
+      "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    },
+    "ai_plain_english": {
+      "source": "ai_scorecard",
+      "contributor": "VektorError",
+      "ai_brand": "google",
+      "ai_model": "Gemini Pro",
+      "status": "unexplained_anomaly",
+      "what_is_this": "A deep-tech company innovation project developing scaling Minima ultra-low energy computing technology to make intelligent wireless devices energy efficient.",
+      "whats_the_issue": "The sole beneficiary matches the €2.45 million EU ceiling to the cent, but the grant was officially terminated early on 20 July 2022.",
+      "why_might_that_happen": "Official EU records confirm the early termination date and partial progress summary, but do not publish the specific reason the grant ended or the final cash amount paid."
+    },
+    "disputed_plain_english": null
+  },
+  "audits": [
+    {
+      "schema_version": "1.0",
+      "grant_id": "190146453",
+      "programme": "HORIZON",
+      "snapshot_date": "2026-12-29",
+      "submitted_at": "2026-12-29T22:07:04Z",
+      "contributor": {
+        "github_handle": "VektorError",
+        "submission_method": "manual_pr"
+      },
+      "ai": {
+        "brand": "google",
+        "model": "Gemini Pro",
+        "prompt_version": "1.0"
+      },
+      "math_check": {
+        "eu_grant_ceiling_eur": 2448250.0,
+        "sum_partner_allocations_eur": 2448250.0,
+        "allocation_gap_eur": 0.0,
+        "partner_row_count": 1,
+        "verdict": "reproduced"
+      },
+      "assessment": {
+        "status": "unexplained_anomaly",
+        "category": "unexplained_termination",
+        "confidence": "high",
+        "summary": "Official EU CORDIS records for Horizon Europe HORIZON-EIC-ACC-BF grant 190146453 (MINIMA EDA — Scaling Minima ultra-low energy computing technology to make intelligent wireless devices energy efficient, coordinated by MINIMA PROCESSOR OY, scheduled 2022-01-01 to 2023-12-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€2,448,250.00) and the sum of allocations across all 1 listed partner row(s) (€2,448,250.00, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 20 July 2022. A CORDIS Periodic Report summarizes partial scientific work performed before closure, but does not state why the grant terminated early. Crucially, €2,448,250.00 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+        "limitations": "CORDIS confirms termination on 20 July 2022 for grant 190146453 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+      },
+      "plain_english": {
+        "what_is_this": "A deep-tech company innovation project developing scaling Minima ultra-low energy computing technology to make intelligent wireless devices energy efficient.",
+        "whats_the_issue": "The sole beneficiary matches the €2.45 million EU ceiling to the cent, but the grant was officially terminated early on 20 July 2022.",
+        "why_might_that_happen": "Official EU records confirm the early termination date and partial progress summary, but do not publish the specific reason the grant ended or the final cash amount paid."
+      },
+      "sources": [
+        {
+          "url": "https://cordis.europa.eu/project/id/190146453/en",
+          "title": "CORDIS Official Project Fact Sheet — MINIMA EDA (190146453)",
+          "source_type": "official_eu",
+          "accessed_date": "2026-12-29"
+        }
+      ]
+    }
+  ],
+  "replies": [],
+  "source_incidents": []
+}
