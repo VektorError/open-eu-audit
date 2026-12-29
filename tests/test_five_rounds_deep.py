@@ -378,7 +378,7 @@ class TestRound4WorkflowsAndIntakeEdgeCases(unittest.TestCase):
         self.assertIn("group: open-eu-audit-main-writer", rebuild)
         self.assertIn("github.event.issue.state == 'open'", intake)
         self.assertIn("data/source_health_log.json", intake)
-        self.assertIn("--diff-filter=D", bouncer)
+        self.assertIn('status")=="removed"', bouncer)
 
     def test_r4_multi_fenced_blocks_and_case_insensitive_duplicate_handle(self) -> None:
         c1 = build_valid_scorecard_for_grant(

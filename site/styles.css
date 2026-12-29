@@ -912,6 +912,76 @@ html { scroll-behavior: smooth; }
   color: var(--muted);
 }
 
+.how-steps-box {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 15px 16px;
+  margin-bottom: 18px;
+}
+.how-steps-box h3 { margin: 0 0 12px; font-size: 15px; color: var(--navy); }
+.how-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+@media (max-width: 900px) { .how-steps-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .how-steps-grid { grid-template-columns: 1fr; } }
+.how-step {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 13px;
+}
+.step-num {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.batch-picker-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+.batch-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--navy);
+}
+.batch-pills {
+  display: inline-flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.batch-pill {
+  border: 1px solid var(--gray-border);
+  background: #fff;
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.batch-pill:hover { border-color: var(--navy); }
+.batch-pill.active {
+  background: var(--navy);
+  color: #fff;
+  border-color: var(--navy);
+}
+
 .site-footer { border-top: 1px solid var(--border); background: var(--surface); padding: 16px 0; font-size: 13px; color: var(--muted); }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
 .footer-right { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
@@ -998,6 +1068,7 @@ html[data-theme="dark"] .pagination-bar,
 html[data-theme="dark"] .info-box,
 html[data-theme="dark"] .story-card,
 html[data-theme="dark"] .about-card,
+html[data-theme="dark"] .how-steps-box,
 html[data-theme="dark"] .guide-card,
 html[data-theme="dark"] .org-kpi,
 html[data-theme="dark"] .yearly-chart-box,
@@ -1054,6 +1125,9 @@ html[data-theme="dark"] .badge-topic,
 html[data-theme="dark"] .tag-normal { background: #102a43; color: #7dd3fc; border-color: #1e4e79; }
 html[data-theme="dark"] .badge-flag { background: #1e1b4b; color: #c7d2fe; border-color: #3730a3; }
 html[data-theme="dark"] .badge-ai { background: #064e3b; color: #6ee7b7; border-color: #065f46; }
+html[data-theme="dark"] .step-num { background: #2563eb; color: #fff; }
+html[data-theme="dark"] .batch-pill { background: #132034; color: #e2e8f0; border-color: var(--border); }
+html[data-theme="dark"] .batch-pill.active { background: #2563eb; border-color: #2563eb; color: #fff; }
 html[data-theme="dark"] .table-finding { background: #0d2b2a; color: #99f6e4; border-left-color: #2dd4bf; }
 html[data-theme="dark"] .tag-flag { background: #451a03; color: #fcd34d; }
 html[data-theme="dark"] .cofund-bar { background: #334155; }

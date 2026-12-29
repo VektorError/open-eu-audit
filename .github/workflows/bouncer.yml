@@ -13,10 +13,10 @@ jobs:
   bouncer:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout PR branch
+      - name: Checkout PR branch (shallow for fast startup)
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: 1
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -26,17 +26,18 @@ jobs:
       - name: Verify PR only adds/updates scorecard files under data/cases/*/audits/
         id: changed
         env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
-          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
-          DELETED=$(git diff --name-only --diff-filter=D "$BASE_SHA" "$HEAD_SHA")
+          PR_FILES_JSON=$(gh api --paginate --slurp "repos/${{ github.repository }}/pulls/${PR_NUMBER}/files?per_page=100")
+          DELETED=$(printf '%s' "$PR_FILES_JSON" | python3 -c 'import json,sys; pages=json.load(sys.stdin); files=[f for p in pages for f in p]; print("\n".join(f["filename"] for f in files if f.get("status")=="removed"))')
           if [ -n "$DELETED" ]; then
             echo "::error::Deleting existing files is not allowed in automated scorecard PRs:"
             echo "$DELETED"
             exit 1
           fi
 
-          CHANGED_FILES=$(git diff --name-only --diff-filter=ACMR "$BASE_SHA" "$HEAD_SHA")
+          CHANGED_FILES=$(printf '%s' "$PR_FILES_JSON" | python3 -c 'import json,sys; pages=json.load(sys.stdin); files=[f for p in pages for f in p]; print("\n".join(f["filename"] for f in files if f.get("status")!="removed"))')
           echo "Changed files:"
           echo "$CHANGED_FILES"
           SCORE_FILES=()

@@ -15,6 +15,7 @@ Zero external dependencies (Python 3 standard library only).
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import json
 import math
 import os
@@ -252,6 +253,8 @@ def validate_scorecard_file(
     link_timeout_seconds: int = DEFAULT_LINK_TIMEOUT_SECONDS,
     link_retries: int = DEFAULT_LINK_RETRIES,
     health_log_path: Path | None = SOURCE_HEALTH_LOG_PATH,
+    url_cache: dict[str, tuple[bool, str, int]] | None = None,
+    account_age_cache: dict[str, tuple[bool, str]] | None = None,
 ) -> list[str]:
     errors: list[str] = []
     scorecard_path = scorecard_path.resolve()
@@ -347,7 +350,13 @@ def validate_scorecard_file(
                 continue
 
     if min_account_age_days > 0 and not skip_network and isinstance(handle, str) and HANDLE_RE.match(handle):
-        ok_age, msg_age = check_github_account_age(handle, min_account_age_days)
+        age_key = f"{handle.lower()}:{min_account_age_days}"
+        if account_age_cache is not None and age_key in account_age_cache:
+            ok_age, msg_age = account_age_cache[age_key]
+        else:
+            ok_age, msg_age = check_github_account_age(handle, min_account_age_days)
+            if account_age_cache is not None:
+                account_age_cache[age_key] = (ok_age, msg_age)
         if not ok_age:
             errors.append(msg_age)
 
@@ -530,9 +539,14 @@ def validate_scorecard_file(
                     has_official_eu = True
 
             if not skip_network and url.startswith("https://") and not any(ch.isspace() for ch in url):
-                ok_url, msg_url, attempts_made = check_url_live(
-                    url, timeout=link_timeout_seconds, retries=link_retries
-                )
+                if url_cache is not None and url in url_cache:
+                    ok_url, msg_url, attempts_made = url_cache[url]
+                else:
+                    ok_url, msg_url, attempts_made = check_url_live(
+                        url, timeout=link_timeout_seconds, retries=link_retries
+                    )
+                    if url_cache is not None:
+                        url_cache[url] = (ok_url, msg_url, attempts_made)
                 if not ok_url:
                     if health_log_path is not None:
                         record_source_incident(
@@ -572,6 +586,40 @@ def main() -> int:
         print("No scorecard files found to validate.")
         return 0
 
+    # Pre-check all unique https:// source URLs across the entire batch in parallel (12 concurrent workers)
+    # so large 50–100 scorecard PRs validate in seconds instead of waiting one URL at a time.
+    url_cache: dict[str, tuple[bool, str, int]] = {}
+    account_age_cache: dict[str, tuple[bool, str]] = {}
+    if not args.skip_network:
+        unique_urls: list[str] = []
+        seen_urls: set[str] = set()
+        for path in targets:
+            try:
+                raw = json.loads(path.read_text(encoding="utf-8"))
+                if isinstance(raw, dict) and isinstance(raw.get("sources"), list):
+                    for src in raw["sources"]:
+                        if isinstance(src, dict) and isinstance(src.get("url"), str):
+                            u = src["url"].strip()
+                            if u.startswith("https://") and not any(ch.isspace() for ch in u) and u not in seen_urls:
+                                seen_urls.add(u)
+                                unique_urls.append(u)
+            except Exception:
+                continue
+        if len(unique_urls) > 1:
+            workers = min(12, len(unique_urls))
+            print(f"Checking {len(unique_urls)} unique source URL(s) in parallel ({workers} workers)...")
+            with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
+                future_map = {
+                    pool.submit(check_url_live, u, args.link_timeout, DEFAULT_LINK_RETRIES): u
+                    for u in unique_urls
+                }
+                for fut in concurrent.futures.as_completed(future_map):
+                    u = future_map[fut]
+                    try:
+                        url_cache[u] = fut.result()
+                    except Exception as exc:
+                        url_cache[u] = (False, str(exc), 1)
+
     failed = 0
     for path in targets:
         errs = validate_scorecard_file(
@@ -581,6 +629,8 @@ def main() -> int:
             min_account_age_days=args.min_account_age,
             link_timeout_seconds=args.link_timeout,
             health_log_path=None if args.no_health_log else SOURCE_HEALTH_LOG_PATH,
+            url_cache=url_cache,
+            account_age_cache=account_age_cache,
         )
         if errs:
             failed += 1

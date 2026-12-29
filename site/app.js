@@ -1408,14 +1408,37 @@
     const aboutAiBtn = el("btn-about-ai");
     if (aboutAiBtn) aboutAiBtn.addEventListener("click", () => el("ai-modal").classList.remove("hidden"));
 
-    // 1-click Copy Agent Instruction
+    // 1-click Copy Agent Instruction + Batch Size Selector (20 / 50 / 100)
     const copyAgentBtn = el("btn-copy-agent-cmd");
+    const agentCodeEl = el("agent-instruction-text")?.querySelector("code");
+    let selectedBatchSize = 50;
+    function updateAgentInstruction() {
+      if (!agentCodeEl) return;
+      agentCodeEl.textContent =
+        `Open https://github.com/VektorError/open-eu-audit and read AGENTS.md.\n` +
+        `Pick ${selectedBatchSize} unchecked or disputed EU grants, verify their numbers against official public sources, translate them into Plain English, and submit all ${selectedBatchSize} verified scorecards together in a single Pull Request.`;
+      if (copyAgentBtn) copyAgentBtn.textContent = "Copy Agent Instruction";
+    }
+    document.querySelectorAll(".batch-pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".batch-pill").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        selectedBatchSize = Number(btn.dataset.batch) || 50;
+        updateAgentInstruction();
+      });
+    });
+    const linkAiToAbout = el("link-ai-to-about");
+    if (linkAiToAbout) {
+      linkAiToAbout.addEventListener("click", () => {
+        el("ai-modal").classList.add("hidden");
+      });
+    }
     if (copyAgentBtn) {
       copyAgentBtn.addEventListener("click", async () => {
         const txt = el("agent-instruction-text").textContent.trim();
         try {
           await navigator.clipboard.writeText(txt);
-          copyAgentBtn.textContent = "Copied! Paste into any AI agent";
+          copyAgentBtn.textContent = `Copied (${selectedBatchSize}-grant batch)! Paste into any AI agent`;
         } catch {
           window.prompt("Copy this instruction:", txt);
         }

@@ -16,10 +16,6 @@ on:
     types: [completed]
   workflow_dispatch:
 
-concurrency:
-  group: open-eu-audit-main-writer
-  cancel-in-progress: false
-
 permissions:
   contents: write
   pages: write
@@ -28,6 +24,9 @@ permissions:
 jobs:
   rebuild:
     runs-on: ubuntu-latest
+    concurrency:
+      group: open-eu-audit-main-writer
+      cancel-in-progress: false
     # For workflow_run, only run when the Bouncer actually succeeded
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     outputs:
@@ -77,6 +76,9 @@ jobs:
   deploy-pages:
     needs: rebuild
     if: needs.rebuild.outputs.pages_enabled == 'true'
+    concurrency:
+      group: open-eu-audit-pages-deploy
+      cancel-in-progress: true
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

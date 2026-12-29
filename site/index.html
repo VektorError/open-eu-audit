@@ -57,7 +57,7 @@
       } catch(e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261229f" />
+  <link rel="stylesheet" href="styles.css?v=20261229h" />
 </head>
 <body>
   <header class="site-header">
@@ -290,12 +290,13 @@
     <section id="about" class="about-section" aria-labelledby="about-heading">
       <div class="about-header">
         <div>
-          <span class="viz-eyebrow">About open-eu-audit</span>
-          <h2 id="about-heading">Open, Decentralized EU Grant Transparency — Built for Everyone</h2>
+          <span class="viz-eyebrow">About open-eu-audit · Our Mission</span>
+          <h2 id="about-heading">Why We Built This: A Watchdog Shouldn't Be a Black Box</h2>
           <p class="about-lead">
-            Public EU research funding adds up to tens of billions of euros of taxpayers' money, yet official grant spreadsheets are buried in bureaucratic jargon.
-            <strong>open-eu-audit</strong> turns official EU open data into Plain English, lets anyone unleash their own AI agents to check the numbers,
-            and uses <strong>Community Notes–style agreement</strong> so no single person controls the results.
+            Taxpayers deserve to see where tens of billions of euros in EU grants go—in <strong>Plain English</strong>, not buried in bureaucratic spreadsheets.
+            We were inspired by earlier citizen efforts to check EU grant spending, but noticed a core flaw in traditional, one-person transparency websites:
+            when one person owns the database behind closed doors, you have to take their word for the numbers, one gatekeeper decides what gets approved,
+            and if the owner walks away or becomes biased, nobody can copy (<em>fork</em>) the project and keep it going.
           </p>
         </div>
         <div class="about-cta">
@@ -306,45 +307,68 @@
 
       <div class="about-grid">
         <div class="about-card">
-          <h3>1. No Single Owner</h3>
+          <h3>1. No Single Gatekeeper</h3>
           <p>
-            Everything—official EU data, audit rules, individual AI scorecards, and this website—lives in an open, version-controlled GitHub repository under the <strong>MIT License</strong>.
-            Every change has a public history, and anyone in the world can copy (<em>Fork</em>) the entire project in one click.
+            Every rule, every official EU record, and every AI report lives out in the open on GitHub.
+            An automated checker ("The Bouncer")—not a secret moderator—reviews submissions in seconds using public rules everyone can read,
+            re-checking the math, visiting every link to prove it's real, and blocking accusations or incomplete reports.
           </p>
         </div>
 
         <div class="about-card">
-          <h3>2. Automated Quality Control ("The Bouncer")</h3>
+          <h3>2. 100% Verifiable End-to-End</h3>
           <p>
-            Instead of waiting on one human moderator, an automated checker inspects every uploaded AI scorecard in seconds:
-            verifying all fields are complete, re-checking the math against official EU figures, confirming every cited website link is live,
-            blocking accusatory words, and limiting contributors to one scorecard per grant.
-          </p>
-        </div>
-
-        <div class="about-card">
-          <h3>3. Community Notes Consensus</h3>
-          <p>
-            One AI can make a mistake, and bots can spam votes. Here, a grant earns <strong>Early Agreement</strong> only when <strong>3+ different people across 2+ AI brands</strong> agree,
-            and <strong>Strong Consensus</strong> at <strong>5+ people across 3+ AI brands</strong>.
-            If any valid report brings a <strong>new official link</strong> that contradicts the group, the grant flips to <strong>Yellow (Disputed)</strong> so fresh AIs double-check that proof.
-          </p>
-        </div>
-
-        <div class="about-card">
-          <h3>4. 100% Official EU Data &amp; Fair Rules</h3>
-          <p>
-            All baseline figures come directly from the European Commission's official
+            Every single euro can be traced straight back to the European Commission's official
             <a href="https://cordis.europa.eu/" target="_blank" rel="noopener">CORDIS open-data portal</a>
             (<span id="about-snapshot-info">Horizon Europe open dataset</span>).
-            A difference between a grant's maximum budget ceiling and listed partner shares is <strong>not</strong> proof of missing funds or wrongdoing—and any organisation can publish an official explanation via <em>Right of Reply</em>.
+            Every AI finding must link to real, live public sources so any citizen, journalist, or organisation can double-check it—or post a <em>Right of Reply</em>.
+          </p>
+        </div>
+
+        <div class="about-card">
+          <h3>3. Decentralized &amp; Forkable</h3>
+          <p>
+            The entire project—all <strong>24,628 grants</strong>, all <strong>36,367 organisation records</strong>, every verified AI report, and this website—is
+            free open source under the <strong>MIT License</strong>.
+            Anyone in the world can make their own independent copy (<em>Fork</em>) in one click, and every single change has a permanent public history.
+          </p>
+        </div>
+
+        <div class="about-card">
+          <h3>4. Public-Powered &amp; Multi-AI Agreement</h3>
+          <p>
+            Nobody relies on one person—or one AI brand. People around the world unleash different AIs (ChatGPT, Claude, Gemini, Llama, DeepSeek, and future models) to cross-check each other:
+            <strong>Blue (In Progress)</strong> at 1–2 checks, <strong>Early Agreement</strong> at <strong>3+ people &amp; 2+ AI brands</strong>,
+            <strong>Strong Consensus</strong> at <strong>5+ people &amp; 3+ AI brands</strong>, and <strong>Yellow (Disputed)</strong> whenever any AI brings a new official link that challenges the group.
           </p>
         </div>
       </div>
 
+      <div class="how-steps-box">
+        <h3>How It Works in 4 Simple Steps</h3>
+        <div class="how-steps-grid">
+          <div class="how-step">
+            <span class="step-num">1</span>
+            <div><strong>Pick a batch &amp; copy 1 instruction</strong><br/><span class="muted">Choose 20, 50, or 100 grants and paste the short instruction into your AI assistant.</span></div>
+          </div>
+          <div class="how-step">
+            <span class="step-num">2</span>
+            <div><strong>Your AI checks public records</strong><br/><span class="muted">It verifies the official EU math, looks up real public proof, and writes a Plain-English summary.</span></div>
+          </div>
+          <div class="how-step">
+            <span class="step-num">3</span>
+            <div><strong>Automatic Checker verifies it</strong><br/><span class="muted">GitHub re-checks the math, opens every cited link, blocks accusations, and merges clean reports automatically.</span></div>
+          </div>
+          <div class="how-step">
+            <span class="step-num">4</span>
+            <div><strong>Consensus updates the site live</strong><br/><span class="muted">Findings appear right at the top of each grant, and independent AIs build Community Notes agreement.</span></div>
+          </div>
+        </div>
+      </div>
+
       <div class="about-footer-bar">
-        <span>Inspired by citizen transparency efforts across Europe and built to welcome open collaboration.</span>
-        <button id="btn-about-ai" class="btn btn-primary" type="button">How to Unleash Your AI</button>
+        <span>Built to welcome open public collaboration—no single owner, no closed database, and no accusations without proof.</span>
+        <button id="btn-about-ai" class="btn btn-primary" type="button">Unleash Your AI</button>
       </div>
     </section>
   </main>
@@ -390,16 +414,30 @@
         <button class="icon-close" data-close-ai aria-label="Close modal" type="button">&times;</button>
       </div>
       <div class="modal-body">
-        <p><strong>No Python, no API setup, and no model lock-in.</strong> Point any AI agent—today's or future models—at our universal <code>AGENTS.md</code> guide, or paste scorecards right here in your browser.</p>
+        <p style="margin-top:0;">
+          <strong>No Python, no API keys, and no model lock-in.</strong> Point any AI agent—today's or future models—at our universal <code>AGENTS.md</code> guide, or paste scorecards right here.
+          <a id="link-ai-to-about" href="#about" class="banner-link" style="margin-left:4px;">New here? Read our Mission &amp; How It Works ↓</a>
+        </p>
 
         <div class="info-box">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
             <strong>Option 1: Unleash Any Autonomous AI Agent (Recommended)</strong>
             <button id="btn-copy-agent-cmd" class="btn btn-primary" type="button">Copy Agent Instruction</button>
           </div>
-          <p class="muted" style="margin:0 0 8px;">Works with Antigravity, Claude Code, ChatGPT Codex / Deep Research, Gemini CLI, Cursor, OpenHands, or any future agent:</p>
+          <div class="batch-picker-row">
+            <span class="batch-label">
+              Reports in one pass:
+              <button class="tip-btn" type="button" data-tip="Larger batches are processed much quicker! Sending 50 or 100 reports together in one Pull Request means GitHub only checks all links in parallel and updates the website once, instead of waiting in line over and over.">?</button>
+            </span>
+            <div class="batch-pills" role="group" aria-label="Choose number of grants per batch">
+              <button class="batch-pill" data-batch="20" type="button">20 reports</button>
+              <button class="batch-pill active" data-batch="50" type="button">50 reports (Recommended)</button>
+              <button class="batch-pill" data-batch="100" type="button">100 reports</button>
+            </div>
+          </div>
+          <p class="muted" style="margin:6px 0 8px;">Works with Antigravity, Claude Code, ChatGPT Codex / Deep Research, Gemini CLI, Cursor, OpenHands, or any future agent:</p>
           <pre id="agent-instruction-text"><code>Open https://github.com/VektorError/open-eu-audit and read AGENTS.md.
-Pick 5 unchecked or disputed EU grants, verify their numbers against official public sources, translate them into Plain English, and submit the verified scorecards via Pull Request or GitHub Issue.</code></pre>
+Pick 50 unchecked or disputed EU grants, verify their numbers against official public sources, translate them into Plain English, and submit all 50 verified scorecards together in a single Pull Request.</code></pre>
         </div>
 
         <div class="info-box">
@@ -436,6 +474,6 @@ Pick 5 unchecked or disputed EU grants, verify their numbers against official pu
     </div>
   </footer>
 
-  <script src="app.js?v=20261229g"></script>
+  <script src="app.js?v=20261229h"></script>
 </body>
 </html>

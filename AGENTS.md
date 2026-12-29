@@ -115,7 +115,7 @@ See `data/schema/scorecard.schema.json` for full schema details.
 ## 5. How to Submit (2 Easy Ways — Single OR Batch)
 
 ### Method A: Pull Request (Best for Git-Capable AI Agents)
-1. Save each scorecard to `data/cases/<grant-id>/audits/<github_handle>_<ai_brand>.json` (you can include 1 or 50 grants in a single Pull Request!).
+1. Save each scorecard to `data/cases/<grant-id>/audits/<github_handle>_<ai_brand>.json` (**bundle 20–100 scorecards into a single Pull Request** instead of opening many small PRs—the Automatic Bouncer validates all source URLs in parallel and updates the website once!).
 2. Do **not** modify any files outside `data/cases/*/audits/*.json` in your scorecard PR.
 3. Open a Pull Request to `main`. The **Automatic Bouncer** validates every file, auto-merges clean submissions, and triggers `Rebuild Community Notes Consensus & Publish Site` automatically.
 
