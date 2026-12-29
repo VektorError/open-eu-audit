@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101281899",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:45:55Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 395841.0,
+    "sum_partner_allocations_eur": 696010.44,
+    "allocation_gap_eur": -300169.44,
+    "partner_row_count": 3,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "other_documented_factor",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Marie Skłodowska-Curie Global Postdoctoral Fellowship 101281899 (HOL-PROteCH, 2026-11-01 to 2029-10-31, 36 months) show a maximum EU grant ceiling of €395,841.00, while summing all 3 partner rows yields €696,010.44—an exact negative gap of -€300,169.44 (-75.83%). Inspecting individual rows resolves this completely: coordinator Universidade do Minho (Portugal) is already listed at 100.00% of the EU grant ceiling (€395,841.00), while outgoing Associated Partner The Regents of the University of California (US) also displays €300,169.44 (and McGill University displays €0.00). Adding all rows in the flat CORDIS table therefore double-counts the US outgoing-phase sub-allocation on top of Universidade do Minho's full ceiling. Figures denote maximum ceilings, not final disbursed cash.",
+    "limitations": "CORDIS partner CSV exports do not flag that MSCA Global Fellowship outgoing-host sub-allocations overlap with the European coordinator's 100% ceiling; actual disbursements occur across 2026–2029."
+  },
+  "plain_english": {
+    "what_is_this": "Earthquake-engineering research creating better computer risk models to protect historic stone buildings and cultural-heritage monuments from seismic damage.",
+    "whats_the_issue": "Adding all three listed partner rows totals €696,010—which is €300,169 (75.8%) above the €395,841 maximum EU grant ceiling.",
+    "why_might_that_happen": "The University of Minho already holds 100% of the €395,841 ceiling, while the University of California's overseas-phase share (€300,169) is also printed separately—causing a simple double-count when summed."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101281899/en",
+      "title": "CORDIS Official Project Fact Sheet — HOL-PROteCH (101281899)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
