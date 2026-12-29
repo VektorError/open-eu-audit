@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101091254",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:09:03Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 699725.0,
+    "sum_partner_allocations_eur": 699725.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-CSA grant 101091254 (InnoTechRate — Innovation Technology Rating - system and digital hub, coordinated by THE INNOVATION LOOP, scheduled 2022-10-01 to 2024-03-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€699,725.00) and the sum of allocations across all 1 listed partner row(s) (€699,725.00, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 20 December 2023. A CORDIS Periodic Report summarizes partial scientific work performed before closure, but does not state why the grant terminated early. Crucially, €699,725.00 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 20 December 2023 for grant 101091254 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European research project focused on innovation Technology Rating - system and digital hub.",
+    "whats_the_issue": "The sole beneficiary matches the €699,725 EU ceiling to the cent, but the grant was officially terminated early on 20 December 2023.",
+    "why_might_that_happen": "Official EU records confirm the early termination date and partial progress summary, but do not publish the specific reason the grant ended or the final cash amount paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101091254/en",
+      "title": "CORDIS Official Project Fact Sheet — InnoTechRate (101091254)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
