@@ -44,20 +44,28 @@
         "organisation_id": "999990267",
         "name": "MAX-PLANCK-GESELLSCHAFT ZUR FORDERUNG DER WISSENSCHAFTEN EV",
         "short_name": "MPG",
+        "vat_number": "DE129517720",
+        "sme": false,
+        "activity_type": "REC",
+        "street": "HOFGARTENSTRASSE 8",
+        "post_code": "80539",
+        "city": "MUNCHEN",
         "country": "DE",
+        "geolocation": "48.141075991,11.581823962",
         "role": "coordinator",
         "end_of_participation": false,
         "net_ec_contribution_eur": 2597500.0,
         "ec_contribution_eur": 2597500.0,
         "total_cost_eur": 2597500.0,
-        "organization_url": "http://www.mpg.de"
+        "organization_url": "http://www.mpg.de",
+        "contact_form": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/contact-form/project/999990267/101043957"
       }
     ],
     "pilot_bucket": "terminated"
   },
   "consensus": {
     "grant_id": "101043957",
-    "updated_utc": "2026-12-29T19:18:33.193319Z",
+    "updated_utc": "2026-12-29T19:39:43.827402Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",

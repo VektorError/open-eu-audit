@@ -363,6 +363,34 @@ body {
   cursor: pointer;
   border: 1px solid transparent;
 }
+.bar-row.org-row {
+  grid-template-columns: minmax(115px, 155px) 1fr 72px 54px;
+}
+.profile-mini-btn {
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--navy);
+  border-radius: 6px;
+  padding: 3px 7px;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.profile-mini-btn:hover { background: var(--navy); color: #fff; border-color: var(--navy); }
+.org-link-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: var(--navy);
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: rgba(11, 37, 69, 0.28);
+  text-underline-offset: 2px;
+}
+.org-link-btn:hover { color: #2563eb; text-decoration-color: #2563eb; }
 .bar-row:hover { background: #f8fafc; border-color: var(--border); }
 .bar-row.selected { background: #eff6ff; border-color: #93c5fd; }
 .bar-name { font-size: 13px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -518,6 +546,7 @@ body {
   justify-content: center;
   padding: 18px;
 }
+#org-modal { z-index: 120; }
 .modal-backdrop { position: absolute; inset: 0; background: rgba(15, 23, 42, 0.55); }
 .modal-content {
   position: relative;
@@ -644,6 +673,92 @@ body {
 .audit-card { border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; margin-bottom: 12px; }
 .audit-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; font-size: 13px; }
 .audit-sources { margin: 8px 0 0; padding-left: 18px; font-size: 13px; }
+
+/* Organisation Profile Modal Visuals */
+.org-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.org-kpi {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--navy);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+.org-kpi-label { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; color: var(--muted); }
+.org-kpi strong { display: block; font-size: 21px; color: var(--navy); margin: 3px 0 2px; }
+.cofund-bar {
+  height: 10px;
+  width: 100%;
+  background: #cbd5e1;
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 6px 0 4px;
+}
+.cofund-fill { height: 100%; background: var(--teal); }
+
+.yearly-chart-box {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+}
+.yearly-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  height: 140px;
+  padding-top: 22px;
+  margin-top: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.yearly-col {
+  flex: 1;
+  min-width: 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  justify-content: flex-end;
+}
+.yearly-val { font-size: 11.5px; font-weight: 700; color: var(--navy); margin-bottom: 4px; white-space: nowrap; }
+.yearly-bar {
+  width: 100%;
+  max-width: 52px;
+  background: linear-gradient(180deg, #2563eb 0%, #0d9488 100%);
+  border-radius: 6px 6px 0 0;
+  min-height: 4px;
+}
+.yearly-lbl { font-size: 12px; font-weight: 600; color: var(--muted); margin-top: 6px; padding-bottom: 2px; }
+
+.org-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 16px;
+  margin-top: 12px;
+}
+@media (max-width: 760px) { .org-two-col { grid-template-columns: 1fr; } }
+.org-list-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+.org-list-card h3 { margin: 0 0 10px; font-size: 15px; color: var(--navy); }
+.org-list-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+}
+.org-list-row:last-child { border-bottom: none; }
 
 pre { background: #0f172a; color: #e2e8f0; padding: 12px 14px; border-radius: 8px; overflow-x: auto; font-size: 13px; white-space: pre-wrap; }
 code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 12.5px; }

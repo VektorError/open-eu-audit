@@ -33,6 +33,7 @@ CASES_DIR = ROOT_DIR / "data" / "cases"
 SNAPSHOTS_DIR = ROOT_DIR / "data" / "snapshots"
 PLAIN_ENGLISH_CATALOG_PATH = ROOT_DIR / "data" / "plain_english_catalog.json"
 SOURCE_HEALTH_LOG_PATH = ROOT_DIR / "data" / "source_health_log.json"
+ORG_PROFILES_PATH = ROOT_DIR / "data" / "org_profiles.json"
 SITE_DATA_DIR = ROOT_DIR / "site" / "data"
 SITE_CASES_DIR = SITE_DATA_DIR / "cases"
 
@@ -444,14 +445,18 @@ def rebuild_all() -> dict[str, Any]:
 
         partner_country_totals: dict[str, float] = defaultdict(float)
         partner_org_totals: dict[str, float] = defaultdict(float)
+        partner_org_ids: dict[str, str] = {}
         for p in case_data.get("partners", []):
             amt = float(p.get("net_ec_contribution_eur", 0.0))
             ctry = (p.get("country") or "").strip().upper()
             if ctry:
                 partner_country_totals[ctry] = round(partner_country_totals[ctry] + amt, 2)
             org_name = (p.get("name") or "").strip()
+            org_id = (p.get("organisation_id") or "").strip()
             if org_name and amt > 0:
                 partner_org_totals[org_name] = round(partner_org_totals[org_name] + amt, 2)
+            if org_name and org_id and org_name not in partner_org_ids:
+                partner_org_ids[org_name] = org_id
 
         stats["total_cases"] += 1
         stats[f"light_{consensus['traffic_light']}"] += 1
@@ -479,10 +484,12 @@ def rebuild_all() -> dict[str, Any]:
                 "status": case_data["status"],
                 "pilot_bucket": case_data.get("pilot_bucket", "all"),
                 "coordinator_name": case_data["coordinator"]["name"],
+                "coordinator_id": case_data["coordinator"].get("organisation_id", ""),
                 "coordinator_country": case_data["coordinator"]["country"],
                 "countries": case_data.get("countries", []),
                 "partner_country_totals": dict(partner_country_totals),
                 "partner_org_totals": dict(partner_org_totals),
+                "partner_org_ids": partner_org_ids,
                 "eu_grant_ceiling_eur": ceiling,
                 "sum_partner_allocations_eur": partner_sum,
                 "allocation_gap_eur": gap,
@@ -551,6 +558,15 @@ def rebuild_all() -> dict[str, Any]:
 
     write_json_if_changed(ROOT_DIR / "data" / "site-index.json", site_index)
     write_json_if_changed(SITE_DATA_DIR / "site-index.json", site_index)
+
+    # Publish compact minified org_profiles.json for fast on-demand browser loading
+    if ORG_PROFILES_PATH.exists():
+        org_data = json.loads(ORG_PROFILES_PATH.read_text(encoding="utf-8"))
+        compact_text = json.dumps(org_data, separators=(",", ":"), ensure_ascii=False)
+        site_org_path = SITE_DATA_DIR / "org_profiles.json"
+        if not site_org_path.exists() or site_org_path.read_text(encoding="utf-8") != compact_text:
+            site_org_path.write_text(compact_text, encoding="utf-8")
+
     return site_index
 
 

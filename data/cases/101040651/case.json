@@ -43,13 +43,21 @@
       "organisation_id": "999974747",
       "name": "UNIVERSITY OF STUTTGART",
       "short_name": "USTUTT",
+      "vat_number": "DE147794196",
+      "sme": false,
+      "activity_type": "HES",
+      "street": "KEPLERSTRASSE 7",
+      "post_code": "70174",
+      "city": "Stuttgart",
       "country": "DE",
+      "geolocation": "48.781548989,9.1747319741",
       "role": "coordinator",
       "end_of_participation": false,
       "net_ec_contribution_eur": 1212684.94,
       "ec_contribution_eur": 1212684.94,
       "total_cost_eur": 1212684.94,
-      "organization_url": "http://www.uni-stuttgart.de"
+      "organization_url": "http://www.uni-stuttgart.de",
+      "contact_form": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/contact-form/project/999974747/101040651"
     }
   ],
   "pilot_bucket": "math_gap"

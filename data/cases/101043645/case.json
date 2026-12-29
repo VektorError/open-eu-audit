@@ -43,13 +43,21 @@
       "organisation_id": "999978724",
       "name": "JOHANN WOLFGANG GOETHE-UNIVERSITAET FRANKFURT AM MAIN",
       "short_name": "GUF",
+      "vat_number": "DE114110511",
+      "sme": false,
+      "activity_type": "HES",
+      "street": "THEODOR W ADORNO PLATZ 1",
+      "post_code": "60323",
+      "city": "Frankfurt Am Main",
       "country": "DE",
+      "geolocation": "50.1277717,8.668955210733918",
       "role": "coordinator",
       "end_of_participation": false,
       "net_ec_contribution_eur": 1801739.92,
       "ec_contribution_eur": 1801739.92,
       "total_cost_eur": 1801739.92,
-      "organization_url": "http://www.uni-frankfurt.de"
+      "organization_url": "http://www.uni-frankfurt.de",
+      "contact_form": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/contact-form/project/999978724/101043645"
     }
   ],
   "pilot_bucket": "math_gap"

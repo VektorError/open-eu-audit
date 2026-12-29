@@ -43,13 +43,21 @@
       "organisation_id": "895423588",
       "name": "VASCULAR BIOGENICS LTD",
       "short_name": "VBL Therapeutics",
+      "vat_number": "IL512899766",
+      "sme": true,
+      "activity_type": "PRC",
+      "street": "8 HASATAT STREET",
+      "post_code": "7178106",
+      "city": "MODIIN",
       "country": "IL",
+      "geolocation": "31.885347480709935,34.96310522002938",
       "role": "coordinator",
       "end_of_participation": false,
       "net_ec_contribution_eur": 2500000.0,
       "ec_contribution_eur": 2500000.0,
       "total_cost_eur": 7037500.0,
-      "organization_url": ""
+      "organization_url": "",
+      "contact_form": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/contact-form/project/895423588/190124455"
     }
   ],
   "pilot_bucket": "terminated"

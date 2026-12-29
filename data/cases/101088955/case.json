@@ -43,13 +43,21 @@
       "organisation_id": "999901609",
       "name": "TEL AVIV UNIVERSITY",
       "short_name": "TAU",
+      "vat_number": "IL589931187",
+      "sme": false,
+      "activity_type": "HES",
+      "street": "RAMAT AVIV",
+      "post_code": "69978",
+      "city": "Tel Aviv",
       "country": "IL",
+      "geolocation": "32.105314,34.797002",
       "role": "coordinator",
       "end_of_participation": false,
       "net_ec_contribution_eur": 1897200.0,
       "ec_contribution_eur": 1897200.0,
       "total_cost_eur": 1897200.0,
-      "organization_url": "http://www.tau.ac.il/"
+      "organization_url": "http://www.tau.ac.il/",
+      "contact_form": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/contact-form/project/999901609/101088955"
     }
   ],
   "pilot_bucket": "math_gap"

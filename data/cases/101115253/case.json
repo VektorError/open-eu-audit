@@ -43,13 +43,21 @@
       "organisation_id": "912702392",
       "name": "DNA SCRIPT SAS",
       "short_name": "",
+      "vat_number": "FR37801172834",
+      "sme": true,
+      "activity_type": "PRC",
+      "street": "67 AVENUE DE FONTAINEBLEAU, IMMEUBLE OKABE",
+      "post_code": "94270",
+      "city": "LE KREMLIN-BICETRE",
       "country": "FR",
+      "geolocation": "48.85869,2.33452",
       "role": "coordinator",
       "end_of_participation": false,
       "net_ec_contribution_eur": 4000000.0,
       "ec_contribution_eur": 4000000.0,
       "total_cost_eur": 5082663.75,
-      "organization_url": ""
+      "organization_url": "",
+      "contact_form": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/contact-form/project/912702392/101115253"
     }
   ],
   "pilot_bucket": "terminated"

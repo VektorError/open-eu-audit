@@ -43,13 +43,21 @@
       "organisation_id": "999843312",
       "name": "UNIVERSITAET DUISBURG-ESSEN",
       "short_name": "UDE",
+      "vat_number": "DE811272995",
+      "sme": false,
+      "activity_type": "HES",
+      "street": "UNIVERSITATSSTRASSE 2",
+      "post_code": "45141",
+      "city": "ESSEN",
       "country": "DE",
+      "geolocation": "51.46312798,7.0033009662",
       "role": "coordinator",
       "end_of_participation": false,
       "net_ec_contribution_eur": 1378301.0,
       "ec_contribution_eur": 1378301.0,
       "total_cost_eur": 1378301.0,
-      "organization_url": "http://www.uni-duisburg-essen.de"
+      "organization_url": "http://www.uni-duisburg-essen.de",
+      "contact_form": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/contact-form/project/999843312/101040238"
     }
   ],
   "pilot_bucket": "math_gap"

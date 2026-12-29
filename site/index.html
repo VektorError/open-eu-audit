@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>open-eu-audit — Follow EU Grant Money in Plain English</title>
-  <link rel="stylesheet" href="styles.css?v=20261229" />
+  <link rel="stylesheet" href="styles.css?v=20261229b" />
 </head>
 <body>
   <header class="site-header">
@@ -309,6 +309,22 @@
     </div>
   </div>
 
+  <!-- Organisation Profile Modal -->
+  <div id="org-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="org-modal-title">
+    <div class="modal-backdrop" data-close-org></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <div id="org-modal-badges" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
+          <h2 id="org-modal-title">Organisation Profile</h2>
+          <p id="org-modal-subtitle" class="muted"></p>
+        </div>
+        <button class="icon-close" data-close-org aria-label="Close modal" type="button">&times;</button>
+      </div>
+      <div id="org-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
   <!-- Unleash Your AI Modal -->
   <div id="ai-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="ai-modal-title">
     <div class="modal-backdrop" data-close-ai></div>
@@ -364,6 +380,6 @@ Pick 5 unchecked or disputed EU grants, verify their numbers against official pu
     </div>
   </footer>
 
-  <script src="app.js?v=20261229"></script>
+  <script src="app.js?v=20261229b"></script>
 </body>
 </html>

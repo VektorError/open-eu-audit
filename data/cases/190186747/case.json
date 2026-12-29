@@ -43,13 +43,21 @@
       "organisation_id": "945310009",
       "name": "NEXDOT",
       "short_name": "",
+      "vat_number": "FR71520733106",
+      "sme": true,
+      "activity_type": "PRC",
+      "street": "102 AVENUE GASTON ROUSSEL BIOTECH-BATIMENT PASTEUR",
+      "post_code": "93230",
+      "city": "Romainville",
       "country": "FR",
+      "geolocation": "48.894058018,2.4334700044",
       "role": "coordinator",
       "end_of_participation": false,
       "net_ec_contribution_eur": 2500000.0,
       "ec_contribution_eur": 2500000.0,
       "total_cost_eur": 3628125.0,
-      "organization_url": ""
+      "organization_url": "",
+      "contact_form": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/contact-form/project/945310009/190186747"
     }
   ],
   "pilot_bucket": "terminated"

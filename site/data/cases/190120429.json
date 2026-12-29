@@ -44,20 +44,28 @@
         "organisation_id": "910536576",
         "name": "SYNTACH AB",
         "short_name": "",
+        "vat_number": "SE556630235101",
+        "sme": true,
+        "activity_type": "PRC",
+        "street": "TRAKTORVAGEN 6C",
+        "post_code": "226 60",
+        "city": "LUND",
         "country": "SE",
+        "geolocation": "55.7180396,13.1629068",
         "role": "coordinator",
         "end_of_participation": false,
         "net_ec_contribution_eur": 2500000.0,
         "ec_contribution_eur": 2500000.0,
         "total_cost_eur": 25695814.0,
-        "organization_url": ""
+        "organization_url": "",
+        "contact_form": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/contact-form/project/910536576/190120429"
       }
     ],
     "pilot_bucket": "terminated"
   },
   "consensus": {
     "grant_id": "190120429",
-    "updated_utc": "2026-12-29T19:18:33.416518Z",
+    "updated_utc": "2026-12-29T19:39:44.525638Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",

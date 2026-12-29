@@ -275,6 +275,30 @@ class TestRound3DataIntegrityAndParsers(unittest.TestCase):
         self.assertIn("cases_with_audits", idx["summary"])
         self.assertIn("source_health_incidents_total", idx["summary"])
 
+    def test_r3_org_profiles_integrity_and_horizon_totals(self) -> None:
+        org_store = json.loads((ROOT_DIR / "site" / "data" / "org_profiles.json").read_text(encoding="utf-8"))
+        orgs = org_store["organisations"]
+        self.assertGreaterEqual(len(orgs), 1000)
+        self.assertEqual(org_store["total_horizon_grants_analyzed"], 24628)
+
+        # Spot-check Fraunhofer (999984059) across all 24,628 grants
+        fr = orgs["999984059"]
+        self.assertEqual(fr["country"], "DE")
+        self.assertEqual(fr["activity_type"], "REC")
+        self.assertTrue(fr["vat_number"].startswith("DE"))
+        self.assertGreater(fr["horizon_totals"]["total_grants"], 500)
+        self.assertGreater(fr["horizon_totals"]["total_eu_promised_eur"], 100_000_000)
+        self.assertTrue(fr["yearly_eu_promised_eur"])
+        self.assertTrue(fr["frequent_partners"])
+        self.assertTrue(fr["top_horizon_grants"])
+
+        # Verify every single profile has finite math and valid share % (0..100)
+        for pic, o in orgs.items():
+            ht = o["horizon_totals"]
+            self.assertTrue(0.0 <= ht["eu_funding_share_pct"] <= 100.0, f"Bad share pct on {pic}")
+            self.assertTrue(math.isfinite(ht["total_eu_promised_eur"]), f"Non-finite EU total on {pic}")
+            self.assertGreaterEqual(ht["total_grants"], len(o["pilot_grant_ids"]))
+
     def test_r3_parse_euro_all_european_formats(self) -> None:
         self.assertEqual(parse_euro("1546605,50"), Decimal("1546605.50"))
         self.assertEqual(parse_euro("1.234.567,89"), Decimal("1234567.89"))

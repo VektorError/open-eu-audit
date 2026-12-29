@@ -44,20 +44,28 @@
         "organisation_id": "902726621",
         "name": "ENERPOLY AB",
         "short_name": "",
+        "vat_number": "SE559181438801",
+        "sme": true,
+        "activity_type": "PRC",
+        "street": "TALLBACKSGATAN 11A",
+        "post_code": "195 72",
+        "city": "ROSERSBERG",
         "country": "SE",
+        "geolocation": "59.2939215,18.0980149",
         "role": "coordinator",
         "end_of_participation": false,
         "net_ec_contribution_eur": 2500000.0,
         "ec_contribution_eur": 2500000.0,
         "total_cost_eur": 16768157.5,
-        "organization_url": ""
+        "organization_url": "",
+        "contact_form": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/contact-form/project/902726621/190111595"
       }
     ],
     "pilot_bucket": "terminated"
   },
   "consensus": {
     "grant_id": "190111595",
-    "updated_utc": "2026-12-29T19:18:33.414517Z",
+    "updated_utc": "2026-12-29T19:39:44.518639Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",

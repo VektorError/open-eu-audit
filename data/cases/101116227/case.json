@@ -43,13 +43,21 @@
       "organisation_id": "999528450",
       "name": "FUNDACIO INSTITUT DE BIOENGINYERIA DE CATALUNYA",
       "short_name": "IBEC-CERCA",
+      "vat_number": "ESG64045719",
+      "sme": false,
+      "activity_type": "REC",
+      "street": "CARRER BALDIRI REIXAC PLANTA 2A 10-12",
+      "post_code": "08028",
+      "city": "Barcelona",
       "country": "ES",
+      "geolocation": "41.381849633,2.1164473994",
       "role": "coordinator",
       "end_of_participation": false,
       "net_ec_contribution_eur": 1666199.62,
       "ec_contribution_eur": 1666199.62,
       "total_cost_eur": 1666199.63,
-      "organization_url": "http://www.ibecbarcelona.eu"
+      "organization_url": "http://www.ibecbarcelona.eu",
+      "contact_form": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/contact-form/project/999528450/101116227"
     }
   ],
   "pilot_bucket": "math_gap"

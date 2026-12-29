@@ -44,20 +44,28 @@
         "organisation_id": "999901318",
         "name": "LUNDS UNIVERSITET",
         "short_name": "",
+        "vat_number": "SE202100321101",
+        "sme": false,
+        "activity_type": "HES",
+        "street": "Paradisgatan  5c",
+        "post_code": "22100",
+        "city": "Lund",
         "country": "SE",
+        "geolocation": "55.706714868,13.193957985",
         "role": "coordinator",
         "end_of_participation": false,
         "net_ec_contribution_eur": 2500000.0,
         "ec_contribution_eur": 2500000.0,
         "total_cost_eur": 2500000.0,
-        "organization_url": "http://www.lu.se"
+        "organization_url": "http://www.lu.se",
+        "contact_form": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/contact-form/project/999901318/101096455"
       }
     ],
     "pilot_bucket": "terminated"
   },
   "consensus": {
     "grant_id": "101096455",
-    "updated_utc": "2026-12-29T19:18:33.279570Z",
+    "updated_utc": "2026-12-29T19:39:44.074986Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",

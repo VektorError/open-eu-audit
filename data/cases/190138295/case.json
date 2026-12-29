@@ -43,13 +43,21 @@
       "organisation_id": "898431655",
       "name": "PERHA PHARMACEUTICALS SAS",
       "short_name": "",
+      "vat_number": "FR34850455429",
+      "sme": true,
+      "activity_type": "PRC",
+      "street": "LIEUDIT PRESQUILE DE PERHARIDY BATIMENT 1",
+      "post_code": "29680",
+      "city": "ROSCOFF",
       "country": "FR",
+      "geolocation": "48.7256492,-3.9829238",
       "role": "coordinator",
       "end_of_participation": false,
       "net_ec_contribution_eur": 2500000.0,
       "ec_contribution_eur": 2500000.0,
       "total_cost_eur": 11359709.0,
-      "organization_url": ""
+      "organization_url": "",
+      "contact_form": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/contact-form/project/898431655/190138295"
     }
   ],
   "pilot_bucket": "terminated"

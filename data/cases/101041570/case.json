@@ -43,13 +43,21 @@
       "organisation_id": "999987648",
       "name": "RUPRECHT-KARLS-UNIVERSITAET HEIDELBERG",
       "short_name": "UHEI",
+      "vat_number": "DE811225433",
+      "sme": false,
+      "activity_type": "HES",
+      "street": "SEMINARSTRASSE 2",
+      "post_code": "69117",
+      "city": "Heidelberg",
       "country": "DE",
+      "geolocation": "49.409586009,8.7077380105",
       "role": "coordinator",
       "end_of_participation": false,
       "net_ec_contribution_eur": 1371987.86,
       "ec_contribution_eur": 1371987.86,
       "total_cost_eur": 1371987.86,
-      "organization_url": "http://www.uni-heidelberg.de"
+      "organization_url": "http://www.uni-heidelberg.de",
+      "contact_form": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/contact-form/project/999987648/101041570"
     }
   ],
   "pilot_bucket": "math_gap"

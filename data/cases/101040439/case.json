@@ -43,13 +43,21 @@
       "organisation_id": "999854370",
       "name": "UNIVERSITAET BIELEFELD",
       "short_name": "UNIBI",
+      "vat_number": "DE811307718",
+      "sme": false,
+      "activity_type": "HES",
+      "street": "UNIVERSITAETSSTRASSE  25",
+      "post_code": "33615",
+      "city": "Bielefeld",
       "country": "DE",
+      "geolocation": "52.03333,8.53333",
       "role": "coordinator",
       "end_of_participation": false,
       "net_ec_contribution_eur": 1449115.0,
       "ec_contribution_eur": 1449115.0,
       "total_cost_eur": 1449115.0,
-      "organization_url": "http://www.uni-bielefeld.de"
+      "organization_url": "http://www.uni-bielefeld.de",
+      "contact_form": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/contact-form/project/999854370/101040439"
     }
   ],
   "pilot_bucket": "math_gap"

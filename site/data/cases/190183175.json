@@ -44,20 +44,28 @@
         "organisation_id": "891099716",
         "name": "FIBRIANT BV",
         "short_name": "Fibriant",
+        "vat_number": "NL853910005B01",
+        "sme": true,
+        "activity_type": "PRC",
+        "street": "EMMY NOETHERWEG 2C",
+        "post_code": "2333 BK",
+        "city": "LEIDEN",
         "country": "NL",
+        "geolocation": "52.1682649,4.4567038",
         "role": "coordinator",
         "end_of_participation": false,
         "net_ec_contribution_eur": 2500000.0,
         "ec_contribution_eur": 2500000.0,
         "total_cost_eur": 4495826.25,
-        "organization_url": ""
+        "organization_url": "",
+        "contact_form": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/contact-form/project/891099716/190183175"
       }
     ],
     "pilot_bucket": "terminated"
   },
   "consensus": {
     "grant_id": "190183175",
-    "updated_utc": "2026-12-29T19:18:33.422518Z",
+    "updated_utc": "2026-12-29T19:39:44.551279Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",

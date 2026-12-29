@@ -44,20 +44,28 @@
         "organisation_id": "999993080",
         "name": "INSTITUT PASTEUR",
         "short_name": "IP",
+        "vat_number": "FR65775684897",
+        "sme": false,
+        "activity_type": "REC",
+        "street": "RUE DU DOCTEUR ROUX 25-28",
+        "post_code": "75724",
+        "city": "PARIS CEDEX 15",
         "country": "FR",
+        "geolocation": "48.840345987,2.3108140111",
         "role": "coordinator",
         "end_of_participation": false,
         "net_ec_contribution_eur": 1251212.46,
         "ec_contribution_eur": 1251212.46,
         "total_cost_eur": 1251212.46,
-        "organization_url": "http://www.pasteur.fr"
+        "organization_url": "http://www.pasteur.fr",
+        "contact_form": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/contact-form/project/999993080/101040529"
       }
     ],
     "pilot_bucket": "math_gap"
   },
   "consensus": {
     "grant_id": "101040529",
-    "updated_utc": "2026-12-29T19:18:33.186319Z",
+    "updated_utc": "2026-12-29T19:39:43.794403Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
