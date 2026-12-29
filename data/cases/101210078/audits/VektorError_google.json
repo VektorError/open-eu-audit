@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101210078",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:45:55Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 434048.88,
+    "sum_partner_allocations_eur": 742007.76,
+    "allocation_gap_eur": -307958.88,
+    "partner_row_count": 3,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "other_documented_factor",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Marie Skłodowska-Curie Global Postdoctoral Fellowship 101210078 (HYPERNET, 2025-06-10 to 2028-06-09, 36 months) report a maximum EU grant ceiling of €434,048.88, while summing all 3 partner rows gives €742,007.76—an exact negative gap of -€307,958.88 (-70.95%). Partner-level inspection completely resolves the arithmetic: European coordinator KTH Royal Institute of Technology (Kungliga Tekniska Högskolan, Sweden) is already listed at 100.00% of the EU grant ceiling (€434,048.88), while outgoing Associated Partner ETH Zürich (Switzerland) also shows €307,958.88 (and Empa shows €0.00). Summing all rows in the flat CORDIS export therefore double-counts ETH Zürich's outgoing-phase sub-allocation on top of KTH's full ceiling rather than reflecting extra EU payments. Ceilings are maximum authorizations, not verified cash spent.",
+    "limitations": "CORDIS flat partner CSV files display MSCA Global Fellowship outgoing-host sub-budgets alongside the coordinator's 100% ceiling without deduplication; actual disbursements span 2025–2028."
+  },
+  "plain_english": {
+    "what_is_this": "Biomedical materials research designing specialized polymer wound dressings that guide the immune system to help heal severe diabetic foot ulcers.",
+    "whats_the_issue": "Adding all three listed partner rows totals €742,008—which is €307,959 (71.0%) above the €434,049 maximum EU grant ceiling.",
+    "why_might_that_happen": "Sweden's KTH Royal Institute already carries 100% of the €434,049 grant, while ETH Zürich's outgoing-phase share (€307,959) is also printed separately—double-counting that portion when rows are summed."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101210078/en",
+      "title": "CORDIS Official Project Fact Sheet — HYPERNET (101210078)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101210078/results/en",
+      "title": "CORDIS Official Project Results — HYPERNET (101210078)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

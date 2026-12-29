@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101209987",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:45:55Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 396991.08,
+    "sum_partner_allocations_eur": 697160.52,
+    "allocation_gap_eur": -300169.44,
+    "partner_row_count": 4,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "other_documented_factor",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Marie Skłodowska-Curie Global Postdoctoral Fellowship 101209987 (EcoPlanAge, 2026-02-01 to 2029-01-31, 36 months) show a maximum EU grant ceiling of €396,991.08, whereas summing all 4 listed partner rows gives €697,160.52—an exact negative gap of -€300,169.44 (-75.61%). Partner-level inspection explains this completely: coordinator Alma Mater Studiorum Università di Bologna (Italy) is already listed at 100.00% of the EU grant ceiling (€396,991.08), while outgoing Associated Partner The Trustees of Boston University (US) also displays €300,169.44 (with Universität Wien and Brunel University London at €0.00). Adding all rows in the flat CORDIS table double-counts Boston University's 24-month outgoing-phase sub-allocation on top of Bologna's full ceiling. Ceilings represent maximum authorizations, not verified cash spent.",
+    "limitations": "CORDIS partner CSV exports display MSCA Global Fellowship outgoing-host amounts alongside the coordinator's 100% ceiling without deduplication; actual disbursements occur across 2026–2029."
+  },
+  "plain_english": {
+    "what_is_this": "A political-economy fellowship studying democratic ecological planning and economic decision-making in an era of overlapping climate and global crises.",
+    "whats_the_issue": "Adding all four listed partner rows totals €697,161—which is €300,169 (75.6%) above the €396,991 maximum EU grant ceiling.",
+    "why_might_that_happen": "The University of Bologna already carries 100% of the €396,991 ceiling, while Boston University's overseas-phase share (€300,169) is also printed on its own row—creating a double-count when summed."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101209987/en",
+      "title": "CORDIS Official Project Fact Sheet — EcoPlanAge (101209987)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101209987/results/en",
+      "title": "CORDIS Official Project Results — EcoPlanAge (101209987)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

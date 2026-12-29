@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101274267",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:45:55Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 397206.72,
+    "sum_partner_allocations_eur": 697376.16,
+    "allocation_gap_eur": -300169.44,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "other_documented_factor",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Marie Skłodowska-Curie Global Postdoctoral Fellowship 101274267 (FRESH-OODFT, 2026-09-01 to 2029-08-31, 36 months) show a maximum EU grant ceiling of €397,206.72, while summing both listed partner rows yields €697,376.16—an exact negative gap of -€300,169.44 (-75.57%). Direct inspection of the partner entries completely resolves this: European coordinator Fundación Donostia International Physics Center (Spain) already carries 100.00% of the EU grant ceiling (€397,206.72), while outgoing Associated Partner The Regents of the University of California (US) also displays €300,169.44 in net_ec_contribution_eur. Summing both rows in the flat CORDIS export therefore double-counts the 24-month US outgoing-phase sub-allocation on top of the coordinator's full ceiling rather than reflecting over-budget spending. Amounts represent maximum ceilings, not final cash paid.",
+    "limitations": "CORDIS flat partner CSV files do not flag that MSCA Global Fellowship Associated Partner budgets overlap with the coordinator's 100% ceiling; actual cash disbursements span 2026–2029."
+  },
+  "plain_english": {
+    "what_is_this": "Computational physics research creating faster quantum-chemistry methods to simulate how molecules absorb and use light.",
+    "whats_the_issue": "Adding both listed partner rows totals €697,376—which is €300,169 (75.6%) above the €397,207 maximum EU grant ceiling.",
+    "why_might_that_happen": "The Spanish physics center already holds 100% of the €397,207 ceiling, while the University of California's overseas-phase share (€300,169) is also printed separately—double-counting that part when summed."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101274267/en",
+      "title": "CORDIS Official Project Fact Sheet — FRESH-OODFT (101274267)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

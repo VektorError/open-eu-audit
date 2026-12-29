@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101275549",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:45:55Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 395841.0,
+    "sum_partner_allocations_eur": 696010.44,
+    "allocation_gap_eur": -300169.44,
+    "partner_row_count": 3,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "other_documented_factor",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Marie Skłodowska-Curie Global Postdoctoral Fellowship 101275549 (OPTIRBLEND, 2026-06-15 to 2029-06-14, 36 months) show a maximum EU grant ceiling of €395,841.00, while summing all 3 listed partner rows gives €696,010.44—an exact negative gap of -€300,169.44 (-75.83%). Inspecting individual rows explains this completely: coordinator Universidade do Porto (Portugal) already carries 100.00% of the EU grant ceiling (€395,841.00), while outgoing Associated Partner Brown University (US) also displays €300,169.44 (and TU Delft displays €0.00). Summing all rows in the flat CORDIS export therefore double-counts Brown University's 24-month outgoing-phase sub-allocation on top of Universidade do Porto's full ceiling rather than reflecting extra spending. Amounts represent maximum ceilings, not final cash payouts.",
+    "limitations": "CORDIS flat partner tables list MSCA Global Fellowship outgoing-host amounts alongside the coordinator's 100% ceiling without deduplication; actual disbursements span 2026–2029."
+  },
+  "plain_english": {
+    "what_is_this": "Materials research using artificial intelligence to design stronger, higher-value plastic blends made from mixed recycled plastic waste.",
+    "whats_the_issue": "Adding all three listed partner rows totals €696,010—which is €300,169 (75.8%) above the €395,841 maximum EU grant ceiling.",
+    "why_might_that_happen": "The University of Porto already carries 100% of the €395,841 budget, while Brown University's overseas-phase share (€300,169) is also shown on its own row—double-counting that portion when summed."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101275549/en",
+      "title": "CORDIS Official Project Fact Sheet — OPTIRBLEND (101275549)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101275549/results/en",
+      "title": "CORDIS Official Project Results — OPTIRBLEND (101275549)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
