@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "EOSC4Cancer",
     "title": "A European-wide foundation to accelerate Data-driven Cancer Research",
+    "objective": "Cancer complex nature requires integration of advanced research data across national boundaries to enable progress. Indeed, the Horizon Europe mission board for cancer has identified access to data, knowledge and digital services - accessible across the European Research Area through federated infrastructures - as a key enabling condition for success. The better we organise cancer data across Europe, the better and faster we can bring the fruits of new biological and technical innovations to the benefit of EU citizens/patients.EOSC4Cancer will make cancer genomics, imaging, medical, clinical, environmental and socio-economics data accessible, using and enhancing existing federated and interoperable systems for securely identifying, sharing, processing and reusing FAIR cancer data across borders, and it will offer them via community-driven analysis environments.EOSC4Cancer provision of well curated datasets will be essential for advanced analytics and computational methods to be reproducible and robust, including machine learning and artificial intelligence approaches. EOSC4Cancer use-cases will cover the patient journey from cancer prevention to diagnosis to treatment, laying the foundation of data trajectories and workflows for future cancer mission projects.EOSC4Cancer brings together a comprehensive consortium of cancer research centres, research infrastructures, leading research groups, hospitals and supercomputing centres from 14 European countries. To make the developments sustainable, these will be offered as part of the research infrastructures partners services portfolio, in connection with the EOSC ecosystem and to serve the European Cancer Mission, which will be possible via the engagement with large international coalitions, e.g. ICGC-Argo, GA4GH, 1+MG/B1MG, Cancer Core Europe, European Cancer Information System, European Network of Cancer Registries, Innovative Partnership for Action Against Cancer Joint Action and patients/survivors associations.",
+    "keywords": "EOSC, Cancer research, Research infrastructures, Patients, Data Governance, Health data Space, FAIR data, Distributed Computing",
     "status": "CLOSED",
     "start_date": "2022-09-01",
     "end_date": "2025-05-31",
@@ -490,7 +492,7 @@
   },
   "consensus": {
     "grant_id": "101058427",
-    "updated_utc": "2026-12-29T14:43:05.121713Z",
+    "updated_utc": "2026-12-29T14:47:46.670537Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -524,8 +526,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "A European-wide foundation to accelerate Data-driven Cancer Research",
+      "source": "plain_english_catalog",
+      "topic": "Health & Medicine",
+      "what_is_this": "Building a shared European data platform so hospitals and scientists across countries can safely combine cancer research data to speed up treatments.",
       "who_got_the_money": "Up to €7.81M promised across 36 organisation(s) in 13 country/countries, led by BARCELONA SUPERCOMPUTING CENTER CENTRO NACIONAL DE SUPERCOMPUTACION (Spain).",
       "whats_the_issue": "The EU promised up to €7.81M, but listed partners add up to €7.75M — leaving €64k (0.82%) not assigned to anyone on the public list.",
       "why_might_that_happen": "Possible normal reasons: 2 partner(s) left the project early; 1 partner(s) show €0 EU money because their own country (like Switzerland or the UK) pays them separately; or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."

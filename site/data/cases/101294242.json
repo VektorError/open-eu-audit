@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "AMBIENT",
     "title": "Advanced Materials for NEB-Inspired Environmental Public Procurement",
+    "objective": "AMBIENT (Advanced Materials for NEB-Inspired ENvironmenTal Public Procurement) responds to the growing challenges posed by extreme climate events, which place increasing pressure on European cities, infrastructure, and citizens’ well-being interms of energy demand. Rising heatwaves, cold spells, and energy demand are reshaping urban life, creating urgent needs for climate-resilient, energy-efficient, and inclusive solutions. The New European Bauhaus (NEB) initiative provides the guiding framework, linking sustainability, aesthetics, and social inclusion with advanced material innovations.AMBIENT will establish a Europe-wide consortium of public procurers and advanced material experts to i) Identify unmet procurement needs in climate resilience, energy efficiency, and public welfare ; ii) Foster market dialogue through Open Market Consultation, matchmaking events, and demand–supply gap analysis; iii) Promote innovative advanced materials with functional, circular, and aesthetic qualities aligned with NEB values ; iv) Enable knowledge sharing and capacity building for public buyers, supported by training, guidelines, and digital tools; and v) Prepare future PCP/PPI procedures that integrate sustainability, circularity, and standardisation pathways into procurement strategies.The methodology integrates needs assessment, market analysis, and procurement strategy design, validated by an NEB Observer Committee of municipalities, experts, and policymakers.By de-risking innovation procurement and aligning it with EU policy priorities  AMBIENT will empower public authorities to act as catalysts for market transformation. SMEs, startups, and research institutions will gain clearer routes to market, while citizens will benefit from more resilient, inclusive, and sustainable public spaces. Ultimately, AMBIENT will create a scalable European ecosystem for advanced materials procurement, strengthening Europe’s strategic autonomy.",
+    "keywords": "Innovative procurement, Ecosystem building, New European Bauhaus, Climate resilience; Innovation strategies; Market-creating innovation; Demand Driven Innovation, Co-design",
     "status": "SIGNED",
     "start_date": "2026-06-01",
     "end_date": "2028-05-31",
@@ -208,7 +210,7 @@
   },
   "consensus": {
     "grant_id": "101294242",
-    "updated_utc": "2026-12-29T14:43:05.227263Z",
+    "updated_utc": "2026-12-29T14:47:46.771280Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -242,8 +244,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Advanced Materials for NEB-Inspired Environmental Public Procurement",
+      "source": "plain_english_catalog",
+      "topic": "Climate & Nature",
+      "what_is_this": "Helping European cities buy climate-resilient, eco-friendly building materials through greener public procurement rules.",
       "who_got_the_money": "Up to €1.97M promised across 13 organisation(s) in 10 country/countries, led by SCIENCE & INNOVATION LINK OFFICE SL (Spain).",
       "whats_the_issue": "The EU promised up to €1.97M, but listed partners add up to €1.92M — leaving €50k (2.53%) not assigned to anyone on the public list.",
       "why_might_that_happen": "Possible normal reasons: or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."

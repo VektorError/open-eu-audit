@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "Micro-Bio-CHP",
     "title": "Development of a novel highly efficient energy supply system for energy autonomous multi-family buildings based on biomass gasification coupled with an SOFC and a PV system",
+    "objective": "The project aims at the development of an innovative RES-based system for heat and electricity supply in order to achieve an almost energy autonomous multi-family building with regard to heating and electricity consumption as well as electro-mobility. This shall be achieved by integrating a novel highly efficient biomass micro-CHP technology based on an updraft gasifier, a new gas cleaning system and a solid oxide fuel cell (SOFC), a state-of-the-art PV system and appropriate innovative energy storage solutions. This system shall be economically highly attractive for future users and it shall also distinguish itself by virtually zero emissions of CO, OGC and dust as well as 55% to 65% reduced NOx emissions compared to other biomass CHP technologies. Consequently, it shall increase the penetration of RES on the multi-family house level and has the potential to significantly contribute to reaching the EU climate and clean air goals.The key innovations of the project are related to the novel micro-scale biomass CHP system. They comprise a flexible partitioning of product gas supplied to the SOFC and to a gas burner in order to cover the overall heat demand and to maximise SOFC operation at the same time, a novel combined thermal and catalytic tar reformer, new highly efficient and durable stack units and a novel compact SOFC system with integrated HCl and H2S removal reactor. Based on a 2.5 kWel SOFC with an electric efficiency of 44%, which is flexibly coupled with a 14 kW gasifier, overall efficiencies of more than 90% shall be gained. A TRL of 5 shall be achieved at the end of the project.The methodology applied to reach these goals relies on technology development tasks (based on process simulations, CFD aided design of the single units, test plant construction, performance and evaluation of test runs), a technology assessment part covering risk, techno-economic, environmental and overall impact assessments as well as targeted dissemination activities.",
+    "keywords": "biomass gasification,  thermal and catalytic tar reforming,  solid oxide fuel cell,  PV system,  energy autonomous building,  multi-family house",
     "status": "SIGNED",
     "start_date": "2022-10-01",
     "end_date": "2026-03-31",
@@ -121,7 +123,7 @@
   },
   "consensus": {
     "grant_id": "101083409",
-    "updated_utc": "2026-12-29T14:43:05.134263Z",
+    "updated_utc": "2026-12-29T14:47:46.682537Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -155,8 +157,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Development of a novel highly efficient energy supply system for energy autonomous multi-family buildings based on biomass gasification coupled with an SOFC and a PV system",
+      "source": "plain_english_catalog",
+      "topic": "Clean Energy",
+      "what_is_this": "Building a compact wood-pellet gasification, fuel-cell, and solar-panel power unit so apartment buildings can generate their own heat and electricity.",
       "who_got_the_money": "Up to €3.92M promised across 6 organisation(s) in 5 country/countries, led by BIOS BIOENERGIESYSTEME GMBH (Austria).",
       "whats_the_issue": "The EU promised up to €3.92M, but listed partners add up to €3.37M — leaving €551k (14.04%) not assigned to anyone on the public list.",
       "why_might_that_happen": "Possible normal reasons: 1 partner(s) show €0 EU money because their own country (like Switzerland or the UK) pays them separately; or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."

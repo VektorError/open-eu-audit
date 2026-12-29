@@ -1,6 +1,6 @@
 {
   "grant_id": "101140638",
-  "updated_utc": "2026-12-29T14:43:05.189263Z",
+  "updated_utc": "2026-12-29T14:47:46.734742Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "Technological Research On Propulsion by HYdrogen",
+    "source": "plain_english_catalog",
+    "topic": "Transport & Aviation",
+    "what_is_this": "Developing jet engines that burn clean hydrogen fuel directly, supporting Europe's push toward zero-emission commercial aviation.",
     "who_got_the_money": "Up to €20.60M promised across 21 organisation(s) in 6 country/countries, led by SAFRAN AIRCRAFT ENGINES (France).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €20.60M).",
     "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."

@@ -1,6 +1,6 @@
 {
   "grant_id": "101197135",
-  "updated_utc": "2026-12-29T14:43:05.204263Z",
+  "updated_utc": "2026-12-29T14:47:46.748278Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "COST: Europe's most empowering research programme Strengthening science and innovation through research networking",
+    "source": "plain_english_catalog",
+    "topic": "Science & Society",
+    "what_is_this": "The second Horizon Europe funding wave for COST—Europe's long-running programme paying for international scientific collaboration networks and workshops.",
     "who_got_the_money": "Up to €120.00M promised across 1 organisation(s) in 1 country/countries, led by COST ASSOCIATION (Belgium).",
     "whats_the_issue": "All €120.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
     "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

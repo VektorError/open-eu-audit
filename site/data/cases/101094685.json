@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "LEAPS",
     "title": "Integrating Multi-Disciplinary Expertise in a Learning and Adaptive European Pandemic Preparedness System",
+    "objective": "The COVID-19 pandemic has exposed a global need for accelerating research, improving surveillance, and efficiently developing countermeasures against pathogens with epidemic and pandemic potential. LEAPS aims to demonstrate the value and feasibility of a pro-active policy-supporting strategy for genomic surveillance and for pandemic preparedness and response, by delivering a system-wide stakeholder-validated proof of concept, validated in 4 EU countries, of a learning and adaptive European pandemic preparedness system against pathogen X.  LEAPS will fill the gaps observed by global, EU (HERA) and national stakeholders in pandemic response by demonstrating the feasibility of combining genomic One Health surveillance, with genomic epidemiologic modeling for detailed pathogen understanding and precise public health intervention design. LEAPS formalizes dynamic health emergency threat assessment linked to the initiation of governance mechanisms to enable timely decisions in crucial, early stages of an outbreak.  LEAPS will develop protocols and models for accelerated medical countermeasure development, availability and accessibility. Based on resulting highly effective intervention strategies, timely countermeasure access and governance mechanisms, model-based policy support is proposed to health authorities for effective, implementable, stakeholder co-created epidemic response scenarios against pathogen X. Scenarios are evaluated on health, socio-economic, and sustainability impact.   LEAPS brings together a unique multidisciplinary team with optimal complementary expertise and experience. LEAPS will interact regularly with medical and scientific communities, HERA and health authorities in order to disseminate relevant and accessible information, and during non-emergency periods LEAPS will validate a roadmap for large-scale implementation of LEAPS methodology by EU level, and national authorities and stakeholders in an ecosystem of interlinked actors.",
+    "keywords": "Preparedness, Pandemic response, Health systems modelling, Scenario-based decision support, Infectious diseases, Surveillance, Epidemiology",
     "status": "SIGNED",
     "start_date": "2023-10-01",
     "end_date": "2027-09-30",
@@ -107,7 +109,7 @@
   },
   "consensus": {
     "grant_id": "101094685",
-    "updated_utc": "2026-12-29T14:43:05.147264Z",
+    "updated_utc": "2026-12-29T14:47:46.693537Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -141,8 +143,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Integrating Multi-Disciplinary Expertise in a Learning and Adaptive European Pandemic Preparedness System",
+      "source": "plain_english_catalog",
+      "topic": "Health & Medicine",
+      "what_is_this": "Building an adaptive European early-warning and disease-modelling system to help health services prepare faster for future pandemics.",
       "who_got_the_money": "Up to €3.00M promised across 5 organisation(s) in 5 country/countries, led by KATHOLIEKE UNIVERSITEIT LEUVEN (Belgium).",
       "whats_the_issue": "All €3.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "Everything adds up cleanly. Note: 1 associated partner(s) list €0 EU money because their own national government funds their share."

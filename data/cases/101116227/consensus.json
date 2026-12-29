@@ -1,6 +1,6 @@
 {
   "grant_id": "101116227",
-  "updated_utc": "2026-12-29T14:43:05.169263Z",
+  "updated_utc": "2026-12-29T14:47:46.714744Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "A two-photon compound fiberscope to study the brain at all spatial and temporal scales.",
+    "source": "plain_english_catalog",
+    "topic": "Health & Medicine",
+    "what_is_this": "Building an ultra-thin fiber-optic laser microscope so neuroscientists can watch live brain circuits firing inside moving animals.",
     "who_got_the_money": "Up to €1.71M promised across 1 organisation(s) in 1 country/countries, led by FUNDACIO INSTITUT DE BIOENGINYERIA DE CATALUNYA (Spain).",
     "whats_the_issue": "The EU promised up to €1.71M, but listed partners add up to €1.67M — leaving €42k (2.48%) not assigned to anyone on the public list.",
     "why_might_that_happen": "Possible normal reasons: or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."

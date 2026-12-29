@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "RT-SuperES",
     "title": "Real-Time high-content Super-Resolution Imaging of ES Cell States",
+    "objective": "The development of super-resolution (SR) microscopy in recent years has revolutionized cell biology, breaking the diffraction limit of light microscopy by order of magnitude. However, SR is currently incompatible with high-content imaging. RT-SuperES will provide a groundbreaking and affordable technology with automated SR capabilities beyond the state-of-the-art. To this end, we will generate a library of endogenously-labelled SNAP-tag fusion proteins in mouse embryonic stem cells (ESCs), and deploy a real-time decision-making module, which will continuously monitor our SNAP-tagged cells using fast fluorescence imaging, and, once a change is detected, will fix the desired cells, and switch to SR mode. By bringing together seven world-leading experts from four different countries, combining basic and applied research and industry, we propose several firsts: a) The first endogenously-labelled clone library of SNAP-tag fusion proteins; b) Utilize machine learning (ML) for real-time automated decision making, autonomously switching from fast conventional to SR imaging; c) Combine high content with SR imaging; d) Integrate novel, cutting-edge technologies, namely SR Radial Fluctuations (SRRF), NanoJ-Fluidics, Single Molecule Localization Microscopy (SMLM) and Structured Illumination Microscopy (SIM); e) Collect large scale imaging datasets of cell states in ESCs, and f) Provide cell-cycle stage-dependent nanoscale localization of selected nuclear and chromatin proteins (e.g. H3.3), during early ESC differentiation. RT-SuperES will provide the scientific community with the first-of-its-kind commercial real-time SR-highcontent imaging system, and the first library of endogenously SNAP-tagged ESC clones, which are ideal, among many other things, for SR imaging.",
+    "keywords": "Super-Resolution; high-content;Stem Cells; Machine Learning; Microscopy; Robotics; Artificial intelligence;pluripotent stem cells",
     "status": "SIGNED",
     "start_date": "2023-07-01",
     "end_date": "2027-06-30",
@@ -166,7 +168,7 @@
   },
   "consensus": {
     "grant_id": "101099654",
-    "updated_utc": "2026-12-29T14:43:05.156264Z",
+    "updated_utc": "2026-12-29T14:47:46.702537Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -200,8 +202,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Real-Time high-content Super-Resolution Imaging of ES Cell States",
+      "source": "plain_english_catalog",
+      "topic": "Health & Medicine",
+      "what_is_this": "Combining super-resolution microscopes, robotics, and AI to watch stem cells change in real time at huge scale.",
       "who_got_the_money": "Up to €3.49M promised across 10 organisation(s) in 4 country/countries, led by THE HEBREW UNIVERSITY OF JERUSALEM (Israel).",
       "whats_the_issue": "All €3.49M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

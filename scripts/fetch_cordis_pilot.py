@@ -162,6 +162,8 @@ def build_cases_from_zip(zip_path: Path, snapshot_date: str) -> list[dict[str, A
                     "programme": "HORIZON",
                     "acronym": (row.get("acronym") or pid).strip(),
                     "title": (row.get("title") or "").strip(),
+                    "objective": (row.get("objective") or "").strip(),
+                    "keywords": (row.get("keywords") or "").strip(),
                     "status": status,
                     "start_date": (row.get("startDate") or "").strip(),
                     "end_date": (row.get("endDate") or "").strip(),

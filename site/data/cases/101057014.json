@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "PARC",
     "title": "Partnership for the Assessment of Risks from Chemicals",
+    "objective": "PARC is an EU-wide research and innovation partnership programme to support EU and national chemical risk assessment and risk management bodies with new data, knowledge, methods, networks and skills to address current, emerging and novel chemical safety challenges. PARC will facilitate the transition to next generation risk assessment to better protect human health and the environment, in line with the Green Deal?s zero-pollution ambition for a toxic free environment and will be an enabler for the future EU ?Chemicals Strategy for Sustainability?. It builds in part on the work undertaken and experience acquired in past and on-going research and innovation actions, but goes beyond by its vocation to establish an EU-wide risk assessment hub of excellence. To contribute to several expected impacts of destination 2 ?Living and working in a health-promoting environment?, PARC will organise the activities to reach three specific objectives:- An EU-wide sustainable cross-disciplinary network to identify and agree on research and innovation needs and to support research uptake into regulatory chemical risk assessment.- Joint EU research and innovation activities responding to identified priorities in support of current regulatory risk assessment processes for chemical substances and to emerging challenges.- Strengthening existing capacities and building new transdisciplinary platforms to support chemical risk assessment.The Partnership brings together Ministries and national public health and risk assessment agencies, as well as research organisations and academia from almost all of EU Member States. Representatives of Directorates-General of the EC and EU agencies involved in the monitoring of chemicals and the assessment of risks are also participating. PARC will meet the needs of risk assessment agencies to better anticipate emerging risks and respond to the challenges and priorities of the new European policies.",
+    "keywords": "",
     "status": "SIGNED",
     "start_date": "2022-05-01",
     "end_date": "2029-04-30",
@@ -2458,7 +2460,7 @@
   },
   "consensus": {
     "grant_id": "101057014",
-    "updated_utc": "2026-12-29T14:43:05.116713Z",
+    "updated_utc": "2026-12-29T14:47:46.665538Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -2492,8 +2494,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Partnership for the Assessment of Risks from Chemicals",
+      "source": "plain_english_catalog",
+      "topic": "Health & Medicine",
+      "what_is_this": "An EU-wide partnership helping European and national safety agencies test chemical risks to human health and the environment.",
       "who_got_the_money": "Up to €200.00M promised across 199 organisation(s) in 28 country/countries, led by AGENCE NATIONALE DE LA SECURITE SANITAIRE DE L ALIMENTATION DE L ENVIRONNEMENT ET DU TRAVAIL (France).",
       "whats_the_issue": "All €200.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "Everything adds up cleanly. Note: 23 associated partner(s) list €0 EU money because their own national government funds their share."

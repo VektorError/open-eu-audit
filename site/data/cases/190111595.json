@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "EUROZIP",
     "title": "EUROZIP: European Zinc-Ion Plant",
+    "objective": "With the H2020 ENERZ-101009255 grant, Enerpoly successfully developed a zinc-ion battery cell product using production equipment typical to lithium-ion batteries. The zinc-ion battery offers a cost-effective, reliable, and sustainable solution for stationary energy storage with non-critical materials sourced in Europe. Feedback from customers (energy storage integrators) is positive, but customers want Enerpoly to scale production to reduce design barriers, time-to-volume, and time-to-market. The European Zinc-ion Plant (EUROZIP) project establishes a Customer Qualification Plant (CQP) located in Europe to improve operational efficiency, reduce costs, and increase profitability of zinc-ion manufacturing. EUROZIP also refines and matures Enerpoly's sustainability-focused corporate structure and processes to achieve company scalability. This scalability will enable commercialization at GWh-scale, making Enerpoly's zinc-ion batteries available for the European energy transition.",
+    "keywords": "",
     "status": "TERMINATED",
     "start_date": "2024-01-01",
     "end_date": "2025-12-31",
@@ -55,7 +57,7 @@
   },
   "consensus": {
     "grant_id": "190111595",
-    "updated_utc": "2026-12-29T14:43:05.235264Z",
+    "updated_utc": "2026-12-29T14:47:46.778279Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -89,8 +91,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "EUROZIP: European Zinc-Ion Plant",
+      "source": "plain_english_catalog",
+      "topic": "Clean Energy",
+      "what_is_this": "Building a European factory for cheaper, safer zinc-ion batteries designed for stationary power-grid storage using standard battery equipment.",
       "who_got_the_money": "Up to €2.50M promised across 1 organisation(s) in 1 country/countries, led by ENERPOLY AB (Sweden).",
       "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €2.50M).",
       "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."

@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "INFINITE",
     "title": "INnovative oFfshore wInd techNologies In deep waTErs",
+    "objective": "The INFINITE project demonstrates a 4.8 MW floating offshore wind system at 100m water depth with two key technology innovations. The first is a disruptive and environment-friendly concrete tension leg platform anchored with an innovative tendon-based mooring system. The platform is designed to work with commercially available WTGs and is scalable, modular and self-installing, showing a vast potential for industrialisation. The second is an innovative aluminium dynamic cable design that is safer, lighter, cheaper and allows for more standardisation in O&M. The demonstrator makes use of a cost optimised O&M strategy that increases accessibility and turbine availability. Moreover, best practices for value co-creation with local stakeholders are applied leading to increased public acceptance of offshore wind developments and an improved Maritime Spatial Planning. The innovations result in an LCOE of 85.3 EUR/MWh at project end and set the path to achieve 43.3 EUR/MWh by 2030. An LCA of the technology innovations developed and an industrial roadmap bringing together innovation needs, supply chain readiness and policy frameworks to allow mass production and deployment complement the project activities.",
+    "keywords": "Floating offshore wind, tension leg platform, dynamic cable, demonstration, O&M, local stakeholders",
     "status": "TERMINATED",
     "start_date": "2022-11-01",
     "end_date": "2025-05-31",
@@ -169,7 +171,7 @@
   },
   "consensus": {
     "grant_id": "101084321",
-    "updated_utc": "2026-12-29T14:43:05.135263Z",
+    "updated_utc": "2026-12-29T14:47:46.683540Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -203,8 +205,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "INnovative oFfshore wInd techNologies In deep waTErs",
+      "source": "plain_english_catalog",
+      "topic": "Clean Energy",
+      "what_is_this": "Testing a 4.8-megawatt floating offshore wind turbine anchored in 100-meter-deep ocean water using a new concrete floating platform.",
       "who_got_the_money": "Up to €15.46M promised across 10 organisation(s) in 5 country/countries, led by BLUENEWABLES SL (Spain).",
       "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €15.46M).",
       "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."

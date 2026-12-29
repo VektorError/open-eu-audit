@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "REASONS F1RST",
     "title": "The Structure of Normativity",
+    "objective": "Some of the core fields of philosophy – including moral philosophy, value theory, and epistemology – are, at their heart, concerned with normative questions: questions about what is good or bad, right or wrong, justified or unjustified. These questions concern the content of judgements that human beings are constantly making and that structure our way of thinking, feeling, and acting. But while there is wide agreement in contemporary philosophy that normative judgements form a unified and important category of human thought, philosophers still struggle to understand what normativity actually is.One highly attractive hypothesis is that normativity can be analysed in terms of reasons – i.e. in terms of the factors that count in favour of or against actions or attitudes. But the systematic exploration of this Reasons-First Approach is still lacking. REASONS F1RST aims to undertake this much-needed investigation. Fostering multidisciplinary conversations, the project will explore the Reasons-First Approach on a large scale. It seeks to address recent challenges to the Reasons-First Approach and to show that it prevails over alternative approaches to understanding normativity. REASONS F1RST thus pursues a twofold objective: (i) to assess the merits and demerits of the Reasons-First Approach compared to alternative proposals and (ii) to work out in detail how different normative phenomena – including values, obligations and rights, the justification of beliefs, as well as appropriateness norms for emotions – can be explained in terms of reasons. Building on the work of a multidisciplinary research team, REASONS F1RST aims at nothing less than a fundamental understanding of one of the most important concepts of contemporary philosophy.",
+    "keywords": "Analytic philosophy, conceptual analysis, normativity, meta-ethics, meta-normativity, meta-epistemology, epistemology, moral philosophy, ethical theory, value theory, philosophy of mind, philosophy of language, philosophy of emotions",
     "status": "SIGNED",
     "start_date": "2022-10-01",
     "end_date": "2027-09-30",
@@ -55,7 +57,7 @@
   },
   "consensus": {
     "grant_id": "101040439",
-    "updated_utc": "2026-12-29T14:43:05.094714Z",
+    "updated_utc": "2026-12-29T14:47:46.644538Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -89,8 +91,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "The Structure of Normativity",
+      "source": "plain_english_catalog",
+      "topic": "Science & Society",
+      "what_is_this": "Academic philosophy research studying how humans define and reason about what is right, wrong, good, or justified in ethics and knowledge.",
       "who_got_the_money": "Up to €1.50M promised across 1 organisation(s) in 1 country/countries, led by UNIVERSITAET BIELEFELD (Germany).",
       "whats_the_issue": "The EU promised up to €1.50M, but listed partners add up to €1.45M — leaving €50k (3.36%) not assigned to anyone on the public list.",
       "why_might_that_happen": "Possible normal reasons: or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."

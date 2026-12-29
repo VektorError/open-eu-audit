@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "ENERGENIUS",
     "title": "leveraging the energy transition by gamified learning and AI, guided by cross sectoral integrated services and digital twin models to foster accessible and human-centered energy saving experiences",
+    "objective": "The ENERGENIUS project provides an innovative pathway dedicated to cultivating an inclusive, community-driven energy transition, underpinned by the ethos of 'Leave No One Behind.' At its heart is the ENERGENIUS Suite, a comprehensive, one-stop-shop digital platform providing a wide range of interlinked services, including digital twin models, serious games, cross-sectoral dashboards, marketplace and AI-driven recommendations. This robust ecosystem amalgamates data across various sectors—from energy, healthcare, and finance to traffic, social media, real estate, and tourism—delivering customized, AI-powered solutions for energy efficiency. By harnessing the collective intelligence of its community, ENERGENIUS not only offers personalized energy-saving advice but also reciprocally enriches multiple sectors. Upholding the highest standards in interoperability and privacy-by-design, ENERGENIUS is establishing new milestones for secure, seamless cross-sectoral data exchange.",
+    "keywords": "",
     "status": "SIGNED",
     "start_date": "2024-09-01",
     "end_date": "2028-02-29",
@@ -269,7 +271,7 @@
   },
   "consensus": {
     "grant_id": "101160720",
-    "updated_utc": "2026-12-29T14:43:05.194263Z",
+    "updated_utc": "2026-12-29T14:47:46.739280Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -303,8 +305,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "leveraging the energy transition by gamified learning and AI, guided by cross sectoral integrated services and digital twin models to foster accessible and human-centered energy saving experiences",
+      "source": "plain_english_catalog",
+      "topic": "Clean Energy",
+      "what_is_this": "Building an AI and gamified digital platform to help local communities save energy and join renewable-energy projects.",
       "who_got_the_money": "Up to €4.00M promised across 18 organisation(s) in 10 country/countries, led by MY ENERGIA ONER SL (Spain).",
       "whats_the_issue": "All €4.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "Everything adds up cleanly. Note: 2 associated partner(s) list €0 EU money because their own national government funds their share."

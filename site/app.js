@@ -69,6 +69,7 @@
   function getFilteredCases() {
     if (!siteIndex) return [];
     const q = el("search-input").value.trim().toLowerCase();
+    const topic = el("topic-select").value;
     const country = el("country-select").value;
     const sortBy = el("sort-select").value;
 
@@ -81,10 +82,11 @@
       if (activeFilter === "clean" && ((c.auto_flags && c.auto_flags.length > 0) || Math.abs(c.allocation_gap_eur) >= 100)) return false;
       if (activeFilter === "strong" && c.consensus_level !== "strong_consensus") return false;
 
+      if (topic && c.topic !== topic) return false;
       if (country && !(c.countries || []).includes(country)) return false;
 
       if (q) {
-        const hay = `${c.grant_id} ${c.acronym} ${c.title} ${c.plain_english_summary} ${c.coordinator_name} ${countryName(c.coordinator_country)}`.toLowerCase();
+        const hay = `${c.grant_id} ${c.acronym} ${c.topic || ""} ${c.title} ${c.plain_english_what || ""} ${c.plain_english_summary} ${c.coordinator_name} ${countryName(c.coordinator_country)}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -238,8 +240,13 @@
 
         const descText =
           readingMode === "plain"
-            ? c.plain_english_summary
-            : `${c.title.slice(0, 140)}${c.title.length > 140 ? "…" : ""}`;
+            ? (c.plain_english_what || c.plain_english_summary)
+            : `${c.title.slice(0, 145)}${c.title.length > 145 ? "…" : ""}`;
+
+        const topicPill =
+          readingMode === "plain" && c.topic
+            ? `<span class="badge badge-topic">${escapeHtml(c.topic)}</span>`
+            : "";
 
         const coordCountryDisplay =
           readingMode === "plain" ? countryName(c.coordinator_country) : c.coordinator_country || "—";
@@ -257,7 +264,7 @@
               ${c.has_ai_plain_english ? `<div><span class="badge badge-ai">AI Plain English</span></div>` : ""}
             </td>
             <td>
-              <div class="project-name">${escapeHtml(c.acronym)} <span class="project-id">#${escapeHtml(c.grant_id)}</span></div>
+              <div class="project-name">${escapeHtml(c.acronym)} <span class="project-id">#${escapeHtml(c.grant_id)}</span>${topicPill}</div>
               <div class="project-title">${escapeHtml(descText)}</div>
             </td>
             <td>
@@ -346,9 +353,12 @@
       const fin = c.financials;
 
       const pe = cons.ai_plain_english || cons.auto_plain_english;
+      const topicTag = cons.auto_plain_english?.topic
+        ? `<span class="badge badge-topic" style="margin-left:0;margin-right:6px;">${escapeHtml(cons.auto_plain_english.topic)}</span>`
+        : "";
       const peBadge = cons.ai_plain_english
-        ? `<span class="badge badge-ai">Translated by AI (${escapeHtml(cons.ai_plain_english.ai_brand)} / @${escapeHtml(cons.ai_plain_english.contributor)})</span>`
-        : `<span class="badge badge-gray">Auto-generated from official EU numbers · waiting for AI plain-English check</span>`;
+        ? `${topicTag}<span class="badge badge-ai">Translated by AI (${escapeHtml(cons.ai_plain_english.ai_brand)} / @${escapeHtml(cons.ai_plain_english.contributor)})</span>`
+        : `${topicTag}<span class="badge badge-gray">Plain-English summary translated from official EU CORDIS description</span>`;
 
       el("modal-badge").className = badgeClass(cons.traffic_light);
       el("modal-badge").textContent = cons.label;
@@ -528,6 +538,7 @@
             <div><strong>Status:</strong> ${escapeHtml(c.status)}</div>
           </div>
           <p class="muted" style="margin-top:10px;"><strong>Full Official Title:</strong> ${escapeHtml(c.title)}</p>
+          ${c.objective ? `<p class="muted"><strong>Official CORDIS Abstract:</strong> ${escapeHtml(c.objective)}</p>` : ""}
           <table class="partner-table">
             <thead><tr><th>Organisation (PIC)</th><th>Country</th><th>role</th><th>endOfParticipation</th><th class="num">netEcContribution</th></tr></thead>
             <tbody>${partnersTableRows || `<tr><td colspan="5" class="muted">No rows in organization.csv</td></tr>`}</tbody>
@@ -621,6 +632,14 @@
     const s = siteIndex.summary;
     el("footer-updated").textContent = `CORDIS snapshot ${siteIndex.snapshot?.snapshot_date || ""} · Rebuilt ${siteIndex.generated_utc}`;
 
+    const topicSel = el("topic-select");
+    (s.topics || []).forEach((t) => {
+      const opt = document.createElement("option");
+      opt.value = t;
+      opt.textContent = t;
+      topicSel.appendChild(opt);
+    });
+
     const countrySel = el("country-select");
     (s.countries || [])
       .map((code) => ({ code, name: countryName(code) }))
@@ -674,6 +693,7 @@
     });
 
     el("search-input").addEventListener("input", renderTable);
+    el("topic-select").addEventListener("change", renderTable);
     el("country-select").addEventListener("change", renderTable);
     el("sort-select").addEventListener("change", renderTable);
     el("btn-export-csv").addEventListener("click", exportFilteredCsv);

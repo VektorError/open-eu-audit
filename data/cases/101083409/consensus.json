@@ -1,6 +1,6 @@
 {
   "grant_id": "101083409",
-  "updated_utc": "2026-12-29T14:43:05.134263Z",
+  "updated_utc": "2026-12-29T14:47:46.682537Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "Development of a novel highly efficient energy supply system for energy autonomous multi-family buildings based on biomass gasification coupled with an SOFC and a PV system",
+    "source": "plain_english_catalog",
+    "topic": "Clean Energy",
+    "what_is_this": "Building a compact wood-pellet gasification, fuel-cell, and solar-panel power unit so apartment buildings can generate their own heat and electricity.",
     "who_got_the_money": "Up to €3.92M promised across 6 organisation(s) in 5 country/countries, led by BIOS BIOENERGIESYSTEME GMBH (Austria).",
     "whats_the_issue": "The EU promised up to €3.92M, but listed partners add up to €3.37M — leaving €551k (14.04%) not assigned to anyone on the public list.",
     "why_might_that_happen": "Possible normal reasons: 1 partner(s) show €0 EU money because their own country (like Switzerland or the UK) pays them separately; or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."

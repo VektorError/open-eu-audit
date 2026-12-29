@@ -1,6 +1,6 @@
 {
   "grant_id": "101235677",
-  "updated_utc": "2026-12-29T14:43:05.209263Z",
+  "updated_utc": "2026-12-29T14:47:46.753278Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "BIO-BASED FUELS AND SUSTAINABLE MATERIALS FROM ADVANCED RENEWABLE TECHNOLOGIES",
+    "source": "plain_english_catalog",
+    "topic": "Clean Energy",
+    "what_is_this": "Developing advanced biorefineries that convert woody plant waste into renewable fuels for airplanes and ships.",
     "who_got_the_money": "Up to €3.69M promised across 12 organisation(s) in 6 country/countries, led by TECHNISCHE UNIVERSITEIT EINDHOVEN (Netherlands).",
     "whats_the_issue": "All €3.69M matches the listed partner amounts cleanly on the public EU spreadsheet.",
     "why_might_that_happen": "Everything adds up cleanly. Note: 2 associated partner(s) list €0 EU money because their own national government funds their share."

@@ -1,6 +1,6 @@
 {
   "grant_id": "101294242",
-  "updated_utc": "2026-12-29T14:43:05.227263Z",
+  "updated_utc": "2026-12-29T14:47:46.771280Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "Advanced Materials for NEB-Inspired Environmental Public Procurement",
+    "source": "plain_english_catalog",
+    "topic": "Climate & Nature",
+    "what_is_this": "Helping European cities buy climate-resilient, eco-friendly building materials through greener public procurement rules.",
     "who_got_the_money": "Up to €1.97M promised across 13 organisation(s) in 10 country/countries, led by SCIENCE & INNOVATION LINK OFFICE SL (Spain).",
     "whats_the_issue": "The EU promised up to €1.97M, but listed partners add up to €1.92M — leaving €50k (2.53%) not assigned to anyone on the public list.",
     "why_might_that_happen": "Possible normal reasons: or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."

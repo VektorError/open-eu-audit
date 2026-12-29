@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "SuperCorr",
     "title": "Understanding, Engineering, and Probing Correlated Many-Body Physics in Superlattices of Graphene and Beyond",
+    "objective": "Exploring the plethora of possibilities provided by solid-state systems to realize exotic many-body phases is not only motivated by fundamental questions but also by potential quantum technological applications. In both cases, it is important to have control over the properties of the system in order to engineer the phase of interest, to have a clear theoretical understanding of the microscopic physics, and to be able to probe it. In this regard, superlattice systems have recently brought many exciting results: e.g., the moire lattice that emerges when two layers of graphene are twisted induces correlated phenomena, akin to high-temperature superconductors. Furthermore, artificially arranged atoms on surfaces have become popular tools to design electronic bands. SuperCorr will explore the vast set of possibilities provided by these tunable systems to engineer novel correlated many-body physics, propose ways to probe it, and advance our understanding of the complex phase diagrams of quantum matter. More specifically, we will address key questions related to several different graphene moire systems, such as the origin and form of superconductivity, its relation to the correlated insulator, the interplay of topological obstructions and correlations, and the microscopics of their nematic phases. We will work on the impact of spin-orbit coupling and on a theoretical description of twist-angle disorder, viewing inhomogeneities as a blessing in disguise that can also be used to probe and realize interesting physics. Finally, we will develop a theoretical framework for the design of atom arrangements on the surface of complex host materials, in order to create or simulate a quantum many-body system on demand. To this end, we will employ and further extend a variety of analytical and numerical methods of many-body physics and field theory, and combine it, in some projects, with machine-learning techniques, while keeping a close connection to experiment.",
+    "keywords": "moire systems, graphene, 2D systems, machine learning in physics",
     "status": "SIGNED",
     "start_date": "2022-06-01",
     "end_date": "2027-05-31",
@@ -55,7 +57,7 @@
   },
   "consensus": {
     "grant_id": "101040651",
-    "updated_utc": "2026-12-29T14:43:05.096714Z",
+    "updated_utc": "2026-12-29T14:47:46.646537Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -89,8 +91,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Understanding, Engineering, and Probing Correlated Many-Body Physics in Superlattices of Graphene and Beyond",
+      "source": "plain_english_catalog",
+      "topic": "Science & Society",
+      "what_is_this": "Physics research on ultra-thin stacked layers of graphene and similar 2D materials to discover exotic quantum properties for future quantum technologies.",
       "who_got_the_money": "Up to €1.35M promised across 1 organisation(s) in 1 country/countries, led by UNIVERSITY OF STUTTGART (Germany).",
       "whats_the_issue": "The EU promised up to €1.35M, but listed partners add up to €1.21M — leaving €133k (9.91%) not assigned to anyone on the public list.",
       "why_might_that_happen": "Possible normal reasons: or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."

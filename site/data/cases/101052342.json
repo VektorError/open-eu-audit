@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "Biodiversa-plus",
     "title": "The European Biodiversity Partnership",
+    "objective": "Being one of the main actions of the EU Biodiversity Strategy 2030, the European Biodiversity Partnership (Biodiversa+) will coordinate research programmes between EU and its Member States and Associated Countries, mobilising environmental authorities as key partners for implementing biodiversity research and innovation, along with ministries of research, funding organisations, and environmental protection agencies (75 organisations from 37 countries). Biodiversa+ has five overarching objectives: (1) improve monitoring of biodiversity and ecosystem services across Europe (status and trends); (2) generate actionable knowledge to tackle the direct and indirect drivers of biodiversity loss; (3) expand and improve the evidence base, and accelerate the development and wide deployment of NbS to meet societal challenges across Europe; (4) make the business case for the conservation and restoration of biodiversity; and (5) ensure efficient science-based support for biodiversity policy making in Europe. Biodiversa+ will meet these objectives by (i) setting up a pan-European network of harmonized monitoring schemes, building on existing national/regional monitoring schemes, creating capacity for setting up new schemes, and feeding into the EC Knowledge Center for Biodiversity; (ii) coordinating research programmes between the EU and its Member States and associated countries, thereby ensuring the long-term pan-European research agenda is co-created and implemented; (iii) contributing science-based methodologies to account for and possibly value ecosystem services and the natural capital, and to assess the dependency and impact of businesses on biodiversity and (iv) better linking of R&I programmes to the policy arena, providing greater input to policy making and improving the assessment of policy efficiency. Doing so, Biodiversa+ will help ensure that, by 2030, nature in Europe is back on a path of recovery, and by 2050 people are living in harmony with Nature.",
+    "keywords": "biodiversity, nature-based-solutions, research & innovation, biodiversity monitoring, mainstreaming, stakeholder engagement, open science, EU Biodiversity Strategy 2030, evidence-based policies",
     "status": "SIGNED",
     "start_date": "2021-10-01",
     "end_date": "2031-12-31",
@@ -1102,7 +1104,7 @@
   },
   "consensus": {
     "grant_id": "101052342",
-    "updated_utc": "2026-12-29T14:43:05.108714Z",
+    "updated_utc": "2026-12-29T14:47:46.658537Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -1136,8 +1138,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "The European Biodiversity Partnership",
+      "source": "plain_english_catalog",
+      "topic": "Climate & Nature",
+      "what_is_this": "An EU-wide partnership coordinating governments and scientists across Europe to protect wildlife, restore ecosystems, and monitor biodiversity.",
       "who_got_the_money": "Up to €105.00M promised across 85 organisation(s) in 39 country/countries, led by FONDATION FRANCAISE POUR LA RECHERCHE SUR LA BIODIVERSITE (France).",
       "whats_the_issue": "All €105.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "Everything adds up cleanly. Note: 4 associated partner(s) list €0 EU money because their own national government funds their share."

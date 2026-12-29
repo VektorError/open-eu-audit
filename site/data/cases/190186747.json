@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "Nexdiag",
     "title": "Revolutionising allergies diagnostics with the next generation of ultra-sensitive highly multiplexed diagnostic tests based on micro-pearls",
+    "objective": "The WHO predicts that half of the European population will suffer from allergies. Allergies are a growing burden for our society, our healthcare system and companies that have to take staff off work due to disabling symptoms.Thanks to fluorescent µpearls and the discovery of Quantum Plates, Nexdot is developing a highly multiplexed diagnostic test that will allow to assay IgE on 500 allergens (and up to 1000) at once using only one drop of blood. This innovation will revolutionize the way allergies are treated by reducing drastically the time to diagnostic and its associated cost (x10-20 reduction).Our technology could also be extended to serology tests, for detection of patient’s antibodies against infectious agents or cancer markers. It can be extended for global health for the easy and cost-effective detection of antigens as infectious or toxic agents in human, animals or environment for global health, or food for industry.",
+    "keywords": "allergy,serology,multiplexed diagnostic,quantum plates",
     "status": "TERMINATED",
     "start_date": "2023-05-01",
     "end_date": "2026-07-31",
@@ -55,7 +57,7 @@
   },
   "consensus": {
     "grant_id": "190186747",
-    "updated_utc": "2026-12-29T14:43:05.242264Z",
+    "updated_utc": "2026-12-29T14:47:46.785279Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -89,8 +91,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Revolutionising allergies diagnostics with the next generation of ultra-sensitive highly multiplexed diagnostic tests based on micro-pearls",
+      "source": "plain_english_catalog",
+      "topic": "Health & Medicine",
+      "what_is_this": "Developing an ultra-sensitive blood test using fluorescent 'micro-pearls' to test patients for many allergies all at once.",
       "who_got_the_money": "Up to €2.50M promised across 1 organisation(s) in 1 country/countries, led by NEXDOT (France).",
       "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €2.50M).",
       "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."

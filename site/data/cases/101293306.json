@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "ISIDORe II",
     "title": "INTEGRATED SERVICES FOR INFECTIOUS DISEASE OUTBREAK RESEARCH II",
+    "objective": "ISIDORe II (Integrated Services for Infectious Disease Outbreak Research II) represents the strategic continuation of ISIDORe. Building on its proven capacity to mobilise Europe’s research infrastructures (RIs) for pandemic preparedness and response (PP&R) research, ISIDORe II consolidates the model into a leaner, strategically aligned consortium that enhances agility, coherence, and sustainability. Infectious disease–focused RIs form the operational backbone, ensuring depth in epidemic- and pandemic-relevant science, while transversal RIs provide enabling technologies such as imaging, omics, and structural biology. This integrated architecture ensures that Europe’s RI landscape delivers high-quality, challenge-driven, and interoperable services.ISIDORe II pursues three overarching missions: (1) deliver excellent RI services for PP&R research and empower users through a curated service catalogue, an interoperable digital platform, and inclusive outreach; (2) amplify impact by enabling scientific excellence, innovation, and data stewardship, accelerating medical countermeasure (MCM) development, embedding FAIR principles, and aligning with European Open Science policies; and (3) anchor the ISIDORe model within the EU and global preparedness ecosystem through coordination with actors such as HERA, ECDC, WHO, and DURABLE, while developing a stakeholder-validated sustainability plan.By offering a coherent, strategically sharpened model for transnational and virtual access (TNA/VA), ISIDORe II ensures that users benefit from comprehensive support, including ethics, biosafety, and regulatory guidance, alongside interoperable data practices. Its activities generate scientific excellence, policy-relevant evidence, and long-term impact for European and global health security. As the natural continuation of ISIDORe, ISIDORe II transforms a successful pilot into a sustainable cornerstone of the European preparedness and response landscape.",
+    "keywords": "Pandemic preparedness; Research infrastructures; Transnational access; Infectious diseases; Medical countermeasures; FAIR data; Open science; One Health; Sustainability; EU preparedness ecosystem",
     "status": "SIGNED",
     "start_date": "2026-06-01",
     "end_date": "2029-05-31",
@@ -734,7 +736,7 @@
   },
   "consensus": {
     "grant_id": "101293306",
-    "updated_utc": "2026-12-29T14:43:05.225263Z",
+    "updated_utc": "2026-12-29T14:47:46.769279Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -768,8 +770,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "INTEGRATED SERVICES FOR INFECTIOUS DISEASE OUTBREAK RESEARCH II",
+      "source": "plain_english_catalog",
+      "topic": "Health & Medicine",
+      "what_is_this": "Giving scientists across Europe rapid access to high-security labs and research facilities during infectious-disease outbreaks.",
       "who_got_the_money": "Up to €10.46M promised across 56 organisation(s) in 20 country/countries, led by EUROPEAN RESEARCH INFRASTRUCTURE ON HIGHLY PATHOGENIC AGENTS (Belgium).",
       "whats_the_issue": "The EU promised up to €10.46M, but listed partners add up to €10.42M — leaving €40k (0.38%) not assigned to anyone on the public list.",
       "why_might_that_happen": "Possible normal reasons: or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."

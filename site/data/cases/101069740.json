@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "DECAGONE",
     "title": "DEmonstrator of industrial CArbon-free power Generation from Orc-based waste-heat-to-Energy systems",
+    "objective": "Energy efficiency of intensive industrial processes and particularly waste heat recovery technologies have been identified by international and regional organization like IEA, EU or ADEME in France as a major game changer for CO2 emissions reduction. The DECAGONE consortium led by ENERTIME proposes a project demonstrating the potential of ORC technology in waste heat-to-power conversion for self-consumption of industrial plants at a large industrial scale.  Targeting the waste heat potential of the company TŘINECKÉ ŽELEZÁRNY (mother company of partner Energetika Trinec), located in Czech Republic and historical manufacturer of iron & steel, the DECAGONE project will develop a an innovative ORC-based WHR system using enhanced capture designs and disruptive turbomachinery. The proposed hermetic turbogenerator design will run on innovative active magnetic bearings for increased compacity, higher availability and safety and cost reduction with near-zero maintenance. Dedicated studies improve organic fluids or mixtures for higher stability and improved transposability to other industries. The project will also provide advanced monitoring using innovative probes, IOT and machine learning algorithms for real-time efficiency improvement.  Within the scope of the project at 6 others significant industrial sectors will be evaluated in terms of potential market and transposability at the European scale (aluminum, gas-energy, oil&gas, glass, LNG and cogeneration). New financing and business models will also be investigated, supporting long term operations of the erected assets, coping with long-lasting and resilient industrial processes. The use of the ESCO model to contract, finance and operate energy efficiency facilities will be part of the Project preparing for the future operation of the facility by a specialized company. Lastly diffusion of good practices all over Europe will use European partners in the consortium in coordination with Regional energy agencies.",
+    "keywords": "next generation ORC system, waste-heat recovery, demonstrator, increased efficiency, replicability",
     "status": "TERMINATED",
     "start_date": "2022-06-01",
     "end_date": "2026-05-31",
@@ -246,7 +248,7 @@
   },
   "consensus": {
     "grant_id": "101069740",
-    "updated_utc": "2026-12-29T14:43:05.125264Z",
+    "updated_utc": "2026-12-29T14:47:46.673538Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -280,8 +282,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "DEmonstrator of industrial CArbon-free power Generation from Orc-based waste-heat-to-Energy systems",
+      "source": "plain_english_catalog",
+      "topic": "Clean Energy",
+      "what_is_this": "A demonstration system that captures wasted heat from heavy factories and turns it into carbon-free electricity.",
       "who_got_the_money": "Up to €13.99M promised across 16 organisation(s) in 10 country/countries, led by ENERTIME SA (France).",
       "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €13.99M).",
       "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."

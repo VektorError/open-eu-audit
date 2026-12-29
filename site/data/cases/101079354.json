@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "CiRCLETECH",
     "title": "CiRCLETECH – Twinning partnership to deliver enhanced networking for circular technological and socio-economic impact, raising research excellence and strengthening management capacity",
+    "objective": "The present proposal is to respond to multiple programme priorities: firstly to enhance the participation of underperforming member states in the framework programme, together with contributing to solutions for the major challenges of the European Union in research fields, as defined in the Horizon Europe programme, with a focus on challenges connected to the transition towards a Sustainable Circular Economy, and specifically technological and socio-economic aspects of the transition. Of relevance are challenges under Cluster 4 Digital, Industry and Space – Destination: Climate neutral, circular and digitized; Cluster 5 Destination: Cross-sectoral solutions for the climate transition, Destination: Efficient, sustainable and inclusive energy use. The project proposes measures to offer practical responses to barriers for participation in Horizon Europe and achievement of excellent research results, increasing scientific visibility of the University of Miskolc (UM) with the networked support of Technische Universiteit Delft (TUD)(NL) and Lappeenranta–Lahti University of Technology (LUT)(FI).  Increasing scientific excellence in the traditional sense will be the aim of this joint exercise, where UM, with its excellent partners, will develop new promising research actions and test novel approaches in this research domain, opening future perspectives in the field of research for Sustainable Circular Economy.  The University of Miskolc has a special interest in Materials’ Sciences and is focusing on excellence in research for a more sustainable, circular economy. Our primary objective will be raising scientific excellence of the University of Miskolc in the field of sustainable circular economy research, forming a long lasting Research Hub (CiRCLETECH Hub, across Northern Hungary. The creation of the operating framework of joint research will help setting up the basis of long lasting research cooperation in the field of sustainable circular economy for joint research ideas",
+    "keywords": "Sustainable circular economy, circular technological solutions, capacity building for scientific excellence, research cooperation, urban waste, circular manufacturing, processing technologies. energy",
     "status": "SIGNED",
     "start_date": "2022-10-01",
     "end_date": "2025-12-31",
@@ -79,7 +81,7 @@
   },
   "consensus": {
     "grant_id": "101079354",
-    "updated_utc": "2026-12-29T14:43:05.133263Z",
+    "updated_utc": "2026-12-29T14:47:46.680538Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -113,8 +115,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "CiRCLETECH – Twinning partnership to deliver enhanced networking for circular technological and socio-economic impact, raising research excellence and strengthening management capacity",
+      "source": "plain_english_catalog",
+      "topic": "Climate & Nature",
+      "what_is_this": "A networking partnership helping research institutes in smaller or less-funded EU countries build expertise in circular-economy and recycling tech.",
       "who_got_the_money": "Up to €1.50M promised across 3 organisation(s) in 3 country/countries, led by MISKOLCI EGYETEM (Hungary).",
       "whats_the_issue": "All €1.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

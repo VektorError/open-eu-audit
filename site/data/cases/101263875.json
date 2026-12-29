@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "SPESAR",
     "title": "Space-based Presicion & Exact Surveillance with multilAteRation as a Service",
+    "objective": "The SPESAR (Space-based Presicion & Exact Surveillance with multilAteRation as a Service) project directly addresses Work Area WA3.2, “Enhanced CNS capabilities” of the IR02 Work Programme, with a focus on two R&I needs: “Satellite based multilateration (MLAT)”, and “CNS as a service\"\", targeting to raise up to TRL6 the IR-3-09 “Surveillance capabilities to increase ATM system robustness” and IR-3-01 “Resilient integrated Surveillance as a service” development actions.SPESAR leverages the outcomes of the ESA EURIALO project, a major space-centric initiative conducted by the same core partners, and intends to bring benefits to ANSPs through four main ambitions: -delivering by 2030-40 a global, space-based surveillance MLAT service, highly resilient to GNSS jamming and spoofing, certified for ATC separation-paving the way for the defragmentation of ATC Surveillance assets, as a strong move towards the Digital Sky.-enabling for the future optimization of Surveillance infrastructures, through the flexible combination of terrestrial and space assets-creating the basis of a global, EU-centric sovereign ATC surveillance infrastructure, securing the future of the wider EU aviation ecosystem in a changing geopolitical environment.SPESAR will therefore address the following objectives:-consolidate the operational needs of ANSPs, and further possible users, e.g. Military-develop a new SESAR Solution, the “Integrated Space & Ground Surveillance”, delivering a “Space-MLAT” service and an “Integrated Surveillance” service-perform an end-to-end validation of the new services, on multiple use cases in various operational environments  -assess their business perspective through a CBA, and prepare for future operations through a certification roadmapSPESAR involves a core team of 6 ATM, Space and ICT industry players, a panel of 11 ANSPs from Europe and Asia, and an External Advisory Board involving Eurocontrol and ESA.\"\"",
+    "keywords": "multilateration space-based low-orbit satellite",
     "status": "TERMINATED",
     "start_date": "2026-06-01",
     "end_date": "2029-05-31",
@@ -235,7 +237,7 @@
   },
   "consensus": {
     "grant_id": "101263875",
-    "updated_utc": "2026-12-29T14:43:05.216263Z",
+    "updated_utc": "2026-12-29T14:47:46.759280Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -269,8 +271,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Space-based Presicion & Exact Surveillance with multilAteRation as a Service",
+      "source": "plain_english_catalog",
+      "topic": "Space & Satellites",
+      "what_is_this": "Developing low-orbit satellite tracking technology to pinpoint aircraft and vessels more accurately from space.",
       "who_got_the_money": "Up to €8.26M promised across 15 organisation(s) in 11 country/countries, led by THALES LAS FRANCE SAS (France).",
       "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €8.26M).",
       "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."

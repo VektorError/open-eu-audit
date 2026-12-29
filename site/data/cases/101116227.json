@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "2P-BRAINSCOPY",
     "title": "A two-photon compound fiberscope to study the brain at all spatial and temporal scales.",
+    "objective": "Understanding how neuronal circuits process information is a major scientific challenge, which demands new tools to address the complexity of the brain in animals during natural functioning. Two-photon (2P) microscopy, combined with optogenetics, has revolutionized neuroscience thanks to the possibility to image and photostimulate neuronal activity with light, but suffers from important limitations. To determine how perception and behaviour arise, we need to record and manipulate at will the activity of every neuron in a circuit in freely behaving animals. 2P microscopy is on the contrary mainly performed in head-fixed animals, which poses a clear limitation to the study of natural behaviour. At the same time, understanding how different brain areas exchange information requires to maintain single cell spatial resolution (~ 15 m) and temporal resolutions compatible with the propagation of neuronal signals (~ 1 ms) over ultra large spatial scales (5 mm), which is today completely out of reach for 2P microscopy. In this project I will overcome these limitations and develop the 2P compound fiberscope, a new optical technique based on the unique combination of multiple optical fibers and optimal spatial and temporal beam shaping approaches, which will completely change the way we study neuronal circuits thanks to two main technologies. 1) A flexible 2P micro-endoscope to image and photostimulate neurons in freely moving animals, which will give access to entire brain regions with the highest imaging and manipulation efficiency and the fastest acquisition speed. 2) The first 2P mesoscope specifically conceived to image and manipulate neuronal activity with single cell resolution across the majority of the mouse cortex on temporal scales compatible with the propagation of neuronal signals. These technologies will pave the way for a real understanding of how neuronal circuits drive behaviour, and how different brain regions communicate to process neuronal information",
+    "keywords": "Two-photon microscopy, optical fibers, micro-endoscopy, optogenetic photostimulation, computer generated holography, calcium and voltage imaging, large field of view microscopy, kilohertz imaging, brain circuits, all-optical study of the brain, wavefront shaping",
     "status": "SIGNED",
     "start_date": "2024-01-01",
     "end_date": "2028-12-31",
@@ -55,7 +57,7 @@
   },
   "consensus": {
     "grant_id": "101116227",
-    "updated_utc": "2026-12-29T14:43:05.169263Z",
+    "updated_utc": "2026-12-29T14:47:46.714744Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -89,8 +91,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "A two-photon compound fiberscope to study the brain at all spatial and temporal scales.",
+      "source": "plain_english_catalog",
+      "topic": "Health & Medicine",
+      "what_is_this": "Building an ultra-thin fiber-optic laser microscope so neuroscientists can watch live brain circuits firing inside moving animals.",
       "who_got_the_money": "Up to €1.71M promised across 1 organisation(s) in 1 country/countries, led by FUNDACIO INSTITUT DE BIOENGINYERIA DE CATALUNYA (Spain).",
       "whats_the_issue": "The EU promised up to €1.71M, but listed partners add up to €1.67M — leaving €42k (2.48%) not assigned to anyone on the public list.",
       "why_might_that_happen": "Possible normal reasons: or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."

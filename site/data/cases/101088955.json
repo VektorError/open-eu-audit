@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "NEUROFASCIA",
     "title": "Neuronal control of fascia",
+    "objective": "The fascia is the largest tissue in the body, yet most of us never heard of it. This connective tissue delineates the skin, surrounds muscles, and closely envelops all organs. Clinically, it is mainly considered a mechanical barrier separating organs and muscles. But why should a simple barrier be populated with immune cells and receive extensive innervation by sensory and sympathetic neurons? Here we propose that the fascia generates a sensory platform that detects damage to the tissues it envelops and communicates this information to the brain which in turn, initiates corrective programs and modulates immune activity. Our preliminary results support this hypothesis indicating that chronic depression in mice and direct optogenetic activation of sympathetic fascia innervations induce immune changes in the fascia.  We propose three major aims:A)Characterization: Identify the anatomical and genetic characteristics of fascia innervation and fascia resident immune cellsB)Function: Determine how fascia inflammation is represented in the brain and how it affects pain responsesC)Modulation: Demonstrate how neural control of the fascia affects this tissue and its immune state  My multidisciplinary background uniquely positions me to study this novel aspect of brain-body communication. We will use viral tracing and spatial transcriptomics to characterize the fascia’s innervation; optogenetics to locally control neurons in the fascia; chemogenetics to manipulate brain activity; and high-dimensional immune characterization to establish the immunological outcomes in the fascia. NEUROFASCIA has the potential to transform our understanding of brain-immune communication and open new therapeutic avenues for disease such as myofascial pain syndrome, endometriosis, and fibromyalgia, which are accompanied by low-grade inflammation and altered fascia innervation.",
+    "keywords": "Connective tissue, sympathetic nervous system, interoception",
     "status": "SIGNED",
     "start_date": "2023-07-01",
     "end_date": "2028-06-30",
@@ -55,7 +57,7 @@
   },
   "consensus": {
     "grant_id": "101088955",
-    "updated_utc": "2026-12-29T14:43:05.142263Z",
+    "updated_utc": "2026-12-29T14:47:46.689538Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -89,8 +91,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Neuronal control of fascia",
+      "source": "plain_english_catalog",
+      "topic": "Health & Medicine",
+      "what_is_this": "Medical research studying how the nervous system controls fascia—the body's vast sheet of connective tissue surrounding muscles and organs.",
       "who_got_the_money": "Up to €2.00M promised across 1 organisation(s) in 1 country/countries, led by TEL AVIV UNIVERSITY (Israel).",
       "whats_the_issue": "The EU promised up to €2.00M, but listed partners add up to €1.90M — leaving €103k (5.14%) not assigned to anyone on the public list.",
       "why_might_that_happen": "Possible normal reasons: or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."

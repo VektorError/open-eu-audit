@@ -1,6 +1,6 @@
 {
   "grant_id": "101112555",
-  "updated_utc": "2026-12-29T14:43:05.159263Z",
+  "updated_utc": "2026-12-29T14:47:46.706232Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "Alternative sources for high added value food and/or feed ingredients",
+    "source": "plain_english_catalog",
+    "topic": "Food & Farming",
+    "what_is_this": "Developing sustainable alternative sources of nutritious ingredients for human food and animal feed to lower farming's carbon footprint.",
     "who_got_the_money": "Up to €13.91M promised across 17 organisation(s) in 4 country/countries, led by BIOECONOMY FOR CHANGE (France).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €13.91M).",
     "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."

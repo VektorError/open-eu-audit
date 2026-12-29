@@ -1,6 +1,6 @@
 {
   "grant_id": "101096329",
-  "updated_utc": "2026-12-29T14:43:05.150263Z",
+  "updated_utc": "2026-12-29T14:47:46.696537Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "An innovative non-contact and harmless screening modality set to change the course of breast cancer detection and patient monitoring",
+    "source": "plain_english_catalog",
+    "topic": "Health & Medicine",
+    "what_is_this": "Developing a harmless, no-contact thermal-camera and AI screening method to detect breast cancer earlier without radiation or discomfort.",
     "who_got_the_money": "Up to €11.43M promised across 17 organisation(s) in 11 country/countries, led by THERMOMIND LTD (Israel).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €11.43M).",
     "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."

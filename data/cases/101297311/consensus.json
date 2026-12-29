@@ -1,6 +1,6 @@
 {
   "grant_id": "101297311",
-  "updated_utc": "2026-12-29T14:43:05.231263Z",
+  "updated_utc": "2026-12-29T14:47:46.775278Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "Speckle-free Photonics Integrated Circuit based Light Engine Using Superluminescent Diodes for Next-generation Augmented Reality Glasses",
+    "source": "plain_english_catalog",
+    "topic": "Chips, AI & Cyber",
+    "what_is_this": "Building a sharper, speckle-free miniature light projector chip to make next-generation Augmented Reality (AR) glasses lighter and more affordable.",
     "who_got_the_money": "Up to €6.00M promised across 7 organisation(s) in 7 country/countries, led by UNIVERSITY COLLEGE CORK -  NATIONAL UNIVERSITY OF IRELAND, CORK (Ireland).",
     "whats_the_issue": "All €6.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
     "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

@@ -1,6 +1,6 @@
 {
   "grant_id": "101099654",
-  "updated_utc": "2026-12-29T14:43:05.156264Z",
+  "updated_utc": "2026-12-29T14:47:46.702537Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "Real-Time high-content Super-Resolution Imaging of ES Cell States",
+    "source": "plain_english_catalog",
+    "topic": "Health & Medicine",
+    "what_is_this": "Combining super-resolution microscopes, robotics, and AI to watch stem cells change in real time at huge scale.",
     "who_got_the_money": "Up to €3.49M promised across 10 organisation(s) in 4 country/countries, led by THE HEBREW UNIVERSITY OF JERUSALEM (Israel).",
     "whats_the_issue": "All €3.49M matches the listed partner amounts cleanly on the public EU spreadsheet.",
     "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

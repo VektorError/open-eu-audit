@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "ALABAMA",
     "title": "Adaptive Laser Beam for additive manufacturing",
+    "objective": "The ALABAMA project aims to develop and mature adaptive laser technologies for AM. The objective is to lower decrease the porosity and to tailor the microstructure of the deposited material by shaping the laser beam, both temporally and spatially, during the AM process. The key innovations in the project are to develop multiscale physics-based models to enable optimization of the AM process. These process parameters will be tested and matured for multi-beam control, laser beam shaping optics and high-speed scanning. To ensure the quality of the process, advanced online process monitoring and closed loop control will be performed using multi spectral imaging and thermography to control the melt pool behavior coupled with wire-current and high-speed imaging to control the process. To verify that the built material fulfills the requirements, advanced characterization will be conducted on coupons and on use-cases. The matured technology will be tested on three use-cases; aviation, maritime and automotive. These three industrial sectors span a broad part of the manufacturing volumes: from low numbers with high added value, to high numbers with relatively low cost. However, all these sectors struggle with distortions, stresses and material quality. The ALABAMA use-case demonstrators will improve the compensation for distortions during the AM process, reduce the build failures due to residual stresses, reduce porosity and improve tailoring of the microstructure. Overall, this will contribute to up to 100% increase in process productivity, 50% less defects, 33% cost reduction due to increased productivity and energy savings, a reduction of 15% in greenhouse gases and enable first time-right manufacturing thanks to simulation, process monitoring and adaptive control. The end users will insert the technologies while the sub-technologies developed in the work packages will be commercialized. This will increase the autonomy for a resilient European industry.",
+    "keywords": "In process monitoring, Multi-laser production, Laser beam shaping",
     "status": "SIGNED",
     "start_date": "2024-01-01",
     "end_date": "2027-12-31",
@@ -205,7 +207,7 @@
   },
   "consensus": {
     "grant_id": "101138842",
-    "updated_utc": "2026-12-29T14:43:05.188263Z",
+    "updated_utc": "2026-12-29T14:47:46.733742Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -239,8 +241,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Adaptive Laser Beam for additive manufacturing",
+      "source": "plain_english_catalog",
+      "topic": "Industry & Materials",
+      "what_is_this": "Using smart, shape-shifting laser beams in metal 3D printing to produce stronger, defect-free industrial parts.",
       "who_got_the_money": "Up to €6.00M promised across 13 organisation(s) in 7 country/countries, led by SINTEF AS (Norway).",
       "whats_the_issue": "All €6.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "Everything adds up cleanly. Note: 1 associated partner(s) list €0 EU money because their own national government funds their share."

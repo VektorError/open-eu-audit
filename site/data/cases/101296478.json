@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "POSEIDON",
     "title": "Pollution Observation from Space: Environmental Imaging for Detections in Oceans & Nearshore (POSEIDON)",
+    "objective": "The project intends to leverage optical and radar based satellite technology to improve a) services for estimating volume, thickness, and characterization of oil spills and for detecting oil spills in sea ice conditions; b) methods for detecting and identifying chemical products, sewage, and garbage on the sea surface; c) protocols for detecting and identifying exhaust gas cleaning system residue and methane emissions; and d) AI approaches for enhancing timeliness, automation, and confidence of the solutions to be developed under points a-c. The project aims then to validate the solutions developed under points a-d under relevant operating conditions at a series of pre-determined use cases.",
+    "keywords": "Earth Observation, satellite monitoring, maritime monitoring, vessel pollution, detection, oil spill, methane",
     "status": "SIGNED",
     "start_date": "2026-06-01",
     "end_date": "2029-05-31",
@@ -179,7 +181,7 @@
   },
   "consensus": {
     "grant_id": "101296478",
-    "updated_utc": "2026-12-29T14:43:05.230264Z",
+    "updated_utc": "2026-12-29T14:47:46.773279Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -213,8 +215,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Pollution Observation from Space: Environmental Imaging for Detections in Oceans & Nearshore (POSEIDON)",
+      "source": "plain_english_catalog",
+      "topic": "Space & Satellites",
+      "what_is_this": "Using space satellites and radar imaging to spot ocean oil spills and track illegal ship pollution automatically from orbit.",
       "who_got_the_money": "Up to €4.99M promised across 11 organisation(s) in 7 country/countries, led by KONGSBERG SATELLITE SERVICES AS (Norway).",
       "whats_the_issue": "All €4.99M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

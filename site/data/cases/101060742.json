@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "BioGov.net",
     "title": "Mobilizing European Communities of Practice in bio-based systems for better governance and skills development networks in bioeconomy",
+    "objective": "BioGov.net project engages 10 experienced partners to mobilize local resources and stakeholders in eight EU states (Estonia, Italy, Netherland, Greece, Slovakia, Czech Republic, Portugal and Germany). The project aims strategically to support the establishment of innovative governance models in bioeconomy to achieve better-informed decision-making processes, social engagement of all actors and uptake of sustainable innovations in bioeconomy.With the specific objective to provide validated guidelines for bioeconomy training and mentoring based on case studies from 8 EU regions, BioGov.net undertakes to:- identify and assess from the perspective of using the good practices and successful case studies for novel training framework, - complete an assessment based on regional capacities, opportunities, barriers and potentials;- define regional needs and expectations, local feedstock availabilities and use, governance barriers, social and economic landscape;- identify needs for skills required by the novel business models and related social measures to enable consumers, industry and public bodies to switch to socially and environmentally responsible behaviour within their spheres (e.g. regulatory measures, corporate responsibility initiatives, education and training). The methodology of the project ensures the synergies between respective parties, transparency of actions and inclusiveness of all actors, incl the socially vulnerable groups.Based on the collected materials, analyses and Quintuple Innovation Helix approach, the project develops guidelines for the setup of the modern and inclusive training and mentoring frameworks and programmes in specific European regions targeting the local bio-systems, regulators and policies for building the bridge between knowledge, skills, bioeconomy and good governance.",
+    "keywords": "Quintuple Helix, mobilizing local resources, training guidelines, novel governance models, bioeconomy skills",
     "status": "SIGNED",
     "start_date": "2022-06-01",
     "end_date": "2025-05-31",
@@ -168,7 +170,7 @@
   },
   "consensus": {
     "grant_id": "101060742",
-    "updated_utc": "2026-12-29T14:43:05.123256Z",
+    "updated_utc": "2026-12-29T14:47:46.671539Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -202,8 +204,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Mobilizing European Communities of Practice in bio-based systems for better governance and skills development networks in bioeconomy",
+      "source": "plain_english_catalog",
+      "topic": "Climate & Nature",
+      "what_is_this": "Training local groups and policymakers in 8 EU countries to build better governance and skills for bio-based, eco-friendly local economies.",
       "who_got_the_money": "Up to €2.50M promised across 10 organisation(s) in 8 country/countries, led by CIVITTA AS (Estonia).",
       "whats_the_issue": "All €2.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

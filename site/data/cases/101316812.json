@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "DECIDE FSTP",
     "title": "Democratizing European Chip Innovation and Design Ecosystem",
+    "objective": "The DECIDE project aims to create a virtual design platform to democratize access to advanced semiconductor technologies acrossEurope. This platform will support the innovation and competitiveness of European startups, SMEs, and research institutions. Byintegrating Design Enablement Teams (DETs), the platform will offer customized support, access to Electronic Design Automation(EDA) tools, intellectual property (IP), and pilot line technologies, helping Europe to deploy next-generation semiconductortechnologies rapidly.DECIDE addresses the decline in Europe's global semiconductor market share, particularly in the fabless sector. The project aims toreverse this trend by expanding the number of European fabless companies. The unified platform will lower barriers to entry for SMEsand startups by reducing the costs associated with EDA tools and IP, enabling these companies to innovate and grow. DECIDE willprovide early access to advanced technologies, fostering Europe's leadership in the global semiconductor space.In addition to economic growth, DECIDE contributes to environmental sustainability by promoting the design of energy-efficientchips, aligning with the European Green Deal. It will support the development of eco-friendly technologies while also addressingEurope's reliance on non-European technologies. By building a robust semiconductor design ecosystem, DECIDE ensures that Europecan compete globally and retain technological sovereignty. The project's core objectives include supporting startups and SMEs,democratizing access to EDA tools, and fostering a sustainable semiconductor ecosystem. By offering access to advancedtechnologies, training, and a marketplace for IP, DECIDE will boost innovation and strengthen Europe's semiconductor industry. Theplatform will also help reduce financial and technical barriers, allowing more companies to develop and bring new technologies tomarket, ultimately contributing to Europe's digital and en",
+    "keywords": "Design Platform, Electronic Design Automation, EDA, intellectual property, IP, startups, SME, semiconductor",
     "status": "SIGNED",
     "start_date": "2026-09-01",
     "end_date": "2029-08-31",
@@ -195,7 +197,7 @@
   },
   "consensus": {
     "grant_id": "101316812",
-    "updated_utc": "2026-12-29T14:43:05.234263Z",
+    "updated_utc": "2026-12-29T14:47:46.777279Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -229,8 +231,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Democratizing European Chip Innovation and Design Ecosystem",
+      "source": "plain_english_catalog",
+      "topic": "Chips, AI & Cyber",
+      "what_is_this": "Creating a shared virtual chip-design platform so European startups and small companies can afford to design custom microchips.",
       "who_got_the_money": "Up to €220.00M promised across 12 organisation(s) in 11 country/countries, led by INTERUNIVERSITAIR MICRO-ELECTRONICA CENTRUM (Belgium).",
       "whats_the_issue": "All €220.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

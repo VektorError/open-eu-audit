@@ -209,7 +209,8 @@ STRICT RULES:
 
 OFFICIAL EU GRANT RECORD (CORDIS snapshot {case_data['snapshot_date']}):
 - Grant ID: {case_data['grant_id']} ({case_data['acronym']})
-- Title: {case_data['title']}
+- Official Title: {case_data['title']}
+- Official CORDIS Project Objective: {(case_data.get('objective') or 'Not provided')[:1200]}
 - Status: {case_data['status']} ({case_data['start_date']} to {case_data['end_date']})
 - Coordinator: {case_data['coordinator']['name']} ({case_data['coordinator']['country']})
 - Official CORDIS URL: {case_data['cordis_url']}

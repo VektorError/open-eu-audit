@@ -1,6 +1,6 @@
 {
   "grant_id": "101094250",
-  "updated_utc": "2026-12-29T14:43:05.145263Z",
+  "updated_utc": "2026-12-29T14:47:46.691537Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "Next generation imaging technologies to probe structure and function of biological specimen across scales in their natural context",
+    "source": "plain_english_catalog",
+    "topic": "Health & Medicine",
+    "what_is_this": "Developing next-generation biological microscopes (combining X-rays, cryo-electron, and live imaging) to see living cells and molecules in extreme detail.",
     "who_got_the_money": "Up to €9.57M promised across 30 organisation(s) in 15 country/countries, led by EUROPEAN MOLECULAR BIOLOGY LABORATORY (Germany).",
     "whats_the_issue": "The EU promised up to €9.57M, but listed partners add up to €9.53M — leaving €35k (0.37%) not assigned to anyone on the public list.",
     "why_might_that_happen": "Possible normal reasons: 4 partner(s) show €0 EU money because their own country (like Switzerland or the UK) pays them separately; or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."

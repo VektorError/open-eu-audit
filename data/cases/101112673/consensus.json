@@ -1,6 +1,6 @@
 {
   "grant_id": "101112673",
-  "updated_utc": "2026-12-29T14:43:05.161264Z",
+  "updated_utc": "2026-12-29T14:47:46.707743Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "EIT Urban Mobility Business Plan 2023-2025",
+    "source": "plain_english_catalog",
+    "topic": "Transport & Aviation",
+    "what_is_this": "A 3-year EU city-transport funding plan (EIT Urban Mobility) backing cleaner public transit, cycling, logistics, and livable streets across Europe.",
     "who_got_the_money": "Up to €152.11M promised across 7 organisation(s) in 5 country/countries, led by EIT KIC URBAN MOBILITY SL (Spain).",
     "whats_the_issue": "All €152.11M matches the listed partner amounts cleanly on the public EU spreadsheet.",
     "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

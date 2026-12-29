@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "ThermoBreast",
     "title": "An innovative non-contact and harmless screening modality set to change the course of breast cancer detection and patient monitoring",
+    "objective": "Female breast cancer is the most diagnosed cancer worldwide. In 2020, the International Agency for Research on Cancer estimated more than 2.26 million new cases of breast cancer. Early detection is crucial to survival; recovery rates approach 90% when detected in early stages. National population-based cancer screening programmes in Europe currently implement 3 standard imaging modalities: mammography, ultrasound and MRI. The downsides of these screening methods include ionising radiation, high costs and high false positive rates in screening results.Our multidisciplinary consortium of 16 partners from 10 countries aims to contribute to EU’s Mission on Cancer and Beating Cancer Plan by drastically improving the prevention, diagnosis and monitoring of breast cancer while reducing the burden on women and female patients and their families, health care professionals and others who are directly or indirectly affected by breast cancer.ThermoBreast proposes a new solution for accurate, harmless and non-contact screening, equally applicable for all age groups and breast densities and capable of detecting pre-cancerous states. This risk-free screening technology, recently patented by the project coordinator ThermoMind LTD, can detect vascular anomalies and asymmetry, caused by cancerous growth. It combines innovative screening through multiple sensitive infrared sensors with advanced AI analysis of temporal dynamic thermal patterns. Through its patient-centred integrated diagnostics approach, this project converges intelligent computer vision, blood vessel extraction and tissue analysis with advanced information technology to deliver a medical class 1 device that will be validated in an international multicentre clinical study. To enhance stakeholder participation, ThermoBreast involves end users, SSH experts and a patient organisation in the co-creation of the new screening solution and assesses its health and socio-economic benefits as well as its cost effectiveness. This action is part of the Cancer Mission cluster of projects on ‘Prevention, including Screening’.",
+    "keywords": "Dynamic thermography, breast cancer screening, early detection, computer vision, vessel map extraction, thermal patterns",
     "status": "TERMINATED",
     "start_date": "2023-01-01",
     "end_date": "2026-12-31",
@@ -260,7 +262,7 @@
   },
   "consensus": {
     "grant_id": "101096329",
-    "updated_utc": "2026-12-29T14:43:05.150263Z",
+    "updated_utc": "2026-12-29T14:47:46.696537Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -294,8 +296,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "An innovative non-contact and harmless screening modality set to change the course of breast cancer detection and patient monitoring",
+      "source": "plain_english_catalog",
+      "topic": "Health & Medicine",
+      "what_is_this": "Developing a harmless, no-contact thermal-camera and AI screening method to detect breast cancer earlier without radiation or discomfort.",
       "who_got_the_money": "Up to €11.43M promised across 17 organisation(s) in 11 country/countries, led by THERMOMIND LTD (Israel).",
       "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €11.43M).",
       "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."

@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "EITFood BP23-25",
     "title": "EIT Food Business Plan 2023-2025",
+    "objective": "Our business plan drives deep, systemic transformational impact through innovation to tackle key challenges facing the agrifood sector today, through four priorities:  Missions-driven approach: Aligning with our three missions, our plan directly addresses the complex and critical challenges of sustainability and climate change, non-communicable diseases and poor nutrition, and consumer trust, scarcity and transparency. Designing for impact: Our calls seek out innovations with the most potential for systemic change. Through our new partnership and community, we will bring together unique consortia who can accelerate innovation, speeding-up and scaling-up solutions to market. Transforming our partnership around purpose: Our transformed partnership will have a depth of strategic expertise, a core of delivery capability which will consistently bring innovation to market, and a broad community providing insight, energy and ideas.  Market-ready innovation: We will create an ecosystem to accelerate market-ready innovation, leveraging the pillars of knowledge triangle integration (Innovation, Education and Business creation, catalysed by Public Engagement) to create the foundations for the plan.   Over the next three years we will deliver: a wealth of innovations to market, trained students, new start-ups, and deep engagement with the people who are part of the whole food value chain from farm to fork.  We will make a material difference to HALYS by enabling more consumers to make better choices through access to healthier products and actionable information.  We will be closer to a net zero food system, reducing CO2 equivalent emissions by tackling CO2 hotspots, reducing the footprint of proteins through diversification, and creating new markets for food waste.   And we will see the benefits of more resilient, trusted food supply chains with people experiencing greater food security and safety through widespread digitally enabled food supply chains.",
+    "keywords": "alternative protein, Sustainable agriculture, digital traceability, sustainable aquaculture, targeted nutrition, circular food systems",
     "status": "SIGNED",
     "start_date": "2023-01-01",
     "end_date": "2025-12-31",
@@ -131,7 +133,7 @@
   },
   "consensus": {
     "grant_id": "101101912",
-    "updated_utc": "2026-12-29T14:43:05.157263Z",
+    "updated_utc": "2026-12-29T14:47:46.703537Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -165,8 +167,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "EIT Food Business Plan 2023-2025",
+      "source": "plain_english_catalog",
+      "topic": "Food & Farming",
+      "what_is_this": "A 3-year EU innovation funding plan (EIT Food) backing startups, training, and projects for healthier food, sustainable farming, and alternative proteins.",
       "who_got_the_money": "Up to €196.11M promised across 7 organisation(s) in 5 country/countries, led by EIT FOOD (Belgium).",
       "whats_the_issue": "All €196.11M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

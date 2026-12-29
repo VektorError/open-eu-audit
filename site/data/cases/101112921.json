@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "HORIZONEIT2022HEALTH",
     "title": "EIT Health Business Plan 2023-2025",
+    "objective": "EIT Health is one of eight Knowledge and Innovation Communities (KICs) of the European Institute of Innovation and Technology (EIT), an EU body and Institutionalised Partnership under Horizon Europe’s Pillar III – Innovative Europe. EIT Health’s vibrant community of more than 150 partner organisations from the worlds of business, research and academia, empowers a network of world-leading health innovators. We bridge the gap between industry and academia to take on some of Europe’s biggest health challenges – promoting better health of citizens, strengthening healthcare systems and contributing to a sustainable health economy. EIT Health collaborates across disciplines, borders and sectors, reinforcing excellence, creating knowledge and innovation, and encouraging greater investment, to deliver outcomes that matter most to citizens and patients. In the eighth year since its inception, EIT Health is consolidating its activities under a single unified structure: the Flagship. The 2023-2025 Flagships will tackle single-issue, highly focused topics based on EU health priorities and will be the pathways to EIT Health reaching the impact set in it's Strategic Agenda.",
+    "keywords": "Competitive health economy, Better health for all, Sustainable health care systems, Innovative solutions, Supportand train health professionals, Support entrepreneurs, Support start ups",
     "status": "SIGNED",
     "start_date": "2023-01-01",
     "end_date": "2025-12-31",
@@ -218,7 +220,7 @@
   },
   "consensus": {
     "grant_id": "101112921",
-    "updated_utc": "2026-12-29T14:43:05.163263Z",
+    "updated_utc": "2026-12-29T14:47:46.709742Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -252,8 +254,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "EIT Health Business Plan 2023-2025",
+      "source": "plain_english_catalog",
+      "topic": "Health & Medicine",
+      "what_is_this": "A 3-year EU healthcare innovation programme (EIT Health) funding medical startups, hospital tech, and training across Europe.",
       "who_got_the_money": "Up to €127.96M promised across 14 organisation(s) in 7 country/countries, led by EIT HEALTH EV (Germany).",
       "whats_the_issue": "All €127.96M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "Everything adds up cleanly. Note: 1 associated partner(s) list €0 EU money because their own national government funds their share."

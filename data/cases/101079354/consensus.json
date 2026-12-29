@@ -1,6 +1,6 @@
 {
   "grant_id": "101079354",
-  "updated_utc": "2026-12-29T14:43:05.133263Z",
+  "updated_utc": "2026-12-29T14:47:46.680538Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "CiRCLETECH – Twinning partnership to deliver enhanced networking for circular technological and socio-economic impact, raising research excellence and strengthening management capacity",
+    "source": "plain_english_catalog",
+    "topic": "Climate & Nature",
+    "what_is_this": "A networking partnership helping research institutes in smaller or less-funded EU countries build expertise in circular-economy and recycling tech.",
     "who_got_the_money": "Up to €1.50M promised across 3 organisation(s) in 3 country/countries, led by MISKOLCI EGYETEM (Hungary).",
     "whats_the_issue": "All €1.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
     "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

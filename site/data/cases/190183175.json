@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "RECOFIB",
     "title": "A unique commercially viable  recombinant manufacturing platform for human fibrinogen (rhFib) & thrombin (rhThr",
+    "objective": "We have developed the RECOFIB platform, a market first recombinant production platform for human fibrinogen (rhFib) & thrombin (rhThr). Using Chinese Hamster Ovary Cells (CHO) expression technology & patented upstream purification processes, we are the first producer of fully intact & functional recombinant fibrinogen and active thrombin at commercially acceptable cost ending reliance on blood plasma. Our RECOFIB platform can produce individual fibrinogen variants whose specific functional properties can now be fully harnessed-a breakthrough discovery. From these individual variants, we can develop customized products for [1] bioactive topical hemostats to stop excessive bleeding during surgery; [2] medical implant coating reducing antibiotic resistance of MRSA bacterial biofilms and [3] supply of rhFib variants & rhThr as OEM products. Additional benefits of our rhFib variants compared to plasma fibrinogen include more stability, 10–100X higher purity, and improved safety profile.",
+    "keywords": "fibrinogen,Plasma proteins,Recombinant therapeutic proteins,Surgery,fibrin sealant,fibrinogen OEM product,plasma derived fibrinogen,bioimplant coating,haemostat,recombinant thrombin,recombinant fibrinogen,thrombin,bacterial biofilms,Recombinant production",
     "status": "TERMINATED",
     "start_date": "2022-04-01",
     "end_date": "2023-12-31",
@@ -55,7 +57,7 @@
   },
   "consensus": {
     "grant_id": "190183175",
-    "updated_utc": "2026-12-29T14:43:05.241264Z",
+    "updated_utc": "2026-12-29T14:47:46.784279Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -89,8 +91,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "A unique commercially viable  recombinant manufacturing platform for human fibrinogen (rhFib) & thrombin (rhThr",
+      "source": "plain_english_catalog",
+      "topic": "Health & Medicine",
+      "what_is_this": "Lab-manufacturing human blood-clotting proteins (fibrinogen and thrombin) used to stop bleeding during surgery without relying on blood donors.",
       "who_got_the_money": "Up to €2.50M promised across 1 organisation(s) in 1 country/countries, led by FIBRIANT BV (Netherlands).",
       "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €2.50M).",
       "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."

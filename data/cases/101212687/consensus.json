@@ -1,6 +1,6 @@
 {
   "grant_id": "101212687",
-  "updated_utc": "2026-12-29T14:43:05.205263Z",
+  "updated_utc": "2026-12-29T14:47:46.750279Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "reStoring sIGHt wiTh a neuroprosthEsis for the blinD",
+    "source": "plain_english_catalog",
+    "topic": "Health & Medicine",
+    "what_is_this": "Developing a brain-computer neural implant designed to restore functional eyesight to blind patients.",
     "who_got_the_money": "Up to €2.50M promised across 3 organisation(s) in 2 country/countries, led by SORBONNE UNIVERSITE (France).",
     "whats_the_issue": "All €2.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
     "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

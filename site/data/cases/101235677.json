@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "BioSMART",
     "title": "BIO-BASED FUELS AND SUSTAINABLE MATERIALS FROM ADVANCED RENEWABLE TECHNOLOGIES",
+    "objective": "BioSMART is a research initiative aimed at developing advanced biorefineries to reduce fossil fuel dependency in sectors like aviation and maritime transport. These biorefineries utilize lignocellulosic biomass, converting all biomass fractions and residual streams into advanced biofuels, chemicals, and materials, adhering to zero-waste principles. The BioSMART project prioritizes efficiency, feedstock adaptability, and the use of co-production models to enhance economic and environmental viability, unlocking feedstock potential in Europe and India as geographic scope . The BioSMART consortium unites leading industrial innovators (JMD, Avantium, Perseo), renowned RTOs (CSIC, TNO, WUR, NIC, TERI), and top universities (TUE, KIT, IITJ). In a nutshell, BioSMART:• Develops cost-effective technologies to convert biogenic residues and aquatic biomass into advanced biofuels, monomers, and biomaterials, focusing on resource efficiency and product value.• Achieves zero waste and negative carbon emissions.• Combines fermentation, catalytic processes, and process intensification for cost-efficiency.• Validates technologies at TRL5.• Employs digitalisation and a holistic framework for strategic decision-making, considering technoeconomic, environmental, and social factors.• Collaborates with industrial biorefineries to enhance impact.• Supports Mission Innovation 2.0 for Integrated Biorefineries in the EU, UK, and India.BioSMART has the potential to: scale and demonstrate zero-waste biorefinery technologies for renewable fuels; reduce advanced biofuel costs to be competitive with fossil fuels by increasing efficiency and diversifying revenue streams; improve sustainability through substantial greenhouse gas reduction and resource savings; and promote rural economic growth. Additionally, it aims to strengthen Europe's leadership in the field by fostering collaborative research and informing policymakers to refine regulations.",
+    "keywords": "",
     "status": "SIGNED",
     "start_date": "2025-11-01",
     "end_date": "2029-10-31",
@@ -193,7 +195,7 @@
   },
   "consensus": {
     "grant_id": "101235677",
-    "updated_utc": "2026-12-29T14:43:05.209263Z",
+    "updated_utc": "2026-12-29T14:47:46.753278Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -227,8 +229,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "BIO-BASED FUELS AND SUSTAINABLE MATERIALS FROM ADVANCED RENEWABLE TECHNOLOGIES",
+      "source": "plain_english_catalog",
+      "topic": "Clean Energy",
+      "what_is_this": "Developing advanced biorefineries that convert woody plant waste into renewable fuels for airplanes and ships.",
       "who_got_the_money": "Up to €3.69M promised across 12 organisation(s) in 6 country/countries, led by TECHNISCHE UNIVERSITEIT EINDHOVEN (Netherlands).",
       "whats_the_issue": "All €3.69M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "Everything adds up cleanly. Note: 2 associated partner(s) list €0 EU money because their own national government funds their share."

@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "NGI TRANSOCEANIC",
     "title": "NGI platform for coordinated EU-US Open Calls for networking, research, and innovation",
+    "objective": "NGI TRANSOCEANIC builds on the success of the pre-cursor initiative NGIAtlantic.eu [2020-2023], delivered by the same EU partners, and two USA partners, as a strong and consolidated European Union (EU) and United States of America (USA) Financial Support to Third Party (FSTP) ecosystem with 35 funded EU – USA projects on NGI topics.The main ambitions of NGI TRANSOCEANIC are the following:1.Comprehensive team approach on involving the key stakeholders from EU and USA in the consortium and already established and expanding EU - USA Twinning Lab, capitalising on their track record, complementarity and networking potential.2.Having an EU – USA joint calls approach between the EU NGI programme and NSF Internet programmes.3.Implementation of three dedicated longer term (18 months) open call cycles to be delivered over the 48 months of the project covering expansive NGI topics with €3,200,000 in FSTP funding earmarked.4.This will be delivered through three different project modalities including projects for advanced technology development, joint demonstrators and joint contributions to standards covering the priority topics of trust and privacy enhancing technologies, data sharing and portability, sustainable and climate friendly internet, electronic identities, internet architecture renovation and decentralised technologies.NGI TRANSOCEANIC has four Objectives, which map well with its workplan: O1: EU - USA Next Generation Internet (NGI) Landscape Framework.O2: Realise EU - USA Open Calls and provide financial support to third-party projects.O3: Twinning activities and support services for the EU - USA stakeholders.O4: To ensure maximum impact and sustainability of the EU - USA NGI activities, and to promote the standardisation and industrial application of the NGI TRANSOCEANIC results.",
+    "keywords": "International cooperation, Next Generation Internet, trust and privacy enhancing technologies, data sharing and portability, sustainable and climate-friendly internet, electronic identities",
     "status": "TERMINATED",
     "start_date": "2024-01-01",
     "end_date": "2027-12-31",
@@ -120,7 +122,7 @@
   },
   "consensus": {
     "grant_id": "101134993",
-    "updated_utc": "2026-12-29T14:43:05.179263Z",
+    "updated_utc": "2026-12-29T14:47:46.724742Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -154,8 +156,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "NGI platform for coordinated EU-US Open Calls for networking, research, and innovation",
+      "source": "plain_english_catalog",
+      "topic": "Chips, AI & Cyber",
+      "what_is_this": "A joint EU–US grant programme funding transatlantic research on next-generation internet privacy, trust, and security technologies.",
       "who_got_the_money": "Up to €4.00M promised across 6 organisation(s) in 4 country/countries, led by SOUTH EAST TECHNOLOGICAL UNIVERSITY (Ireland).",
       "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €4.00M).",
       "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."

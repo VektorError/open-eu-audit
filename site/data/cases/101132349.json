@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "AGROECOLOGY",
     "title": "European partnership on accelerating farming systems transition – agroecology living labs and research infrastructures",
+    "objective": "AGROECOLOGY, the European Partnership ‘Accelerating Farming Systems Transition: Agroecology Living Labs and Research Infrastructures’, is an ambitious, large-scale European research and innovation endeavour between the EC and 31 Member States (MS), Associated Countries (AC) and Third Countries. AGROECOLOGY has kicked off in January 2024 and will support over a planned duration of 10 year an agriculture sector that is fit to meet the targets and challenges of climate change, biodiversity loss, food security and sovereignty, and the environment, while ensuring a profitable and attractive activity for farmers. Major change is needed to make the agriculture sector more sustainable, resilient and responsive to societal and policy demands. Agroecology builds on natural, biological interactions while using state-of-the-art science, technology and innovation based on farmers’ knowledge. It represents a promising approach with the potential to respond to challenges faced by the European agriculture sector and to meet its needs. Real-life testing and experimentation environments, living labs are an appropriate instrument to accelerate the agroecology transition. Research infrastructures will also contribute to making scientific knowledge on agroecology available for this transition. Together these instruments will allow for ambitious experimentation at different scales, merging science and practice, to provide science-based evidence on the effects of novel approaches and accelerate the agroecology transition. AGROECOLOGY will pool the resources of the EC and the states involved to fund high-level research generating appropriate knowledge and technologies aligned with the core themes described in the Strategic Research and Innovation Agenda, while also implementing a series of supporting activities to inform, consult, advise and involve different stakeholders to build capacities, raise awareness and manage and exchange the knowledge and data created.",
+    "keywords": "Living labs, Research infrastructures, Transition, Agri-food, Farmer",
     "status": "SIGNED",
     "start_date": "2024-01-01",
     "end_date": "2033-12-31",
@@ -1441,7 +1443,7 @@
   },
   "consensus": {
     "grant_id": "101132349",
-    "updated_utc": "2026-12-29T14:43:05.176264Z",
+    "updated_utc": "2026-12-29T14:47:46.722742Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -1475,8 +1477,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "European partnership on accelerating farming systems transition – agroecology living labs and research infrastructures",
+      "source": "plain_english_catalog",
+      "topic": "Food & Farming",
+      "what_is_this": "A massive EU partnership across 31 countries running real-world farm 'living labs' to help European farmers transition to eco-friendly agriculture.",
       "who_got_the_money": "Up to €150.00M promised across 114 organisation(s) in 30 country/countries, led by FORSCHUNGSZENTRUM JULICH GMBH (Germany).",
       "whats_the_issue": "All €150.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "Everything adds up cleanly. Note: 3 associated partner(s) list €0 EU money because their own national government funds their share."

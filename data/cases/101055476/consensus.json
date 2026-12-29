@@ -1,6 +1,6 @@
 {
   "grant_id": "101055476",
-  "updated_utc": "2026-12-29T14:43:05.112714Z",
+  "updated_utc": "2026-12-29T14:47:46.661537Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "European Partnership on Innovative SMEs",
+    "source": "plain_english_catalog",
+    "topic": "Industry & Materials",
+    "what_is_this": "An EU-backed partnership linking 40 national funding agencies (Eureka) to help innovative small and medium businesses collaborate on research across borders.",
     "who_got_the_money": "Up to €250.11M promised across 48 organisation(s) in 37 country/countries, led by EUREKA NETWORK (Belgium).",
     "whats_the_issue": "All €250.11M matches the listed partner amounts cleanly on the public EU spreadsheet.",
     "why_might_that_happen": "Everything adds up cleanly. Note: 5 associated partner(s) list €0 EU money because their own national government funds their share."

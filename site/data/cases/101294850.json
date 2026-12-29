@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "ELEKTRA",
     "title": "ADVANCED ELECTRIFICATION OF KEY INDUSTRIAL REACTIONS",
+    "objective": "The steel industry is one of Europe’s most challenging sectors to decarbonise, responsible for 7–9% of global CO2 emissions and heavily dependent on fossil fuels. Around 60% of EU steel is produced via the BF–BOF route, reliant on imported coking coal, while the transition towards natural gas–based and hydrogen–based DRI remains exposed to high costs, fuel price volatility, and infrastructure limitations. Meeting the EU’s ambitious climate neutrality targets and the proposed 90% GHG reduction by 2040 requires disruptive technologies that enable both deep emission cuts and full integration of renewable electricity into core ironmaking processes.ELEKTRA directly addresses this challenge by developing and demonstrating a portfolio of electrified, intensified reactor technologies that replace conventional fired units with efficient, renewable-powered systems. The project is structured around three pillars: (1) Electrified reformers for natural gas and DRI top-gas, compact Joule-heated systems that eliminate combustion losses, improve thermal efficiency, and enable flexible syngas production; (2) Electrified ammonia crackers, induction-heated units capable of delivering pure hydrogen with minimal NH₃ slip, aligned with Europe’s ammonia import strategy; and (3) Plasma-assisted CO2→CO recycling, an innovative pathway that directly reinjects recycled CO into BF and DRI loops, reducing hydrogen demand, closing the carbon cycle, and cutting coke use.Validated in collaboration with leading industrial partners including ArcelorMittal, Fertiberia, Iberdrola, SNAM, and Johnson Matthey, ELEKTRA will reach TRL 7 for reformers and crackers, and TRL 6 for plasma CO2 recycling, with a roadmap to deployment by 2035. The outcomes will deliver ≥25% energy savings compared to state-of-the-art, reduce emissions across BF and DRI routes, and increase Europe’s resilience by lowering fossil fuel dependencies.",
+    "keywords": "electrical heating; joule heating; induction heating; membrane separation; integrated reactors",
     "status": "SIGNED",
     "start_date": "2026-05-01",
     "end_date": "2030-04-30",
@@ -225,7 +227,7 @@
   },
   "consensus": {
     "grant_id": "101294850",
-    "updated_utc": "2026-12-29T14:43:05.228263Z",
+    "updated_utc": "2026-12-29T14:47:46.772278Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -259,8 +261,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "ADVANCED ELECTRIFICATION OF KEY INDUSTRIAL REACTIONS",
+      "source": "plain_english_catalog",
+      "topic": "Industry & Materials",
+      "what_is_this": "Replacing coal-fired steelmaking furnaces with electric heating reactors to slash CO2 emissions from European steel factories.",
       "who_got_the_money": "Up to €9.69M promised across 15 organisation(s) in 5 country/countries, led by IBERDROLA CLIENTES SOCIEDAD ANONIMA (Spain).",
       "whats_the_issue": "All €9.69M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

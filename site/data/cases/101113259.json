@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "EITM BP 2023-2025",
     "title": "EIT Manufacturing Business Plan 2023-2025",
+    "objective": "The main goal for the years to come is the transformation of EIT Manufacturing into a well-regarded service organisation offering qualified services to the European Manufacturing domain. This transformation will include all parts of the organisation; the pillars, the CLCs and the Manufacturing SASU. An extensive catalogue of possible service offerings has been established and prioritised. The first results have been achieved already. According to our go-to-market strategy, services will be piloted by the CLCs or the Manufacturing SASU and, if successful, rolled out over the whole organisation. The first portfolio of start-ups with financial sustainability agreements has been established, with an estimated valuation of more than €2 million.EIT Manufacturing will focus its investment in the next three years on the “European Manufacturing System”, taking an integrated European approach of all pillars: Innovation, Education, RIS, Business Creation and Communication.The “European Manufacturing System” will play a key role in the Circular Economy. It will link the steps of value creation processes in a multidimensional way, in order to identify the environmentally, economically and socially sustainable favourable alternatives for each step, going from an idea to a finished product, process or service. With Europe’s sensitivity for sustainability, and its ingenious talents in developing innovative technologies, processes and means of collaboration, Europeans are destined to lead the way to further evolved and improved Manufacturing Systems. EIT Manufacturing, in cooperation with its partners and ecosystem, helps drive this leadership by postulating the “European Manufacturing System” as a strategic objective for the European manufacturing industry, with global implications.  The Business Plan implementation will fully comply with the EIT Financial Sustainability principles, KIC fund principles, Innovation Principles, EIT RIS Hub Minimum Standards and Good Governance principles.",
+    "keywords": "",
     "status": "TERMINATED",
     "start_date": "2023-01-01",
     "end_date": "2025-12-31",
@@ -147,7 +149,7 @@
   },
   "consensus": {
     "grant_id": "101113259",
-    "updated_utc": "2026-12-29T14:43:05.166262Z",
+    "updated_utc": "2026-12-29T14:47:46.712745Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -181,8 +183,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "EIT Manufacturing Business Plan 2023-2025",
+      "source": "plain_english_catalog",
+      "topic": "Industry & Materials",
+      "what_is_this": "A 3-year EU industrial innovation plan (EIT Manufacturing) helping European factories modernize, automate, and cut emissions.",
       "who_got_the_money": "Up to €119.78M promised across 8 organisation(s) in 7 country/countries, led by EIT MANUFACTURING ASBL (France).",
       "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €119.78M).",
       "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."

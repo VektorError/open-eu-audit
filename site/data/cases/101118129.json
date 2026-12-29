@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "PHOTOSINT",
     "title": "PHOTOelectrocatalytic systems for Solar fuels energy INTegration into the industry with local resources",
+    "objective": "The PHOTOSINT project presents solutions to the challenges chemical industries are facing in integrating renewable energy sources into their processes. The project will deliver sustainable processes to produce hydrogen and methanol as energy vectors using only sunlight as an energy source and wastewater and CO2 as feedstocks, making the industries more auto-sufficient. The pathway is based on solar-driven artificial photosynthesis, and aims to develop new catalytic earth-abundant materials and modifications of existing ones to improve catalytic processes. Design parameters of the PEC cell will be tuned to maximize solar to fuel (STF) efficiency. Moreover to improve the conversion for industrial implementation, PHOTOSINT will develop a novel way to concentrate and illuminate the semiconductor surface to maximize overall energy efficiency. Perovskite solar PV cells will be integrated to harvest the light to supply the external electrical voltage.PHOTOSINT is an ambitious project due to precedents in research conducted to date and the low production rate of the desired products. For integrating sunlight energy into the industry, the catalyst will be studied, and then the best one/s will be implemented in prototypes. The obtained results will be used for making scale-up in pilots with tandem PEC cells. These steps are necessary to assess the industrial scale-up feasibility, promoting the increased competitiveness of renewable process energy technologies and energy independence. MeOH and H2 will be tested in engines. Also, an HTPEM fuel cell will be used for electricity generation, and hydrogen will be tested as an alternative fuel for energy generation instead natural gas in melting furnaces avoiding CO2 emissions.",
+    "keywords": "solar fuels; CO2 reduction; water oxidation; artificial photosynthesis, hydrogen; methanol; energy security; energy supply, catalyst; process design",
     "status": "SIGNED",
     "start_date": "2023-09-01",
     "end_date": "2027-08-31",
@@ -254,7 +256,7 @@
   },
   "consensus": {
     "grant_id": "101118129",
-    "updated_utc": "2026-12-29T14:43:05.170263Z",
+    "updated_utc": "2026-12-29T14:47:46.715742Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -288,8 +290,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "PHOTOelectrocatalytic systems for Solar fuels energy INTegration into the industry with local resources",
+      "source": "plain_english_catalog",
+      "topic": "Clean Energy",
+      "what_is_this": "Using artificial photosynthesis powered by sunlight to produce clean hydrogen and methanol fuels directly for chemical factories.",
       "who_got_the_money": "Up to €4.99M promised across 17 organisation(s) in 8 country/countries, led by IDENER RESEARCH & DEVELOPMENT AIE (Spain).",
       "whats_the_issue": "All €4.99M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

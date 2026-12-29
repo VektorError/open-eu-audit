@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "GlycoNoVi",
     "title": "Understanding the Role of Glycans in Human Norovirus Infection: a Key to Unlock New Therapies",
+    "objective": "Glycans are carbohydrate structures ubiquitously found on the surface of cells and take part in many biological processes, including cell signaling and neoplasia. Research on glycans is challenging in part due to the limited availability of biologically relevant synthetic glycans and to technical challenges in the analysis of glycan-protein interactions. Glycans also exhibit key roles in viral infections, mediating virus attachment and entry. Human noroviruses (NoVs) are the major cause of viral gastroenteritis and foodborne illnesses causing morbidity, mortality and economic losses. NoV infections are self-limiting in healthy individuals but are associated with severe complications in immunocompromised individuals, the elderly and young children. In addition, frequently occurring new NoV genotypes and variants can cause large outbreaks and epidemics worldwide. Very little is known about NoV infections in most non-human hosts and the close genetic similarities between some animal and human NoVs leads to the realistic hypothesis that the virus might jump the species barrier triggering pandemic variants. Importantly, no therapy is currently available to treat or prevent NoV infections. The requirement for NoVs to attach to specific glycans to infect hosts’ tissues, and cells, has been well established but the underlying mechanisms remain to be elucidated. Going beyond the state-of-the-art, the overall aims of GlycoNoVi is training 9 researchers to address knowledge gaps on NoV glycan interactions and investigate the exciting possibility of developing synthetic glycans as antiviral strategies to treat NoV infection. These aims will be achieved bringing together 5 academic and 3 industrial leaders in glycoscience, glycovirology and NoV field and relying on a multidisciplinary and interconnected approach which is declinate in  research-oriented WP1-5 and WP6-8 focused respectively on training, outreach and coordination.",
+    "keywords": "glycosides, small molecules, antiviral, glycovirology, norovirus",
     "status": "SIGNED",
     "start_date": "2023-01-01",
     "end_date": "2027-06-30",
@@ -243,7 +245,7 @@
   },
   "consensus": {
     "grant_id": "101072717",
-    "updated_utc": "2026-12-29T14:43:05.131263Z",
+    "updated_utc": "2026-12-29T14:47:46.679539Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -277,8 +279,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Understanding the Role of Glycans in Human Norovirus Infection: a Key to Unlock New Therapies",
+      "source": "plain_english_catalog",
+      "topic": "Health & Medicine",
+      "what_is_this": "Medical research studying sugar molecules on cell surfaces to find new treatments against human norovirus (the stomach-flu virus).",
       "who_got_the_money": "Up to €2.41M promised across 16 organisation(s) in 8 country/countries, led by UNIVERSITA DEGLI STUDI DI FIRENZE (Italy).",
       "whats_the_issue": "All €2.41M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "Everything adds up cleanly. Note: 8 associated partner(s) list €0 EU money because their own national government funds their share."

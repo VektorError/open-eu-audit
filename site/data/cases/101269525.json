@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "EITUM-BP26-28",
     "title": "EIT Urban Mobility Business Plan 2026-2028",
+    "objective": "EIT Urban Mobility is Europe’s leading innovation community, accelerating the transition to sustainable urban mobility for more liveable cities. Building on our Strategic Agenda 2021–2027, its 3 societal impact goals and the achievements of its startup and ramp-up phase, the Business Plan 2026–2028 sets out an ambitious programme to deliver scalable, inclusive and impact-driven solutions through strong Knowledge Triangle Integration across education, research and business, aligned with EU policy priorities.Actions focus on 5 priority domains where change is most urgent and promising: Public and Shared Transport, Health and Mobility, Electrification and Alternative Fuels, Sustainable Urban Logistics, and Mobility Data Management, supported by cross-cutting technologies such as AI and robotics.This Business Plan raises ambition across all programmes, with a unified innovation call, later-stage investments, cofunding with corporates and VCs and stronger city engagement. It reinforces our role as a recognised thought leader, through communication, stakeholder engagement and dissemination aligned with EU priorities. It advances 5 strategic objectives: creating liveable spaces; closing the knowledge gap; deploying and scaling green, safe, inclusive mobility; accelerating market opportunities; promoting effective policies and behavioural change. Key priorities include scaling education, strengthening our role as an impact-driven innovation platform, embedding gender equality and inclusion, expanding impact investment, boosting RIS actions, and securing financial sustainability through diversified revenues (€38M+ projected by 2028).From 2026, a new Impact Assessment Framework will guide outcome-driven, city-centric monitoring and accountability, aligned with EIT KPIs. By combining innovation, investment, education and policy engagement, EIT UM will reinforce Europe’s competitiveness, deliver climate impact, and drive systemic transformation of urban mobility.",
+    "keywords": "European Institute of Innovation and Technology (EIT); Education; Innovation; Impact Ventures; Knowledge Triangle; Ecosystem; liveable urban spaces, mobility solutions, cities",
     "status": "SIGNED",
     "start_date": "2026-01-01",
     "end_date": "2028-12-31",
@@ -129,7 +131,7 @@
   },
   "consensus": {
     "grant_id": "101269525",
-    "updated_utc": "2026-12-29T14:43:05.219264Z",
+    "updated_utc": "2026-12-29T14:47:46.762278Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -163,8 +165,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "EIT Urban Mobility Business Plan 2026-2028",
+      "source": "plain_english_catalog",
+      "topic": "Transport & Aviation",
+      "what_is_this": "The 2026–2028 EU funding plan (EIT Urban Mobility) supporting sustainable city transport startups, education, and cleaner urban mobility.",
       "who_got_the_money": "Up to €206.87M promised across 7 organisation(s) in 5 country/countries, led by EIT KIC URBAN MOBILITY SL (Spain).",
       "whats_the_issue": "All €206.87M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

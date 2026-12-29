@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "FAMES",
     "title": "FD-SOI Pilot Line for Applications with embedded non-volatile Memories, RF, 3D integration and PMIC, to ensure European Sovereignty",
+    "objective": "The FAMES Pilot Line consortium, led by CEA-Leti, is composed of 4 Hosting Sites (CEA-Leti, Tyndall, VTT and SAL). Consortium also includes RTOs such as Imec, Fraunhofer, Cezamat WUT, Universities with UC Louvain, Grenoble INP and Universidad of Granada, and the association SiNano.With the goal of transferring results to the EU semiconductor industry, the FAMES Pilot Line will develop advanced technologies offering 2 generations of FD-SOI at 10nm and 7nm nodes, addressing the surging demand for FD-SOI technology. This FD-SOI platform will be enhanced with integrated non-volatile memory, radiofrequency components, 3D options, and magnetic inductances to improve power management. These advancements will facilitate the development of innovative chip designs, offering significant performance improvements and efficiency gains. This will lead to next-generation products, including microcontrollers, MPUs, 5G/6G chips, imagers, sensors, secure chips, quantum chips, and edge AI chips.The FAMES Pilot Line will offer users an open access framework for R&D services and prototyping. Access will be available through two mechanism: a reactive one that will entail the consortium to evaluate the feasibility of Users spontaneous requests and a proactive one featuring an annual open call. Forty industry leaders, including Nokia, Ericsson, Infineon, Bosch, and STMicroelectronics, have pledged their support through signed letters, intending to leverage the FAMES Pilot Line capacity for technology evaluation and integration into their products.Linked to the Design Platform and Competence Centers, the FAMES Pilot Line will establish a world-class environment dedicated to skill enhancement through specialized training and summer schools. It will champion sustainable practices within cleanrooms and process development. With its expertise and knowledge, the consortium is poised to effectively launch the FAMES Pilot Line and will transfer results to Industry.",
+    "keywords": "FD-SOI, Non-volatile Memories, RF, 3D integration, PMIC",
     "status": "SIGNED",
     "start_date": "2023-12-01",
     "end_date": "2028-12-31",
@@ -180,7 +182,7 @@
   },
   "consensus": {
     "grant_id": "101182279",
-    "updated_utc": "2026-12-29T14:43:05.197263Z",
+    "updated_utc": "2026-12-29T14:47:46.742278Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -214,8 +216,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "FD-SOI Pilot Line for Applications with embedded non-volatile Memories, RF, 3D integration and PMIC, to ensure European Sovereignty",
+      "source": "plain_english_catalog",
+      "topic": "Chips, AI & Cyber",
+      "what_is_this": "Building a European pilot manufacturing line for energy-efficient specialty microchips (FD-SOI) to boost European semiconductor independence.",
       "who_got_the_money": "Up to €216.81M promised across 11 organisation(s) in 8 country/countries, led by COMMISSARIAT A L ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES (France).",
       "whats_the_issue": "All €216.81M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

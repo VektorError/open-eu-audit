@@ -1,6 +1,6 @@
 {
   "grant_id": "101095426",
-  "updated_utc": "2026-12-29T14:43:05.148264Z",
+  "updated_utc": "2026-12-29T14:47:46.694538Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "Fostering a European Research Area for Health Research",
+    "source": "plain_english_catalog",
+    "topic": "Health & Medicine",
+    "what_is_this": "A major EU-wide funding partnership coordinating cross-border clinical trials and medical research in heart disease, nanomedicine, and nutrition.",
     "who_got_the_money": "Up to €102.61M promised across 60 organisation(s) in 27 country/countries, led by INSTITUTO DE SALUD CARLOS III (Spain).",
     "whats_the_issue": "All €102.61M matches the listed partner amounts cleanly on the public EU spreadsheet.",
     "why_might_that_happen": "Everything adds up cleanly. Note: 1 associated partner(s) list €0 EU money because their own national government funds their share."

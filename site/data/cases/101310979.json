@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "METAMORPH",
     "title": "The doctoral network for cell METAbolism and MORPHology interplay in cortical malformation-associated neurodevelopmental disorders",
+    "objective": "Studying the interplay between cell metabolism and cell morphogenesis is a new, important entry point to unravel understudied mechanisms regulating human brain evolution and potential causes of neurodevelopmental disorders (NDDs). The ambitious METAMORPH Doctoral Network (DN) will be an interdisciplinary platform for doctoral candidates (DCs), aiming to provide high quality education and training, and to promote optimal standards of research integrity, while achieving excellence in research. To accomplish the goal of METAMORPH, 6 highly qualified academic partners and 2 industrial partners from 4 countries (Finland, France, Germany and Italy) have teamed up to address the following scientific objectives: to determine the role of cell METAbolism and cell MORPHogenesis interplay in i) human cortical development, ii) the aetiology of NDDs), and iii) human neocortical evolution, by exploiting the complementary expertise and strengths of the teams. Our network will bring together not only top-notch training to provide DCs with an opportunity to METAMORPHose into world-class, leading scientists, but also advanced knowledge to improve diagnostic strategies and identify potential druggable targets for NDDs.",
+    "keywords": "Neurogenesis, neurodevelopmental disorders, cortical malformation",
     "status": "SIGNED",
     "start_date": "2027-02-01",
     "end_date": "2031-01-31",
@@ -192,7 +194,7 @@
   },
   "consensus": {
     "grant_id": "101310979",
-    "updated_utc": "2026-12-29T14:43:05.233263Z",
+    "updated_utc": "2026-12-29T14:47:46.776279Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -226,8 +228,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "The doctoral network for cell METAbolism and MORPHology interplay in cortical malformation-associated neurodevelopmental disorders",
+      "source": "plain_english_catalog",
+      "topic": "Health & Medicine",
+      "what_is_this": "A PhD research network studying how cell metabolism affects brain development to understand rare childhood neurodevelopmental disorders.",
       "who_got_the_money": "Up to €3.86M promised across 12 organisation(s) in 6 country/countries, led by HELSINGIN YLIOPISTO (Finland).",
       "whats_the_issue": "All €3.86M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "Everything adds up cleanly. Note: 6 associated partner(s) list €0 EU money because their own national government funds their share."

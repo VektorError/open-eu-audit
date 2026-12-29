@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "OVAL",
     "title": "The OVAL study for VB-111 treatment of platinum-resistant ovarian cancer",
+    "objective": "VBL therapeutics is a late-stage clinical biopharmaceutical company focused on first in class treatments for cancer. VBL's lead oncology product candidate, VB-111, is an innovative targeted anti-cancer gene therapy with potential to treat a wide range of solid tumors. Most cancer therapies aim to target tumors cells while sparing normal cells, but tumors are heterogeneous and often develop resistance to treatment. Instead of targeting the tumor directly, VB-111 targets the tumor environment by disrupting the blood vessels that supply blood to the tumor and by recruiting the immune system into the tumor. This dual mechanism of action together with an excellent safety profile make VB-111 a game-changer. VBL is pursuing Ovarian Cancer as the first indication for VB-111. In the scope of this project, VBL will to finalize a Phase 3 potential-registration clinical trial, the OVAL study as well as execute all the necessary steps towards final regulatory approvals and commercialization",
+    "keywords": "Ovarian Cancer",
     "status": "TERMINATED",
     "start_date": "2022-04-01",
     "end_date": "2024-03-31",
@@ -55,7 +57,7 @@
   },
   "consensus": {
     "grant_id": "190124455",
-    "updated_utc": "2026-12-29T14:43:05.237264Z",
+    "updated_utc": "2026-12-29T14:47:46.781279Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -89,8 +91,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "The OVAL study for VB-111 treatment of platinum-resistant ovarian cancer",
+      "source": "plain_english_catalog",
+      "topic": "Health & Medicine",
+      "what_is_this": "A late-stage clinical trial testing a targeted anti-cancer gene therapy (VB-111) for patients with hard-to-treat ovarian cancer.",
       "who_got_the_money": "Up to €2.50M promised across 1 organisation(s) in 1 country/countries, led by VASCULAR BIOGENICS LTD (Israel).",
       "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €2.50M).",
       "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."

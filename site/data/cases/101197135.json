@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "SGA2",
     "title": "COST: Europe's most empowering research programme Strengthening science and innovation through research networking",
+    "objective": "Founded in 1971, COST is an intergovernmental framework for cooperation in science and technology (S&T). As defined in the COST Mission statement, COST provides networking opportunities for researchers and innovators in order to strengthen Europes capacity to address scientific, technological and societal challenges. To do so, COST funds bottom-up, excellence-driven, open and inclusive networks for peaceful purposes in all areas of science and technology. According to COST Vision statement, COST is aiming to become the leading open networking tool in the ERA. To continue to pursue its Mission and Vision, the COST Strategic Plan defines three strategic priorities for the remaining part of Horizon 2020 and in Horizon Europe: - Promoting and Spreading Excellence - Fostering interdisciplinary research for breakthrough science - Empowering and retaining young researchers and innovators To implement those strategic priorities, COST focuses its efforts on strengthening its core business and implementing a range of complementary activities. The COST Association is the beneficiary of a Coordination and Support Action (CSA) following the Horizon Europe Work Programme 2023-2025. The COST Association is an AISBL under the Belgian law with an integrated governance, management and implementation functions, creating the base for a responsible and accountable organisation where the COST Full Members have direct control. The legal and financial frame for the COST Association operations is provided via a Framework Partnership Agreement (FPA) and subsequent Specific Grant Agreements (SGAs). An overall budget of EUR 120 million is foreseen for the second SGA2 for a duration of 24 months, 1 November 2024 to 31 October 2026.",
+    "keywords": "networking, excellence-driven networks, open and inclusive networks",
     "status": "SIGNED",
     "start_date": "2024-11-01",
     "end_date": "2026-10-31",
@@ -53,7 +55,7 @@
   },
   "consensus": {
     "grant_id": "101197135",
-    "updated_utc": "2026-12-29T14:43:05.204263Z",
+    "updated_utc": "2026-12-29T14:47:46.748278Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -87,8 +89,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "COST: Europe's most empowering research programme Strengthening science and innovation through research networking",
+      "source": "plain_english_catalog",
+      "topic": "Science & Society",
+      "what_is_this": "The second Horizon Europe funding wave for COST—Europe's long-running programme paying for international scientific collaboration networks and workshops.",
       "who_got_the_money": "Up to €120.00M promised across 1 organisation(s) in 1 country/countries, led by COST ASSOCIATION (Belgium).",
       "whats_the_issue": "All €120.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

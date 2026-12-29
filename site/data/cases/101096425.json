@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "EoLO-HUBs",
     "title": "Wind turbine blades End of Life through Open HUBs for circular materials in sustainable business models",
+    "objective": "A sustainable Circular Economy in the wind sector requires to solve the End of Life problematic of the Wind Turbine Blades, prioritizing environmental factors and fairly sharing the efforts to overcome the technologic, economic and social barriers among all the key actors. To this end, EoLO-HUBs will develop 3 open hubs to co-design, co-create and demonstrate new technologies, organizational structures, business models and legal recommendations to implement CE according to the needs of the different European regions. The Knowledge Hub will connect stakeholders to effectively collaborate on similar initiatives, sharing data and spilling over good practices to replicate success stories during and after the project. The other 2 hubs will build a large-scale demonstration covering the full value chain for WTB reusing and recycling from the dismantling to the valorisation in heavy composite sectors through efficient waste recycling solutions, while specific needs of EoL composites in wind technology are representing.  The Onshore Hub will include the necessity of implementing a Zero-pollution and mobile system for dismantling onshore technologies without jeopardise the environment and maximising the recovering of paints and coatings as well as enabling the recyclability of chemical building blocks (solvolysis). The Multi-sectorial and Offshore Hub will include the necessity of adapting current high volume composite recycling technologies (pyrolysis) to obtain a high yield of rGF and cGF in a Zero-waste approach collaborating with other sectors as well as to demonstrate how to prepare the gateways for offshore technologies to connect to the new value chain for recycling WTB. In this way, EoLO-HUBs will create a long-term collaboration of key actors with access to relevant demonstration scenarios to ensure the recycling of almost 90% of the WTB materials, creating a circular economy that generates jobs and reduce greenhouse gas emission by 2030.",
+    "keywords": "Zero-pollution, Zero-waste, mobile dismantling platform, smart inspection & sorting, green chemistry",
     "status": "SIGNED",
     "start_date": "2023-01-01",
     "end_date": "2026-12-31",
@@ -267,7 +269,7 @@
   },
   "consensus": {
     "grant_id": "101096425",
-    "updated_utc": "2026-12-29T14:43:05.152262Z",
+    "updated_utc": "2026-12-29T14:47:46.698537Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -301,8 +303,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Wind turbine blades End of Life through Open HUBs for circular materials in sustainable business models",
+      "source": "plain_english_catalog",
+      "topic": "Climate & Nature",
+      "what_is_this": "Setting up mobile dismantling and recycling hubs so worn-out giant wind-turbine blades can be recycled into new materials instead of landfilled.",
       "who_got_the_money": "Up to €9.99M promised across 18 organisation(s) in 7 country/countries, led by FUNDACION AITIIP (Spain).",
       "whats_the_issue": "The EU promised up to €9.99M, but listed partners add up to €9.99M — leaving €3k (0.03%) not assigned to anyone on the public list.",
       "why_might_that_happen": "Possible normal reasons: 3 partner(s) show €0 EU money because their own country (like Switzerland or the UK) pays them separately; or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."

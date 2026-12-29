@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "EUROfusion",
     "title": "Implementation of activities described in the Roadmap to Fusion during Horizon Europe through a joint programme of the members of the EUROfusion consortium",
+    "objective": "EUROfusion’s updated Fusion Research Roadmap aims to acquire the necessary knowledge to start constructing a demonstration fusion power plant (DEMO) five years after ITER is in full-power operation. DEMO will deliver fusion electricity to the grid early in the second half of the century. The Roadmap has been articulated in eight different Missions. The present proposal has the goal of implementing the activities described in the Roadmap during Horizon Europe through a joint programme of the members of the EUROfusion Consortium, with the following high-level objectives: 1.Construct and commission ITER; 2.Secure the success of future ITER operation via preparation and experiments on present devices;3.Develop the conceptual design of a DEMO fusion power plant;4.Finalise the design and construct a fusion spectrum neutron source (IFMIF-DONES);5.Advance the stellarator as an alternative approach to fusion power plants;6.Prepare the ITER and DEMO generations of scientists, engineers and operators; 7.Promote innovation and European industry competitiveness in fusion technology and beyond.The ITER success remains an important overarching objective of the programme and much attention is devoted to ensure that ITER operation is properly prepared, and that a new generation of scientists and engineers is thoroughly educated and trained for its exploitation. DEMO is the only step between ITER and a commercial fusion power plant. To achieve the goal of fusion electricity demonstration in the early 2050-ies, the DEMO Conceptual Design has to be completed by 2030 at the latest, to allow the start of the Engineering Design Activities. DEMO cannot be defined and designed by research laboratories alone, but requires the full involvement of industry in all technological and systems aspects of the design. Therefore, specific provisions for the involvement of industry in the Consortium activities are envisaged.",
+    "keywords": "Nuclear Fusion",
     "status": "SIGNED",
     "start_date": "2021-01-01",
     "end_date": "2025-12-31",
@@ -2402,7 +2404,7 @@
   },
   "consensus": {
     "grant_id": "101052200",
-    "updated_utc": "2026-12-29T14:43:05.105714Z",
+    "updated_utc": "2026-12-29T14:47:46.654538Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -2436,8 +2438,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Implementation of activities described in the Roadmap to Fusion during Horizon Europe through a joint programme of the members of the EUROfusion consortium",
+      "source": "plain_english_catalog",
+      "topic": "Clean Energy",
+      "what_is_this": "Europe's giant joint research programme working to build a nuclear fusion power plant (DEMO) to generate clean electricity for the power grid—using the same reaction that powers the sun.",
       "who_got_the_money": "Up to €549.44M promised across 194 organisation(s) in 29 country/countries, led by MAX-PLANCK-GESELLSCHAFT ZUR FORDERUNG DER WISSENSCHAFTEN EV (Germany).",
       "whats_the_issue": "The EU promised up to €549.44M, but listed partners add up to €548.20M — leaving €1.24M (0.23%) not assigned to anyone on the public list.",
       "why_might_that_happen": "Possible normal reasons: 1 partner(s) left the project early; 3 partner(s) show €0 EU money because their own country (like Switzerland or the UK) pays them separately; or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."

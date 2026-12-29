@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "SIGHTED",
     "title": "reStoring sIGHt wiTh a neuroprosthEsis for the blinD",
+    "objective": "SIGHTED aims to deliver a breakthrough neural implant to restore functional vision in patients who have lost their sight, enabling them to regain autonomy. Building on the ongoing FET-Open NeuraViPeR project (https://www.neuraviper.eu/), which concludes in February 2025, SIGHTED will advance our proof-of-concept prototype (TRL 3) to a fully validated implant ready for human testing (TRL 5). Concurrently, we will prepare for commercial adoption by securing regulatory clearance to initiate a First-in-Human study, refining our business model, developing a go-to-market strategy, and preparing for payer coverage and reimbursement.The neural implant developed in SIGHTED stimulates the lateral geniculate nucleus (LGN), a thalamic nucleus that relays visual information from the retina to the visual cortex. Pioneered by Prof. Dr. Pieter Roelfsema (Institut de la Vision, Sorbonne University, Paris), SIGHTED’s Scientific Coordinator, the implant features a patented ‘Fountain Probe’ capable of distributing electrodes volumetrically within the target structure. With over 1,000 channels—vastly more than the 8-20 channels of existing implants—the Fountain Probe enables precise interventions for conditions like vision and hearing restoration, brain-computer interfacing (BCI), and neuromodulation therapies. Its high resolution, wide field of view, long-term durability, and low surgical risk make it the first solution to meet the critical needs of blind patients.SIGHTED will help us transition from a prototype to a validated implant for clinical testing. Phosphoenix, a Dutch MedTech SME leading the project, plans to implant the first human patient by early 2027 in a First-in-Human study involving five blind patients. To prepare for a 2032 commercial launch, Phosphoenix will strengthen its IP strategy, secure patents, and explore additional markets beyond blindness, enhancing the Fountain Probe’s commercial potential and positioning it for long-term growth.",
+    "keywords": "Visual Prosthesis, Vision Restoration, Neurotechnology, Brain-Computer-Interfacing",
     "status": "SIGNED",
     "start_date": "2025-05-01",
     "end_date": "2027-10-31",
@@ -78,7 +80,7 @@
   },
   "consensus": {
     "grant_id": "101212687",
-    "updated_utc": "2026-12-29T14:43:05.205263Z",
+    "updated_utc": "2026-12-29T14:47:46.750279Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -112,8 +114,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "reStoring sIGHt wiTh a neuroprosthEsis for the blinD",
+      "source": "plain_english_catalog",
+      "topic": "Health & Medicine",
+      "what_is_this": "Developing a brain-computer neural implant designed to restore functional eyesight to blind patients.",
       "who_got_the_money": "Up to €2.50M promised across 3 organisation(s) in 2 country/countries, led by SORBONNE UNIVERSITE (France).",
       "whats_the_issue": "All €2.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

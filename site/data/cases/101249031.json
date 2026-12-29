@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "IDM-Africa",
     "title": "Strategic Training Hub for Infectious Disease Modelling in Sub Saharan Africa",
+    "objective": "Sub-Saharan Africa (SSA) faces a critical shortage of modellers, limiting its ability to respond effectively to epidemics such as Mpox, Ebola, cholera, Marburg, and the growing threat of AMR. During outbreaks like COVID-19, many SSA countries, lacking local modelling expertise, adopted strategies developed in high-income settings, often resulting in interventions that were poorly suited to local health systems, population structures, and disease dynamics. Without trained personnel, SSA struggles to generate accurate forecasts, design targeted interventions, and inform evidence-based policies.This project addresses this gap by establishing a Strategic Training Hub for Infectious Disease Modelling (IDM-Africa) for early- and mid-career researchers across SSA. The project is structured into 10 work packages (WPs) with EDCTP Association acting as coordinator of the consortium made up of IDI, Africa CDC, USTTB and AIGHD. WP1 focuses on scientific leadership led by IDI working in partnership with Africa CDC, USTTB, and European collaborators (AIGHD) to coordinate regional capacity-building. WP2-WP6 implement five annual training cohorts through a transparent and competitive selection process, ensuring equitable geographic representation and gender balance. Across these cohorts, the program will deliver hands-on workshops to equip 35 researchers with foundational modelling skills and a 1-year fellowship with mentorship for 12 advanced modellers to design and implement local projects. WP7 focuses on dissemination, exploitation, and communication to ensure broad visibility, uptake of outputs, and long-term sustainability. WP8 ensures translation of outputs into actionable policy recommendations through workshops and briefs. WP9 evaluates program effectiveness, relevance, and sustainability. WP10 focuses on coordination by EDCTP.The proposed training offers advantages over traditional 2-year master’s programs: provides practical skills in a compressed timeframe, is tailored to regional health challenges, is cost-effective and flexible, and includes mentorship. Sustainability is ensured through integration of modelling into university curricula, development of open-access resources, and fostering a professional network of African modellers.",
+    "keywords": "Biostatistics, training hub, infectious diseases modelling, capacity building",
     "status": "SIGNED",
     "start_date": "2026-08-01",
     "end_date": "2031-07-31",
@@ -91,7 +93,7 @@
   },
   "consensus": {
     "grant_id": "101249031",
-    "updated_utc": "2026-12-29T14:43:05.212263Z",
+    "updated_utc": "2026-12-29T14:47:46.756279Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -125,8 +127,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Strategic Training Hub for Infectious Disease Modelling in Sub Saharan Africa",
+      "source": "plain_english_catalog",
+      "topic": "Health & Medicine",
+      "what_is_this": "Setting up a training hub in Sub-Saharan Africa to train local disease modellers so countries can track outbreaks like Ebola, Mpox, and cholera.",
       "who_got_the_money": "Up to €1.30M promised across 4 organisation(s) in 3 country/countries, led by EUROPEAN & DEVELOPING COUNTRIES CLINICAL TRIALS PARTNERSHIP (Netherlands).",
       "whats_the_issue": "All €1.30M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

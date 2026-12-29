@@ -1,6 +1,6 @@
 {
   "grant_id": "101043957",
-  "updated_utc": "2026-12-29T14:43:05.101713Z",
+  "updated_utc": "2026-12-29T14:47:46.651538Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "Tunable Interactions in 2-dimensional Materials for Quantum Matter and Light",
+    "source": "plain_english_catalog",
+    "topic": "Science & Society",
+    "what_is_this": "Physics research controlling how electrons and light interact inside atom-thin 2D materials to study magnetism, superconductivity, and quantum states.",
     "who_got_the_money": "Up to €2.60M promised across 1 organisation(s) in 1 country/countries, led by MAX-PLANCK-GESELLSCHAFT ZUR FORDERUNG DER WISSENSCHAFTEN EV (Germany).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €2.60M).",
     "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."

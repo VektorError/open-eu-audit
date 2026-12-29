@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "ReLeaf",
     "title": "Recycling Locally Produced Bio-Wastes to Ensure Affordability and Availability of Innovative Bio-Based Fertilisers",
+    "objective": "Several studies have identified 3 main waste streams that are the most promising for being valorised to obtain bio-based fertilisers (BBFs): (1) manure, (2) sewage sludge, and (3) food chain waste. From these, manure is the largest waste stream, representing more than 70% of the nutrients, but several studies have been conducted in the last 10 years aimed at its valorisation as BBF and have shown that it is a feasible feedstock for obtaining N-rich streams and organic amendments that can be used directly as BBF, but most of them are not suitable to be used as ingredients for centralised high quality fertiliser production due to the presence of pollutants such as heavy metals (mainly Zn and Cu) and organic matter. Sewage sludge and food chain waste have not yet been deeply investigated at the levels required for industrial implementation, such that their fertilising potential is still under-exploited.The ReLEAF project is based on the advancement and widespread demonstration (in 5 technology demonstration sites) of a suite of extraction techniques to produce key BBF ingredients from waste streams prevalent across Europe – sewage sludge, fish processing waste and wastewater, mixed food waste, and agri-food residues. The formulation and production (in 2 sites) of cost-effective BBFs will address the serious issues of externalities (i.e., dependency on foreign supply chains (P and K), and petroleum-based resources (N)) from fertiliser production and use in European soils together with security of supply and waste valorisation. Investigations of the effectiveness and replicability of the BBFs within the varying climate conditions and soil ecosystems of 4 different field demonstration sites, in addition to co-creation activities, will allow for regional engagement with stakeholders to promote widespread acceptance, while industrial involvement will facilitate a rapid scale up and industrialisation of proposed technologies.",
+    "keywords": "Waste-to-resource, sewage sludge, food waste, fish processing, controlled release fertiliser, biopolymers, PHA, solid state fermentation, fermentation, salt extraction, ecotoxicity",
     "status": "SIGNED",
     "start_date": "2024-06-01",
     "end_date": "2028-05-31",
@@ -267,7 +269,7 @@
   },
   "consensus": {
     "grant_id": "101156998",
-    "updated_utc": "2026-12-29T14:43:05.192262Z",
+    "updated_utc": "2026-12-29T14:47:46.737272Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -301,8 +303,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Recycling Locally Produced Bio-Wastes to Ensure Affordability and Availability of Innovative Bio-Based Fertilisers",
+      "source": "plain_english_catalog",
+      "topic": "Food & Farming",
+      "what_is_this": "Turning local manure, sewage sludge, and food waste into affordable, eco-friendly farm fertilizers.",
       "who_got_the_money": "Up to €6.50M promised across 18 organisation(s) in 9 country/countries, led by ACONDICIONAMIENTO TARRASENSE ASSOCIACION (Spain).",
       "whats_the_issue": "All €6.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "Everything adds up cleanly. Note: 2 associated partner(s) list €0 EU money because their own national government funds their share."

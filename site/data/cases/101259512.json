@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "EP BrainHealth",
     "title": "EUROPEAN PARTNERSHIP FOR BRAIN HEALTH (EP BRAINHEALTH)",
+    "objective": "Brain disorders, including neurological and mental disorders alike, are a major cause of death and disability in Europe and worldwide. The aftermaths of the Covid-19 pandemic, geopolitical and environmental crises and increasing economic pressure in many countries further aggravate the situation, in particular for the most vulnerable. Hence, maintaining brain health and coping with the burden of brain disorders are paramount for societies in Europe and worldwide. To take on these grand challenges, a coordinated and holistic research and innovation initiative - the European Partnership for Brain Health (EP BrainHealth) - is implemented as a major joint effort of the European Commission, Member States, Associated Countries, international and global partners. The vision of EP BrainHealth is improved brain health for all, using scientific knowledge as a ground to promote brain health and to prevent and cure brain diseases. By capitalising on existing initiatives and linking with all relevant stakeholders, the partnership strengthens transnational collaboration to increase and align investments in brain health research and innovation. The mission is to enhance understanding of the brain in all its dimensions and to foster translation of research results into tailored and accessible solutions for prevention, diagnosis, treatment and care with tangible impact for societies. A Strategic Research and Innovation Agenda outlines joint strategic priorities and the main lines of action that are translated into concrete activities and tasks in the EP work plan. Nine ambitious work packages are dedicated to a broad range of activities, including funding of research and innovation, bridging with private sector and the healthcare system, building research capacities and engaging and empowering citizens and patients. All activities feed into four central hubs: increasing competitiveness, accelerating innovation, building capacities and structuring the BrainHealth ecosystem.",
+    "keywords": "Mental health, mental disorders, neurological diseases, neurodegeneration, translation, innovation, neurotechnology, transnational collaboration",
     "status": "SIGNED",
     "start_date": "2026-01-01",
     "end_date": "2035-12-31",
@@ -784,7 +786,7 @@
   },
   "consensus": {
     "grant_id": "101259512",
-    "updated_utc": "2026-12-29T14:43:05.214263Z",
+    "updated_utc": "2026-12-29T14:47:46.758278Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -818,8 +820,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "EUROPEAN PARTNERSHIP FOR BRAIN HEALTH (EP BRAINHEALTH)",
+      "source": "plain_english_catalog",
+      "topic": "Health & Medicine",
+      "what_is_this": "A large European partnership funding joint research into mental health, neurological disorders, and brain diseases across Europe.",
       "who_got_the_money": "Up to €146.50M promised across 59 organisation(s) in 34 country/countries, led by DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV (Germany).",
       "whats_the_issue": "All €146.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "Everything adds up cleanly. Note: 5 associated partner(s) list €0 EU money because their own national government funds their share."

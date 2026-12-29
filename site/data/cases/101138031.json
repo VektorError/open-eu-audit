@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "REBORN",
     "title": "Reusable battery module and management system development for reliable 2nd life",
+    "objective": "REBORN project aims to promote the utility of second life battery packs by engaging sophisticated, safe and cost-efficient software and hardware architectures.   Towards achieving this goal, the consortium tends to enhance the assembly and disassembly process by providing solderless mechanical interconnections and wireless RF communications among the cells and the BMS. Also, a cyber-secured and optimal data transfer is achieved with cloud based storage. The data analytics are performed based on novel physics-based and AI algorithms in order to obtain ageing performance unique cell indicators with respect to a battery passport concept.REBORN aims to minimize the post-characterization process on the battery packs received from 1st life, and achieve faster screening and sorting based on smart strategies that combine the cell data identifiers from the cloud and ML sorting algorithms. The project will target to mobility and stationary applications, and it will provide an agnostic and technology neutral, regardless of cell chemistry or form factor, modular design methodology. An end-user demonstrator will be built and evaluated in the relevant environment accounting for reconfigurable battery packs.The consortium will deploy semi-automated robotic dismantling strategy based on virtual reality control of the battery packs, that will enable a safer and rapid process.  A prospective LCA method will be carried out to understand and quantify the benefits/impacts of using 2nd life battery with the proposed methodology. Ease of use and adaptivity, cost-effectiveness and accelerated processes along with optimal performance and eco-friendliness are among the major objectives of REBORN project to uptake the second usage market.",
+    "keywords": "second life battery packs, software and hardware architectures, disassembly, solderless mechanical interconnections, wireless RF communication, BMS, cyber-security, data transfer, algorithms",
     "status": "SIGNED",
     "start_date": "2025-01-01",
     "end_date": "2028-12-31",
@@ -181,7 +183,7 @@
   },
   "consensus": {
     "grant_id": "101138031",
-    "updated_utc": "2026-12-29T14:43:05.187263Z",
+    "updated_utc": "2026-12-29T14:47:46.732743Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -215,8 +217,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Reusable battery module and management system development for reliable 2nd life",
+      "source": "plain_english_catalog",
+      "topic": "Clean Energy",
+      "what_is_this": "Designing electric-vehicle battery packs that come apart easily without solder so old EV batteries can safely get a 'second life' storing grid energy.",
       "who_got_the_money": "Up to €7.48M promised across 11 organisation(s) in 7 country/countries, led by VRIJE UNIVERSITEIT BRUSSEL (Belgium).",
       "whats_the_issue": "All €7.48M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "Everything adds up cleanly. Note: 2 associated partner(s) list €0 EU money because their own national government funds their share."

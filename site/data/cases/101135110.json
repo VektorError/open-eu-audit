@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "SEED-FD",
     "title": "Strenghtening Extreme Events Detection for Flood and Drought",
+    "objective": "“Today, one third of the world’s people, mainly in least developed countries and small island developing states, are still not covered by early warning systems... This is unacceptable, particularly with climate impacts sure to get even worse. Early warnings and action save lives. To that end, today I announce the United Nations will spearhead new action to ensure every person on Earth is protected by early warning systems within five years.”- UN Secretary-General António Guterres on World Meteorological Day 2022/03/23The ambition of the Strengthening Extreme Events Detection for Floods and Droughts (SEED-FD) project proposal is to give Europe, with the Copernicus Emergency Management Service, a leading position with this regard by breaking the current limitations of hydrological simulation accuracy and reliability and providing skillful floods and droughts forecasts available anywhere in the world, including in the global south for lower and middle-income countries, typically the most impacted by extreme hydrological events but also where the current knowledge gap in hydrological simulation and forecasting is highest.Combining state-of-the-art science with crucial advances in EO and non-EO technologies, the project's global objective is to enhance the quality and portfolio of the CEMS EWS for floods and droughts and improve the reliability of predictions all over the world. SEED-FD will target every critical part of the CEMS Hydrological Forecasting Modelling chain by applying state-of-the-art science to transform new observational information into high-quality hydrometeo extreme event forecast products. It will invest in better representing hydrological processes and parameterisation techniques of the CEMS core hydrological engine (LISFLOOD) and combine the model enhancements with innovative techniques to integrate EO and non-EO data with the near real-time hydrological processing chain for reducing hydrological forecasting errors.",
+    "keywords": "Flood, drought, forecast, EO, enhanced hydrological science, remote sensing, extrem events",
     "status": "SIGNED",
     "start_date": "2024-01-01",
     "end_date": "2026-12-31",
@@ -155,7 +157,7 @@
   },
   "consensus": {
     "grant_id": "101135110",
-    "updated_utc": "2026-12-29T14:43:05.181264Z",
+    "updated_utc": "2026-12-29T14:47:46.725742Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -189,8 +191,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Strenghtening Extreme Events Detection for Flood and Drought",
+      "source": "plain_english_catalog",
+      "topic": "Climate & Nature",
+      "what_is_this": "Using satellites and improved weather hydrology to build better early-warning systems for extreme floods and droughts.",
       "who_got_the_money": "Up to €2.99M promised across 9 organisation(s) in 7 country/countries, led by MAGELLIUM SAS (France).",
       "whats_the_issue": "All €2.99M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

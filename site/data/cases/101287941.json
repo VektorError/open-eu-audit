@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "MACSym",
     "title": "Environmentally Relevant Human Exposure to Micro- and Nanoplastics: Inflammatory Effects through Mechanistic Insights, Clinical Validation, and Predictive Modelling",
+    "objective": "Human exposure to micro- and nanoplastics (MNPs) and their additives is an emerging concern with potential links to chronic inflammation, immune dysfunction, and systemic diseases. However, causal evidence in humans remains scarce due to the lack of validated models, toxicity protocols tailored to MNPs, analytical limitations, and poor mechanistic understanding. MACsym will systematically investigate how MNP physicochemical properties influence their bioavailability, toxicokinetics, and toxicodynamics, focusing on how MNPs cross physiological barriers, undergo biodistribution and biotransformation, and trigger inflammatory responses at sites of action, including the synergistic effects of MNPs and additives. In parallel, biomonitoring and biomarker analyses will be carried out in (i) occupational cohorts to identify dominant exposure pathways, (ii) the general population to capture background exposure, and (iii) patients with inflammation-driven diseases to link MNP burdens and biomarkers with clinical outcomes. The resulting data will feed into predictive models, enabling extrapolation to other MNPs and additives, providing early-warning capacity, and improving biodistribution estimation to assess whether MNP accumulation can be predicted without experimental testing. To ensure reliability, MACsym will develop stepwise methods for sampling, sample preparation, and characterisation of MNPs tailored to human samples. This will be supported by reference materials and validated quality assurance and quality control workflows to minimise contamination. Its FAIR-by-design approach ensures regulatory relevance, public health utility, and integration into EU risk assessment systems. The project’s outputs will support standardisation, biomonitoring, and safer material innovation, reinforcing EU leadership in addressing MNP-related health risks.",
+    "keywords": "Micro- and nanoplastics, human biomonitoring, exposure assessment, Adverse Outcome Pathways, additive toxicity, reference methods and materials, bioavailability, toxicokinetics and toxicodynamics",
     "status": "SIGNED",
     "start_date": "2027-01-01",
     "end_date": "2030-12-31",
@@ -282,7 +284,7 @@
   },
   "consensus": {
     "grant_id": "101287941",
-    "updated_utc": "2026-12-29T14:43:05.222263Z",
+    "updated_utc": "2026-12-29T14:47:46.766278Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -316,8 +318,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Environmentally Relevant Human Exposure to Micro- and Nanoplastics: Inflammatory Effects through Mechanistic Insights, Clinical Validation, and Predictive Modelling",
+      "source": "plain_english_catalog",
+      "topic": "Health & Medicine",
+      "what_is_this": "Clinical research investigating whether human exposure to microplastics and nanoplastics triggers chronic inflammation and immune problems.",
       "who_got_the_money": "Up to €7.99M promised across 19 organisation(s) in 14 country/countries, led by UNIVERSITA DEGLI STUDI DI PADOVA (Italy).",
       "whats_the_issue": "All €7.99M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

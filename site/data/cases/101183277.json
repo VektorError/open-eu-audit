@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "NanoIC",
     "title": "European pilot line for beyond 2nm leading edge System-on-Chip leadership",
+    "objective": "NanoIC will provide Europe with a beyond 2nm leading-edge SoC pilot line for advanced logic, memory and interconnect technologies to strengthen European leadership in advanced technologies development for markets like computing, communication, mobility, energy and health. The objective of NanoIC is to deliver a 300mm pilot line to the entire semiconductor ecosystem to address the challenges defined in the CPL-1 call of the European Chips Act.  Technology development will go up to TRL 3-6 for (i) logic Nanosheet (NS, N2, A14, A10) and Complementary FET (CFET, A7 and beyond) device architectures and high-NA EUV; (ii) the advanced memory options Spin Orbit Torque (SOT)-MRAM, embedded DRAM and 3D-DRAM; (iii) advanced electrical and optical interconnects like die-to-wafer hybrid bonding, fine-pitch re-distribution layer technology chiplet enablement, laser die-to-wafer integration on 300mm photonic interposers.Sustainability is a focus area aimed at energy efficiency, reduction of greenhouse gas emission and water usage of the baseline flows, supported by automated tool and process data acquisition.PDKs on NanoIC baselines for academia, startups, SME’s and industry will be supported by a design enablement facility and training.  These include design pathfinding PDKs for prototyping and DTCO at the device and circuit level, and system exploration PDKs for prototyping system functionality combining NanoIC and foundry technologies.Dissemination, Exploitation and Communication actions will engage all stakeholders in pan-European collaborations expanding the community of interest for these advanced technologies. The NanoIC pilot line will build on the collaboration of imec, CEA-Leti (France), Fraunhofer-Gesellschaft (FhG, Germany), VTT (Finland), CSSNT (Romania) and Tyndall Institute (Ireland), but will offer many opportunities for projects with the wider R&D community.",
+    "keywords": "Advanced CMOS, beyond 2nm logic, advanced memories, advanced interconnect, optical interconnect, chiplet, semiconductor technology, process development, Process Design Kit, design pathfinding",
     "status": "SIGNED",
     "start_date": "2024-01-01",
     "end_date": "2028-12-31",
@@ -118,7 +120,7 @@
   },
   "consensus": {
     "grant_id": "101183277",
-    "updated_utc": "2026-12-29T14:43:05.200263Z",
+    "updated_utc": "2026-12-29T14:47:46.744281Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -152,8 +154,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "European pilot line for beyond 2nm leading edge System-on-Chip leadership",
+      "source": "plain_english_catalog",
+      "topic": "Chips, AI & Cyber",
+      "what_is_this": "A giant European pilot factory developing ultra-advanced computer chips smaller than 2 nanometers so Europe stays competitive in leading-edge semiconductors.",
       "who_got_the_money": "Up to €448.01M promised across 6 organisation(s) in 6 country/countries, led by INTERUNIVERSITAIR MICRO-ELECTRONICA CENTRUM (Belgium).",
       "whats_the_issue": "All €448.01M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

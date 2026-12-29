@@ -1,6 +1,6 @@
 {
   "grant_id": "101195079",
-  "updated_utc": "2026-12-29T14:43:05.203263Z",
+  "updated_utc": "2026-12-29T14:47:46.747278Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "Building a European strategic Research and Innovation Area in Direct Synergy with EU and International Initiatives for Pandemic Preparedness PLUS",
+    "source": "plain_english_catalog",
+    "topic": "Health & Medicine",
+    "what_is_this": "A major European partnership coordinating governments, labs, and health agencies to respond faster to future infectious-disease outbreaks and pandemics.",
     "who_got_the_money": "Up to €1.09M promised across 31 organisation(s) in 21 country/countries, led by INSTITUT NATIONAL DE LA SANTE ET DE LA RECHERCHE MEDICALE (France).",
     "whats_the_issue": "All €1.09M matches the listed partner amounts cleanly on the public EU spreadsheet.",
     "why_might_that_happen": "Everything adds up cleanly. Note: 4 associated partner(s) list €0 EU money because their own national government funds their share."

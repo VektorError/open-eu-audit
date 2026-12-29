@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "EIT RM BP23-25",
     "title": "EIT RawMatrials Business Plan 2023-2025",
+    "objective": "Metals and minerals are key enablers for the European Green Deal and will substitute fossil fuels in the long run. At the same time, Europe is highly dependent on importing raw materials for its manufacturing industries and to accomplish the transition to a resource efficient, sustainable society. This is why the European Green Deal defines access to resources as a strategic security question for Europe’s ambition to develop into a green economy. To meet this challenge, the vision of EIT RawMaterials is to develop raw materials into a major strength for Europe. EIT RawMaterials’ mission is to advance Europe‘s transition to sustainability by driving innovation along the entire raw materials value chain. To fulfil the mission, three strategic objectives are addressed: securing raw materials supply; designing materials solutions; and closing materials loops.EIT RawMaterials is the world’s largest and leading partnership in raw materials and closely connected with the policy agenda of the European Commission. The Knowledge and Innovation Community (KIC) is open to new partners from Regional Innovation Scheme (RIS) countries and small business and is driven by a strategy that creates industrial symbiosis through innovation across value chains. The European Raw Materials Alliance (ERMA) managed by EIT RawMaterials on behalf of the Commission is an important mechanism for translating projects into investments and infrastructures that contribute to creating added value and jobs for Europe within key strategic industrial ecosystems. These initiatives are complemented by EIT RawMaterials’ leading role in education and innovation activities, such as the EIT’s initiative in capacity building for Higher Education Institutions (HEI) and the European Commission’s European Innovation Area (EIA). Through these high-impact activities and the KIC’s talent, people and partner network, EIT RawMaterials has set the foundation to create impact and to achieve its strategic objectives.",
+    "keywords": "Raw Materials, Circular Economy, Innovation, Education, Entrepreneurship",
     "status": "SIGNED",
     "start_date": "2023-01-01",
     "end_date": "2025-12-31",
@@ -131,7 +133,7 @@
   },
   "consensus": {
     "grant_id": "101113034",
-    "updated_utc": "2026-12-29T14:43:05.165264Z",
+    "updated_utc": "2026-12-29T14:47:46.710745Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -165,8 +167,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "EIT RawMatrials Business Plan 2023-2025",
+      "source": "plain_english_catalog",
+      "topic": "Industry & Materials",
+      "what_is_this": "A 3-year EU funding programme (EIT RawMaterials) backing mining, recycling, and startups so Europe depends less on imported metals and minerals.",
       "who_got_the_money": "Up to €155.52M promised across 7 organisation(s) in 7 country/countries, led by EIT RAW MATERIALS GMBH (Germany).",
       "whats_the_issue": "All €155.52M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

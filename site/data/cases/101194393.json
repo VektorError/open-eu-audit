@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "HAETAE",
     "title": "Heterogeneously integrated Multi- material Photonic Chiplets for Neuromorphic Photonic Transfer Learning AI Engines",
+    "objective": "HAETAE targets to establish a novel computing paradigm by developing a multi-material PIC technology platform and align this along photonic Neural Network architectures capable of operating along the principles of Transfer Learning methods. HAETAE will deploy a co-integrated PIC platform that brings together the best-in-class material platforms through micro-transfer-printing and hybrid multi-chiplet bonding and proceeds along the best-in-class linear optical circuit architectures, combining: a) Si/Si3N4/SiGe photonics for high-speed fan-in, weighting and fan-out computational stages, b) InP actives for on-chip amplification, and all-optical non-linearities, for speed- and SNR-enhancement in neuromorphic photonic circuit layouts, c) Si/Si3N4 non-volatile Micro-Electro-Mechanical Systems (MEMS) structures for energy-efficient and non-volatile weighting, d) embedded FPGA-based control plane for the efficient programmability of MEMS and chip-configuration. It aims to finally deliver  a Photonic Transfer Learning engine that can support one order of magnitude improvements along all critical performance metrics of AI chipsets: energy efficiency of <19fJ/MAC and on-chip computational power that can scale to ~4.1PMAC/s. HAETAE aims to highlight the versatility and flexibility of its twofold photonic transfer learning accelerator by targeting three discrete application sectors in communications and computing: i) real-time threat detection processor for DC cybersecurity applications, ii) DL and AI computing as a LLM transformer, and iii) an optics-enabled AI-enhanced DSP processor for IM/DD transceivers.",
+    "keywords": "photonic computing, photonic Neural Networks, neuromorphic photonics, multi-material integration, multichiplet integration, micro-transfer printing, silicon photonics, transfer learning",
     "status": "SIGNED",
     "start_date": "2024-10-01",
     "end_date": "2027-09-30",
@@ -106,7 +108,7 @@
   },
   "consensus": {
     "grant_id": "101194393",
-    "updated_utc": "2026-12-29T14:43:05.201263Z",
+    "updated_utc": "2026-12-29T14:47:46.745281Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -140,8 +142,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Heterogeneously integrated Multi- material Photonic Chiplets for Neuromorphic Photonic Transfer Learning AI Engines",
+      "source": "plain_english_catalog",
+      "topic": "Chips, AI & Cyber",
+      "what_is_this": "Designing experimental AI computer chips that use pulses of light (photonics) instead of electricity to run neural networks faster with less energy.",
       "who_got_the_money": "Up to €1.50M promised across 5 organisation(s) in 4 country/countries, led by ARISTOTELIO PANEPISTIMIO THESSALONIKIS (Greece).",
       "whats_the_issue": "All €1.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "Everything adds up cleanly. Note: 2 associated partner(s) list €0 EU money because their own national government funds their share."

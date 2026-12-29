@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "HSbooster.eu",
     "title": "Standardisation Booster for H2020 & HE research results",
+    "objective": "HSbooster.eu will increase the European standardisation impact coming from H2020 & Horizon Europe Research & Innovation projects, by designing, launching, and managing a dedicated booster-type initiative. HSbooster.eu will draw from the positive and practical experience of the H2020 CSA StandICT.eu and two previous Boosters (Common Dissemination Booster, CDB & Horizon Results Booster, HRB) and it will:a) Design and implement an effective range of Automated, Proactive, and Premium Services to boost standardisation results from European-led initiatives; b) Launch & manage a robust and efficient Facility to serve R&I projects over 30 months, also owing to an External Pool of Experts to support the Premium Services delivered; c) Deliver a Training Academy of next generation of standardisation experts; d) Enjoy steering from an authoritative Expert Advisory Group, tapping directly into the WGs & TCs of SDOs, tackling EU priorities, challenges & gaps. HSbooster.eu is proposed by a lean Consortium of Partners with extensive experience in the Standardisation landscape Trust-IT Srl (IT), the Coordinator of StandICT.eu and CDB, Dublin City University (IE), an active player in SDO WGs & TCs and in educating future standards experts, Dansk Standard (DE), with a track record in increasing European impact on the international standards scene, University of Belgrade (RS), experts in delivering training packages to support standardisation efforts, and SGS (ES), experts in certification. Principal outputs: The HSbooster.eu Service Facility, serving 300+ projects/organisations and providing feedback on the services received, A continuous Open Call delivering 230+ Premium Services, 250+ experts contractualised, and 1,500+ people trained); 14 Webinars, 3 Workshops, 1 final event, 3 Standards Impact Reports, an engaged, multi-stakeholder Community of 2,000+ individuals in Europe, bridging the R&I community (1,000+ H2020 and HE projects) and the standardisation experts.",
+    "keywords": "Booster-type services for H2020 and HE projects",
     "status": "SIGNED",
     "start_date": "2022-04-01",
     "end_date": "2025-03-31",
@@ -119,7 +121,7 @@
   },
   "consensus": {
     "grant_id": "101058391",
-    "updated_utc": "2026-12-29T14:43:05.120714Z",
+    "updated_utc": "2026-12-29T14:47:46.668536Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -153,8 +155,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Standardisation Booster for H2020 & HE research results",
+      "source": "plain_english_catalog",
+      "topic": "Industry & Materials",
+      "what_is_this": "An advisory service helping EU-funded research projects turn their inventions into official European industry standards.",
       "who_got_the_money": "Up to €2.00M promised across 6 organisation(s) in 5 country/countries, led by COMMPLA SRL (Italy).",
       "whats_the_issue": "The EU promised up to €2.00M, but listed partners add up to €1.78M — leaving €216k (10.8%) not assigned to anyone on the public list.",
       "why_might_that_happen": "Possible normal reasons: or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."

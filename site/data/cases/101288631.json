@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "COLiBRI",
     "title": "Collaborative Crop Breeding Research and Innovation for a Green Europe",
+    "objective": "The COLiBRI project addresses status, hurdles and future perspectives for European plant breeding research and innovation. Considering the critical challenges for European agriculture, COLiBRI will develop strategies towards more diverse and resilient / adapted crops to better address climate change effects, food and nutritional security, biodiversity (natural and cultivated), and towards high value and bulk products for a competitive bioeconomy. These issues necessitate an accelerated transition towards agricultural resilience and sustainability and hence strengthening plant research and boosting the transfer from plant research to plant breeding to market. All farming and breeding systems and concepts are included - conventional and organic farming, participatory plant breeding, as well as different facilitating technologies. COLiBRI will map and assess plant breeding needs and gaps, infrastructure, funding landscape, and financial models at national, regional and EU levels. Based on this, COLiBRI's main goals are to develop a comprehensive R&I roadmap and implementation strategy for a future European plant breeding research and innovation funding scheme/joint activities and initiate a collaborative R&I network that brings together public and private actors. To achieve this the project will engage and co-create with the stakeholders across the plant breeding value chain (academia / public research / research infrastructures, private breeding companies, farmers and producers, policymakers and funders, and end users) throughout the project, identify priority research and innovation bottlenecks and actions to develop its full potential.",
+    "keywords": "",
     "status": "SIGNED",
     "start_date": "2026-06-01",
     "end_date": "2028-11-30",
@@ -257,7 +259,7 @@
   },
   "consensus": {
     "grant_id": "101288631",
-    "updated_utc": "2026-12-29T14:43:05.224263Z",
+    "updated_utc": "2026-12-29T14:47:46.767279Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -291,8 +293,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Collaborative Crop Breeding Research and Innovation for a Green Europe",
+      "source": "plain_english_catalog",
+      "topic": "Food & Farming",
+      "what_is_this": "Researching smarter crop-breeding strategies to help European farmers grow tougher, climate-resilient crops.",
       "who_got_the_money": "Up to €3.00M promised across 17 organisation(s) in 13 country/countries, led by JULIUS KUHN-INSTITUT BUNDESFORSCHUNGSINSTITUT FUR KULTURPFLANZEN (Germany).",
       "whats_the_issue": "All €3.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
       "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

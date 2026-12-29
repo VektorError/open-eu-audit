@@ -1,6 +1,6 @@
 {
   "grant_id": "101096672",
-  "updated_utc": "2026-12-29T14:43:05.154263Z",
+  "updated_utc": "2026-12-29T14:47:46.700603Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "2nd Life for Power Plants",
+    "source": "plain_english_catalog",
+    "topic": "Clean Energy",
+    "what_is_this": "Retrofitting an older power plant on Denmark's Bornholm island with molten-salt heat storage, reused EV batteries, and flywheels to store renewable power.",
     "who_got_the_money": "Up to €7.98M promised across 17 organisation(s) in 6 country/countries, led by ENERGY CLUSTER DENMARK (Denmark).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €7.98M).",
     "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."

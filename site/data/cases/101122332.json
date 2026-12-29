@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "RETRIEVE",
     "title": "Reintegration of photovoltaic panel waste back into manufacturing as high value products",
+    "objective": "In RETRIEVE we aim to combine PV upstream value chain organizations with beyond state-of-the-art recycling processes and techniques to improve circularity within the PV sector. RETRIEVE targets the upcycling of the components of the End of Life (EoL) solar panels, enhancing the material quality to meet current requirements for re-introduction into the PV value chain. RETRIEVE will increase the circularity and minimize the environmental impact of the PV industry by developing and demonstrating cost effective recycling technologies for the different components of a solar module; recycle glass to current PV specifications, purify production waste and EoL silicon to solar grade quality, recover silver and heavy metals, and polymer valorization with carbon capture. The final goal is to demonstrate a closed-loop recycling process where recycled glass as well as silicon is re-used in state-of-the-art solar module production, turning the EoL PV panels into sources of new raw materials for the PV manufacture industry.  In addition, future PV waste streams for EoL and production waste will be forecasted, and the market potential will be evaluated. By lowering the financial burden of material recovery and increasing the value after recovery, RETRIEVE makes the overall module recycling process more profitable, and the project opens new paths for commercialization. Business cases and market introduction strategies will be developed for a selection of the processes and products.",
+    "keywords": "silicon solar cell, end-of-life recycling (EoL), recycling technology, silicon recycling, glass recycling, circular PV value-chain",
     "status": "TERMINATED",
     "start_date": "2023-10-01",
     "end_date": "2027-03-31",
@@ -307,7 +309,7 @@
   },
   "consensus": {
     "grant_id": "101122332",
-    "updated_utc": "2026-12-29T14:43:05.173263Z",
+    "updated_utc": "2026-12-29T14:47:46.718742Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -341,8 +343,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "Reintegration of photovoltaic panel waste back into manufacturing as high value products",
+      "source": "plain_english_catalog",
+      "topic": "Climate & Nature",
+      "what_is_this": "Developing better recycling methods to recover valuable silicon and glass from old, broken solar panels and turn them back into new products.",
       "who_got_the_money": "Up to €6.94M promised across 21 organisation(s) in 10 country/countries, led by INSTITUTT FOR ENERGITEKNIKK STI (Norway).",
       "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €6.94M).",
       "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."

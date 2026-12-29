@@ -1,6 +1,6 @@
 {
   "grant_id": "101249031",
-  "updated_utc": "2026-12-29T14:43:05.212263Z",
+  "updated_utc": "2026-12-29T14:47:46.756279Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "Strategic Training Hub for Infectious Disease Modelling in Sub Saharan Africa",
+    "source": "plain_english_catalog",
+    "topic": "Health & Medicine",
+    "what_is_this": "Setting up a training hub in Sub-Saharan Africa to train local disease modellers so countries can track outbreaks like Ebola, Mpox, and cholera.",
     "who_got_the_money": "Up to €1.30M promised across 4 organisation(s) in 3 country/countries, led by EUROPEAN & DEVELOPING COUNTRIES CLINICAL TRIALS PARTNERSHIP (Netherlands).",
     "whats_the_issue": "All €1.30M matches the listed partner amounts cleanly on the public EU spreadsheet.",
     "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."

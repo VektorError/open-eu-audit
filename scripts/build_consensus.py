@@ -31,8 +31,18 @@ from typing import Any
 ROOT_DIR = Path(__file__).resolve().parent.parent
 CASES_DIR = ROOT_DIR / "data" / "cases"
 SNAPSHOTS_DIR = ROOT_DIR / "data" / "snapshots"
+PLAIN_ENGLISH_CATALOG_PATH = ROOT_DIR / "data" / "plain_english_catalog.json"
 SITE_DATA_DIR = ROOT_DIR / "site" / "data"
 SITE_CASES_DIR = SITE_DATA_DIR / "cases"
+
+
+def load_plain_english_catalog() -> dict[str, dict[str, str]]:
+    if PLAIN_ENGLISH_CATALOG_PATH.exists():
+        try:
+            return json.loads(PLAIN_ENGLISH_CATALOG_PATH.read_text(encoding="utf-8"))
+        except Exception:
+            return {}
+    return {}
 
 COUNTRY_NAMES = {
     "AT": "Austria", "BE": "Belgium", "BG": "Bulgaria", "CH": "Switzerland", "CY": "Cyprus",
@@ -62,7 +72,7 @@ def country_name(code: str) -> str:
     return COUNTRY_NAMES.get((code or "").upper(), code or "Unknown")
 
 
-def build_auto_plain_english(case_data: dict[str, Any]) -> dict[str, str]:
+def build_auto_plain_english(case_data: dict[str, Any], catalog: dict[str, dict[str, str]] | None = None) -> dict[str, str]:
     """Generate a clean, factual, jargon-free baseline summary directly from official EU CORDIS data."""
     fin = case_data["financials"]
     ceiling = fin["eu_grant_ceiling_eur"]
@@ -74,6 +84,9 @@ def build_auto_plain_english(case_data: dict[str, Any]) -> dict[str, str]:
     coord_ctry = country_name(case_data["coordinator"].get("country", ""))
     ctry_count = len(case_data.get("countries", []))
     status = case_data.get("status", "")
+    cat_entry = (catalog or {}).get(case_data["grant_id"], {})
+    topic = cat_entry.get("topic") or "EU Research"
+    what_text = cat_entry.get("what_is_this") or case_data.get("title") or case_data.get("acronym") or "EU Horizon Europe research grant."
 
     who = (
         f"Up to {fmt_short_eur(ceiling)} promised across {p_count} organisation(s) in {ctry_count} country/countries, led by {coord_name} ({coord_ctry})."
@@ -126,8 +139,9 @@ def build_auto_plain_english(case_data: dict[str, Any]) -> dict[str, str]:
             why = "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
 
     return {
-        "source": "auto_from_eu_data",
-        "what_is_this": case_data.get("title") or case_data.get("acronym") or "EU Horizon Europe research grant.",
+        "source": "plain_english_catalog" if cat_entry.get("what_is_this") else "auto_from_eu_data",
+        "topic": topic,
+        "what_is_this": what_text,
         "who_got_the_money": who,
         "whats_the_issue": issue,
         "why_might_that_happen": why,
@@ -176,6 +190,7 @@ def compute_case_consensus(
     case_data: dict[str, Any],
     audits: list[dict[str, Any]],
     replies: list[dict[str, Any]],
+    catalog: dict[str, dict[str, str]] | None = None,
 ) -> dict[str, Any]:
     ordered_audits = sorted(audits, key=lambda a: (a.get("submitted_at", ""), a["contributor"]["github_handle"].lower()))
 
@@ -295,7 +310,7 @@ def compute_case_consensus(
 
     top_category = max(categories_count.items(), key=lambda kv: kv[1])[0] if categories_count else None
 
-    auto_pe = build_auto_plain_english(case_data)
+    auto_pe = build_auto_plain_english(case_data, catalog=catalog)
     ai_pe = pick_plain_english_from_group(by_status.get(leading_status, [])) if total_audits > 0 else None
     if not ai_pe and total_audits > 0:
         ai_pe = pick_plain_english_from_group(ordered_audits)
@@ -334,11 +349,13 @@ def compute_case_consensus(
 
 def rebuild_all() -> dict[str, Any]:
     SITE_CASES_DIR.mkdir(parents=True, exist_ok=True)
+    catalog = load_plain_english_catalog()
     case_dirs = sorted([p for p in CASES_DIR.iterdir() if p.is_dir() and (p / "case.json").exists()])
 
     index_items: list[dict[str, Any]] = []
     stats = defaultdict(int)
     all_countries: set[str] = set()
+    all_topics: set[str] = set()
     all_ai_brands: set[str] = set()
 
     total_ceiling_eur = 0.0
@@ -367,7 +384,7 @@ def rebuild_all() -> dict[str, Any]:
                 except Exception as exc:
                     print(f"Warning: skipping unreadable reply {rf}: {exc}")
 
-        consensus = compute_case_consensus(case_data, audits, replies)
+        consensus = compute_case_consensus(case_data, audits, replies, catalog=catalog)
         (case_dir / "consensus.json").write_text(
             json.dumps(consensus, indent=2, ensure_ascii=False) + "\n",
             encoding="utf-8",
@@ -418,11 +435,14 @@ def rebuild_all() -> dict[str, Any]:
             all_ai_brands.add(brand)
 
         active_pe = consensus["ai_plain_english"] or consensus["auto_plain_english"]
+        topic = consensus["auto_plain_english"].get("topic", "EU Research")
+        all_topics.add(topic)
         index_items.append(
             {
                 "grant_id": case_data["grant_id"],
                 "acronym": case_data["acronym"],
                 "title": case_data["title"],
+                "topic": topic,
                 "status": case_data["status"],
                 "pilot_bucket": case_data.get("pilot_bucket", "all"),
                 "coordinator_name": case_data["coordinator"]["name"],
@@ -487,6 +507,7 @@ def rebuild_all() -> dict[str, Any]:
             "total_unassigned_gap_eur": round(total_unassigned_gap_eur, 2),
             "total_terminated_ceiling_eur": round(total_terminated_ceiling_eur, 2),
             "countries": sorted(all_countries),
+            "topics": sorted(all_topics),
             "ai_brands_active": sorted(all_ai_brands),
         },
         "cases": index_items,

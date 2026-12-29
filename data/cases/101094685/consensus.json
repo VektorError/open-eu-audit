@@ -1,6 +1,6 @@
 {
   "grant_id": "101094685",
-  "updated_utc": "2026-12-29T14:43:05.147264Z",
+  "updated_utc": "2026-12-29T14:47:46.693537Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "Integrating Multi-Disciplinary Expertise in a Learning and Adaptive European Pandemic Preparedness System",
+    "source": "plain_english_catalog",
+    "topic": "Health & Medicine",
+    "what_is_this": "Building an adaptive European early-warning and disease-modelling system to help health services prepare faster for future pandemics.",
     "who_got_the_money": "Up to €3.00M promised across 5 organisation(s) in 5 country/countries, led by KATHOLIEKE UNIVERSITEIT LEUVEN (Belgium).",
     "whats_the_issue": "All €3.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
     "why_might_that_happen": "Everything adds up cleanly. Note: 1 associated partner(s) list €0 EU money because their own national government funds their share."

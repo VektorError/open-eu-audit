@@ -4,6 +4,8 @@
     "programme": "HORIZON",
     "acronym": "Alvus",
     "title": "A complete biomethane set, from agricultural byproducts to energy, a new concept for the exploitation of agricultural residues.",
+    "objective": "Nowadays, the construction of digesters for biogas plants is made of steel or concrete, which is highly expensive and not eco-friendly. Recent changes on EU directives on lowering incentives for biogas production have excluded sophisticated solutions, promoting the choice of simple, innovative and cost-efficient solutions. Alvus proposes a new construction philosophy for the digesters based on the eco-friendly solution of mechanically stabilized earth (MSE). Our solution provides the following advantages: (i) Realization of larger volumes, at a drastically reduced cost (55% CAPEX savings compared to traditional concrete digesters); (ii) Lower CO2 emissions (up to 85%), reduced environmental impact and better incorporation of the plant in the agricultural landscape; and (iii) Easy and quick construction. Thanks to this EIC project, Alvus will be able to develop, validate and commercialize a disruptive innovation, revolutionizing the entire biomethane market.",
+    "keywords": "Circular economy,Anaerobic digestion,Agricultural by-products",
     "status": "TERMINATED",
     "start_date": "2023-09-01",
     "end_date": "2025-08-31",
@@ -55,7 +57,7 @@
   },
   "consensus": {
     "grant_id": "190163360",
-    "updated_utc": "2026-12-29T14:43:05.240264Z",
+    "updated_utc": "2026-12-29T14:47:46.783278Z",
     "traffic_light": "gray",
     "consensus_level": "needs_checks",
     "label": "Needs Checks",
@@ -89,8 +91,9 @@
     "has_official_reply": false,
     "reply_count": 0,
     "auto_plain_english": {
-      "source": "auto_from_eu_data",
-      "what_is_this": "A complete biomethane set, from agricultural byproducts to energy, a new concept for the exploitation of agricultural residues.",
+      "source": "plain_english_catalog",
+      "topic": "Clean Energy",
+      "what_is_this": "Building a cheaper, eco-friendly farm biogas system that turns agricultural waste into clean biomethane fuel without expensive steel or concrete tanks.",
       "who_got_the_money": "Up to €2.50M promised across 1 organisation(s) in 1 country/countries, led by ALVUS SRL (Italy).",
       "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €2.50M).",
       "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."

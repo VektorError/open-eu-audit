@@ -325,10 +325,11 @@ body {
 
 .search-row {
   display: grid;
-  grid-template-columns: 1fr 200px 240px;
+  grid-template-columns: 1fr 190px 180px 225px;
   gap: 10px;
 }
-@media (max-width: 760px) { .search-row { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { .search-row { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .search-row { grid-template-columns: 1fr; } }
 .search-row input, .search-row select {
   padding: 9px 12px;
   border: 1px solid var(--border);
@@ -409,6 +410,7 @@ body {
 .badge-gray { background: var(--gray-bg); color: var(--gray); border: 1px solid var(--gray-border); }
 .badge-flag { background: #eef2ff; color: #3730a3; border: 1px solid #c7d2fe; font-weight: 600; font-size: 11px; margin-right: 4px; margin-top: 4px; }
 .badge-ai { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; font-weight: 600; font-size: 11px; }
+.badge-topic { background: #f0f9ff; color: #0369a1; border: 1px solid #bae6fd; font-weight: 600; font-size: 11px; margin-left: 6px; vertical-align: middle; }
 
 .project-name { font-weight: 700; color: var(--navy); font-size: 14.5px; }
 .project-id { font-size: 12px; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-weight: 500; }

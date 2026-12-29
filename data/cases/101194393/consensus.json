@@ -1,6 +1,6 @@
 {
   "grant_id": "101194393",
-  "updated_utc": "2026-12-29T14:43:05.201263Z",
+  "updated_utc": "2026-12-29T14:47:46.745281Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
@@ -34,8 +34,9 @@
   "has_official_reply": false,
   "reply_count": 0,
   "auto_plain_english": {
-    "source": "auto_from_eu_data",
-    "what_is_this": "Heterogeneously integrated Multi- material Photonic Chiplets for Neuromorphic Photonic Transfer Learning AI Engines",
+    "source": "plain_english_catalog",
+    "topic": "Chips, AI & Cyber",
+    "what_is_this": "Designing experimental AI computer chips that use pulses of light (photonics) instead of electricity to run neural networks faster with less energy.",
     "who_got_the_money": "Up to €1.50M promised across 5 organisation(s) in 4 country/countries, led by ARISTOTELIO PANEPISTIMIO THESSALONIKIS (Greece).",
     "whats_the_issue": "All €1.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
     "why_might_that_happen": "Everything adds up cleanly. Note: 2 associated partner(s) list €0 EU money because their own national government funds their share."
