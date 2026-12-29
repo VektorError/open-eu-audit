@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101064814",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:17:01Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 195914.88,
+    "sum_partner_allocations_eur": 195914.88,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101064814 (MartianDiurnalCycles — Unveiling diurnal cycles in the Martian climate, coordinated by CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS, scheduled 2022-12-01 to 2024-11-30) reproduce an exact arithmetic match between the maximum EU grant ceiling (€195,914.88) and the sum of allocations across all 1 listed partner row(s) (€195,914.88, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 23 August 2023. No CORDIS Periodic Report or public termination notice is published explaining why the grant ended early. Crucially, €195,914.88 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 23 August 2023 for grant 101064814 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying unveiling diurnal cycles in the Martian climate.",
+    "whats_the_issue": "The sole beneficiary matches the €195,915 EU ceiling to the cent, but the grant was officially terminated early on 23 August 2023.",
+    "why_might_that_happen": "Official EU records confirm the early termination date, but no public report or legal notice states why the grant stopped or how much of the maximum ceiling was actually spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101064814/en",
+      "title": "CORDIS Official Project Fact Sheet — MartianDiurnalCycles (101064814)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
