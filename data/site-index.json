@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T22:45:11.673268Z",
+  "generated_utc": "2026-12-29T22:45:47.889520Z",
   "note": "Priority queue of top 500 grants out of all 24,628 Horizon Europe grants. Full index lives in site/data/site-index.json; look up any grant via `python scripts/get_case.py <grant-id>`.",
   "snapshot": {
     "source_name": "European Commission CORDIS — Horizon Europe Open Data",
@@ -18,8 +18,8 @@
   },
   "summary": {
     "total_cases": 24628,
-    "total_audits": 9425,
-    "cases_with_audits": 9425,
+    "total_audits": 9625,
+    "cases_with_audits": 9625,
     "auto_flagged_cases": 1123,
     "allocation_gap_cases": 40,
     "terminated_cases": 1084,
@@ -27,12 +27,12 @@
     "red": 0,
     "yellow": 0,
     "green": 0,
-    "blue": 9425,
-    "gray": 15203,
+    "blue": 9625,
+    "gray": 15003,
     "strong_consensus": 0,
     "early_agreement": 0,
     "disputed_new_evidence": 0,
-    "in_progress": 9425,
+    "in_progress": 9625,
     "total_ceiling_eur": 66208531090.37,
     "total_partner_sum_eur": 66207920948.01,
     "total_unassigned_gap_eur": 4290318.74,
