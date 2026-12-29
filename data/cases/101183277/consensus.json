@@ -1,6 +1,6 @@
 {
   "grant_id": "101183277",
-  "updated_utc": "2026-12-29T21:12:53.794876Z",
+  "updated_utc": "2026-12-29T21:46:42.036897Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -11,7 +11,7 @@
   "unique_contributors": 1,
   "unique_ai_brands": 1,
   "ai_brands_used": [
-    "meta_llama"
+    "google"
   ],
   "status_breakdown": {
     "explained": {
@@ -45,13 +45,13 @@
   },
   "ai_plain_english": {
     "source": "ai_scorecard",
-    "contributor": "qa-good-user",
-    "ai_brand": "meta_llama",
-    "ai_model": "llama-3.3-70b",
+    "contributor": "VektorError",
+    "ai_brand": "google",
+    "ai_model": "Gemini Pro",
     "status": "explained",
-    "what_is_this": "A European pilot factory developing ultra-advanced computer chips smaller than 2 nanometers.",
-    "whats_the_issue": "All €700.00M matches the listed partner shares cleanly with zero gap on the public EU spreadsheet.",
-    "why_might_that_happen": "Partner shares add up exactly to the maximum EU grant ceiling with no unexplained arithmetic difference."
+    "what_is_this": "A European semiconductor pilot line led by Belgium's imec building next-generation computer chip manufacturing capabilities beyond the 2-nanometer node.",
+    "whats_the_issue": "No discrepancy: all 6 listed partner allocations match the €448.01 million maximum EU grant ceiling to the cent, and the grant is active with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Ceilings are maximum budgets, not final cash spent."
   },
   "disputed_plain_english": null
 }
