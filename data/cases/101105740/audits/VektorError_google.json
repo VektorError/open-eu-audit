@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101105740",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:17:22Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 172750.08,
+    "sum_partner_allocations_eur": 172750.08,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 3,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101105740 (MULTI-SOFT — Multi-scale and Multi-physics Modelling of Soft Tissues, coordinated by UNIVERSITA DEGLI STUDI DI TRENTO, scheduled 2024-03-01 to 2026-02-28) reproduce an exact arithmetic match between the maximum EU grant ceiling (€172,750.08) and the sum of allocations across all 3 listed partner row(s) (€172,750.08, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 4 July 2025. A CORDIS Periodic Report summarizes partial scientific work performed before closure, but does not state why the grant terminated early. Crucially, €172,750.08 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 4 July 2025 for grant 101105740 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying multi-scale and Multi-physics Modelling of Soft Tissues.",
+    "whats_the_issue": "All 3 partner allocations match the €172,750 EU ceiling to the cent, but the grant was officially terminated early on 4 July 2025.",
+    "why_might_that_happen": "Official EU records confirm the early termination date and partial progress summary, but do not publish the specific reason the grant ended or the final cash amount paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101105740/en",
+      "title": "CORDIS Official Project Fact Sheet — MULTI-SOFT (101105740)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
