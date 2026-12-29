@@ -8,7 +8,7 @@
   let selectedOrg = "";
   let selectedOrgId = "";
   let currentPage = 1;
-  let pageSize = 25;
+  let pageSize = 10;
   let openGrantId = null;
   let openOrgId = null;
   let searchDebounceTimer = null;
