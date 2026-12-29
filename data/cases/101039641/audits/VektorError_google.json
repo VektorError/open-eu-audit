@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101039641",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:29:41Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1499998.0,
+    "sum_partner_allocations_eur": 1499998.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-ERC grant 101039641 (DIGIPORTS — Digitalized Ports, Racialized Labor: Shifting Infrastructures for Work in Container Shipping, coordinated by ERASMUS UNIVERSITEIT ROTTERDAM, scheduled 2022-09-01 to 2028-03-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€1,499,998.00) and the sum of allocations across all 1 listed partner row(s) (€1,499,998.00, gap €0.00). Although listed as SIGNED in the open-data snapshot, live CORDIS verification reveals the project was officially terminated on 30 November 2026 with no public explanation disclosed. Crucially, €1,499,998.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "Live CORDIS confirms termination on 30 November 2026 for grant 101039641 (newer than the open-data snapshot), but does not publish the formal legal termination notice, underlying cause, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A frontier research project investigating digitalized Ports, Racialized Labor: Shifting Infrastructures for Work in Container Shipping.",
+    "whats_the_issue": "The sole beneficiary matches the €1.50 million EU ceiling to the cent, but live EU records show the grant was terminated on 30 November 2026.",
+    "why_might_that_happen": "Live EU records show an early termination not yet reflected in the static snapshot, without publishing the reason the grant stopped or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101039641/en",
+      "title": "CORDIS Official Project Fact Sheet — DIGIPORTS (101039641)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
