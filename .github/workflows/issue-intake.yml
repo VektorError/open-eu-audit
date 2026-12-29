@@ -5,7 +5,7 @@ on:
     types: [opened, edited]
 
 concurrency:
-  group: issue-intake-${{ github.event.issue.number }}
+  group: open-eu-audit-main-writer
   cancel-in-progress: false
 
 permissions:
@@ -16,8 +16,9 @@ jobs:
   intake:
     runs-on: ubuntu-latest
     if: >-
-      contains(github.event.issue.labels.*.name, 'ai-audit') ||
-      startsWith(github.event.issue.title, '[AI Audit]')
+      github.event.issue.state == 'open' &&
+      (contains(github.event.issue.labels.*.name, 'ai-audit') ||
+       startsWith(github.event.issue.title, '[AI Audit]'))
     steps:
       - name: Checkout main branch
         uses: actions/checkout@v4
@@ -53,7 +54,7 @@ jobs:
           echo "exit_code=$CODE" >> "$GITHUB_OUTPUT"
 
       - name: Rebuild consensus, commit accepted scorecards, and push to main
-        if: steps.run_intake.outputs.exit_code == '0'
+        if: steps.run_intake.outputs.exit_code == '0' || steps.run_intake.outputs.exit_code == '1'
         env:
           ISSUE_NUMBER: ${{ github.event.issue.number }}
           ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
@@ -64,6 +65,7 @@ jobs:
           git add data/cases/ data/site-index.json site/data/
           if ! git diff --cached --quiet; then
             git commit -m "audit: accept scorecard(s) from @${ISSUE_AUTHOR} (issue #${ISSUE_NUMBER})"
+            git pull --rebase origin main
             git push origin main
           fi
 

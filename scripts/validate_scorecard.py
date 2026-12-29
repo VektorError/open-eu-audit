@@ -69,6 +69,7 @@ ANOMALY_ONLY_CATEGORIES = {
 }
 
 HANDLE_RE = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?$")
+GRANT_ID_RE = re.compile(r"^[A-Za-z0-9_-]{1,40}$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 # Strictly block accusatory / defamatory terms to keep all public records factual and legally safe.
@@ -194,6 +195,8 @@ def validate_scorecard_file(
         errors.append(f"Unsupported schema_version '{data['schema_version']}' (expected '1.0')")
 
     grant_id = str(data["grant_id"]).strip()
+    if not GRANT_ID_RE.match(grant_id):
+        return [f"Invalid grant_id '{grant_id}' (only letters, digits, hyphens, and underscores allowed)"]
     if data["programme"] not in VALID_PROGRAMMES:
         errors.append(f"Invalid programme '{data['programme']}'")
     if not isinstance(data["snapshot_date"], str) or not DATE_RE.match(data["snapshot_date"]):

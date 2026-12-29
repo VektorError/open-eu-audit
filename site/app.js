@@ -120,9 +120,9 @@
         terminatedTotal += c.eu_grant_ceiling_eur;
       } else {
         activeAssigned += Math.min(c.eu_grant_ceiling_eur, c.sum_partner_allocations_eur);
-      }
-      if (c.allocation_gap_eur >= 100) {
-        unassignedGap += c.allocation_gap_eur;
+        if (c.allocation_gap_eur >= 100) {
+          unassignedGap += c.allocation_gap_eur;
+        }
       }
       if (c.traffic_light === "red") red++;
       else if (c.traffic_light === "yellow") yellow++;
@@ -135,7 +135,6 @@
       }
     }
 
-    const totalAssignedAll = items.reduce((s, c) => s + c.sum_partner_allocations_eur, 0);
     el("viz-headline").innerHTML = `${fmtMoney(totalCeiling)} <span class="muted-inline">promised across ${items.length} grant${items.length === 1 ? "" : "s"}</span>`;
     el("viz-scope-pill").textContent = `${items.length} of ${siteIndex.cases.length} shown`;
 
@@ -155,13 +154,13 @@
     }
 
     el("big-money-bar").innerHTML = `
-      <div class="seg seg-assigned" style="width:${pctAssigned.toFixed(2)}%" title="Assigned to active partners: ${fmtExactEur(activeAssigned)}"></div>
+      <div class="seg seg-assigned" style="width:${pctAssigned.toFixed(2)}%" title="Assigned (active grants): ${fmtExactEur(activeAssigned)}"></div>
       <div class="seg seg-terminated" style="width:${pctTerm.toFixed(2)}%" title="Cancelled / terminated ceilings: ${fmtExactEur(terminatedTotal)}"></div>
       <div class="seg seg-gap" style="width:${pctGap.toFixed(2)}%" title="Unassigned in public partner lists: ${fmtExactEur(unassignedGap)}"></div>
     `;
 
-    el("leg-assigned").textContent = fmtMoney(totalAssignedAll);
-    el("leg-assigned").title = fmtExactEur(totalAssignedAll);
+    el("leg-assigned").textContent = fmtMoney(activeAssigned);
+    el("leg-assigned").title = fmtExactEur(activeAssigned);
     el("leg-terminated").textContent = fmtMoney(terminatedTotal);
     el("leg-terminated").title = fmtExactEur(terminatedTotal);
     el("leg-gap").textContent = fmtMoney(unassignedGap);
@@ -767,34 +766,102 @@
         }
 
         const byId = new Map(siteIndex.cases.map((c) => [c.grant_id, c]));
+        const VALID_BRANDS = new Set(["openai", "anthropic", "google", "xai", "mistral", "meta_llama", "deepseek", "qwen", "other"]);
+        const VALID_PROGRAMMES = new Set(["HORIZON", "H2020", "FP7", "FP6", "FP5", "ECA_TRANSPORT"]);
+        const VALID_VERDICTS = new Set(["reproduced", "disputed", "not_applicable"]);
+        const VALID_STATUSES = new Set(["explained", "unexplained_anomaly", "insufficient_evidence"]);
+        const VALID_CATS = new Set([
+          "clean_match", "associated_partner_zero_eu", "coordinator_change_or_insolvency",
+          "grant_amendment_or_unused_ceiling", "terminated_with_public_reason",
+          "unexplained_allocation_gap", "unexplained_termination",
+          "missing_or_incomplete_data", "other_documented_factor",
+        ]);
+        const EXPLAINED_ONLY = new Set(["clean_match", "associated_partner_zero_eu", "terminated_with_public_reason"]);
+        const ANOMALY_ONLY = new Set(["unexplained_allocation_gap", "unexplained_termination"]);
+        const VALID_CONF = new Set(["low", "medium", "high"]);
+        const VALID_SRC_TYPES = new Set(["official_eu", "official_external_record", "news_or_third_party"]);
+        const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
         const errors = [];
         const grantIds = [];
+        const seenGrantsInBatch = new Set();
 
         cards.forEach((sc, idx) => {
           const label = `Scorecard #${idx + 1} (${sc?.grant_id || "missing grant_id"})`;
+          if (!sc || typeof sc !== "object") {
+            errors.push(`${label}: Must be a JSON object.`);
+            return;
+          }
+          if (sc.schema_version !== "1.0") errors.push(`${label}: schema_version must be "1.0".`);
+          if (!VALID_PROGRAMMES.has(sc.programme)) errors.push(`${label}: Invalid programme "${sc.programme}".`);
+          if (!DATE_RE.test(String(sc.snapshot_date || ""))) errors.push(`${label}: snapshot_date must be YYYY-MM-DD.`);
           const official = byId.get(String(sc?.grant_id || "").trim());
           if (!official) {
             errors.push(`${label}: Grant ID not found in pilot dataset.`);
             return;
           }
+          if (seenGrantsInBatch.has(official.grant_id)) {
+            errors.push(`${label}: Duplicate grant_id in the same batch.`);
+          }
+          seenGrantsInBatch.add(official.grant_id);
           grantIds.push(official.grant_id);
+
+          const ai = sc.ai || {};
+          if (!VALID_BRANDS.has(ai.brand)) errors.push(`${label}: Invalid ai.brand "${ai.brand}".`);
+          if (typeof ai.model !== "string" || ai.model.trim().length < 2 || ai.model.trim().length > 80) {
+            errors.push(`${label}: ai.model must be 2–80 characters.`);
+          }
+          if (!ai.prompt_version) errors.push(`${label}: ai.prompt_version is required.`);
+
           const mc = sc.math_check || {};
-          if (mc.verdict === "reproduced") {
-            if (
-              Math.abs(Number(mc.eu_grant_ceiling_eur) - official.eu_grant_ceiling_eur) > 0.05 ||
-              Math.abs(Number(mc.sum_partner_allocations_eur) - official.sum_partner_allocations_eur) > 0.05 ||
-              Math.abs(Number(mc.allocation_gap_eur) - official.allocation_gap_eur) > 0.05
-            ) {
-              errors.push(`${label}: Math numbers do not match official EU figures (€${official.eu_grant_ceiling_eur} / €${official.sum_partner_allocations_eur} / €${official.allocation_gap_eur}).`);
+          if (!VALID_VERDICTS.has(mc.verdict)) errors.push(`${label}: Invalid math_check.verdict "${mc.verdict}".`);
+          const cNum = Number(mc.eu_grant_ceiling_eur);
+          const sNum = Number(mc.sum_partner_allocations_eur);
+          const gNum = Number(mc.allocation_gap_eur);
+          const pCount = Number(mc.partner_row_count);
+          if ([cNum, sNum, gNum, pCount].some((n) => Number.isNaN(n))) {
+            errors.push(`${label}: math_check numbers must be valid numbers.`);
+          } else {
+            if (Math.abs((cNum - sNum) - gNum) > 0.05) {
+              errors.push(`${label}: Internal math error (ceiling - partner sum != gap).`);
+            }
+            if (mc.verdict === "reproduced") {
+              if (
+                Math.abs(cNum - official.eu_grant_ceiling_eur) > 0.05 ||
+                Math.abs(sNum - official.sum_partner_allocations_eur) > 0.05 ||
+                Math.abs(gNum - official.allocation_gap_eur) > 0.05 ||
+                pCount !== official.partner_row_count
+              ) {
+                errors.push(`${label}: Math numbers or partner count do not match official EU figures (€${official.eu_grant_ceiling_eur} / €${official.sum_partner_allocations_eur} / €${official.allocation_gap_eur}, ${official.partner_row_count} partners).`);
+              }
             }
           }
-          const pe = sc.plain_english || {};
-          if (!pe.what_is_this || !pe.whats_the_issue || !pe.why_might_that_happen) {
-            errors.push(`${label}: Missing plain_english fields (what_is_this, whats_the_issue, why_might_that_happen).`);
+
+          const asmt = sc.assessment || {};
+          if (!VALID_STATUSES.has(asmt.status)) errors.push(`${label}: Invalid assessment.status "${asmt.status}".`);
+          if (!VALID_CATS.has(asmt.category)) errors.push(`${label}: Invalid assessment.category "${asmt.category}".`);
+          if (!VALID_CONF.has(asmt.confidence)) errors.push(`${label}: Invalid assessment.confidence "${asmt.confidence}".`);
+          if (asmt.status === "unexplained_anomaly" && EXPLAINED_ONLY.has(asmt.category)) {
+            errors.push(`${label}: Category "${asmt.category}" cannot pair with status "unexplained_anomaly".`);
           }
+          if (asmt.status === "explained" && ANOMALY_ONLY.has(asmt.category)) {
+            errors.push(`${label}: Category "${asmt.category}" cannot pair with status "explained".`);
+          }
+          const sumLen = String(asmt.summary || "").trim().length;
+          const limLen = String(asmt.limitations || "").trim().length;
+          if (sumLen < 80 || sumLen > 3500) errors.push(`${label}: assessment.summary must be 80–3,500 characters (got ${sumLen}).`);
+          if (limLen < 20 || limLen > 1000) errors.push(`${label}: assessment.limitations must be 20–1,000 characters (got ${limLen}).`);
+
+          const pe = sc.plain_english || {};
+          const wLen = String(pe.what_is_this || "").trim().length;
+          const iLen = String(pe.whats_the_issue || "").trim().length;
+          const yLen = String(pe.why_might_that_happen || "").trim().length;
+          if (wLen < 20 || wLen > 260) errors.push(`${label}: plain_english.what_is_this must be 20–260 chars.`);
+          if (iLen < 20 || iLen > 260) errors.push(`${label}: plain_english.whats_the_issue must be 20–260 chars.`);
+          if (yLen < 20 || yLen > 320) errors.push(`${label}: plain_english.why_might_that_happen must be 20–320 chars.`);
+
           const texts = [
-            sc.assessment?.summary || "",
-            sc.assessment?.limitations || "",
+            asmt.summary || "",
+            asmt.limitations || "",
             pe.what_is_this || "",
             pe.whats_the_issue || "",
             pe.why_might_that_happen || "",
@@ -803,9 +870,31 @@
           if (badWord) {
             errors.push(`${label}: Contains blocked accusatory word "${badWord[0]}". Keep wording strictly factual.`);
           }
+
           const srcs = Array.isArray(sc.sources) ? sc.sources : [];
-          if (!srcs.some((s) => s?.source_type === "official_eu" && String(s.url || "").includes("europa.eu"))) {
-            errors.push(`${label}: Must include at least one official_eu source on europa.eu.`);
+          if (!srcs.length || srcs.length > 15) {
+            errors.push(`${label}: Must include 1–15 sources.`);
+          } else {
+            let hasEu = false;
+            const seenUrls = new Set();
+            srcs.forEach((s, si) => {
+              const u = String(s?.url || "").trim();
+              if (!u.startsWith("https://")) errors.push(`${label}: sources[${si}].url must start with https://.`);
+              if (seenUrls.has(u)) errors.push(`${label}: Duplicate URL "${u}".`);
+              seenUrls.add(u);
+              if (!VALID_SRC_TYPES.has(s?.source_type)) errors.push(`${label}: Invalid sources[${si}].source_type.`);
+              if (!DATE_RE.test(String(s?.accessed_date || ""))) errors.push(`${label}: sources[${si}].accessed_date must be YYYY-MM-DD.`);
+              try {
+                const host = new URL(u).hostname.toLowerCase();
+                if (s?.source_type === "official_eu") {
+                  if (host === "europa.eu" || host.endsWith(".europa.eu")) hasEu = true;
+                  else errors.push(`${label}: sources[${si}] marked official_eu must be on europa.eu.`);
+                }
+              } catch {
+                errors.push(`${label}: sources[${si}].url is not a valid URL.`);
+              }
+            });
+            if (!hasEu) errors.push(`${label}: Must include at least one official_eu source on europa.eu.`);
           }
         });
 

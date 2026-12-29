@@ -16,7 +16,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: rebuild-consensus-and-pages
+  group: open-eu-audit-main-writer
   cancel-in-progress: false
 
 permissions:
@@ -52,6 +52,7 @@ jobs:
           git add data/cases/*/consensus.json data/site-index.json site/data/
           if ! git diff --cached --quiet; then
             git commit -m "chore: rebuild consensus and site index"
+            git pull --rebase origin main
             git push origin main
           else
             echo "No consensus changes to commit."

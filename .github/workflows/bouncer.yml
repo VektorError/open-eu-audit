@@ -23,31 +23,38 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Verify PR only modifies scorecard files under data/cases/*/audits/
+      - name: Verify PR only adds/updates scorecard files under data/cases/*/audits/
         id: changed
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: |
-          CHANGED_FILES=$(git diff --name-only "$BASE_SHA" "$HEAD_SHA")
+          DELETED=$(git diff --name-only --diff-filter=D "$BASE_SHA" "$HEAD_SHA")
+          if [ -n "$DELETED" ]; then
+            echo "::error::Deleting existing files is not allowed in automated scorecard PRs:"
+            echo "$DELETED"
+            exit 1
+          fi
+
+          CHANGED_FILES=$(git diff --name-only --diff-filter=ACMR "$BASE_SHA" "$HEAD_SHA")
           echo "Changed files:"
           echo "$CHANGED_FILES"
-          SCORE_FILES=""
+          SCORE_FILES=()
           NON_SCORECARD=0
           while IFS= read -r file; do
             [ -z "$file" ] && continue
             if [[ "$file" =~ ^data/cases/[A-Za-z0-9_-]+/audits/[A-Za-z0-9._-]+\.json$ ]]; then
-              SCORE_FILES="$SCORE_FILES $file"
+              SCORE_FILES+=("$file")
             else
               echo "::error::Non-scorecard file modified in scorecard PR: $file"
               NON_SCORECARD=1
             fi
           done <<< "$CHANGED_FILES"
-          if [ "$NON_SCORECARD" -ne 0 ]; then
-            echo "Scorecard auto-merge PRs may ONLY add/update files in data/cases/<grant-id>/audits/*.json."
+          if [ "$NON_SCORECARD" -ne 0 ] || [ "${#SCORE_FILES[@]}" -eq 0 ]; then
+            echo "Scorecard auto-merge PRs must ONLY add/update valid files in data/cases/<grant-id>/audits/*.json."
             exit 1
           fi
-          echo "files=$SCORE_FILES" >> "$GITHUB_OUTPUT"
+          printf '%s\n' "${SCORE_FILES[@]}" > /tmp/scorecard_files.txt
 
       - name: Run Automatic Bouncer checks (completeness, math, live links, legal safety, anti-spam)
         env:
@@ -59,12 +66,13 @@ jobs:
           if [ "$REPO_PRIVATE" = "false" ]; then
             MIN_AGE=30
           fi
+          mapfile -t FILES < /tmp/scorecard_files.txt
           python3 scripts/validate_scorecard.py \
             --pr-author "$PR_AUTHOR" \
             --min-account-age "$MIN_AGE" \
-            ${{ steps.changed.outputs.files }}
+            "${FILES[@]}"
 
-      - name: Auto-merge clean scorecard PR (when PR is from same repo or enabled by maintainers)
+      - name: Auto-merge clean scorecard PR (when enabled in repo settings)
         if: success() && github.event.pull_request.draft == false
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

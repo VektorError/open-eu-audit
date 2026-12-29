@@ -286,6 +286,21 @@ class TestOpenEuAudit(unittest.TestCase):
         self.assertTrue((ROOT_DIR / "site" / "data" / "site-index.json").exists())
         self.assertTrue((ROOT_DIR / "site" / "data" / "cases" / "101083409.json").exists())
 
+    def test_09_security_path_traversal_and_idempotent_rebuild(self) -> None:
+        # Path traversal attempt in grant_id via GitHub Issue MUST be rejected cleanly
+        evil = make_micro_bio_scorecard("attacker", "openai", "gpt-4o")
+        evil["grant_id"] = "../../.github/workflows"
+        accepted, rejected, _ = ingest_issue(json.dumps(evil), "attacker", skip_network=True)
+        self.assertEqual(accepted, [])
+        self.assertEqual(len(rejected), 1)
+
+        # Running rebuild_all() twice with no data changes should NOT modify timestamps/files
+        rebuild_all()
+        before = (ROOT_DIR / "site" / "data" / "site-index.json").read_text(encoding="utf-8")
+        rebuild_all()
+        after = (ROOT_DIR / "site" / "data" / "site-index.json").read_text(encoding="utf-8")
+        self.assertEqual(before, after, "rebuild_all() should be idempotent and avoid noisy timestamp-only diffs")
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

@@ -347,6 +347,25 @@ def compute_case_consensus(
     }
 
 
+def write_json_if_changed(path: Path, payload: dict[str, Any], ignore_keys: tuple[str, ...] = ("updated_utc", "generated_utc")) -> bool:
+    """Write JSON only when meaningful content changed (avoids noisy timestamp-only bot commits)."""
+    if path.exists():
+        try:
+            existing = json.loads(path.read_text(encoding="utf-8"))
+            def strip_ts(obj: Any) -> Any:
+                if isinstance(obj, dict):
+                    return {k: strip_ts(v) for k, v in obj.items() if k not in ignore_keys}
+                if isinstance(obj, list):
+                    return [strip_ts(x) for x in obj]
+                return obj
+            if strip_ts(existing) == strip_ts(payload):
+                return False
+        except Exception:
+            pass
+    path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    return True
+
+
 def rebuild_all() -> dict[str, Any]:
     SITE_CASES_DIR.mkdir(parents=True, exist_ok=True)
     catalog = load_plain_english_catalog()
@@ -385,10 +404,7 @@ def rebuild_all() -> dict[str, Any]:
                     print(f"Warning: skipping unreadable reply {rf}: {exc}")
 
         consensus = compute_case_consensus(case_data, audits, replies, catalog=catalog)
-        (case_dir / "consensus.json").write_text(
-            json.dumps(consensus, indent=2, ensure_ascii=False) + "\n",
-            encoding="utf-8",
-        )
+        write_json_if_changed(case_dir / "consensus.json", consensus)
 
         site_case_bundle = {
             "case": case_data,
@@ -396,10 +412,7 @@ def rebuild_all() -> dict[str, Any]:
             "audits": sorted(audits, key=lambda a: a.get("submitted_at", ""), reverse=True),
             "replies": replies,
         }
-        (SITE_CASES_DIR / f"{case_data['grant_id']}.json").write_text(
-            json.dumps(site_case_bundle, indent=2, ensure_ascii=False) + "\n",
-            encoding="utf-8",
-        )
+        write_json_if_changed(SITE_CASES_DIR / f"{case_data['grant_id']}.json", site_case_bundle)
 
         fin = case_data["financials"]
         ceiling = fin["eu_grant_ceiling_eur"]
@@ -513,14 +526,8 @@ def rebuild_all() -> dict[str, Any]:
         "cases": index_items,
     }
 
-    (ROOT_DIR / "data" / "site-index.json").write_text(
-        json.dumps(site_index, indent=2, ensure_ascii=False) + "\n",
-        encoding="utf-8",
-    )
-    (SITE_DATA_DIR / "site-index.json").write_text(
-        json.dumps(site_index, indent=2, ensure_ascii=False) + "\n",
-        encoding="utf-8",
-    )
+    write_json_if_changed(ROOT_DIR / "data" / "site-index.json", site_index)
+    write_json_if_changed(SITE_DATA_DIR / "site-index.json", site_index)
     return site_index
 
 

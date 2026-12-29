@@ -28,7 +28,7 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 CASES_DIR = ROOT_DIR / "data" / "cases"
 sys.path.insert(0, str(ROOT_DIR / "scripts"))
 
-from validate_scorecard import validate_scorecard_file  # noqa: E402
+from validate_scorecard import GRANT_ID_RE, validate_scorecard_file  # noqa: E402
 
 MAX_BATCH_PER_ISSUE = 25
 
@@ -113,7 +113,7 @@ def ingest_issue(
             if sc["contributor"].get("submission_method") not in ("ai_auditor_cli", "web_paste_tool", "manual_pr"):
                 sc["contributor"]["submission_method"] = "web_paste_tool"
 
-        if not (CASES_DIR / gid / "case.json").exists():
+        if not GRANT_ID_RE.match(gid) or not (CASES_DIR / gid / "case.json").exists():
             rejected.append((gid, [f"Grant '{gid}' does not exist in data/cases/."]))
             continue
 
@@ -190,9 +190,15 @@ def main() -> int:
     if args.report_file:
         args.report_file.write_text(report, encoding="utf-8")
 
-    # Return 0 if at least one scorecard was accepted (partial batches commit valid ones and report rejected ones),
-    # return 2 if zero scorecards passed so workflow comments and leaves issue open for fixes.
-    return 0 if accepted else 2
+    # Exit codes:
+    #   0 = all submitted scorecards accepted (workflow commits + closes issue)
+    #   1 = partial batch (some accepted, some rejected: workflow commits valid ones, comments report, keeps issue open)
+    #   2 = zero accepted (workflow comments errors, keeps issue open)
+    if accepted and not rejected:
+        return 0
+    if accepted and rejected:
+        return 1
+    return 2
 
 
 if __name__ == "__main__":
