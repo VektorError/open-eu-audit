@@ -48,7 +48,16 @@
   }
   </script>
 
-  <link rel="stylesheet" href="styles.css?v=20261229b" />
+  <script>
+    (function(){
+      try {
+        var saved = localStorage.getItem("open_eu_audit_theme");
+        var dark = saved ? saved === "dark" : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      } catch(e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css?v=20261229d" />
 </head>
 <body>
   <header class="site-header">
@@ -63,6 +72,7 @@
 
       <div class="header-controls">
         <a href="#about" class="btn btn-outline">About</a>
+        <button id="btn-theme-toggle" class="btn btn-outline" type="button" aria-label="Toggle dark mode">Dark</button>
         <div class="mode-switch" role="group" aria-label="Reading mode">
           <button id="mode-plain" class="mode-btn active" type="button">Plain English</button>
           <button id="mode-jargon" class="mode-btn" type="button">Official EU Jargon</button>
@@ -424,6 +434,6 @@ Pick 5 unchecked or disputed EU grants, verify their numbers against official pu
     </div>
   </footer>
 
-  <script src="app.js?v=20261229c"></script>
+  <script src="app.js?v=20261229d"></script>
 </body>
 </html>

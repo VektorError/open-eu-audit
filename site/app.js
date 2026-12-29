@@ -1017,6 +1017,22 @@
 
   async function init() {
     initTooltips();
+    const themeBtn = el("btn-theme-toggle");
+    function updateThemeBtn() {
+      if (!themeBtn) return;
+      const isDark = document.documentElement.dataset.theme === "dark";
+      themeBtn.textContent = isDark ? "Light Mode" : "Dark Mode";
+      themeBtn.setAttribute("aria-pressed", String(isDark));
+    }
+    updateThemeBtn();
+    if (themeBtn) {
+      themeBtn.addEventListener("click", () => {
+        const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+        document.documentElement.dataset.theme = next;
+        try { localStorage.setItem("open_eu_audit_theme", next); } catch {}
+        updateThemeBtn();
+      });
+    }
     try {
       const resp = await fetch("data/site-index.json");
       siteIndex = await resp.json();
