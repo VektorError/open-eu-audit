@@ -1,0 +1,119 @@
+{
+  "grant_id": "101137057",
+  "consensus": {
+    "grant_id": "101137057",
+    "updated_utc": "2026-12-29T21:30:31.582359Z",
+    "traffic_light": "blue",
+    "consensus_level": "in_progress",
+    "label": "In Progress (1 AI check)",
+    "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+    "leading_status": "explained",
+    "top_category": "coordinator_change_or_insolvency",
+    "total_audits": 1,
+    "unique_contributors": 1,
+    "unique_ai_brands": 1,
+    "ai_brands_used": [
+      "google"
+    ],
+    "status_breakdown": {
+      "explained": {
+        "count": 1,
+        "unique_contributors": 1,
+        "unique_ai_brands": 1
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0,
+    "auto_plain_english": {
+      "source": "plain_english_catalog",
+      "topic": "Health & Medicine",
+      "what_is_this": "Creating a standard 'quality label' for European medical datasets (HealthData@EU) so researchers know how reliable hospital data is before using it.",
+      "who_got_the_money": "Up to €3.90M promised across 41 organisation(s) in 15 country/countries, led by INSTITUTO ARAGONES DE CIENCIAS DE LA SALUD (Spain).",
+      "whats_the_issue": "The EU promised up to €3.90M, but listed partners add up to €3.88M — leaving €22k (0.56%) not assigned to anyone on the public list.",
+      "why_might_that_happen": "Possible normal reasons: 2 partner(s) left the project early; 4 partner(s) show €0 EU money because their own country (like Switzerland or the UK) pays them separately; or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
+    },
+    "ai_plain_english": {
+      "source": "ai_scorecard",
+      "contributor": "VektorError",
+      "ai_brand": "google",
+      "ai_model": "Gemini Pro",
+      "status": "explained",
+      "what_is_this": "A 41-partner European project designing a standard quality label so researchers and health authorities can judge how reliable datasets are on Europe's shared health-data network.",
+      "whats_the_issue": "The EU grant ceiling is €3.90 million, while the 41 listed partner allocations add up to €3.88 million—leaving €22,043 (0.56%) unassigned.",
+      "why_might_that_happen": "Two partners ended participation during the project, including Norway's e-Health Directorate, which officially merged into the Norwegian Directorate of Health in January 2024. Final payment sheets are not public."
+    },
+    "disputed_plain_english": null
+  },
+  "audits": [
+    {
+      "schema_version": "1.0",
+      "grant_id": "101137057",
+      "programme": "HORIZON",
+      "snapshot_date": "2026-12-29",
+      "submitted_at": "2026-12-29T21:22:00Z",
+      "contributor": {
+        "github_handle": "VektorError",
+        "submission_method": "manual_pr"
+      },
+      "ai": {
+        "brand": "google",
+        "model": "Gemini Pro",
+        "prompt_version": "1.0"
+      },
+      "math_check": {
+        "eu_grant_ceiling_eur": 3903751.25,
+        "sum_partner_allocations_eur": 3881708.75,
+        "allocation_gap_eur": 22042.5,
+        "partner_row_count": 41,
+        "verdict": "reproduced"
+      },
+      "assessment": {
+        "status": "explained",
+        "category": "coordinator_change_or_insolvency",
+        "confidence": "medium",
+        "summary": "Official EU CORDIS records for Horizon Europe Coordination and Support Action 101137057 (QUANTUM — Developing a Data Quality and Utility Label for HealthData@EU, coordinated by Instituto Aragonés de Ciencias de la Salud, 2024-01-01 to 2026-06-30) show a maximum EU grant ceiling of €3,903,751.25 while the 41 listed partner rows sum to €3,881,708.75, reproducing an exact arithmetic difference of €22,042.50 (0.56%). Live CORDIS records mark the project closed with peer-reviewed outputs published, and partner metadata explicitly flags 2 ended participations—Direktorat for e-helse (Norway) and Hospices Civils de Lyon (France)—alongside 4 Associated Partners at €0 EU contribution. Official Norwegian State Administration Database records (Sikt Forvaltningsdatabasen) confirm that Direktoratet for e-helse was formally dissolved and merged into the Norwegian Directorate of Health (Helsedirektoratet) effective 1 January 2024. That documented institutional merger and partner exit explains why a 0.56% residual appears between the headline ceiling and active partner rows. Ceilings do not equal final cash spent.",
+        "limitations": "CORDIS does not publish Grant Agreement Annex 2 amendment tables or final payment settlements detailing the exact pre-exit allocations for Direktorat for e-helse and Hospices Civils de Lyon to reconcile €22,042.50 to the cent."
+      },
+      "plain_english": {
+        "what_is_this": "A 41-partner European project designing a standard quality label so researchers and health authorities can judge how reliable datasets are on Europe's shared health-data network.",
+        "whats_the_issue": "The EU grant ceiling is €3.90 million, while the 41 listed partner allocations add up to €3.88 million—leaving €22,043 (0.56%) unassigned.",
+        "why_might_that_happen": "Two partners ended participation during the project, including Norway's e-Health Directorate, which officially merged into the Norwegian Directorate of Health in January 2024. Final payment sheets are not public."
+      },
+      "sources": [
+        {
+          "url": "https://cordis.europa.eu/project/id/101137057/en",
+          "title": "CORDIS Official Project Fact Sheet — QUANTUM (101137057)",
+          "source_type": "official_eu",
+          "accessed_date": "2026-12-29"
+        },
+        {
+          "url": "https://cordis.europa.eu/project/id/101137057/results/en",
+          "title": "CORDIS Official Project Results — QUANTUM (101137057)",
+          "source_type": "official_eu",
+          "accessed_date": "2026-12-29"
+        },
+        {
+          "url": "https://forvaltningsdatabasen.sikt.no/enhet/57389/endringshistorie",
+          "title": "Norwegian State Administration Database (Sikt) — Direktoratet for e-helse merger history (1 Jan 2024)",
+          "source_type": "official_external_record",
+          "accessed_date": "2026-12-29"
+        }
+      ]
+    }
+  ],
+  "replies": [],
+  "source_incidents": []
+}

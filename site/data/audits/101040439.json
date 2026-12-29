@@ -1,0 +1,125 @@
+{
+  "grant_id": "101040439",
+  "consensus": {
+    "grant_id": "101040439",
+    "updated_utc": "2026-12-29T21:30:31.694828Z",
+    "traffic_light": "blue",
+    "consensus_level": "in_progress",
+    "label": "In Progress (1 AI check)",
+    "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+    "leading_status": "explained",
+    "top_category": "coordinator_change_or_insolvency",
+    "total_audits": 1,
+    "unique_contributors": 1,
+    "unique_ai_brands": 1,
+    "ai_brands_used": [
+      "google"
+    ],
+    "status_breakdown": {
+      "explained": {
+        "count": 1,
+        "unique_contributors": 1,
+        "unique_ai_brands": 1
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0,
+    "auto_plain_english": {
+      "source": "plain_english_catalog",
+      "topic": "Science & Society",
+      "what_is_this": "Academic philosophy research studying how humans define and reason about what is right, wrong, good, or justified in ethics and knowledge.",
+      "who_got_the_money": "Up to €1.50M promised across 1 organisation(s) in 1 country/countries, led by UNIVERSITAET BIELEFELD (Germany).",
+      "whats_the_issue": "The EU promised up to €1.50M, but listed partners add up to €1.45M — leaving €50k (3.36%) not assigned to anyone on the public list.",
+      "why_might_that_happen": "Possible normal reasons: or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
+    },
+    "ai_plain_english": {
+      "source": "ai_scorecard",
+      "contributor": "VektorError",
+      "ai_brand": "google",
+      "ai_model": "Gemini Pro",
+      "status": "explained",
+      "what_is_this": "Philosophy research examining whether moral values, obligations, and beliefs can all be explained through a unified theory of human reasons.",
+      "whats_the_issue": "The maximum EU grant ceiling is €1.50 million, while Bielefeld University is listed with €1.45 million—leaving €50,363 (3.4%) unassigned.",
+      "why_might_that_happen": "The lead professor won the grant at Humboldt University in Berlin and later moved to Bielefeld University, transferring the project so only the new university's remaining share appears."
+    },
+    "disputed_plain_english": null
+  },
+  "audits": [
+    {
+      "schema_version": "1.0",
+      "grant_id": "101040439",
+      "programme": "HORIZON",
+      "snapshot_date": "2026-12-29",
+      "submitted_at": "2026-12-29T21:22:00Z",
+      "contributor": {
+        "github_handle": "VektorError",
+        "submission_method": "manual_pr"
+      },
+      "ai": {
+        "brand": "google",
+        "model": "Gemini Pro",
+        "prompt_version": "1.0"
+      },
+      "math_check": {
+        "eu_grant_ceiling_eur": 1499477.5,
+        "sum_partner_allocations_eur": 1449115.0,
+        "allocation_gap_eur": 50362.5,
+        "partner_row_count": 1,
+        "verdict": "reproduced"
+      },
+      "assessment": {
+        "status": "explained",
+        "category": "coordinator_change_or_insolvency",
+        "confidence": "high",
+        "summary": "Official EU CORDIS records for ERC Starting Grant 101040439 (REASONS F1RST, 2022-10-01 to 2027-09-30) show a maximum EU grant ceiling of €1,499,477.50 while the sole listed beneficiary—Universität Bielefeld—shows €1,449,115.00, reproducing an exact arithmetic difference of €50,362.50 (3.36%). Official project and researcher websites (thestructureofnormativity.net and benjaminkiesewetter.net) confirm an ERC host-institution transfer: Principal Investigator Prof. Dr. Benjamin Kiesewetter originally received the ERC grant at Humboldt-Universität zu Berlin before accepting a professorship at Bielefeld University and transferring the project. CORDIS retains the original €1,499,477.50 project ceiling while listing only Bielefeld University's remaining ceiling. Figures reflect maximum grant ceilings rather than final audited cash disbursements.",
+        "limitations": "CORDIS does not disclose the confidential ERC transfer amendment annex or exact audited costs reimbursed to Humboldt-Universität zu Berlin prior to the transfer to Bielefeld University."
+      },
+      "plain_english": {
+        "what_is_this": "Philosophy research examining whether moral values, obligations, and beliefs can all be explained through a unified theory of human reasons.",
+        "whats_the_issue": "The maximum EU grant ceiling is €1.50 million, while Bielefeld University is listed with €1.45 million—leaving €50,363 (3.4%) unassigned.",
+        "why_might_that_happen": "The lead professor won the grant at Humboldt University in Berlin and later moved to Bielefeld University, transferring the project so only the new university's remaining share appears."
+      },
+      "sources": [
+        {
+          "url": "https://cordis.europa.eu/project/id/101040439/en",
+          "title": "CORDIS Official Project Fact Sheet — REASONS F1RST (101040439)",
+          "source_type": "official_eu",
+          "accessed_date": "2026-12-29"
+        },
+        {
+          "url": "https://cordis.europa.eu/project/id/101040439/reporting/en",
+          "title": "CORDIS Official Periodic Reporting — REASONS F1RST (101040439)",
+          "source_type": "official_eu",
+          "accessed_date": "2026-12-29"
+        },
+        {
+          "url": "https://thestructureofnormativity.net/",
+          "title": "REASONS F1RST Official Project Website",
+          "source_type": "official_external_record",
+          "accessed_date": "2026-12-29"
+        },
+        {
+          "url": "https://www.benjaminkiesewetter.net/",
+          "title": "Prof. Dr. Benjamin Kiesewetter Official Academic Website",
+          "source_type": "official_external_record",
+          "accessed_date": "2026-12-29"
+        }
+      ]
+    }
+  ],
+  "replies": [],
+  "source_incidents": []
+}
