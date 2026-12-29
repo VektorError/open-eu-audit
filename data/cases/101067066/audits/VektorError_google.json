@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101067066",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:10:16Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 206887.68,
+    "sum_partner_allocations_eur": 206887.68,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101067066 (RS SILENCE — ‘The Space and Sound of Silence: Embodied Political Communication and the Roman Senatorial Elite’, coordinated by GOETEBORGS UNIVERSITET, scheduled 2023-01-01 to 2024-12-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€206,887.68) and the sum of allocations across all 1 listed partner row(s) (€206,887.68, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 31 August 2024. A CORDIS Periodic Report summarizes partial scientific work performed before closure, but does not state why the grant terminated early. Crucially, €206,887.68 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 31 August 2024 for grant 101067066 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying ‘The Space and Sound of Silence: Embodied Political Communication and the Roman Senatorial Elite’.",
+    "whats_the_issue": "The sole beneficiary matches the €206,888 EU ceiling to the cent, but the grant was officially terminated early on 31 August 2024.",
+    "why_might_that_happen": "Official EU records confirm the early termination date and partial progress summary, but do not publish the specific reason the grant ended or the final cash amount paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101067066/en",
+      "title": "CORDIS Official Project Fact Sheet — RS SILENCE (101067066)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
