@@ -1,28 +1,28 @@
 {
   "grant_id": "101113259",
-  "updated_utc": "2026-12-29T21:12:53.783876Z",
+  "updated_utc": "2026-12-29T21:49:39.459007Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
   "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
-  "leading_status": "unexplained_anomaly",
-  "top_category": "unexplained_termination",
+  "leading_status": "explained",
+  "top_category": "coordinator_change_or_insolvency",
   "total_audits": 1,
   "unique_contributors": 1,
   "unique_ai_brands": 1,
   "ai_brands_used": [
-    "openai"
+    "google"
   ],
   "status_breakdown": {
     "explained": {
-      "count": 0,
-      "unique_contributors": 0,
-      "unique_ai_brands": 0
-    },
-    "unexplained_anomaly": {
       "count": 1,
       "unique_contributors": 1,
       "unique_ai_brands": 1
+    },
+    "unexplained_anomaly": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
     },
     "insufficient_evidence": {
       "count": 0,
@@ -45,13 +45,13 @@
   },
   "ai_plain_english": {
     "source": "ai_scorecard",
-    "contributor": "qa-good-user",
-    "ai_brand": "openai",
-    "ai_model": "gpt-4o",
-    "status": "unexplained_anomaly",
-    "what_is_this": "A 3-year EU industrial innovation plan helping European factories modernize and cut emissions.",
-    "whats_the_issue": "This grant is marked cancelled/terminated in CORDIS with an original €58.02M maximum ceiling.",
-    "why_might_that_happen": "No public termination explanation appears on the CORDIS page; actual disbursed funds are likely much lower than the ceiling."
+    "contributor": "VektorError",
+    "ai_brand": "google",
+    "ai_model": "Gemini Pro",
+    "status": "explained",
+    "what_is_this": "The three-year operating plan for EIT Manufacturing, an EU-backed innovation network supporting European factories, startups, and industrial training across seven countries.",
+    "whats_the_issue": "Partner allocations match the €119.78 million EU ceiling exactly, but the grant was officially terminated early on 12 September 2025.",
+    "why_might_that_happen": "Public reporting documents that after an EU oversight inquiry into grant-call irregularities, the EU funding agency withheld payments and the lead organization (EIT Manufacturing) filed for liquidation."
   },
   "disputed_plain_english": null
 }

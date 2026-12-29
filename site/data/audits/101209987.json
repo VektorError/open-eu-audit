@@ -1,0 +1,113 @@
+{
+  "grant_id": "101209987",
+  "consensus": {
+    "grant_id": "101209987",
+    "updated_utc": "2026-12-29T21:49:39.261659Z",
+    "traffic_light": "blue",
+    "consensus_level": "in_progress",
+    "label": "In Progress (1 AI check)",
+    "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+    "leading_status": "explained",
+    "top_category": "other_documented_factor",
+    "total_audits": 1,
+    "unique_contributors": 1,
+    "unique_ai_brands": 1,
+    "ai_brands_used": [
+      "google"
+    ],
+    "status_breakdown": {
+      "explained": {
+        "count": 1,
+        "unique_contributors": 1,
+        "unique_ai_brands": 1
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0,
+    "auto_plain_english": {
+      "source": "auto_from_eu_data",
+      "topic": "Science & Society",
+      "what_is_this": "Ecological Planning and Economic Rationalities: Political and Epistemological Theories in the Age of Polycrisis",
+      "who_got_the_money": "Up to €397k promised across 4 organisation(s) in 4 country/countries, led by ALMA MATER STUDIORUM - UNIVERSITA DI BOLOGNA (Italy).",
+      "whats_the_issue": "Listed partner amounts (€697k) are €300k higher than the recorded EU ceiling (€397k).",
+      "why_might_that_happen": "Usually happens when an official budget update has updated one EU table before the other. Waiting for AI verification."
+    },
+    "ai_plain_english": {
+      "source": "ai_scorecard",
+      "contributor": "VektorError",
+      "ai_brand": "google",
+      "ai_model": "Gemini Pro",
+      "status": "explained",
+      "what_is_this": "A political-economy fellowship studying democratic ecological planning and economic decision-making in an era of overlapping climate and global crises.",
+      "whats_the_issue": "Adding all four listed partner rows totals €697,161—which is €300,169 (75.6%) above the €396,991 maximum EU grant ceiling.",
+      "why_might_that_happen": "The University of Bologna already carries 100% of the €396,991 ceiling, while Boston University's overseas-phase share (€300,169) is also printed on its own row—creating a double-count when summed."
+    },
+    "disputed_plain_english": null
+  },
+  "audits": [
+    {
+      "schema_version": "1.0",
+      "grant_id": "101209987",
+      "programme": "HORIZON",
+      "snapshot_date": "2026-12-29",
+      "submitted_at": "2026-12-29T21:45:55Z",
+      "contributor": {
+        "github_handle": "VektorError",
+        "submission_method": "manual_pr"
+      },
+      "ai": {
+        "brand": "google",
+        "model": "Gemini Pro",
+        "prompt_version": "1.0"
+      },
+      "math_check": {
+        "eu_grant_ceiling_eur": 396991.08,
+        "sum_partner_allocations_eur": 697160.52,
+        "allocation_gap_eur": -300169.44,
+        "partner_row_count": 4,
+        "verdict": "reproduced"
+      },
+      "assessment": {
+        "status": "explained",
+        "category": "other_documented_factor",
+        "confidence": "high",
+        "summary": "Official EU CORDIS records for Marie Skłodowska-Curie Global Postdoctoral Fellowship 101209987 (EcoPlanAge, 2026-02-01 to 2029-01-31, 36 months) show a maximum EU grant ceiling of €396,991.08, whereas summing all 4 listed partner rows gives €697,160.52—an exact negative gap of -€300,169.44 (-75.61%). Partner-level inspection explains this completely: coordinator Alma Mater Studiorum Università di Bologna (Italy) is already listed at 100.00% of the EU grant ceiling (€396,991.08), while outgoing Associated Partner The Trustees of Boston University (US) also displays €300,169.44 (with Universität Wien and Brunel University London at €0.00). Adding all rows in the flat CORDIS table double-counts Boston University's 24-month outgoing-phase sub-allocation on top of Bologna's full ceiling. Ceilings represent maximum authorizations, not verified cash spent.",
+        "limitations": "CORDIS partner CSV exports display MSCA Global Fellowship outgoing-host amounts alongside the coordinator's 100% ceiling without deduplication; actual disbursements occur across 2026–2029."
+      },
+      "plain_english": {
+        "what_is_this": "A political-economy fellowship studying democratic ecological planning and economic decision-making in an era of overlapping climate and global crises.",
+        "whats_the_issue": "Adding all four listed partner rows totals €697,161—which is €300,169 (75.6%) above the €396,991 maximum EU grant ceiling.",
+        "why_might_that_happen": "The University of Bologna already carries 100% of the €396,991 ceiling, while Boston University's overseas-phase share (€300,169) is also printed on its own row—creating a double-count when summed."
+      },
+      "sources": [
+        {
+          "url": "https://cordis.europa.eu/project/id/101209987/en",
+          "title": "CORDIS Official Project Fact Sheet — EcoPlanAge (101209987)",
+          "source_type": "official_eu",
+          "accessed_date": "2026-12-29"
+        },
+        {
+          "url": "https://cordis.europa.eu/project/id/101209987/results/en",
+          "title": "CORDIS Official Project Results — EcoPlanAge (101209987)",
+          "source_type": "official_eu",
+          "accessed_date": "2026-12-29"
+        }
+      ]
+    }
+  ],
+  "replies": [],
+  "source_incidents": []
+}
