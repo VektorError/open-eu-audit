@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101067101",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:09:59Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 229501.2,
+    "sum_partner_allocations_eur": 229501.2,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101067101 (AETHER — AI exposure therapist for anxiety disorders, coordinated by UNIVERSITAT WIEN, scheduled 2023-09-01 to 2026-02-28) reproduce an exact arithmetic match between the maximum EU grant ceiling (€229,501.20) and the sum of allocations across all 2 listed partner row(s) (€229,501.20, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 28 April 2023. No CORDIS Periodic Report or public termination notice is published explaining why the grant ended early. Partner metadata also notes 1 Associated Partner row(s) at €0 EU contribution. Crucially, €229,501.20 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 28 April 2023 for grant 101067101 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying AI exposure therapist for anxiety disorders.",
+    "whats_the_issue": "All 2 partner allocations match the €229,501 EU ceiling to the cent, but the grant was officially terminated early on 28 April 2023.",
+    "why_might_that_happen": "Official EU records confirm the early termination date, but no public report or legal notice states why the grant stopped or how much of the maximum ceiling was actually spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101067101/en",
+      "title": "CORDIS Official Project Fact Sheet — AETHER (101067101)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101210814",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:09:59Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 236340.0,
+    "sum_partner_allocations_eur": 236340.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101210814 (IMCSC — Integrated microcomb system chip using heterogeneous integration, coordinated by CHALMERS TEKNISKA HOGSKOLA AKTIEBOLAG, scheduled 2025-04-01 to 2027-03-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€236,340.00) and the sum of allocations across all 1 listed partner row(s) (€236,340.00, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 18 August 2026. No CORDIS Periodic Report or public termination notice is published explaining why the grant ended early. Crucially, €236,340.00 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 18 August 2026 for grant 101210814 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying integrated microcomb system chip using heterogeneous integration.",
+    "whats_the_issue": "The sole beneficiary matches the €236,340 EU ceiling to the cent, but the grant was officially terminated early on 18 August 2026.",
+    "why_might_that_happen": "Official EU records confirm the early termination date, but no public report or legal notice states why the grant stopped or how much of the maximum ceiling was actually spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101210814/en",
+      "title": "CORDIS Official Project Fact Sheet — IMCSC (101210814)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

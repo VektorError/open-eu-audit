@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101063661",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:09:59Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 239282.64,
+    "sum_partner_allocations_eur": 239282.64,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 3,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-GF grant 101063661 (ACROBAT — Hardware Acceleration with Tunable SRAM/IMC Voltages, coordinated by BILKENT UNIVERSITESI VAKIF, scheduled 2023-09-01 to 2026-08-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€239,282.64) and the sum of allocations across all 3 listed partner row(s) (€239,282.64, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 9 February 2024. A CORDIS Periodic Report summarizes partial scientific work performed before closure, but does not state why the grant terminated early. Partner metadata also notes 2 Associated Partner row(s) at €0 EU contribution. Crucially, €239,282.64 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 9 February 2024 for grant 101063661 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A global postdoctoral research fellowship studying hardware Acceleration with Tunable SRAM/IMC Voltages.",
+    "whats_the_issue": "All 3 partner allocations match the €239,283 EU ceiling to the cent, but the grant was officially terminated early on 9 February 2024.",
+    "why_might_that_happen": "Official EU records confirm the early termination date and partial progress summary, but do not publish the specific reason the grant ended or the final cash amount paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101063661/en",
+      "title": "CORDIS Official Project Fact Sheet — ACROBAT (101063661)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
