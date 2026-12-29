@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101153060",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:09:48Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 301660.8,
+    "sum_partner_allocations_eur": 301660.8,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 4,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-GF grant 101153060 (GREENMULTIDIMCO2 — Towards greener and more sustainable analytical approaches: Development of an integrative supercritical CO2-based multidimensional system for bioactive compound study in natural and biological samples, coordinated by UNIVERSITE D'ORLEANS, scheduled 2025-01-13 to 2028-01-12) reproduce an exact arithmetic match between the maximum EU grant ceiling (€301,660.80) and the sum of allocations across all 4 listed partner row(s) (€301,660.80, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 31 January 2026. A CORDIS Periodic Report summarizes partial scientific work performed before closure, but does not state why the grant terminated early. Partner metadata also notes 3 Associated Partner row(s) at €0 EU contribution. Crucially, €301,660.80 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 31 January 2026 for grant 101153060 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A global postdoctoral research fellowship studying towards greener and more sustainable analytical approaches: Development of an integrative supercritical CO2-based multidimensional system for bioactive compound study in natural and biological samples.",
+    "whats_the_issue": "All 4 partner allocations match the €301,661 EU ceiling to the cent, but the grant was officially terminated early on 31 January 2026.",
+    "why_might_that_happen": "Official EU records confirm the early termination date and partial progress summary, but do not publish the specific reason the grant ended or the final cash amount paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101153060/en",
+      "title": "CORDIS Official Project Fact Sheet — GREENMULTIDIMCO2 (101153060)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
