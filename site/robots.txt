@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vektorerror.github.io/open-eu-audit/sitemap.xml

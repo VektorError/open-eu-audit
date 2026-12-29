@@ -584,6 +584,29 @@ def rebuild_all() -> dict[str, Any]:
         if mono.exists():
             mono.unlink()
 
+    # Auto-generate SEO sitemap.xml for GitHub Pages
+    site_base = "https://vektorerror.github.io/open-eu-audit/"
+    lastmod = snapshot_meta.get("snapshot_date") or datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    sitemap_urls = [
+        (site_base, "1.0"),
+        (f"{site_base}?filter=unassigned_gaps", "0.8"),
+        (f"{site_base}?filter=terminated", "0.8"),
+    ]
+    for item in index_items[:200]:
+        sitemap_urls.append((f"{site_base}?grant={item['grant_id']}", "0.6"))
+    sitemap_lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ]
+    for u, prio in sitemap_urls:
+        safe_u = u.replace("&", "&amp;")
+        sitemap_lines.append(f"  <url><loc>{safe_u}</loc><lastmod>{lastmod}</lastmod><priority>{prio}</priority></url>")
+    sitemap_lines.append("</urlset>")
+    sitemap_text = "\n".join(sitemap_lines) + "\n"
+    sitemap_path = ROOT_DIR / "site" / "sitemap.xml"
+    if not sitemap_path.exists() or sitemap_path.read_text(encoding="utf-8") != sitemap_text:
+        sitemap_path.write_text(sitemap_text, encoding="utf-8")
+
     return site_index
 
 
