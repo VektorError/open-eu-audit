@@ -679,6 +679,7 @@
         activeFilter = btn.dataset.filter;
         if (activeFilter === "unassigned_gaps") el("sort-select").value = "gap_desc";
         else if (activeFilter === "terminated") el("sort-select").value = "ceiling_desc";
+        else el("sort-select").value = "status";
         renderTable();
       });
     });
