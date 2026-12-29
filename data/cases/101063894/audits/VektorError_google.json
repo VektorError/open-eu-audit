@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101063894",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:09:48Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 308746.56,
+    "sum_partner_allocations_eur": 308746.56,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-GF grant 101063894 (ProvingAgency — Proving Agency in Mathematical Practice: Practical, Social, and Mental Aspects, coordinated by CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS, scheduled 2023-06-01 to 2026-05-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€308,746.56) and the sum of allocations across all 2 listed partner row(s) (€308,746.56, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 31 January 2025. A CORDIS Periodic Report summarizes partial scientific work performed before closure, but does not state why the grant terminated early. Partner metadata also notes 1 Associated Partner row(s) at €0 EU contribution. Crucially, €308,746.56 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 31 January 2025 for grant 101063894 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A global postdoctoral research fellowship studying proving Agency in Mathematical Practice: Practical, Social, and Mental Aspects.",
+    "whats_the_issue": "All 2 partner allocations match the €308,747 EU ceiling to the cent, but the grant was officially terminated early on 31 January 2025.",
+    "why_might_that_happen": "Official EU records confirm the early termination date and partial progress summary, but do not publish the specific reason the grant ended or the final cash amount paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101063894/en",
+      "title": "CORDIS Official Project Fact Sheet — ProvingAgency (101063894)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
