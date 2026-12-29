@@ -294,11 +294,11 @@ class TestAdversarialQA(unittest.TestCase):
             self.assertTrue(errs, f"Expected spoof/bad URL '{bad_url}' to be rejected!")
             p.unlink(missing_ok=True)
 
-        # Dead 404 link on real europa.eu (live network check)
+        # Dead 404 link on real europa.eu (live network check; do not pollute real health log)
         sc_404 = copy.deepcopy(base)
         sc_404["sources"][0]["url"] = "https://cordis.europa.eu/project/id/999999999999999/en"
         p404 = self.write_temp_audit("101083409", "_qa_404.json", sc_404)
-        errs404 = validate_scorecard_file(p404, skip_network=False)
+        errs404 = validate_scorecard_file(p404, skip_network=False, link_timeout_seconds=15, health_log_path=None)
         self.assertTrue(any("failed live link check" in e.lower() for e in errs404), f"Expected 404 rejection, got: {errs404}")
         p404.unlink(missing_ok=True)
 

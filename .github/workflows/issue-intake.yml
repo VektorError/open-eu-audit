@@ -53,18 +53,22 @@ jobs:
           set -e
           echo "exit_code=$CODE" >> "$GITHUB_OUTPUT"
 
-      - name: Rebuild consensus, commit accepted scorecards, and push to main
-        if: steps.run_intake.outputs.exit_code == '0' || steps.run_intake.outputs.exit_code == '1'
+      - name: Rebuild consensus, commit accepted scorecards or source-health logs, and push to main
         env:
           ISSUE_NUMBER: ${{ github.event.issue.number }}
           ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          EXIT_CODE: ${{ steps.run_intake.outputs.exit_code }}
         run: |
           python3 scripts/build_consensus.py
           git config user.name "open-eu-audit-bot"
           git config user.email "bot@open-eu-audit.local"
-          git add data/cases/ data/site-index.json site/data/
+          git add data/cases/ data/site-index.json data/source_health_log.json site/data/
           if ! git diff --cached --quiet; then
-            git commit -m "audit: accept scorecard(s) from @${ISSUE_AUTHOR} (issue #${ISSUE_NUMBER})"
+            if [ "$EXIT_CODE" = "0" ] || [ "$EXIT_CODE" = "1" ]; then
+              git commit -m "audit: accept scorecard(s) from @${ISSUE_AUTHOR} (issue #${ISSUE_NUMBER})"
+            else
+              git commit -m "chore: log CORDIS/source loading incident from issue #${ISSUE_NUMBER}"
+            fi
             git pull --rebase origin main
             git push origin main
           fi

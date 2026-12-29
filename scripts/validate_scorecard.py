@@ -30,6 +30,10 @@ from typing import Any
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 CASES_DIR = ROOT_DIR / "data" / "cases"
+SOURCE_HEALTH_LOG_PATH = ROOT_DIR / "data" / "source_health_log.json"
+DEFAULT_LINK_TIMEOUT_SECONDS = 90
+DEFAULT_LINK_RETRIES = 2
+MAX_HEALTH_LOG_ENTRIES = 500
 
 VALID_PROGRAMMES = {"HORIZON", "H2020", "FP7", "FP6", "FP5", "ECA_TRANSPORT"}
 VALID_SUBMISSION_METHODS = {"ai_auditor_cli", "web_paste_tool", "manual_pr"}
@@ -107,7 +111,73 @@ def is_official_eu_url(url: str) -> bool:
     return any(host == d or host.endswith("." + d) for d in OFFICIAL_EU_DOMAINS)
 
 
-def check_url_live(url: str, timeout: int = 20) -> tuple[bool, str]:
+def record_source_incident(
+    *,
+    grant_id: str,
+    url: str,
+    error: str,
+    attempts: int,
+    timeout_seconds: int,
+    contributor_handle: str = "",
+    ai_brand: str = "",
+    ai_model: str = "",
+    log_path: Path = SOURCE_HEALTH_LOG_PATH,
+) -> None:
+    """Append a failed/timed-out source URL check to the shared source_health_log.json."""
+    try:
+        host = (urllib.parse.urlparse(url).hostname or "").lower()
+    except ValueError:
+        host = ""
+
+    payload: dict[str, Any] = {
+        "schema_version": "1.0",
+        "description": (
+            "Shared log of official EU / external source loading failures or timeouts "
+            "(after 2 attempts at 90s each) encountered by the Automatic Bouncer, so other AI agents "
+            "and contributors can cross-check whether CORDIS or another source had loading issues on a grant."
+        ),
+        "incidents": [],
+    }
+    if log_path.exists():
+        try:
+            existing = json.loads(log_path.read_text(encoding="utf-8"))
+            if isinstance(existing, dict) and isinstance(existing.get("incidents"), list):
+                payload = existing
+        except Exception:
+            pass
+
+    payload["incidents"].append(
+        {
+            "timestamp_utc": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
+            "grant_id": grant_id,
+            "url": url,
+            "host": host,
+            "error": error,
+            "attempts": attempts,
+            "timeout_seconds": timeout_seconds,
+            "reported_by_handle": contributor_handle,
+            "ai_brand": ai_brand,
+            "ai_model": ai_model,
+        }
+    )
+    if len(payload["incidents"]) > MAX_HEALTH_LOG_ENTRIES:
+        payload["incidents"] = payload["incidents"][-MAX_HEALTH_LOG_ENTRIES:]
+
+    log_path.parent.mkdir(parents=True, exist_ok=True)
+    log_path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def check_url_live(
+    url: str,
+    timeout: int = DEFAULT_LINK_TIMEOUT_SECONDS,
+    retries: int = DEFAULT_LINK_RETRIES,
+) -> tuple[bool, str, int]:
+    """
+    Verify URL responds with HTTP 200-399.
+    Allows up to `timeout` seconds per attempt (default 90s for slow CORDIS pages)
+    and tries up to `retries` attempts (default 2) before returning failure.
+    Returns (ok, status_or_error, attempts_made).
+    """
     headers = {
         "User-Agent": "open-eu-audit-bouncer/1.0 (+https://github.com/VektorError/open-eu-audit)",
         "Accept": "text/html,application/json,*/*;q=0.8",
@@ -115,30 +185,34 @@ def check_url_live(url: str, timeout: int = 20) -> tuple[bool, str]:
         "Connection": "close",
     }
     last_err = "Unreachable"
-    for attempt in range(2):
+    attempts_made = 0
+    for attempt in range(max(1, retries)):
+        attempts_made = attempt + 1
         for method in ("HEAD", "GET"):
             req = urllib.request.Request(url, headers=headers, method=method)
             try:
                 with urllib.request.urlopen(req, timeout=timeout) as resp:
                     code = getattr(resp, "status", 200)
                     if 200 <= code < 400:
-                        return True, f"HTTP {code}"
-                    return False, f"HTTP {code}"
+                        return True, f"HTTP {code}", attempts_made
+                    last_err = f"HTTP {code}"
+                    if code < 500:
+                        return False, last_err, attempts_made
             except urllib.error.HTTPError as exc:
                 # Some servers reject HEAD with 403/405/501 but succeed on GET
                 if method == "HEAD" and exc.code in (403, 405, 501):
                     continue
-                if exc.code >= 500 and attempt == 0:
-                    last_err = f"HTTP {exc.code}"
+                last_err = f"HTTP {exc.code}"
+                if exc.code >= 500 and attempt < retries - 1:
                     break
-                return False, f"HTTP {exc.code}"
+                return False, last_err, attempts_made
             except Exception as exc:
                 last_err = str(exc)
                 if method == "HEAD":
                     continue
-        if attempt == 0:
-            time.sleep(1.0)
-    return False, last_err
+        if attempt < retries - 1:
+            time.sleep(min(2.0, max(0.1, timeout / 45.0)))
+    return False, f"Failed after {attempts_made} attempt(s) ({timeout}s timeout each): {last_err}", attempts_made
 
 
 def check_github_account_age(handle: str, min_days: int) -> tuple[bool, str]:
@@ -172,6 +246,9 @@ def validate_scorecard_file(
     skip_network: bool = False,
     pr_author: str | None = None,
     min_account_age_days: int = 0,
+    link_timeout_seconds: int = DEFAULT_LINK_TIMEOUT_SECONDS,
+    link_retries: int = DEFAULT_LINK_RETRIES,
+    health_log_path: Path | None = SOURCE_HEALTH_LOG_PATH,
 ) -> list[str]:
     errors: list[str] = []
     scorecard_path = scorecard_path.resolve()
@@ -449,10 +526,27 @@ def validate_scorecard_file(
                 else:
                     has_official_eu = True
 
-            if not skip_network and url.startswith("https://"):
-                ok_url, msg_url = check_url_live(url)
+            if not skip_network and url.startswith("https://") and not any(ch.isspace() for ch in url):
+                ok_url, msg_url, attempts_made = check_url_live(
+                    url, timeout=link_timeout_seconds, retries=link_retries
+                )
                 if not ok_url:
-                    errors.append(f"sources[{idx}].url failed live link check ({msg_url}): {url}")
+                    if health_log_path is not None:
+                        record_source_incident(
+                            grant_id=grant_id,
+                            url=url,
+                            error=msg_url,
+                            attempts=attempts_made,
+                            timeout_seconds=link_timeout_seconds,
+                            contributor_handle=handle if isinstance(handle, str) else "",
+                            ai_brand=str(ai.get("brand", "")) if isinstance(ai, dict) else "",
+                            ai_model=str(ai.get("model", "")) if isinstance(ai, dict) else "",
+                            log_path=health_log_path,
+                        )
+                    errors.append(
+                        f"sources[{idx}].url failed live link check ({msg_url}): {url} "
+                        "(logged in data/source_health_log.json for cross-checking)"
+                    )
 
         if not has_official_eu:
             errors.append("At least one official_eu source on europa.eu (e.g., the CORDIS grant page) is required")
@@ -466,6 +560,8 @@ def main() -> int:
     parser.add_argument("--skip-network", action="store_true", help="Skip live HTTP link and GitHub account-age checks (for offline testing).")
     parser.add_argument("--pr-author", default=None, help="GitHub username of the Pull Request author (enforces handle match).")
     parser.add_argument("--min-account-age", type=int, default=0, help="Minimum GitHub account age in days (set 30 for public repo).")
+    parser.add_argument("--link-timeout", type=int, default=DEFAULT_LINK_TIMEOUT_SECONDS, help="HTTP timeout per attempt in seconds (default: 90).")
+    parser.add_argument("--no-health-log", action="store_true", help="Do not write failed URL checks to data/source_health_log.json.")
     args = parser.parse_args()
 
     targets = [Path(f) for f in args.files] if args.files else sorted(CASES_DIR.glob("*/audits/*.json"))
@@ -480,6 +576,8 @@ def main() -> int:
             skip_network=args.skip_network,
             pr_author=args.pr_author,
             min_account_age_days=args.min_account_age,
+            link_timeout_seconds=args.link_timeout,
+            health_log_path=None if args.no_health_log else SOURCE_HEALTH_LOG_PATH,
         )
         if errs:
             failed += 1

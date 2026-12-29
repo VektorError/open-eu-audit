@@ -6,6 +6,7 @@ on:
     paths:
       - "data/cases/**"
       - "data/plain_english_catalog.json"
+      - "data/source_health_log.json"
       - "scripts/build_consensus.py"
       - "site/**"
   workflow_run:

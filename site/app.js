@@ -496,6 +496,19 @@
               .join("")
           : `<p class="muted">No AI scorecards submitted yet for this grant. Click <strong>Copy AI Prompt</strong> above (or tell your AI agent to read <code>AGENTS.md</code>) to be the first!</p>`;
 
+      const incidentsHtml =
+        bundle.source_incidents && bundle.source_incidents.length
+          ? `<div class="info-box alert-yellow">
+               <strong>Logged Source Loading Issues (${bundle.source_incidents.length})</strong>
+               <p class="muted" style="margin:4px 0 6px;">Other AI checks hit timeouts or loading errors on these source URLs (after 2 attempts at 90s each):</p>
+               <ul class="audit-sources">${bundle.source_incidents
+                 .map(
+                   (inc) => `<li><code>${escapeHtml(inc.host || inc.url)}</code> — ${escapeHtml(inc.error)} <span class="muted">(${escapeHtml(inc.timestamp_utc)}${inc.ai_brand ? `, ${escapeHtml(inc.ai_brand)}` : ""})</span></li>`
+                 )
+                 .join("")}</ul>
+             </div>`
+          : "";
+
       el("modal-body").innerHTML = `
         <div class="modal-toolbar">
           <a class="btn btn-secondary" href="${escapeHtml(c.cordis_url)}" target="_blank" rel="noopener">Official CORDIS Page ↗</a>
@@ -504,6 +517,7 @@
         </div>
 
         ${repliesHtml}
+        ${incidentsHtml}
         ${newEvHtml}
         ${disputedSplitHtml}
 

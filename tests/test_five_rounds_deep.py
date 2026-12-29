@@ -1,0 +1,375 @@
+#!/usr/bin/env python3
+"""
+Deep Multi-Round Bug-Hunt Test Suite (Rounds 1–4) for open-eu-audit.
+
+Round 1: 90s timeout x 2 retry logic & shared source_health_log.json incident tracking
+Round 2: Consensus & game-theory edge cases (75% boundary, blog-vs-official proof, URL normalization,
+         insufficient_evidence quorum, corrupt files, Right of Reply)
+Round 3: Full 100-grant data integrity audit, European currency parser, and verdict="disputed" math rules
+Round 4: GitHub Actions workflow wiring, multi-block Issue intake, case-insensitive duplicates, and edge inputs
+"""
+
+from __future__ import annotations
+
+import copy
+import http.server
+import json
+import math
+import re
+import socketserver
+import sys
+import tempfile
+import threading
+import time
+import unittest
+from decimal import Decimal
+from pathlib import Path
+from typing import Any
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+CASES_DIR = ROOT_DIR / "data" / "cases"
+sys.path.insert(0, str(ROOT_DIR / "scripts"))
+sys.path.insert(0, str(ROOT_DIR / "tests"))
+
+from validate_scorecard import (  # noqa: E402
+    DEFAULT_LINK_RETRIES,
+    DEFAULT_LINK_TIMEOUT_SECONDS,
+    check_url_live,
+    record_source_incident,
+    validate_scorecard_file,
+)
+from build_consensus import compute_case_consensus, rebuild_all  # noqa: E402
+from fetch_cordis_pilot import parse_euro  # noqa: E402
+from ingest_issue_submission import extract_scorecards_from_text, ingest_issue  # noqa: E402
+from test_adversarial_qa import build_valid_scorecard_for_grant  # noqa: E402
+
+
+class _FlakyHandler(http.server.BaseHTTPRequestHandler):
+    state: dict[str, int] = {"flaky_hits": 0}
+
+    def log_message(self, format: str, *args: Any) -> None:
+        return  # silence server logs during tests
+
+    def do_HEAD(self) -> None:
+        if self.path == "/head-405-get-200":
+            self.send_response(405)
+            self.end_headers()
+            return
+        if self.path == "/flaky":
+            self.state["flaky_hits"] += 1
+            code = 503 if self.state["flaky_hits"] == 1 else 200
+            self.send_response(code)
+            self.end_headers()
+            return
+        if self.path == "/hang":
+            time.sleep(2.0)
+            self.send_response(200)
+            self.end_headers()
+            return
+        self.send_response(200)
+        self.end_headers()
+
+    def do_GET(self) -> None:
+        if self.path == "/head-405-get-200":
+            self.send_response(200)
+            self.end_headers()
+            self.wfile.write(b"OK")
+            return
+        if self.path == "/hang":
+            time.sleep(2.0)
+            self.send_response(200)
+            self.end_headers()
+            return
+        self.send_response(200)
+        self.end_headers()
+        self.wfile.write(b"OK")
+
+
+class TestRound1SourceHealthAndRetry(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        socketserver.TCPServer.allow_reuse_address = True
+        cls.httpd = socketserver.ThreadingTCPServer(("127.0.0.1", 0), _FlakyHandler)
+        cls.port = cls.httpd.server_address[1]
+        cls.thread = threading.Thread(target=cls.httpd.serve_forever, daemon=True)
+        cls.thread.start()
+
+    @classmethod
+    def tearDownClass(cls) -> None:
+        cls.httpd.shutdown()
+        cls.httpd.server_close()
+
+    def test_r1_defaults_are_90s_and_2_retries(self) -> None:
+        self.assertEqual(DEFAULT_LINK_TIMEOUT_SECONDS, 90)
+        self.assertEqual(DEFAULT_LINK_RETRIES, 2)
+
+    def test_r1_retry_on_503_and_head_405_fallback(self) -> None:
+        _FlakyHandler.state["flaky_hits"] = 0
+        ok_flaky, msg_flaky, attempts_flaky = check_url_live(
+            f"http://127.0.0.1:{self.port}/flaky", timeout=5, retries=2
+        )
+        self.assertTrue(ok_flaky, f"Expected retry to succeed on attempt 2, got: {msg_flaky}")
+        self.assertEqual(attempts_flaky, 2)
+
+        ok_get, msg_get, attempts_get = check_url_live(
+            f"http://127.0.0.1:{self.port}/head-405-get-200", timeout=5, retries=2
+        )
+        self.assertTrue(ok_get, f"Expected HEAD 405 -> GET 200 fallback to succeed, got: {msg_get}")
+        self.assertEqual(attempts_get, 1)
+
+    def test_r1_timeout_fails_after_2_attempts_and_logs_incident(self) -> None:
+        ok, msg, attempts = check_url_live(
+            f"http://127.0.0.1:{self.port}/hang", timeout=1, retries=2
+        )
+        self.assertFalse(ok)
+        self.assertEqual(attempts, 2)
+        self.assertIn("2 attempt(s)", msg)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            log_path = Path(tmp) / "source_health_log.json"
+            record_source_incident(
+                grant_id="101052200",
+                url="https://cordis.europa.eu/project/id/101052200/en",
+                error=msg,
+                attempts=attempts,
+                timeout_seconds=90,
+                contributor_handle="qa-tester",
+                ai_brand="anthropic",
+                ai_model="claude-3-7-sonnet",
+                log_path=log_path,
+            )
+            data = json.loads(log_path.read_text(encoding="utf-8"))
+            self.assertEqual(len(data["incidents"]), 1)
+            inc = data["incidents"][0]
+            self.assertEqual(inc["grant_id"], "101052200")
+            self.assertEqual(inc["host"], "cordis.europa.eu")
+            self.assertEqual(inc["attempts"], 2)
+            self.assertEqual(inc["timeout_seconds"], 90)
+            self.assertEqual(inc["ai_brand"], "anthropic")
+
+
+class TestRound2ConsensusAndGameTheory(unittest.TestCase):
+    def setUp(self) -> None:
+        self.micro = json.loads((CASES_DIR / "101083409" / "case.json").read_text(encoding="utf-8"))
+        self.created_files: list[Path] = []
+
+    def tearDown(self) -> None:
+        for p in self.created_files:
+            p.unlink(missing_ok=True)
+        rebuild_all()
+
+    def _card(self, handle: str, brand: str, status: str, category: str, extra_sources: list[dict[str, str]] | None = None) -> dict[str, Any]:
+        sc = build_valid_scorecard_for_grant(
+            "101083409", handle, brand, f"{brand}-model", status, category,
+            "Building a compact wood-pellet and solar unit to heat and power apartment buildings.",
+            "EU promised up to €3.92M, listed partners total €3.37M, leaving €551k unassigned.",
+            "Factual explanation of the gap or missing amendment document on CORDIS.",
+            "Verified official CORDIS figures for Micro-Bio-CHP (101083409): €3,924,195.00 ceiling minus €3,373,043.75 across 6 partners leaves €551,151.25. Grant ceilings represent maximum commitments, not disbursed funds.",
+        )
+        if extra_sources:
+            sc["sources"].extend(extra_sources)
+        return sc
+
+    def test_r2_75_percent_boundary_and_disputed_split(self) -> None:
+        # 3 Red vs 1 Green (75.0%, no new official URL) -> Red Early Agreement
+        audits_75 = [
+            self._card("u1", "openai", "unexplained_anomaly", "unexplained_allocation_gap"),
+            self._card("u2", "anthropic", "unexplained_anomaly", "unexplained_allocation_gap"),
+            self._card("u3", "google", "unexplained_anomaly", "unexplained_allocation_gap"),
+            self._card("u4", "mistral", "explained", "grant_amendment_or_unused_ceiling"),
+        ]
+        c75 = compute_case_consensus(self.micro, audits_75, [])
+        self.assertEqual(c75["traffic_light"], "red")
+        self.assertEqual(c75["consensus_level"], "early_agreement")
+
+        # 2 Red vs 1 Green (66.7% < 75%) -> Yellow Disputed
+        c66 = compute_case_consensus(self.micro, audits_75[:2] + [audits_75[3]], [])
+        self.assertEqual(c66["traffic_light"], "yellow")
+        self.assertEqual(c66["consensus_level"], "disputed")
+
+    def test_r2_blog_cannot_hijack_strong_consensus_and_url_normalization(self) -> None:
+        official_proof = [{"url": "https://catator.com/news/kickoff/", "title": "Catator notice", "source_type": "official_external_record", "accessed_date": "2026-12-29"}]
+        same_proof_upper = [{"url": "https://CATATOR.COM/news/kickoff", "title": "Catator notice", "source_type": "official_external_record", "accessed_date": "2026-12-29"}]
+        blog_only = [{"url": "https://randomblog.example.com/post", "title": "Blog opinion", "source_type": "news_or_third_party", "accessed_date": "2026-12-29"}]
+
+        strong_5 = [
+            self._card("u1", "openai", "unexplained_anomaly", "unexplained_allocation_gap", official_proof),
+            self._card("u2", "anthropic", "unexplained_anomaly", "unexplained_allocation_gap", official_proof),
+            self._card("u3", "google", "unexplained_anomaly", "unexplained_allocation_gap", official_proof),
+            self._card("u4", "mistral", "unexplained_anomaly", "unexplained_allocation_gap", official_proof),
+            self._card("u5", "meta_llama", "unexplained_anomaly", "unexplained_allocation_gap", official_proof),
+        ]
+
+        # 1 minority citing ONLY news_or_third_party -> MUST NOT flip 5-person Strong Consensus to Yellow
+        c_blog = compute_case_consensus(
+            self.micro,
+            strong_5 + [self._card("u6", "deepseek", "explained", "other_documented_factor", blog_only)],
+            [],
+        )
+        self.assertEqual(c_blog["traffic_light"], "red")
+        self.assertEqual(c_blog["consensus_level"], "strong_consensus")
+
+        # 1 minority citing SAME URL with uppercase & no trailing slash -> MUST NOT trigger "new evidence"
+        c_norm = compute_case_consensus(
+            self.micro,
+            strong_5 + [self._card("u6", "deepseek", "explained", "other_documented_factor", same_proof_upper)],
+            [],
+        )
+        self.assertEqual(c_norm["traffic_light"], "red")
+        self.assertEqual(c_norm["new_evidence_urls"], [])
+
+    def test_r2_all_insufficient_evidence_stays_gray(self) -> None:
+        insuff_5 = [
+            self._card(f"u{i}", brand, "insufficient_evidence", "missing_or_incomplete_data")
+            for i, brand in enumerate(["openai", "anthropic", "google", "mistral", "meta_llama"])
+        ]
+        c = compute_case_consensus(self.micro, insuff_5, [])
+        self.assertEqual(c["traffic_light"], "gray")
+        self.assertEqual(c["consensus_level"], "needs_checks")
+
+    def test_r2_corrupt_audit_file_and_right_of_reply(self) -> None:
+        bad_file = CASES_DIR / "101083409" / "audits" / "_r2_corrupt.json"
+        bad_file.write_text("{not valid json!!!", encoding="utf-8")
+        self.created_files.append(bad_file)
+
+        reply_file = CASES_DIR / "101083409" / "replies" / "_r2_reply.json"
+        reply_file.write_text(
+            json.dumps({
+                "organisation": "BIOS Bioenergiesysteme GmbH",
+                "explanation": "Confirmed coordinator transfer following 2024 restructuring.",
+                "official_url": "https://cordis.europa.eu/project/id/101083409/en",
+            }),
+            encoding="utf-8",
+        )
+        self.created_files.append(reply_file)
+
+        idx = rebuild_all()
+        item = next(c for c in idx["cases"] if c["grant_id"] == "101083409")
+        self.assertTrue(item["has_official_reply"])
+        bundle = json.loads((ROOT_DIR / "site" / "data" / "cases" / "101083409.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(bundle["replies"]), 1)
+
+
+class TestRound3DataIntegrityAndParsers(unittest.TestCase):
+    def test_r3_all_100_grants_data_integrity(self) -> None:
+        idx = json.loads((ROOT_DIR / "site" / "data" / "site-index.json").read_text(encoding="utf-8"))
+        cases = idx["cases"]
+        self.assertEqual(len(cases), 100)
+        seen_ids: set[str] = set()
+        for c in cases:
+            gid = c["grant_id"]
+            self.assertNotIn(gid, seen_ids)
+            seen_ids.add(gid)
+            self.assertTrue(c["plain_english_what"] and len(c["plain_english_what"]) >= 20, f"Weak plain_english_what on {gid}")
+            self.assertTrue(c["topic"], f"Missing topic on {gid}")
+            self.assertTrue(c["cordis_url"].startswith("https://cordis.europa.eu/"), f"Bad cordis_url on {gid}")
+            for num_key in ("eu_grant_ceiling_eur", "sum_partner_allocations_eur", "allocation_gap_eur", "allocation_gap_pct"):
+                self.assertTrue(math.isfinite(c[num_key]), f"Non-finite {num_key} on {gid}")
+            # Verify partner_country_totals sum matches sum_partner_allocations_eur (unless partners lacked country)
+            case_full = json.loads((CASES_DIR / gid / "case.json").read_text(encoding="utf-8"))
+            no_ctry_sum = sum(p["net_ec_contribution_eur"] for p in case_full["partners"] if not (p.get("country") or "").strip())
+            ctry_sum = sum(c["partner_country_totals"].values()) + no_ctry_sum
+            self.assertAlmostEqual(ctry_sum, c["sum_partner_allocations_eur"], delta=0.10, msg=f"Country sum mismatch on {gid}")
+
+    def test_r3_parse_euro_all_european_formats(self) -> None:
+        self.assertEqual(parse_euro("1546605,50"), Decimal("1546605.50"))
+        self.assertEqual(parse_euro("1.234.567,89"), Decimal("1234567.89"))
+        self.assertEqual(parse_euro("1,234,567.89"), Decimal("1234567.89"))
+        self.assertEqual(parse_euro(" 1\u00a0234,50 "), Decimal("1234.50"))
+        self.assertEqual(parse_euro(""), Decimal("0.00"))
+        self.assertEqual(parse_euro(None), Decimal("0.00"))
+        self.assertEqual(parse_euro("N/A"), Decimal("0.00"))
+        self.assertEqual(parse_euro("-50,25"), Decimal("-50.25"))
+
+    def test_r3_disputed_math_verdict_still_enforces_internal_arithmetic(self) -> None:
+        sc = build_valid_scorecard_for_grant(
+            "101083409", "qa-disputed-math", "openai", "gpt-4o",
+            "explained", "grant_amendment_or_unused_ceiling",
+            "Building a compact wood-pellet and solar unit to heat and power apartment buildings.",
+            "CORDIS updated the partner amounts since the snapshot date.",
+            "A newer official CORDIS page reflects updated partner figures.",
+            "Official CORDIS page updated partner totals to €3,924,195.00 matching the €3,924,195.00 ceiling. Grant ceilings represent maximum commitments, not actual cash disbursed.",
+        )
+        sc["math_check"]["verdict"] = "disputed"
+        sc["math_check"]["sum_partner_allocations_eur"] = 3924195.0
+        sc["math_check"]["allocation_gap_eur"] = 0.0
+        p = CASES_DIR / "101083409" / "audits" / "_r3_disputed_ok.json"
+        p.write_text(json.dumps(sc, indent=2), encoding="utf-8")
+        try:
+            self.assertEqual(validate_scorecard_file(p, skip_network=True), [])
+            # Now break internal arithmetic (ceiling - sum != gap) -> MUST fail even when verdict="disputed"!
+            sc["math_check"]["allocation_gap_eur"] = 12345.0
+            p.write_text(json.dumps(sc, indent=2), encoding="utf-8")
+            errs = validate_scorecard_file(p, skip_network=True)
+            self.assertTrue(any("internal math error" in e.lower() for e in errs))
+        finally:
+            p.unlink(missing_ok=True)
+
+
+class TestRound4WorkflowsAndIntakeEdgeCases(unittest.TestCase):
+    def setUp(self) -> None:
+        self.created_files: list[Path] = []
+
+    def tearDown(self) -> None:
+        for p in self.created_files:
+            p.unlink(missing_ok=True)
+        rebuild_all()
+
+    def test_r4_github_workflows_wiring_and_safety(self) -> None:
+        bouncer = (ROOT_DIR / ".github" / "workflows" / "bouncer.yml").read_text(encoding="utf-8")
+        intake = (ROOT_DIR / ".github" / "workflows" / "issue-intake.yml").read_text(encoding="utf-8")
+        rebuild = (ROOT_DIR / ".github" / "workflows" / "rebuild-consensus.yml").read_text(encoding="utf-8")
+
+        # Extract exact workflow names and confirm rebuild-consensus.yml references them verbatim!
+        bouncer_name = re.search(r"^name:\s*(.+)$", bouncer, re.M).group(1).strip()
+        intake_name = re.search(r"^name:\s*(.+)$", intake, re.M).group(1).strip()
+        self.assertIn(f'"{bouncer_name}"', rebuild)
+        self.assertIn(f'"{intake_name}"', rebuild)
+
+        # Shared writer concurrency group + open-state guard + health log commit
+        self.assertIn("group: open-eu-audit-main-writer", intake)
+        self.assertIn("group: open-eu-audit-main-writer", rebuild)
+        self.assertIn("github.event.issue.state == 'open'", intake)
+        self.assertIn("data/source_health_log.json", intake)
+        self.assertIn("--diff-filter=D", bouncer)
+
+    def test_r4_multi_fenced_blocks_and_case_insensitive_duplicate_handle(self) -> None:
+        c1 = build_valid_scorecard_for_grant(
+            "101083409", "VektorError", "anthropic", "claude-3-7-sonnet",
+            "unexplained_anomaly", "unexplained_allocation_gap",
+            "Building a compact wood-pellet and solar unit to heat and power apartment buildings.",
+            "EU promised up to €3.92M, listed partners total €3.37M, leaving €551k unassigned.",
+            "Waiting for non-public amendment paperwork to explain the difference.",
+            "Verified official CORDIS figures for Micro-Bio-CHP (101083409): €3,924,195.00 ceiling minus €3,373,043.75 across 6 partners leaves €551,151.25. Grant ceilings represent maximum commitments.",
+        )
+        c2 = build_valid_scorecard_for_grant(
+            "101183277", "vektorerror", "google", "gemini-2.5-pro",
+            "explained", "clean_match",
+            "A European pilot factory developing ultra-advanced computer chips smaller than 2 nanometers.",
+            "All €448.01M matches the listed partner shares cleanly with zero arithmetic gap.",
+            "Partner shares add up exactly to the maximum EU grant ceiling.",
+            "Verified official CORDIS figures for NanoIC (101183277): €448,006,739.89 maximum EU grant ceiling matches the exact €448,006,739.89 sum across 6 partners. Grant ceilings are maximum commitments.",
+        )
+
+        # Two separate ```json blocks in one Issue body -> both extracted!
+        body = f"Here are my two audits:\n\n```json\n{json.dumps(c1)}\n```\n\nAnd the second:\n\n```json\n{json.dumps(c2)}\n```"
+        extracted = extract_scorecards_from_text(body)
+        self.assertEqual(len(extracted), 2)
+
+        acc, rej, _ = ingest_issue(body, "VektorError", skip_network=True)
+        self.created_files.extend(acc)
+        self.assertEqual(len(acc), 2)
+        self.assertEqual(rej, [])
+
+        # Re-submitting same grant with DIFFERENT case handle ("vektorerror") & different AI brand -> MUST reject as duplicate!
+        c1_dup = copy.deepcopy(c1)
+        c1_dup["ai"]["brand"] = "openai"
+        acc2, rej2, _ = ingest_issue(json.dumps(c1_dup), "vektorerror", skip_network=True)
+        self.created_files.extend(acc2)
+        self.assertEqual(acc2, [])
+        self.assertEqual(len(rej2), 1)
+        self.assertTrue(any("duplicate" in e.lower() for e in rej2[0][1]))
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

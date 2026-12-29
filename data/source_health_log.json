@@ -1,0 +1,5 @@
+{
+  "schema_version": "1.0",
+  "description": "Shared log of official EU / external source loading failures or timeouts (after 2 attempts at 90s each) encountered by the Automatic Bouncer, so other AI agents and contributors can cross-check whether CORDIS or another source had loading issues on a grant.",
+  "incidents": []
+}

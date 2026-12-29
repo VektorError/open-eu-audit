@@ -32,8 +32,23 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 CASES_DIR = ROOT_DIR / "data" / "cases"
 SNAPSHOTS_DIR = ROOT_DIR / "data" / "snapshots"
 PLAIN_ENGLISH_CATALOG_PATH = ROOT_DIR / "data" / "plain_english_catalog.json"
+SOURCE_HEALTH_LOG_PATH = ROOT_DIR / "data" / "source_health_log.json"
 SITE_DATA_DIR = ROOT_DIR / "site" / "data"
 SITE_CASES_DIR = SITE_DATA_DIR / "cases"
+
+
+def load_source_incidents_by_grant() -> dict[str, list[dict[str, Any]]]:
+    by_grant: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    if SOURCE_HEALTH_LOG_PATH.exists():
+        try:
+            data = json.loads(SOURCE_HEALTH_LOG_PATH.read_text(encoding="utf-8"))
+            for item in data.get("incidents", []):
+                gid = str(item.get("grant_id", "")).strip()
+                if gid:
+                    by_grant[gid].append(item)
+        except Exception:
+            pass
+    return by_grant
 
 
 def load_plain_english_catalog() -> dict[str, dict[str, str]]:
@@ -369,6 +384,7 @@ def write_json_if_changed(path: Path, payload: dict[str, Any], ignore_keys: tupl
 def rebuild_all() -> dict[str, Any]:
     SITE_CASES_DIR.mkdir(parents=True, exist_ok=True)
     catalog = load_plain_english_catalog()
+    incidents_by_grant = load_source_incidents_by_grant()
     case_dirs = sorted([p for p in CASES_DIR.iterdir() if p.is_dir() and (p / "case.json").exists()])
 
     index_items: list[dict[str, Any]] = []
@@ -411,6 +427,7 @@ def rebuild_all() -> dict[str, Any]:
             "consensus": consensus,
             "audits": sorted(audits, key=lambda a: a.get("submitted_at", ""), reverse=True),
             "replies": replies,
+            "source_incidents": incidents_by_grant.get(case_data["grant_id"], [])[-10:],
         }
         write_json_if_changed(SITE_CASES_DIR / f"{case_data['grant_id']}.json", site_case_bundle)
 

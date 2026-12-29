@@ -375,6 +375,14 @@ body {
 .grants-table tbody tr:hover { background: #f8fafc; cursor: pointer; }
 .grants-table .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .money-col { min-width: 230px; }
+@media (max-width: 720px) {
+  .grants-table thead { display: none; }
+  .grants-table, .grants-table tbody, .grants-table tr, .grants-table td { display: block; width: 100%; }
+  .grants-table tr { padding: 12px 14px; border-bottom: 1px solid var(--border); }
+  .grants-table td { padding: 4px 0; border-bottom: none; }
+  .grants-table .num { text-align: left; }
+  .money-col { min-width: 0; }
+}
 
 .mini-money-top {
   display: flex;
