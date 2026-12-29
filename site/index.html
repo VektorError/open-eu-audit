@@ -57,7 +57,7 @@
       } catch(e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261229h" />
+  <link rel="stylesheet" href="styles.css?v=20261230a" />
 </head>
 <body>
   <header class="site-header">
@@ -96,12 +96,61 @@
   </div>
 
   <main class="container">
+    <!-- EU Programme Switcher ("Everything" + Individual EU Funds) -->
+    <section class="programme-bar" aria-label="EU funding programmes">
+      <div class="programme-bar-head">
+        <span class="viz-eyebrow">EU Funding Programmes</span>
+        <span class="muted" id="programme-bar-note">Showing all loaded EU funds · More official EU databases coming soon</span>
+      </div>
+      <div class="programme-tabs" role="tablist" aria-label="Select EU funding programme">
+        <button class="prog-tab active" data-programme="all" role="tab" aria-selected="true" type="button">
+          <span class="prog-tab-title">All EU Funds (Everything)</span>
+          <span class="prog-tab-meta" id="prog-meta-all">24,628 grants · €66.21B</span>
+        </button>
+        <button class="prog-tab" data-programme="HORIZON" role="tab" aria-selected="false" type="button">
+          <span class="prog-tab-title">
+            Horizon Europe (2021–2027)
+            <span class="tip-btn" data-tip="The European Union's current flagship research &amp; innovation funding programme running from 2021 to 2027 (official CORDIS data)." role="button" tabindex="0">?</span>
+          </span>
+          <span class="prog-tab-meta" id="prog-meta-HORIZON">24,628 grants · Live</span>
+        </button>
+        <div class="prog-tab coming-soon" aria-disabled="true">
+          <span class="prog-tab-title">
+            Horizon 2020 (2014–2020)
+            <button class="tip-btn" type="button" data-tip="Previous EU research &amp; innovation programme (2014–2020, ~35,000+ grants, ~€68B+). Same official CORDIS format — next up to add.">?</button>
+          </span>
+          <span class="prog-soon-tag">Coming Soon</span>
+        </div>
+        <div class="prog-tab coming-soon" aria-disabled="true">
+          <span class="prog-tab-title">
+            FP7 (2007–2013)
+            <button class="tip-btn" type="button" data-tip="Seventh EU Framework Programme for Research &amp; Technological Development (2007–2013, ~25,000+ grants, ~€45B+).">?</button>
+          </span>
+          <span class="prog-soon-tag">Coming Soon</span>
+        </div>
+        <div class="prog-tab coming-soon" aria-disabled="true">
+          <span class="prog-tab-title">
+            EU Direct Funds (FTS)
+            <button class="tip-btn" type="button" data-tip="European Commission Financial Transparency System — direct EU grants &amp; contracts to NGOs, Erasmus+, Digital Europe, humanitarian aid, and contractors.">?</button>
+          </span>
+          <span class="prog-soon-tag">Coming Soon</span>
+        </div>
+        <div class="prog-tab coming-soon" aria-disabled="true">
+          <span class="prog-tab-title">
+            Regional Funds (Kohesio)
+            <button class="tip-btn" type="button" data-tip="EU Cohesion &amp; Regional Development funds covering infrastructure, roads, railways, hospitals, and local public projects.">?</button>
+          </span>
+          <span class="prog-soon-tag">Coming Soon</span>
+        </div>
+      </div>
+    </section>
+
     <!-- Visual Money Overview + Country Bar Chart -->
     <section class="visual-dashboard" aria-label="Money overview and country breakdown">
       <div class="viz-card">
         <div class="viz-head">
           <div>
-            <span class="viz-eyebrow">Big Picture · Updates Live As You Filter</span>
+            <span id="viz-eyebrow" class="viz-eyebrow">All EU Funds (Everything) · Updates Live As You Filter</span>
             <h2 id="viz-headline">Loading EU grant money...</h2>
           </div>
           <span id="viz-scope-pill" class="badge badge-gray">24,628 grants</span>
@@ -381,7 +430,10 @@
     <div class="modal-content">
       <div class="modal-header">
         <div>
-          <span id="modal-badge" class="badge"></span>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+            <span id="modal-badge" class="badge"></span>
+            <span id="modal-programme-badge" class="badge badge-programme"></span>
+          </div>
           <h2 id="modal-title">Grant Details</h2>
           <p id="modal-subtitle" class="muted"></p>
         </div>
@@ -476,6 +528,6 @@ Pick 50 unchecked or disputed EU grants, verify their numbers against official p
     </div>
   </footer>
 
-  <script src="app.js?v=20261229i"></script>
+  <script src="app.js?v=20261230a"></script>
 </body>
 </html>

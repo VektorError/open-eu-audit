@@ -598,6 +598,7 @@ def rebuild_all() -> dict[str, Any]:
 
         row: dict[str, Any] = {
             "grant_id": gid,
+            "programme": case_data.get("programme", "HORIZON"),
             "acronym": case_data["acronym"],
             "title": short_title,
             "topic": topic,
@@ -714,6 +715,7 @@ def rebuild_all() -> dict[str, Any]:
     # to eliminate 24,628x repeated key names (~60% smaller raw payload, ~1.2 MB gzipped!).
     site_cols = [
         "grant_id",
+        "programme",
         "acronym",
         "title",
         "topic",
@@ -747,6 +749,7 @@ def rebuild_all() -> dict[str, Any]:
     site_rows = [
         [
             item["grant_id"],
+            item.get("programme", "HORIZON"),
             item["acronym"],
             item["title"],
             item["topic"],
