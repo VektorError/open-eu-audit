@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101204526",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:17:01Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 200400.0,
+    "sum_partner_allocations_eur": 200400.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101204526 (ReMAP — Relativistic Magnetic reconnetion in Atrophysical Plasmas, coordinated by KATHOLIEKE UNIVERSITEIT LEUVEN, scheduled 2026-09-01 to 2028-08-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€200,400.00) and the sum of allocations across all 1 listed partner row(s) (€200,400.00, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 22 April 2026. No CORDIS Periodic Report or public termination notice is published explaining why the grant ended early. Crucially, €200,400.00 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 22 April 2026 for grant 101204526 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying relativistic Magnetic reconnetion in Atrophysical Plasmas.",
+    "whats_the_issue": "The sole beneficiary matches the €200,400 EU ceiling to the cent, but the grant was officially terminated early on 22 April 2026.",
+    "why_might_that_happen": "Official EU records confirm the early termination date, but no public report or legal notice states why the grant stopped or how much of the maximum ceiling was actually spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101204526/en",
+      "title": "CORDIS Official Project Fact Sheet — ReMAP (101204526)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101110215",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:17:01Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 199694.4,
+    "sum_partner_allocations_eur": 199694.4,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101110215 (KinSiGHT — Kinship Systems in Gyalrong: History and Transformation, coordinated by THE PROVOST, FELLOWS, FOUNDATION SCHOLARS & THE OTHER MEMBERS OF BOARD, OF THE COLLEGE OF THE HOLY & UNDIVIDED TRINITY OF QUEEN ELIZABETH NEAR DUBLIN, scheduled 2023-09-01 to 2025-08-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€199,694.40) and the sum of allocations across all 2 listed partner row(s) (€199,694.40, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 9 December 2024. A CORDIS Periodic Report summarizes partial scientific work performed before closure, but does not state why the grant terminated early. Crucially, €199,694.40 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 9 December 2024 for grant 101110215 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying kinship Systems in Gyalrong: History and Transformation.",
+    "whats_the_issue": "All 2 partner allocations match the €199,694 EU ceiling to the cent, but the grant was officially terminated early on 9 December 2024.",
+    "why_might_that_happen": "Official EU records confirm the early termination date and partial progress summary, but do not publish the specific reason the grant ended or the final cash amount paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101110215/en",
+      "title": "CORDIS Official Project Fact Sheet — KinSiGHT (101110215)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

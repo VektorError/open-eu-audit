@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101208545",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:17:01Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 194074.56,
+    "sum_partner_allocations_eur": 194074.56,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101208545 (ProteOOcyte — Long live the oocyte: studying protein lifespan in oocyte health, coordinated by FUNDACIO CENTRE DE REGULACIO GENOMICA, scheduled 2025-04-01 to 2027-03-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€194,074.56) and the sum of allocations across all 1 listed partner row(s) (€194,074.56, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 3 July 2026. No CORDIS Periodic Report or public termination notice is published explaining why the grant ended early. Crucially, €194,074.56 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 3 July 2026 for grant 101208545 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying long live the oocyte: studying protein lifespan in oocyte health.",
+    "whats_the_issue": "The sole beneficiary matches the €194,075 EU ceiling to the cent, but the grant was officially terminated early on 3 July 2026.",
+    "why_might_that_happen": "Official EU records confirm the early termination date, but no public report or legal notice states why the grant stopped or how much of the maximum ceiling was actually spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101208545/en",
+      "title": "CORDIS Official Project Fact Sheet — ProteOOcyte (101208545)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
