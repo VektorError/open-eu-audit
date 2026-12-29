@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101203461",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T23:15:23Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 232916.16,
+    "sum_partner_allocations_eur": 232916.16,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101203461 (INSPIRE — INtelligent System for Processing Intensive Reaction Electrochemistry, coordinated by UNIVERSITEIT VAN AMSTERDAM, scheduled 2025-04-01 to 2027-03-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€232,916.16) and the sum of allocations across all 1 listed partner row(s) (€232,916.16, gap €0.00). Although listed as SIGNED in the open-data snapshot, live CORDIS verification reveals the project was officially terminated on 31 December 2026 with no public explanation disclosed. Crucially, €232,916.16 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "Live CORDIS confirms termination on 31 December 2026 for grant 101203461 (newer than the open-data snapshot), but does not publish the formal legal termination notice, underlying cause, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying INtelligent System for Processing Intensive Reaction Electrochemistry.",
+    "whats_the_issue": "The sole beneficiary matches the €232,916 EU ceiling to the cent, but live EU records show the grant was terminated on 31 December 2026.",
+    "why_might_that_happen": "Live EU records show an early termination not yet reflected in the static snapshot, without publishing the reason the grant stopped or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101203461/en",
+      "title": "CORDIS Official Project Fact Sheet — INSPIRE (101203461)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
