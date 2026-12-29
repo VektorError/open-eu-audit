@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101275761",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:44:55Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 302646.0,
+    "sum_partner_allocations_eur": 363175.2,
+    "allocation_gap_eur": -60529.2,
+    "partner_row_count": 3,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "other_documented_factor",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Marie Skłodowska-Curie European Postdoctoral Fellowship 101275761 (WElCOME, 2027-01-25 to 2029-07-24, 30 months) show a maximum EU grant ceiling of €302,646.00, while summing all 3 listed partner rows gives €363,175.20—an exact negative gap of -€60,529.20 (-20.00%). Inspecting each partner row completely resolves the discrepancy: coordinator Tampereen Korkeakoulusäätiö sr (Finland) is already listed at 100.00% of the EU grant ceiling (€302,646.00), while Associated Partner City of Pori / Kruunupää Centre for Children's Culture also carries €60,529.20 (exactly 20%, or 6 of 30 months for the non-academic placement) and Oulun Yliopisto is at €0.00. Adding all rows in the flat CORDIS table therefore double-counts the 6-month placement share on top of the coordinator's full grant ceiling rather than reflecting excess spending. Figures represent maximum ceilings, not disbursed cash.",
+    "limitations": "CORDIS flat partner exports do not mark Associated Partner placement budgets as subsets of the coordinator's full MSCA ceiling; the fellowship runs from 2027 to 2029 and actual disbursements are not yet incurred."
+  },
+  "plain_english": {
+    "what_is_this": "A child-health fellowship in Finland studying how everyday early-childhood environments shape a baby's healthy microbiome and lifelong wellbeing.",
+    "whats_the_issue": "Adding all three listed partner rows totals €363,175—which is €60,529 (20%) above the €302,646 maximum EU grant ceiling.",
+    "why_might_that_happen": "Tampere University is already listed with 100% of the €302,646 grant, while the six-month placement host in Pori also shows its €60,529 share separately, causing a double-count when rows are summed."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101275761/en",
+      "title": "CORDIS Official Project Fact Sheet — WElCOME (101275761)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

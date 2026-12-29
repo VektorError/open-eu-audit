@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101204560",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:44:55Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 280513.2,
+    "sum_partner_allocations_eur": 456069.12,
+    "allocation_gap_eur": -175555.92,
+    "partner_row_count": 3,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "other_documented_factor",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Marie Skłodowska-Curie Global Postdoctoral Fellowship 101204560 (COSTI, 2025-09-01 to 2028-08-31, 36 months) report a maximum EU grant ceiling of €280,513.20, while summing all 3 partner rows yields €456,069.12—an exact negative gap of -€175,555.92 (-62.58%). Partner-level verification completely accounts for this: European coordinator Universitat Rovira i Virgili (Spain) is already listed with 100.00% of the EU ceiling (€280,513.20), while the Global Fellowship's outgoing-phase Associated Partner—Universidad Nacional Autónoma de México (UNAM)—also carries €175,555.92 in net_ec_contribution_eur (and Stichting Mama Cash carries €0.00). Summing all rows in the flat CORDIS export double-counts the outgoing host's sub-budget on top of the European coordinator's full grant ceiling rather than reflecting extra EU funds. Ceilings are maximum commitments, not audited cash paid.",
+    "limitations": "CORDIS CSV exports display MSCA Global Fellowship outgoing-host budgets alongside the coordinator's 100% ceiling without a deduplication flag; actual disbursements occur across 2025–2028."
+  },
+  "plain_english": {
+    "what_is_this": "A social-science fellowship examining how Spanish and Italian universities can better prevent stigma and protect the rights of students working in the sex industry.",
+    "whats_the_issue": "Adding all three partner rows totals €456,069—which is €175,556 (62.6%) higher than the €280,513 maximum EU grant ceiling.",
+    "why_might_that_happen": "The Spanish host university is already listed with 100% of the €280,513 budget, while the overseas partner university in Mexico also shows its outgoing-phase share (€175,556) separately—double-counting that part when summed."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101204560/en",
+      "title": "CORDIS Official Project Fact Sheet — COSTI (101204560)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101204560/results/en",
+      "title": "CORDIS Official Project Results — COSTI (101204560)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
