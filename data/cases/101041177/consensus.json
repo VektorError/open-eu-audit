@@ -1,21 +1,23 @@
 {
   "grant_id": "101041177",
-  "updated_utc": "2026-12-29T15:10:50.848140Z",
+  "updated_utc": "2026-12-29T20:57:25.444948Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
-  "reason": "No AI scorecards submitted yet.",
-  "leading_status": null,
-  "top_category": null,
-  "total_audits": 0,
-  "unique_contributors": 0,
-  "unique_ai_brands": 0,
-  "ai_brands_used": [],
+  "reason": "1 contributor(s) and 1 AI brand(s) so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+  "leading_status": "explained",
+  "top_category": "coordinator_change_or_insolvency",
+  "total_audits": 1,
+  "unique_contributors": 1,
+  "unique_ai_brands": 1,
+  "ai_brands_used": [
+    "google"
+  ],
   "status_breakdown": {
     "explained": {
-      "count": 0,
-      "unique_contributors": 0,
-      "unique_ai_brands": 0
+      "count": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1
     },
     "unexplained_anomaly": {
       "count": 0,
@@ -41,6 +43,15 @@
     "whats_the_issue": "The EU promised up to €2.00M, but listed partners add up to €1.42M — leaving €577k (28.86%) not assigned to anyone on the public list.",
     "why_might_that_happen": "Possible normal reasons: or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
   },
-  "ai_plain_english": null,
+  "ai_plain_english": {
+    "source": "ai_scorecard",
+    "contributor": "VektorError",
+    "ai_brand": "google",
+    "ai_model": "Gemini Pro",
+    "status": "explained",
+    "what_is_this": "Medical research studying how the common cold-sore virus stays hidden inside human cells and later reactivates, aiming to guide future antiviral treatments.",
+    "whats_the_issue": "The maximum EU grant ceiling is €2.00 million, while the single listed university (Hannover Medical School) is shown with €1.42 million—leaving €576,659 unassigned on the public list.",
+    "why_might_that_happen": "The lead scientist moved from the University of Würzburg to Hannover Medical School in April 2024 and transferred the grant. The public table lists only the new host's remaining share, not the earlier university's portion."
+  },
   "disputed_plain_english": null
 }

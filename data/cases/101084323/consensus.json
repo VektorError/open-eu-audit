@@ -1,21 +1,23 @@
 {
   "grant_id": "101084323",
-  "updated_utc": "2026-12-29T15:10:50.868414Z",
+  "updated_utc": "2026-12-29T20:57:25.473349Z",
   "traffic_light": "gray",
   "consensus_level": "needs_checks",
   "label": "Needs Checks",
-  "reason": "No AI scorecards submitted yet.",
-  "leading_status": null,
-  "top_category": null,
-  "total_audits": 0,
-  "unique_contributors": 0,
-  "unique_ai_brands": 0,
-  "ai_brands_used": [],
+  "reason": "1 contributor(s) and 1 AI brand(s) so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+  "leading_status": "explained",
+  "top_category": "coordinator_change_or_insolvency",
+  "total_audits": 1,
+  "unique_contributors": 1,
+  "unique_ai_brands": 1,
+  "ai_brands_used": [
+    "google"
+  ],
   "status_breakdown": {
     "explained": {
-      "count": 0,
-      "unique_contributors": 0,
-      "unique_ai_brands": 0
+      "count": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1
     },
     "unexplained_anomaly": {
       "count": 0,
@@ -41,6 +43,15 @@
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €15.48M).",
     "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
   },
-  "ai_plain_english": null,
+  "ai_plain_english": {
+    "source": "ai_scorecard",
+    "contributor": "VektorError",
+    "ai_brand": "google",
+    "ai_model": "Gemini Pro",
+    "status": "explained",
+    "what_is_this": "A 17-partner clean-energy project planning to build and test a 5-megawatt floating offshore wind turbine in the Black Sea.",
+    "whats_the_issue": "Partner allocations match the €15.48 million EU ceiling exactly, but the grant was terminated early on 10 July 2025 with its project end date shortened to 30 April 2025.",
+    "why_might_that_happen": "The largest partner (Romania's GSP Offshore, slated for €8.80 million or 57% of the ceiling) entered court-ordered insolvency on 8 July 2025, two days before termination. The EU has not published the formal legal termination notice."
+  },
   "disputed_plain_english": null
 }

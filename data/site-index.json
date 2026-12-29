@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T19:46:40.412021Z",
+  "generated_utc": "2026-12-29T20:57:25.519374Z",
   "snapshot": {
     "source_name": "European Commission CORDIS — Horizon Europe Open Data",
     "source_url": "https://cordis.europa.eu/data/cordis-HORIZONprojects-csv.zip",
@@ -18,7 +18,7 @@
   },
   "summary": {
     "total_cases": 100,
-    "total_audits": 0,
+    "total_audits": 5,
     "auto_flagged_cases": 43,
     "cases_with_replies": 0,
     "red": 0,
@@ -106,8 +106,10 @@
       "Space & Satellites",
       "Transport & Aviation"
     ],
-    "ai_brands_active": [],
-    "cases_with_audits": 0,
+    "ai_brands_active": [
+      "google"
+    ],
+    "cases_with_audits": 5,
     "source_health_incidents_total": 0
   },
   "cases": [
@@ -584,16 +586,16 @@
       "traffic_light": "gray",
       "consensus_level": "needs_checks",
       "consensus_label": "Needs Checks",
-      "consensus_reason": "No AI scorecards submitted yet.",
-      "top_category": null,
-      "total_audits": 0,
-      "unique_contributors": 0,
-      "unique_ai_brands": 0,
+      "consensus_reason": "1 contributor(s) and 1 AI brand(s) so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+      "top_category": "grant_amendment_or_unused_ceiling",
+      "total_audits": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1,
       "needs_fresh_verification": 0,
       "has_official_reply": false,
-      "plain_english_summary": "The EU promised up to €549.44M, but listed partners add up to €548.20M — leaving €1.24M (0.23%) not assigned to anyone on the public list.",
-      "plain_english_what": "Europe's giant joint research programme working to build a nuclear fusion power plant (DEMO) to generate clean electricity for the power grid—using the same reaction that powers the sun.",
-      "has_ai_plain_english": false
+      "plain_english_summary": "The maximum EU ceiling is €549.44 million, while the 194 listed partner allocations sum to €548.20 million—leaving €1.24 million (0.23%) unassigned on the public table.",
+      "plain_english_what": "Europe's joint nuclear fusion research programme uniting 194 laboratories and universities to prepare for future fusion power plants that generate clean electricity.",
+      "has_ai_plain_english": true
     },
     {
       "grant_id": "101041177",
@@ -630,16 +632,16 @@
       "traffic_light": "gray",
       "consensus_level": "needs_checks",
       "consensus_label": "Needs Checks",
-      "consensus_reason": "No AI scorecards submitted yet.",
-      "top_category": null,
-      "total_audits": 0,
-      "unique_contributors": 0,
-      "unique_ai_brands": 0,
+      "consensus_reason": "1 contributor(s) and 1 AI brand(s) so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+      "top_category": "coordinator_change_or_insolvency",
+      "total_audits": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1,
       "needs_fresh_verification": 0,
       "has_official_reply": false,
-      "plain_english_summary": "The EU promised up to €2.00M, but listed partners add up to €1.42M — leaving €577k (28.86%) not assigned to anyone on the public list.",
-      "plain_english_what": "Medical research on Herpes Simplex Virus 1 (the common cold-sore virus) to understand how it stays hidden inside cells and later reactivates.",
-      "has_ai_plain_english": false
+      "plain_english_summary": "The maximum EU grant ceiling is €2.00 million, while the single listed university (Hannover Medical School) is shown with €1.42 million—leaving €576,659 unassigned on the public list.",
+      "plain_english_what": "Medical research studying how the common cold-sore virus stays hidden inside human cells and later reactivates, aiming to guide future antiviral treatments.",
+      "has_ai_plain_english": true
     },
     {
       "grant_id": "101083409",
@@ -693,16 +695,16 @@
       "traffic_light": "gray",
       "consensus_level": "needs_checks",
       "consensus_label": "Needs Checks",
-      "consensus_reason": "No AI scorecards submitted yet.",
-      "top_category": null,
-      "total_audits": 0,
-      "unique_contributors": 0,
-      "unique_ai_brands": 0,
+      "consensus_reason": "1 contributor(s) and 1 AI brand(s) so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+      "top_category": "grant_amendment_or_unused_ceiling",
+      "total_audits": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1,
       "needs_fresh_verification": 0,
       "has_official_reply": false,
-      "plain_english_summary": "The EU promised up to €3.92M, but listed partners add up to €3.37M — leaving €551k (14.04%) not assigned to anyone on the public list.",
-      "plain_english_what": "Building a compact wood-pellet gasification, fuel-cell, and solar-panel power unit so apartment buildings can generate their own heat and electricity.",
-      "has_ai_plain_english": false
+      "plain_english_summary": "The EU grant ceiling is €3.92 million, but the five EU-funded partners add up to €3.37 million—leaving €551,151 (14.0%) unassigned in the public partner list.",
+      "plain_english_what": "Building a compact wood-gas, fuel-cell, and solar energy unit so apartment buildings can produce nearly all of their own heat and electricity with very low emissions.",
+      "has_ai_plain_english": true
     },
     {
       "grant_id": "101041570",
@@ -4854,16 +4856,16 @@
       "traffic_light": "gray",
       "consensus_level": "needs_checks",
       "consensus_label": "Needs Checks",
-      "consensus_reason": "No AI scorecards submitted yet.",
-      "top_category": null,
-      "total_audits": 0,
-      "unique_contributors": 0,
-      "unique_ai_brands": 0,
+      "consensus_reason": "1 contributor(s) and 1 AI brand(s) so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+      "top_category": "terminated_with_public_reason",
+      "total_audits": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1,
       "needs_fresh_verification": 0,
       "has_official_reply": false,
-      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €20.60M).",
-      "plain_english_what": "Developing jet engines that burn clean hydrogen fuel directly, supporting Europe's push toward zero-emission commercial aviation.",
-      "has_ai_plain_english": false
+      "plain_english_summary": "The planned partner budgets match the €20.60 million EU ceiling to the cent, but the project was terminated early on 8 November 2024 instead of running until the end of 2026.",
+      "plain_english_what": "An aerospace partnership led by Safran Aircraft Engines designing hydrogen fuel systems and engine integration parts for future zero-carbon passenger planes.",
+      "has_ai_plain_english": true
     },
     {
       "grant_id": "101084323",
@@ -4945,16 +4947,16 @@
       "traffic_light": "gray",
       "consensus_level": "needs_checks",
       "consensus_label": "Needs Checks",
-      "consensus_reason": "No AI scorecards submitted yet.",
-      "top_category": null,
-      "total_audits": 0,
-      "unique_contributors": 0,
-      "unique_ai_brands": 0,
+      "consensus_reason": "1 contributor(s) and 1 AI brand(s) so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+      "top_category": "coordinator_change_or_insolvency",
+      "total_audits": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1,
       "needs_fresh_verification": 0,
       "has_official_reply": false,
-      "plain_english_summary": "This project was cancelled / terminated before completion (original EU maximum promise: €15.48M).",
-      "plain_english_what": "Demonstrating floating offshore wind turbines in the deep waters of the Black Sea to unlock clean electricity for the region.",
-      "has_ai_plain_english": false
+      "plain_english_summary": "Partner allocations match the €15.48 million EU ceiling exactly, but the grant was terminated early on 10 July 2025 with its project end date shortened to 30 April 2025.",
+      "plain_english_what": "A 17-partner clean-energy project planning to build and test a 5-megawatt floating offshore wind turbine in the Black Sea.",
+      "has_ai_plain_english": true
     },
     {
       "grant_id": "101084321",
