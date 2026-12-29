@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101078843",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:07:04Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2446250.0,
+    "sum_partner_allocations_eur": 2446250.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-ERC grant 101078843 (RobustNanoNet — Understanding and Engineering Resistive Switching towards Robust Neuromorphic Systems, coordinated by INSTITUTUL NATIONAL DE CERCETAREDEZVOLTARE PENTRU MICROTEHNOLOGIE, scheduled 2024-09-01 to 2029-08-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€2,446,250.00) and the sum of allocations across all 1 listed partner row(s) (€2,446,250.00, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 7 October 2024. No CORDIS Periodic Report or public termination notice is published explaining why the grant ended early. Crucially, €2,446,250.00 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 7 October 2024 for grant 101078843 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A frontier research project investigating understanding and Engineering Resistive Switching towards Robust Neuromorphic Systems.",
+    "whats_the_issue": "The sole beneficiary matches the €2.45 million EU ceiling to the cent, but the grant was officially terminated early on 7 October 2024.",
+    "why_might_that_happen": "Official EU records confirm the early termination date, but no public report or legal notice states why the grant stopped or how much of the maximum ceiling was actually spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101078843/en",
+      "title": "CORDIS Official Project Fact Sheet — RobustNanoNet (101078843)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
