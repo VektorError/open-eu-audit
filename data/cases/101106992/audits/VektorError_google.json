@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101106992",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:10:16Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 206887.68,
+    "sum_partner_allocations_eur": 206887.68,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101106992 (PrivHealth — HISTORICISING THE PRIVATISATION OF HEALING KNOWLEDGE, coordinated by LUNDS UNIVERSITET, scheduled 2024-09-01 to 2026-08-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€206,887.68) and the sum of allocations across all 1 listed partner row(s) (€206,887.68, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 3 May 2024. No CORDIS Periodic Report or public termination notice is published explaining why the grant ended early. Crucially, €206,887.68 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 3 May 2024 for grant 101106992 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying HISTORICISING THE PRIVATISATION OF HEALING KNOWLEDGE.",
+    "whats_the_issue": "The sole beneficiary matches the €206,888 EU ceiling to the cent, but the grant was officially terminated early on 3 May 2024.",
+    "why_might_that_happen": "Official EU records confirm the early termination date, but no public report or legal notice states why the grant stopped or how much of the maximum ceiling was actually spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101106992/en",
+      "title": "CORDIS Official Project Fact Sheet — PrivHealth (101106992)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

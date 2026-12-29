@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101207083",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:10:16Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 209914.56,
+    "sum_partner_allocations_eur": 209914.56,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101207083 (PARTIORI — Rainbow partitions and oriented structures in random graphs, coordinated by Consorci Centre de Recerca Matematica, scheduled 2025-09-15 to 2027-09-14) reproduce an exact arithmetic match between the maximum EU grant ceiling (€209,914.56) and the sum of allocations across all 2 listed partner row(s) (€209,914.56, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 31 August 2026. A CORDIS Periodic Report summarizes partial scientific work performed before closure, but does not state why the grant terminated early. Partner metadata also notes 1 Associated Partner row(s) at €0 EU contribution. Crucially, €209,914.56 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 31 August 2026 for grant 101207083 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying rainbow partitions and oriented structures in random graphs.",
+    "whats_the_issue": "All 2 partner allocations match the €209,915 EU ceiling to the cent, but the grant was officially terminated early on 31 August 2026.",
+    "why_might_that_happen": "Official EU records confirm the early termination date and partial progress summary, but do not publish the specific reason the grant ended or the final cash amount paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101207083/en",
+      "title": "CORDIS Official Project Fact Sheet — PARTIORI (101207083)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
