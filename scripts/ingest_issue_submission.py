@@ -107,17 +107,18 @@ def ingest_issue(
     for idx, sc in enumerate(scorecards, start=1):
         gid = str(sc.get("grant_id", "")).strip() or f"item-{idx}"
         # Always bind contributor handle to the authenticated GitHub Issue author
-        sc.setdefault("contributor", {})
-        if isinstance(sc["contributor"], dict):
-            sc["contributor"]["github_handle"] = issue_author
-            if sc["contributor"].get("submission_method") not in ("ai_auditor_cli", "web_paste_tool", "manual_pr"):
-                sc["contributor"]["submission_method"] = "web_paste_tool"
+        if not isinstance(sc.get("contributor"), dict):
+            sc["contributor"] = {}
+        sc["contributor"]["github_handle"] = issue_author
+        if sc["contributor"].get("submission_method") not in ("ai_auditor_cli", "web_paste_tool", "manual_pr"):
+            sc["contributor"]["submission_method"] = "web_paste_tool"
 
         if not GRANT_ID_RE.match(gid) or not (CASES_DIR / gid / "case.json").exists():
             rejected.append((gid, [f"Grant '{gid}' does not exist in data/cases/."]))
             continue
 
-        brand = re.sub(r"[^A-Za-z0-9_-]", "", str(sc.get("ai", {}).get("brand", "other"))).lower() or "other"
+        ai_obj = sc.get("ai") if isinstance(sc.get("ai"), dict) else {}
+        brand = re.sub(r"[^A-Za-z0-9_-]", "", str(ai_obj.get("brand", "other"))).lower() or "other"
         safe_handle = re.sub(r"[^A-Za-z0-9_-]", "", issue_author).lower() or "contributor"
         audits_dir = CASES_DIR / gid / "audits"
         audits_dir.mkdir(parents=True, exist_ok=True)

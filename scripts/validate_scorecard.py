@@ -16,9 +16,11 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -71,14 +73,19 @@ ANOMALY_ONLY_CATEGORIES = {
 HANDLE_RE = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?$")
 GRANT_ID_RE = re.compile(r"^[A-Za-z0-9_-]{1,40}$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+ISO_TS_RE = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$")
 
-# Strictly block accusatory / defamatory terms to keep all public records factual and legally safe.
+# Strictly block accusatory / defamatory terms (and common inflections) to keep all public records factual and legally safe.
 BLOCKED_WORDS_RE = re.compile(
     r"\b("
-    r"fraud|fraudulent|scam|scammer|embezzle|embezzled|embezzlement|"
-    r"stolen|steal|stealing|theft|thief|thieves|corrupt|corruption|"
-    r"criminal|criminals|bribe|bribery|kickback|kickbacks|"
-    r"money\s+laundering|laundered|crook|crooks|racket|illegal\s+scheme"
+    r"fraud|fraudulent|fraudster|fraudsters|defraud|defrauded|defrauding|"
+    r"scam|scams|scammer|scammers|scammed|scamming|"
+    r"embezzle|embezzled|embezzling|embezzlement|"
+    r"misappropriate|misappropriated|misappropriating|misappropriation|"
+    r"stolen|steal|steals|stealing|theft|thief|thieves|"
+    r"corrupt|corrupted|corrupting|corruption|"
+    r"criminal|criminals|bribe|bribes|bribed|bribery|kickback|kickbacks|kick-back|kick-backs|"
+    r"money[\s-]+laundering|laundered|crook|crooks|crooked|racket|illegal\s+scheme"
     r")\b",
     re.IGNORECASE,
 )
@@ -100,29 +107,38 @@ def is_official_eu_url(url: str) -> bool:
     return any(host == d or host.endswith("." + d) for d in OFFICIAL_EU_DOMAINS)
 
 
-def check_url_live(url: str, timeout: int = 12) -> tuple[bool, str]:
+def check_url_live(url: str, timeout: int = 20) -> tuple[bool, str]:
     headers = {
-        "User-Agent": "open-eu-audit-bouncer/1.0 (+https://github.com/open-eu-audit)",
+        "User-Agent": "open-eu-audit-bouncer/1.0 (+https://github.com/VektorError/open-eu-audit)",
         "Accept": "text/html,application/json,*/*;q=0.8",
+        "Accept-Encoding": "gzip",
+        "Connection": "close",
     }
-    for method in ("HEAD", "GET"):
-        req = urllib.request.Request(url, headers=headers, method=method)
-        try:
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
-                code = getattr(resp, "status", 200)
-                if 200 <= code < 400:
-                    return True, f"HTTP {code}"
-                return False, f"HTTP {code}"
-        except urllib.error.HTTPError as exc:
-            # Some servers reject HEAD with 405/403 but succeed on GET
-            if method == "HEAD" and exc.code in (403, 405, 501):
-                continue
-            return False, f"HTTP {exc.code}"
-        except Exception as exc:
-            if method == "HEAD":
-                continue
-            return False, str(exc)
-    return False, "Unreachable"
+    last_err = "Unreachable"
+    for attempt in range(2):
+        for method in ("HEAD", "GET"):
+            req = urllib.request.Request(url, headers=headers, method=method)
+            try:
+                with urllib.request.urlopen(req, timeout=timeout) as resp:
+                    code = getattr(resp, "status", 200)
+                    if 200 <= code < 400:
+                        return True, f"HTTP {code}"
+                    return False, f"HTTP {code}"
+            except urllib.error.HTTPError as exc:
+                # Some servers reject HEAD with 403/405/501 but succeed on GET
+                if method == "HEAD" and exc.code in (403, 405, 501):
+                    continue
+                if exc.code >= 500 and attempt == 0:
+                    last_err = f"HTTP {exc.code}"
+                    break
+                return False, f"HTTP {exc.code}"
+            except Exception as exc:
+                last_err = str(exc)
+                if method == "HEAD":
+                    continue
+        if attempt == 0:
+            time.sleep(1.0)
+    return False, last_err
 
 
 def check_github_account_age(handle: str, min_days: int) -> tuple[bool, str]:
@@ -201,6 +217,8 @@ def validate_scorecard_file(
         errors.append(f"Invalid programme '{data['programme']}'")
     if not isinstance(data["snapshot_date"], str) or not DATE_RE.match(data["snapshot_date"]):
         errors.append("snapshot_date must be YYYY-MM-DD")
+    if not isinstance(data["submitted_at"], str) or not ISO_TS_RE.match(data["submitted_at"]):
+        errors.append("submitted_at must be an ISO-8601 UTC timestamp (e.g. 2026-12-29T16:15:00Z)")
 
     # Verify folder placement: data/cases/<grant_id>/audits/<file>.json
     expected_audits_dir = (CASES_DIR / grant_id / "audits").resolve()
@@ -217,7 +235,10 @@ def validate_scorecard_file(
     case_data = json.loads(case_path.read_text(encoding="utf-8"))
 
     # 2. Contributor validation + anti-spam
-    contributor = data.get("contributor", {})
+    contributor = data.get("contributor")
+    if not isinstance(contributor, dict):
+        errors.append("contributor must be a JSON object")
+        contributor = {}
     handle = contributor.get("github_handle", "")
     if not isinstance(handle, str) or not HANDLE_RE.match(handle):
         errors.append(f"Invalid contributor.github_handle: '{handle}'")
@@ -251,7 +272,10 @@ def validate_scorecard_file(
             errors.append(msg_age)
 
     # 3. AI metadata validation
-    ai = data.get("ai", {})
+    ai = data.get("ai")
+    if not isinstance(ai, dict):
+        errors.append("ai must be a JSON object")
+        ai = {}
     if ai.get("brand") not in VALID_AI_BRANDS:
         errors.append(f"Invalid ai.brand '{ai.get('brand')}' (must be one of {sorted(VALID_AI_BRANDS)})")
     model = ai.get("model", "")
@@ -261,18 +285,32 @@ def validate_scorecard_file(
         errors.append("ai.prompt_version is required")
 
     # 4. Deterministic Math Re-Verification against official EU case.json
-    mc = data.get("math_check", {})
+    mc = data.get("math_check")
+    if not isinstance(mc, dict):
+        errors.append("math_check must be a JSON object")
+        mc = {}
     verdict = mc.get("verdict")
     if verdict not in VALID_MATH_VERDICTS:
         errors.append(f"Invalid math_check.verdict '{verdict}'")
 
+    def parse_finite_number(val: Any) -> float:
+        if isinstance(val, bool) or not isinstance(val, (int, float)):
+            raise ValueError("not a numeric value")
+        f = float(val)
+        if not math.isfinite(f):
+            raise ValueError("non-finite number")
+        return f
+
     try:
-        reported_ceiling = float(mc["eu_grant_ceiling_eur"])
-        reported_sum = float(mc["sum_partner_allocations_eur"])
-        reported_gap = float(mc["allocation_gap_eur"])
-        reported_count = int(mc["partner_row_count"])
+        reported_ceiling = parse_finite_number(mc["eu_grant_ceiling_eur"])
+        reported_sum = parse_finite_number(mc["sum_partner_allocations_eur"])
+        reported_gap = parse_finite_number(mc["allocation_gap_eur"])
+        raw_count = mc["partner_row_count"]
+        if isinstance(raw_count, bool) or not isinstance(raw_count, int) or raw_count < 0:
+            raise ValueError("partner_row_count must be a non-negative integer")
+        reported_count = raw_count
     except (KeyError, TypeError, ValueError):
-        errors.append("math_check numeric fields (eu_grant_ceiling_eur, sum_partner_allocations_eur, allocation_gap_eur, partner_row_count) must be valid numbers")
+        errors.append("math_check numeric fields (eu_grant_ceiling_eur, sum_partner_allocations_eur, allocation_gap_eur, partner_row_count) must be valid finite numbers")
         reported_ceiling = reported_sum = reported_gap = 0.0
         reported_count = -1
 
@@ -304,7 +342,10 @@ def validate_scorecard_file(
                 )
 
     # 5. Assessment completeness, logical consistency & legal-safety filter
-    assessment = data.get("assessment", {})
+    assessment = data.get("assessment")
+    if not isinstance(assessment, dict):
+        errors.append("assessment must be a JSON object")
+        assessment = {}
     status = assessment.get("status")
     category = assessment.get("category")
     confidence = assessment.get("confidence")
@@ -322,6 +363,13 @@ def validate_scorecard_file(
         errors.append(f"Inconsistent assessment: category '{category}' cannot have status 'unexplained_anomaly'")
     if status == "explained" and category in ANOMALY_ONLY_CATEGORIES:
         errors.append(f"Inconsistent assessment: category '{category}' cannot have status 'explained'")
+    if category == "clean_match" and verdict == "reproduced":
+        official_gap = abs(case_data["financials"]["allocation_gap_eur"])
+        if official_gap >= 100.0 or case_data.get("status") == "TERMINATED":
+            errors.append(
+                f"Inconsistent category 'clean_match': official CORDIS record has an allocation gap of €{official_gap:,.2f} "
+                f"and status '{case_data.get('status')}'."
+            )
 
     if not isinstance(summary, str) or not (80 <= len(summary.strip()) <= 3500):
         errors.append("assessment.summary must be 80–3,500 characters")
@@ -373,13 +421,15 @@ def validate_scorecard_file(
             if not isinstance(src, dict):
                 errors.append(f"sources[{idx}] must be an object")
                 continue
-            url = (src.get("url") or "").strip()
-            title = (src.get("title") or "").strip()
+            raw_url = src.get("url")
+            raw_title = src.get("title")
+            url = raw_url.strip() if isinstance(raw_url, str) else ""
+            title = raw_title.strip() if isinstance(raw_title, str) else ""
             stype = src.get("source_type")
             accessed = src.get("accessed_date", "")
 
-            if not url.startswith("https://"):
-                errors.append(f"sources[{idx}].url must start with https:// (got '{url}')")
+            if not url.startswith("https://") or any(ch.isspace() for ch in url):
+                errors.append(f"sources[{idx}].url must be a valid https:// URL without spaces (got '{url}')")
             if url in seen_urls:
                 errors.append(f"Duplicate URL in sources: '{url}'")
             seen_urls.add(url)

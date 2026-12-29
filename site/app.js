@@ -51,6 +51,11 @@
       .replace(/"/g, "&quot;");
   }
 
+  function safeHref(url) {
+    const s = String(url ?? "").trim();
+    return /^https?:\/\//i.test(s) ? escapeHtml(s) : "#";
+  }
+
   function badgeClass(light) {
     if (light === "red") return "badge badge-red";
     if (light === "yellow") return "badge badge-yellow";
@@ -369,7 +374,7 @@
           ? `<div class="info-box alert-yellow">
                <strong>Disputed — New Official Evidence Found!</strong>
                <p>${escapeHtml(cons.reason)}</p>
-               <ul>${cons.new_evidence_urls.map((u) => `<li><a href="${escapeHtml(u)}" target="_blank" rel="noopener">${escapeHtml(u)}</a></li>`).join("")}</ul>
+               <ul>${cons.new_evidence_urls.map((u) => `<li><a href="${safeHref(u)}" target="_blank" rel="noopener">${escapeHtml(u)}</a></li>`).join("")}</ul>
              </div>`
           : "";
 
@@ -397,7 +402,7 @@
                 (r) => `<div class="info-box alert-reply">
                   <strong>Official Right of Reply — ${escapeHtml(r.organisation)}</strong>
                   <p>${escapeHtml(r.explanation)}</p>
-                  ${r.official_url ? `<a href="${escapeHtml(r.official_url)}" target="_blank" rel="noopener">Official supporting link ↗</a>` : ""}
+                  ${r.official_url ? `<a href="${safeHref(r.official_url)}" target="_blank" rel="noopener">Official supporting link ↗</a>` : ""}
                 </div>`
               )
               .join("")
@@ -482,7 +487,7 @@
                   <ul class="audit-sources">
                     ${(a.sources || [])
                       .map(
-                        (s) => `<li><a href="${escapeHtml(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.title)}</a> <span class="muted">(${escapeHtml(s.source_type)}, ${escapeHtml(s.accessed_date)})</span></li>`
+                        (s) => `<li><a href="${safeHref(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.title)}</a> <span class="muted">(${escapeHtml(s.source_type)}, ${escapeHtml(s.accessed_date)})</span></li>`
                       )
                       .join("")}
                   </ul>
@@ -732,7 +737,7 @@
     // In-browser single or batch Scorecard checker + 1-Click GitHub Issue submit
     let lastValidatedJson = "";
     let lastValidatedTitle = "";
-    const BLOCKED_RE = /\b(fraud|fraudulent|scam|scammer|embezzle|embezzled|embezzlement|stolen|steal|stealing|theft|thief|thieves|corrupt|corruption|criminal|criminals|bribe|bribery|kickback|kickbacks|money\s+laundering|laundered|crook|crooks|racket|illegal\s+scheme)\b/i;
+    const BLOCKED_RE = /\b(fraud|fraudulent|fraudster|fraudsters|defraud|defrauded|defrauding|scam|scams|scammer|scammers|scammed|scamming|embezzle|embezzled|embezzling|embezzlement|misappropriate|misappropriated|misappropriating|misappropriation|stolen|steal|steals|stealing|theft|thief|thieves|corrupt|corrupted|corrupting|corruption|criminal|criminals|bribe|bribes|bribed|bribery|kickback|kickbacks|kick-back|kick-backs|money[\s-]+laundering|laundered|crook|crooks|crooked|racket|illegal\s+scheme)\b/i;
 
     function parsePastedScorecards(raw) {
       let text = (raw || "").trim();
@@ -782,19 +787,21 @@
         const VALID_CONF = new Set(["low", "medium", "high"]);
         const VALID_SRC_TYPES = new Set(["official_eu", "official_external_record", "news_or_third_party"]);
         const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+        const ISO_TS_RE = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$/;
         const errors = [];
         const grantIds = [];
         const seenGrantsInBatch = new Set();
 
         cards.forEach((sc, idx) => {
           const label = `Scorecard #${idx + 1} (${sc?.grant_id || "missing grant_id"})`;
-          if (!sc || typeof sc !== "object") {
+          if (!sc || typeof sc !== "object" || Array.isArray(sc)) {
             errors.push(`${label}: Must be a JSON object.`);
             return;
           }
           if (sc.schema_version !== "1.0") errors.push(`${label}: schema_version must be "1.0".`);
           if (!VALID_PROGRAMMES.has(sc.programme)) errors.push(`${label}: Invalid programme "${sc.programme}".`);
           if (!DATE_RE.test(String(sc.snapshot_date || ""))) errors.push(`${label}: snapshot_date must be YYYY-MM-DD.`);
+          if (!ISO_TS_RE.test(String(sc.submitted_at || ""))) errors.push(`${label}: submitted_at must be an ISO-8601 timestamp (e.g. 2026-12-29T16:15:00Z).`);
           const official = byId.get(String(sc?.grant_id || "").trim());
           if (!official) {
             errors.push(`${label}: Grant ID not found in pilot dataset.`);
@@ -806,21 +813,22 @@
           seenGrantsInBatch.add(official.grant_id);
           grantIds.push(official.grant_id);
 
-          const ai = sc.ai || {};
+          const ai = sc.ai && typeof sc.ai === "object" ? sc.ai : {};
           if (!VALID_BRANDS.has(ai.brand)) errors.push(`${label}: Invalid ai.brand "${ai.brand}".`);
           if (typeof ai.model !== "string" || ai.model.trim().length < 2 || ai.model.trim().length > 80) {
             errors.push(`${label}: ai.model must be 2–80 characters.`);
           }
           if (!ai.prompt_version) errors.push(`${label}: ai.prompt_version is required.`);
 
-          const mc = sc.math_check || {};
+          const mc = sc.math_check && typeof sc.math_check === "object" ? sc.math_check : {};
           if (!VALID_VERDICTS.has(mc.verdict)) errors.push(`${label}: Invalid math_check.verdict "${mc.verdict}".`);
-          const cNum = Number(mc.eu_grant_ceiling_eur);
-          const sNum = Number(mc.sum_partner_allocations_eur);
-          const gNum = Number(mc.allocation_gap_eur);
-          const pCount = Number(mc.partner_row_count);
-          if ([cNum, sNum, gNum, pCount].some((n) => Number.isNaN(n))) {
-            errors.push(`${label}: math_check numbers must be valid numbers.`);
+          const isFiniteNum = (v) => typeof v === "number" && Number.isFinite(v);
+          const cNum = mc.eu_grant_ceiling_eur;
+          const sNum = mc.sum_partner_allocations_eur;
+          const gNum = mc.allocation_gap_eur;
+          const pCount = mc.partner_row_count;
+          if (!isFiniteNum(cNum) || !isFiniteNum(sNum) || !isFiniteNum(gNum) || !Number.isInteger(pCount) || pCount < 0) {
+            errors.push(`${label}: math_check numbers must be valid finite numbers (and integer partner_row_count).`);
           } else {
             if (Math.abs((cNum - sNum) - gNum) > 0.05) {
               errors.push(`${label}: Internal math error (ceiling - partner sum != gap).`);
@@ -837,7 +845,7 @@
             }
           }
 
-          const asmt = sc.assessment || {};
+          const asmt = sc.assessment && typeof sc.assessment === "object" ? sc.assessment : {};
           if (!VALID_STATUSES.has(asmt.status)) errors.push(`${label}: Invalid assessment.status "${asmt.status}".`);
           if (!VALID_CATS.has(asmt.category)) errors.push(`${label}: Invalid assessment.category "${asmt.category}".`);
           if (!VALID_CONF.has(asmt.confidence)) errors.push(`${label}: Invalid assessment.confidence "${asmt.confidence}".`);
@@ -847,25 +855,30 @@
           if (asmt.status === "explained" && ANOMALY_ONLY.has(asmt.category)) {
             errors.push(`${label}: Category "${asmt.category}" cannot pair with status "explained".`);
           }
-          const sumLen = String(asmt.summary || "").trim().length;
-          const limLen = String(asmt.limitations || "").trim().length;
+          if (asmt.category === "clean_match" && mc.verdict === "reproduced") {
+            if (Math.abs(official.allocation_gap_eur) >= 100 || official.status === "TERMINATED") {
+              errors.push(`${label}: Category "clean_match" cannot be used on a grant with an allocation gap or TERMINATED status.`);
+            }
+          }
+          const sumLen = typeof asmt.summary === "string" ? asmt.summary.trim().length : 0;
+          const limLen = typeof asmt.limitations === "string" ? asmt.limitations.trim().length : 0;
           if (sumLen < 80 || sumLen > 3500) errors.push(`${label}: assessment.summary must be 80–3,500 characters (got ${sumLen}).`);
           if (limLen < 20 || limLen > 1000) errors.push(`${label}: assessment.limitations must be 20–1,000 characters (got ${limLen}).`);
 
-          const pe = sc.plain_english || {};
-          const wLen = String(pe.what_is_this || "").trim().length;
-          const iLen = String(pe.whats_the_issue || "").trim().length;
-          const yLen = String(pe.why_might_that_happen || "").trim().length;
+          const pe = sc.plain_english && typeof sc.plain_english === "object" ? sc.plain_english : {};
+          const wLen = typeof pe.what_is_this === "string" ? pe.what_is_this.trim().length : 0;
+          const iLen = typeof pe.whats_the_issue === "string" ? pe.whats_the_issue.trim().length : 0;
+          const yLen = typeof pe.why_might_that_happen === "string" ? pe.why_might_that_happen.trim().length : 0;
           if (wLen < 20 || wLen > 260) errors.push(`${label}: plain_english.what_is_this must be 20–260 chars.`);
           if (iLen < 20 || iLen > 260) errors.push(`${label}: plain_english.whats_the_issue must be 20–260 chars.`);
           if (yLen < 20 || yLen > 320) errors.push(`${label}: plain_english.why_might_that_happen must be 20–320 chars.`);
 
           const texts = [
-            asmt.summary || "",
-            asmt.limitations || "",
-            pe.what_is_this || "",
-            pe.whats_the_issue || "",
-            pe.why_might_that_happen || "",
+            typeof asmt.summary === "string" ? asmt.summary : "",
+            typeof asmt.limitations === "string" ? asmt.limitations : "",
+            typeof pe.what_is_this === "string" ? pe.what_is_this : "",
+            typeof pe.whats_the_issue === "string" ? pe.whats_the_issue : "",
+            typeof pe.why_might_that_happen === "string" ? pe.why_might_that_happen : "",
           ];
           const badWord = texts.map((t) => t.match(BLOCKED_RE)).find(Boolean);
           if (badWord) {
@@ -879,15 +892,19 @@
             let hasEu = false;
             const seenUrls = new Set();
             srcs.forEach((s, si) => {
-              const u = String(s?.url || "").trim();
-              if (!u.startsWith("https://")) errors.push(`${label}: sources[${si}].url must start with https://.`);
+              if (!s || typeof s !== "object") {
+                errors.push(`${label}: sources[${si}] must be an object.`);
+                return;
+              }
+              const u = typeof s.url === "string" ? s.url.trim() : "";
+              if (!u.startsWith("https://") || /\s/.test(u)) errors.push(`${label}: sources[${si}].url must be a valid https:// URL without spaces.`);
               if (seenUrls.has(u)) errors.push(`${label}: Duplicate URL "${u}".`);
               seenUrls.add(u);
-              if (!VALID_SRC_TYPES.has(s?.source_type)) errors.push(`${label}: Invalid sources[${si}].source_type.`);
-              if (!DATE_RE.test(String(s?.accessed_date || ""))) errors.push(`${label}: sources[${si}].accessed_date must be YYYY-MM-DD.`);
+              if (!VALID_SRC_TYPES.has(s.source_type)) errors.push(`${label}: Invalid sources[${si}].source_type.`);
+              if (!DATE_RE.test(String(s.accessed_date || ""))) errors.push(`${label}: sources[${si}].accessed_date must be YYYY-MM-DD.`);
               try {
                 const host = new URL(u).hostname.toLowerCase();
-                if (s?.source_type === "official_eu") {
+                if (s.source_type === "official_eu") {
                   if (host === "europa.eu" || host.endsWith(".europa.eu")) hasEu = true;
                   else errors.push(`${label}: sources[${si}] marked official_eu must be on europa.eu.`);
                 }
