@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101208926",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T23:15:23Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 247553.28,
+    "sum_partner_allocations_eur": 247553.28,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101208926 (RIETOM — Development of Rietveld tomography to measure Local Anisotropic Strain and its Application to Bone Nanostructures, coordinated by AARHUS UNIVERSITET, scheduled 2026-01-01 to 2027-12-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€247,553.28) and the sum of allocations across all 2 listed partner row(s) (€247,553.28, gap €0.00). Although listed as SIGNED in the open-data snapshot, live CORDIS verification reveals the project was officially terminated on 31 December 2026 with no public explanation disclosed. Crucially, €247,553.28 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "Live CORDIS confirms termination on 31 December 2026 for grant 101208926 (newer than the open-data snapshot), but does not publish the formal legal termination notice, underlying cause, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying development of Rietveld tomography to measure Local Anisotropic Strain and its Application to Bone Nanostructures.",
+    "whats_the_issue": "All 2 partner allocations match the €247,553 EU ceiling to the cent, but live EU records show the grant was terminated on 31 December 2026.",
+    "why_might_that_happen": "Live EU records show an early termination not yet reflected in the static snapshot, without publishing the reason the grant stopped or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101208926/en",
+      "title": "CORDIS Official Project Fact Sheet — RIETOM (101208926)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
