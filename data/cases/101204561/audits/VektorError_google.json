@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101204561",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:10:04Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 217965.12,
+    "sum_partner_allocations_eur": 217965.12,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101204561 (XENIA — eXploring futurE humaN thermal bIoclimate pAthways, coordinated by ALBERT-LUDWIGS-UNIVERSITAET FREIBURG, scheduled 2025-09-01 to 2027-08-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€217,965.12) and the sum of allocations across all 1 listed partner row(s) (€217,965.12, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 16 June 2025. No CORDIS Periodic Report or public termination notice is published explaining why the grant ended early. Crucially, €217,965.12 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 16 June 2025 for grant 101204561 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying eXploring futurE humaN thermal bIoclimate pAthways.",
+    "whats_the_issue": "The sole beneficiary matches the €217,965 EU ceiling to the cent, but the grant was officially terminated early on 16 June 2025.",
+    "why_might_that_happen": "Official EU records confirm the early termination date, but no public report or legal notice states why the grant stopped or how much of the maximum ceiling was actually spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101204561/en",
+      "title": "CORDIS Official Project Fact Sheet — XENIA (101204561)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
