@@ -1,0 +1,113 @@
+{
+  "grant_id": "101204560",
+  "consensus": {
+    "grant_id": "101204560",
+    "updated_utc": "2026-12-29T21:44:29.229654Z",
+    "traffic_light": "blue",
+    "consensus_level": "in_progress",
+    "label": "In Progress (1 AI check)",
+    "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+    "leading_status": "explained",
+    "top_category": "other_documented_factor",
+    "total_audits": 1,
+    "unique_contributors": 1,
+    "unique_ai_brands": 1,
+    "ai_brands_used": [
+      "google"
+    ],
+    "status_breakdown": {
+      "explained": {
+        "count": 1,
+        "unique_contributors": 1,
+        "unique_ai_brands": 1
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0,
+    "auto_plain_english": {
+      "source": "auto_from_eu_data",
+      "topic": "Science & Society",
+      "what_is_this": "The Cost of Stigma: Tackling and Responding to Discrimination Against Students in the Sex Industry within Spanish and Italian Universities",
+      "who_got_the_money": "Up to €281k promised across 3 organisation(s) in 3 country/countries, led by UNIVERSITAT ROVIRA I VIRGILI (Spain).",
+      "whats_the_issue": "Listed partner amounts (€456k) are €176k higher than the recorded EU ceiling (€281k).",
+      "why_might_that_happen": "Usually happens when an official budget update has updated one EU table before the other. Waiting for AI verification."
+    },
+    "ai_plain_english": {
+      "source": "ai_scorecard",
+      "contributor": "VektorError",
+      "ai_brand": "google",
+      "ai_model": "Gemini Pro",
+      "status": "explained",
+      "what_is_this": "A social-science fellowship examining how Spanish and Italian universities can better prevent stigma and protect the rights of students working in the sex industry.",
+      "whats_the_issue": "Adding all three partner rows totals €456,069—which is €175,556 (62.6%) higher than the €280,513 maximum EU grant ceiling.",
+      "why_might_that_happen": "The Spanish host university is already listed with 100% of the €280,513 budget, while the overseas partner university in Mexico also shows its outgoing-phase share (€175,556) separately—double-counting that part when summed."
+    },
+    "disputed_plain_english": null
+  },
+  "audits": [
+    {
+      "schema_version": "1.0",
+      "grant_id": "101204560",
+      "programme": "HORIZON",
+      "snapshot_date": "2026-12-29",
+      "submitted_at": "2026-12-29T21:44:55Z",
+      "contributor": {
+        "github_handle": "VektorError",
+        "submission_method": "manual_pr"
+      },
+      "ai": {
+        "brand": "google",
+        "model": "Gemini Pro",
+        "prompt_version": "1.0"
+      },
+      "math_check": {
+        "eu_grant_ceiling_eur": 280513.2,
+        "sum_partner_allocations_eur": 456069.12,
+        "allocation_gap_eur": -175555.92,
+        "partner_row_count": 3,
+        "verdict": "reproduced"
+      },
+      "assessment": {
+        "status": "explained",
+        "category": "other_documented_factor",
+        "confidence": "high",
+        "summary": "Official EU CORDIS records for Marie Skłodowska-Curie Global Postdoctoral Fellowship 101204560 (COSTI, 2025-09-01 to 2028-08-31, 36 months) report a maximum EU grant ceiling of €280,513.20, while summing all 3 partner rows yields €456,069.12—an exact negative gap of -€175,555.92 (-62.58%). Partner-level verification completely accounts for this: European coordinator Universitat Rovira i Virgili (Spain) is already listed with 100.00% of the EU ceiling (€280,513.20), while the Global Fellowship's outgoing-phase Associated Partner—Universidad Nacional Autónoma de México (UNAM)—also carries €175,555.92 in net_ec_contribution_eur (and Stichting Mama Cash carries €0.00). Summing all rows in the flat CORDIS export double-counts the outgoing host's sub-budget on top of the European coordinator's full grant ceiling rather than reflecting extra EU funds. Ceilings are maximum commitments, not audited cash paid.",
+        "limitations": "CORDIS CSV exports display MSCA Global Fellowship outgoing-host budgets alongside the coordinator's 100% ceiling without a deduplication flag; actual disbursements occur across 2025–2028."
+      },
+      "plain_english": {
+        "what_is_this": "A social-science fellowship examining how Spanish and Italian universities can better prevent stigma and protect the rights of students working in the sex industry.",
+        "whats_the_issue": "Adding all three partner rows totals €456,069—which is €175,556 (62.6%) higher than the €280,513 maximum EU grant ceiling.",
+        "why_might_that_happen": "The Spanish host university is already listed with 100% of the €280,513 budget, while the overseas partner university in Mexico also shows its outgoing-phase share (€175,556) separately—double-counting that part when summed."
+      },
+      "sources": [
+        {
+          "url": "https://cordis.europa.eu/project/id/101204560/en",
+          "title": "CORDIS Official Project Fact Sheet — COSTI (101204560)",
+          "source_type": "official_eu",
+          "accessed_date": "2026-12-29"
+        },
+        {
+          "url": "https://cordis.europa.eu/project/id/101204560/results/en",
+          "title": "CORDIS Official Project Results — COSTI (101204560)",
+          "source_type": "official_eu",
+          "accessed_date": "2026-12-29"
+        }
+      ]
+    }
+  ],
+  "replies": [],
+  "source_incidents": []
+}

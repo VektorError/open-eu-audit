@@ -1,0 +1,113 @@
+{
+  "grant_id": "101207180",
+  "consensus": {
+    "grant_id": "101207180",
+    "updated_utc": "2026-12-29T21:44:29.212349Z",
+    "traffic_light": "blue",
+    "consensus_level": "in_progress",
+    "label": "In Progress (1 AI check)",
+    "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+    "leading_status": "explained",
+    "top_category": "other_documented_factor",
+    "total_audits": 1,
+    "unique_contributors": 1,
+    "unique_ai_brands": 1,
+    "ai_brands_used": [
+      "google"
+    ],
+    "status_breakdown": {
+      "explained": {
+        "count": 1,
+        "unique_contributors": 1,
+        "unique_ai_brands": 1
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0,
+    "auto_plain_english": {
+      "source": "auto_from_eu_data",
+      "topic": "Science & Society",
+      "what_is_this": "Chiral covalent organic frameworks for spin-selective processes",
+      "who_got_the_money": "Up to €401k promised across 3 organisation(s) in 3 country/countries, led by MAX-PLANCK-GESELLSCHAFT ZUR FORDERUNG DER WISSENSCHAFTEN EV (Germany).",
+      "whats_the_issue": "Listed partner amounts (€701k) are €300k higher than the recorded EU ceiling (€401k).",
+      "why_might_that_happen": "Usually happens when an official budget update has updated one EU table before the other. Waiting for AI verification."
+    },
+    "ai_plain_english": {
+      "source": "ai_scorecard",
+      "contributor": "VektorError",
+      "ai_brand": "google",
+      "ai_model": "Gemini Pro",
+      "status": "explained",
+      "what_is_this": "Chemistry research designing twisted porous organic materials that filter electrons by spin direction for cleaner chemical reactions and quantum electronics.",
+      "whats_the_issue": "Adding all three listed partner rows totals €701,401—which is €300,169 (74.8%) above the €401,232 maximum EU grant ceiling.",
+      "why_might_that_happen": "The Max Planck Society already holds 100% of the €401,232 ceiling, while Northwestern University's overseas-phase share (€300,169) is also printed separately—causing a simple double-count when rows are summed."
+    },
+    "disputed_plain_english": null
+  },
+  "audits": [
+    {
+      "schema_version": "1.0",
+      "grant_id": "101207180",
+      "programme": "HORIZON",
+      "snapshot_date": "2026-12-29",
+      "submitted_at": "2026-12-29T21:44:55Z",
+      "contributor": {
+        "github_handle": "VektorError",
+        "submission_method": "manual_pr"
+      },
+      "ai": {
+        "brand": "google",
+        "model": "Gemini Pro",
+        "prompt_version": "1.0"
+      },
+      "math_check": {
+        "eu_grant_ceiling_eur": 401232.0,
+        "sum_partner_allocations_eur": 701401.44,
+        "allocation_gap_eur": -300169.44,
+        "partner_row_count": 3,
+        "verdict": "reproduced"
+      },
+      "assessment": {
+        "status": "explained",
+        "category": "other_documented_factor",
+        "confidence": "high",
+        "summary": "Official EU CORDIS records for Marie Skłodowska-Curie Global Postdoctoral Fellowship 101207180 (SPIN-COF, 2025-05-01 to 2028-04-30, 36 months) list a maximum EU grant ceiling of €401,232.00, whereas summing all 3 partner rows yields €701,401.44—an exact negative gap of -€300,169.44 (-74.81%). Direct inspection of the partner table explains this exact figure: coordinator Max-Planck-Gesellschaft (Germany) is already listed with 100.00% of the EU grant ceiling (€401,232.00), while outgoing-phase Associated Partner Northwestern University Corporation (US) also displays €300,169.44 (and Università degli Studi di Firenze displays €0.00). Summing all rows in the flat CORDIS export therefore double-counts Northwestern University's 24-month outgoing-phase sub-allocation on top of Max-Planck-Gesellschaft's full ceiling rather than indicating over-budget spending. Ceilings are maximum authorizations, not verified cash spent.",
+        "limitations": "CORDIS CSV exports show MSCA Global Fellowship outgoing-host sub-allocations alongside the coordinator's 100% ceiling without deduplication; actual cash disbursements span 2025–2028."
+      },
+      "plain_english": {
+        "what_is_this": "Chemistry research designing twisted porous organic materials that filter electrons by spin direction for cleaner chemical reactions and quantum electronics.",
+        "whats_the_issue": "Adding all three listed partner rows totals €701,401—which is €300,169 (74.8%) above the €401,232 maximum EU grant ceiling.",
+        "why_might_that_happen": "The Max Planck Society already holds 100% of the €401,232 ceiling, while Northwestern University's overseas-phase share (€300,169) is also printed separately—causing a simple double-count when rows are summed."
+      },
+      "sources": [
+        {
+          "url": "https://cordis.europa.eu/project/id/101207180/en",
+          "title": "CORDIS Official Project Fact Sheet — SPIN-COF (101207180)",
+          "source_type": "official_eu",
+          "accessed_date": "2026-12-29"
+        },
+        {
+          "url": "https://cordis.europa.eu/project/id/101207180/results/en",
+          "title": "CORDIS Official Project Results — SPIN-COF (101207180)",
+          "source_type": "official_eu",
+          "accessed_date": "2026-12-29"
+        }
+      ]
+    }
+  ],
+  "replies": [],
+  "source_incidents": []
+}

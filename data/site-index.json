@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T21:36:32.816286Z",
+  "generated_utc": "2026-12-29T21:44:29.493984Z",
   "note": "Priority queue of top 500 grants out of all 24,628 Horizon Europe grants. Full index lives in site/data/site-index.json; look up any grant via `python scripts/get_case.py <grant-id>`.",
   "snapshot": {
     "source_name": "European Commission CORDIS — Horizon Europe Open Data",
@@ -18,8 +18,8 @@
   },
   "summary": {
     "total_cases": 24628,
-    "total_audits": 25,
-    "cases_with_audits": 25,
+    "total_audits": 35,
+    "cases_with_audits": 35,
     "auto_flagged_cases": 1123,
     "allocation_gap_cases": 40,
     "terminated_cases": 1084,
@@ -27,12 +27,12 @@
     "red": 0,
     "yellow": 0,
     "green": 0,
-    "blue": 25,
-    "gray": 24603,
+    "blue": 35,
+    "gray": 24593,
     "strong_consensus": 0,
     "early_agreement": 0,
     "disputed_new_evidence": 0,
-    "in_progress": 25,
+    "in_progress": 35,
     "total_ceiling_eur": 66208531090.37,
     "total_partner_sum_eur": 66207920948.01,
     "total_unassigned_gap_eur": 4290318.74,
@@ -679,6 +679,111 @@
       "plain_english_why": "The sixth partner is a Swiss fuel-cell company listed at €0 EU funding because Swiss participants receive national funding instead. Public records do not publish the detailed budget amendment needed to confirm if that explains the entire gap."
     },
     {
+      "grant_id": "101279399",
+      "acronym": "MultiOrder",
+      "title": "International Law and Ordering Infrastructures in a Multipolar World",
+      "topic": "Science & Society",
+      "status": "SIGNED",
+      "coordinator_name": "THE UNIVERSITY OF EDINBURGH",
+      "coordinator_id": "999974941",
+      "coordinator_country": "UK",
+      "countries": [
+        "CN",
+        "IN",
+        "UK",
+        "US"
+      ],
+      "eu_grant_ceiling_eur": 430343.4,
+      "sum_partner_allocations_eur": 730512.84,
+      "allocation_gap_eur": -300169.44,
+      "allocation_gap_pct": -69.75,
+      "partner_row_count": 4,
+      "zero_eu_associated_partners": 2,
+      "auto_flags": [
+        "allocation_gap"
+      ],
+      "traffic_light": "blue",
+      "consensus_level": "in_progress",
+      "consensus_label": "In Progress (1 AI check)",
+      "total_audits": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1,
+      "top_category": "other_documented_factor",
+      "has_ai_plain_english": true,
+      "plain_english_what": "A legal research fellowship studying how international law and global institutions are changing as power shifts toward a more multipolar world.",
+      "plain_english_summary": "Adding all four listed partner rows totals €730,513—which is €300,169 (69.8%) above the €430,343 maximum EU grant ceiling.",
+      "plain_english_why": "The University of Edinburgh already carries 100% of the €430,343 ceiling, while New York University's overseas-phase share (€300,169) is also printed on its own row—creating a double-count when all rows are added."
+    },
+    {
+      "grant_id": "101207018",
+      "acronym": "PallaVen",
+      "title": "The Palladates Venture",
+      "topic": "Science & Society",
+      "status": "SIGNED",
+      "coordinator_name": "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS",
+      "coordinator_id": "999991722",
+      "coordinator_country": "ES",
+      "countries": [
+        "ES",
+        "US"
+      ],
+      "eu_grant_ceiling_eur": 420966.72,
+      "sum_partner_allocations_eur": 721136.16,
+      "allocation_gap_eur": -300169.44,
+      "allocation_gap_pct": -71.3,
+      "partner_row_count": 2,
+      "zero_eu_associated_partners": 0,
+      "auto_flags": [
+        "allocation_gap"
+      ],
+      "traffic_light": "blue",
+      "consensus_level": "in_progress",
+      "consensus_label": "In Progress (1 AI check)",
+      "total_audits": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1,
+      "top_category": "other_documented_factor",
+      "has_ai_plain_english": true,
+      "plain_english_what": "Materials-physics research exploring new palladium-based compounds to discover next-generation high-temperature superconductors.",
+      "plain_english_summary": "Adding both listed partner rows totals €721,136—which is €300,169 (71.3%) above the €420,967 maximum EU grant ceiling.",
+      "plain_english_why": "Spain's national research council already carries 100% of the €420,967 budget, and the public table also prints the University of Texas's overseas-phase share (€300,169) separately—double-counting that portion when summed."
+    },
+    {
+      "grant_id": "101207180",
+      "acronym": "SPIN-COF",
+      "title": "Chiral covalent organic frameworks for spin-selective processes",
+      "topic": "Science & Society",
+      "status": "SIGNED",
+      "coordinator_name": "MAX-PLANCK-GESELLSCHAFT ZUR FORDERUNG DER WISSENSCHAFTEN EV",
+      "coordinator_id": "999990267",
+      "coordinator_country": "DE",
+      "countries": [
+        "DE",
+        "IT",
+        "US"
+      ],
+      "eu_grant_ceiling_eur": 401232.0,
+      "sum_partner_allocations_eur": 701401.44,
+      "allocation_gap_eur": -300169.44,
+      "allocation_gap_pct": -74.81,
+      "partner_row_count": 3,
+      "zero_eu_associated_partners": 1,
+      "auto_flags": [
+        "allocation_gap"
+      ],
+      "traffic_light": "blue",
+      "consensus_level": "in_progress",
+      "consensus_label": "In Progress (1 AI check)",
+      "total_audits": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1,
+      "top_category": "other_documented_factor",
+      "has_ai_plain_english": true,
+      "plain_english_what": "Chemistry research designing twisted porous organic materials that filter electrons by spin direction for cleaner chemical reactions and quantum electronics.",
+      "plain_english_summary": "Adding all three listed partner rows totals €701,401—which is €300,169 (74.8%) above the €401,232 maximum EU grant ceiling.",
+      "plain_english_why": "The Max Planck Society already holds 100% of the €401,232 ceiling, while Northwestern University's overseas-phase share (€300,169) is also printed separately—causing a simple double-count when rows are summed."
+    },
+    {
       "grant_id": "101041570",
       "acronym": "DaVinci-Switches",
       "title": "Designing Allosteric Protein Switches by In Vivo Directed Evolution and Computational Inference",
@@ -743,6 +848,41 @@
       "plain_english_what": "Biology research studying how bacteria defend themselves against viruses to uncover new biological ideas for future human antiviral medicines.",
       "plain_english_summary": "The EU grant ceiling is €1.50 million, while the single listed host (Institut Pasteur) is shown with €1.25 million—leaving €245,288 unassigned.",
       "plain_english_why": "The lead scientist started the project at another French research institution and later moved her lab to Institut Pasteur, transferring the remaining grant budget while the earlier host's row is omitted."
+    },
+    {
+      "grant_id": "101198735",
+      "acronym": "SCITIZEN",
+      "title": "Science with citizens",
+      "topic": "Science & Society",
+      "status": "SIGNED",
+      "coordinator_name": "UNIVERSITAT DE VALENCIA",
+      "coordinator_id": "999953019",
+      "coordinator_country": "ES",
+      "countries": [
+        "AU",
+        "ES",
+        "US"
+      ],
+      "eu_grant_ceiling_eur": 333129.36,
+      "sum_partner_allocations_eur": 561301.44,
+      "allocation_gap_eur": -228172.08,
+      "allocation_gap_pct": -68.49,
+      "partner_row_count": 3,
+      "zero_eu_associated_partners": 1,
+      "auto_flags": [
+        "allocation_gap"
+      ],
+      "traffic_light": "blue",
+      "consensus_level": "in_progress",
+      "consensus_label": "In Progress (1 AI check)",
+      "total_audits": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1,
+      "top_category": "other_documented_factor",
+      "has_ai_plain_english": true,
+      "plain_english_what": "A science-policy fellowship studying how citizen-science projects engage the public in research and turn community knowledge into better policy.",
+      "plain_english_summary": "Adding all three listed partner rows totals €561,301—which is €228,172 (68.5%) higher than the €333,129 maximum EU grant ceiling.",
+      "plain_english_why": "The University of Valencia already holds 100% of the €333,129 ceiling, and the public table also prints the Australian partner university's overseas-phase share (€228,172) separately—causing a double-count when summed."
     },
     {
       "grant_id": "101058391",
@@ -813,6 +953,41 @@
       "plain_english_what": "Biomedical research investigating how cells control protein production to decide their identity during early embryo and heart development.",
       "plain_english_summary": "The maximum EU ceiling is €1.98 million, while Goethe University Frankfurt is listed with €1.80 million—leaving €179,815 (9.1%) unassigned.",
       "plain_english_why": "The lead scientist originally won this grant at the University of Cologne and later moved his lab to Goethe University Frankfurt. The public table shows only the new host's remaining share."
+    },
+    {
+      "grant_id": "101204560",
+      "acronym": "COSTI",
+      "title": "The Cost of Stigma: Tackling and Responding to Discrimination Against Students in the Sex Industry within Spanish and Italian Universities",
+      "topic": "Science & Society",
+      "status": "SIGNED",
+      "coordinator_name": "UNIVERSITAT ROVIRA I VIRGILI",
+      "coordinator_id": "999880560",
+      "coordinator_country": "ES",
+      "countries": [
+        "ES",
+        "MX",
+        "NL"
+      ],
+      "eu_grant_ceiling_eur": 280513.2,
+      "sum_partner_allocations_eur": 456069.12,
+      "allocation_gap_eur": -175555.92,
+      "allocation_gap_pct": -62.58,
+      "partner_row_count": 3,
+      "zero_eu_associated_partners": 1,
+      "auto_flags": [
+        "allocation_gap"
+      ],
+      "traffic_light": "blue",
+      "consensus_level": "in_progress",
+      "consensus_label": "In Progress (1 AI check)",
+      "total_audits": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1,
+      "top_category": "other_documented_factor",
+      "has_ai_plain_english": true,
+      "plain_english_what": "A social-science fellowship examining how Spanish and Italian universities can better prevent stigma and protect the rights of students working in the sex industry.",
+      "plain_english_summary": "Adding all three partner rows totals €456,069—which is €175,556 (62.6%) higher than the €280,513 maximum EU grant ceiling.",
+      "plain_english_why": "The Spanish host university is already listed with 100% of the €280,513 budget, while the overseas partner university in Mexico also shows its outgoing-phase share (€175,556) separately—double-counting that part when summed."
     },
     {
       "grant_id": "101040651",
@@ -980,6 +1155,75 @@
       "plain_english_why": "The fellow began the two-year fellowship at the Catalan Institute of Classical Archaeology and transferred halfway through to Barcelona Supercomputing Center, so only the second host's half appears on the public list."
     },
     {
+      "grant_id": "101279286",
+      "acronym": "PANDA",
+      "title": "Partial differntiAl equatioN founDation models and their Application to mobile networks",
+      "topic": "Science & Society",
+      "status": "SIGNED",
+      "coordinator_name": "EIDGENOESSISCHE TECHNISCHE HOCHSCHULE ZUERICH",
+      "coordinator_id": "999979015",
+      "coordinator_country": "CH",
+      "countries": [
+        "CH",
+        "ES"
+      ],
+      "eu_grant_ceiling_eur": 365148.6,
+      "sum_partner_allocations_eur": 438178.32,
+      "allocation_gap_eur": -73029.72,
+      "allocation_gap_pct": -20.0,
+      "partner_row_count": 3,
+      "zero_eu_associated_partners": 1,
+      "auto_flags": [
+        "allocation_gap"
+      ],
+      "traffic_light": "blue",
+      "consensus_level": "in_progress",
+      "consensus_label": "In Progress (1 AI check)",
+      "total_audits": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1,
+      "top_category": "other_documented_factor",
+      "has_ai_plain_english": true,
+      "plain_english_what": "Computer-science research training artificial-intelligence foundation models to solve complex physics equations faster and apply them to next-generation mobile networks.",
+      "plain_english_summary": "Adding all three listed partner rows totals €438,178—which is €73,030 (20%) above the €365,149 maximum EU grant ceiling.",
+      "plain_english_why": "ETH Zürich already carries 100% of the €365,149 grant, and the public table also prints Telefónica's six-month placement share (€73,030) separately—creating a simple double-count when rows are summed."
+    },
+    {
+      "grant_id": "101203356",
+      "acronym": "SUPMAB",
+      "title": "SUstainable Preservation of Masonry Arch Bridges",
+      "topic": "Health & Medicine",
+      "status": "SIGNED",
+      "coordinator_name": "UNIVERSITY OF STRATHCLYDE",
+      "coordinator_id": "999974068",
+      "coordinator_country": "UK",
+      "countries": [
+        "IT",
+        "PT",
+        "UK"
+      ],
+      "eu_grant_ceiling_eur": 325434.9,
+      "sum_partner_allocations_eur": 390521.88,
+      "allocation_gap_eur": -65086.98,
+      "allocation_gap_pct": -20.0,
+      "partner_row_count": 3,
+      "zero_eu_associated_partners": 1,
+      "auto_flags": [
+        "allocation_gap"
+      ],
+      "traffic_light": "blue",
+      "consensus_level": "in_progress",
+      "consensus_label": "In Progress (1 AI check)",
+      "total_audits": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1,
+      "top_category": "other_documented_factor",
+      "has_ai_plain_english": true,
+      "plain_english_what": "Civil engineering research developing sustainable inspection and preservation strategies to keep historic stone and brick arch bridges safe for longer.",
+      "plain_english_summary": "Adding all three listed partner rows totals €390,522—which is €65,087 (20%) above the €325,435 maximum EU grant ceiling.",
+      "plain_english_why": "The University of Strathclyde already holds 100% of the €325,435 ceiling, and the public table also prints the Italian company's six-month placement share (€65,087) separately—double-counting that portion when summed."
+    },
+    {
       "grant_id": "101058427",
       "acronym": "EOSC4Cancer",
       "title": "A European-wide foundation to accelerate Data-driven Cancer Research",
@@ -1023,6 +1267,72 @@
       "plain_english_what": "A 36-partner European project building secure shared systems so doctors and scientists can analyze cancer data across borders.",
       "plain_english_summary": "The EU grant ceiling is €7.81 million, while the 36 listed partner rows add up to €7.75 million—leaving €64,061 (0.82%) unassigned.",
       "plain_english_why": "Two original partners ended their participation during the project, including a Dutch life-sciences institute that merged into Health-RI in 2023. The small gap reflects that partner restructuring, though final payment tables are not public."
+    },
+    {
+      "grant_id": "101275761",
+      "acronym": "WElCOME",
+      "title": "Wellbeing in Early Childhoods' Ordinary Microbial Encounters",
+      "topic": "Science & Society",
+      "status": "SIGNED",
+      "coordinator_name": "TAMPEREEN KORKEAKOULUSAATIO SR",
+      "coordinator_id": "902999288",
+      "coordinator_country": "FI",
+      "countries": [
+        "FI"
+      ],
+      "eu_grant_ceiling_eur": 302646.0,
+      "sum_partner_allocations_eur": 363175.2,
+      "allocation_gap_eur": -60529.2,
+      "allocation_gap_pct": -20.0,
+      "partner_row_count": 3,
+      "zero_eu_associated_partners": 1,
+      "auto_flags": [
+        "allocation_gap"
+      ],
+      "traffic_light": "blue",
+      "consensus_level": "in_progress",
+      "consensus_label": "In Progress (1 AI check)",
+      "total_audits": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1,
+      "top_category": "other_documented_factor",
+      "has_ai_plain_english": true,
+      "plain_english_what": "A child-health fellowship in Finland studying how everyday early-childhood environments shape a baby's healthy microbiome and lifelong wellbeing.",
+      "plain_english_summary": "Adding all three listed partner rows totals €363,175—which is €60,529 (20%) above the €302,646 maximum EU grant ceiling.",
+      "plain_english_why": "Tampere University is already listed with 100% of the €302,646 grant, while the six-month placement host in Pori also shows its €60,529 share separately, causing a double-count when rows are summed."
+    },
+    {
+      "grant_id": "101283087",
+      "acronym": "FADO-ME",
+      "title": "Fado between Tradition and Market: Rethinking Heritage Music in Iberia's Cultural Economy.",
+      "topic": "Science & Society",
+      "status": "SIGNED",
+      "coordinator_name": "UNIVERSITAT AUTONOMA DE BARCELONA",
+      "coordinator_id": "999986484",
+      "coordinator_country": "ES",
+      "countries": [
+        "ES"
+      ],
+      "eu_grant_ceiling_eur": 262393.2,
+      "sum_partner_allocations_eur": 314871.84,
+      "allocation_gap_eur": -52478.64,
+      "allocation_gap_pct": -20.0,
+      "partner_row_count": 2,
+      "zero_eu_associated_partners": 0,
+      "auto_flags": [
+        "allocation_gap"
+      ],
+      "traffic_light": "blue",
+      "consensus_level": "in_progress",
+      "consensus_label": "In Progress (1 AI check)",
+      "total_audits": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1,
+      "top_category": "other_documented_factor",
+      "has_ai_plain_english": true,
+      "plain_english_what": "A cultural-heritage fellowship studying how Portuguese Fado music balances traditional preservation and modern commercial markets across Iberia.",
+      "plain_english_summary": "Adding both listed partner rows gives €314,872—which is €52,479 (20%) higher than the €262,393 maximum EU grant ceiling.",
+      "plain_english_why": "The main Spanish university already carries 100% of the €262,393 budget, and the public table also prints the six-month placement host's €52,479 share separately—causing a simple double-count when both rows are added."
     },
     {
       "grant_id": "101149980",
@@ -1413,6 +1723,45 @@
       "plain_english_why": "Two partners ended participation during the project, including Norway's e-Health Directorate, which officially merged into the Norwegian Directorate of Health in January 2024. Final payment sheets are not public."
     },
     {
+      "grant_id": "101096425",
+      "acronym": "EoLO-HUBs",
+      "title": "Wind turbine blades End of Life through Open HUBs for circular materials in sustainable business models",
+      "topic": "Climate & Nature",
+      "status": "SIGNED",
+      "coordinator_name": "FUNDACION AITIIP",
+      "coordinator_id": "997301427",
+      "coordinator_country": "ES",
+      "countries": [
+        "DE",
+        "DK",
+        "ES",
+        "FR",
+        "IT",
+        "NL",
+        "UK"
+      ],
+      "eu_grant_ceiling_eur": 9994682.38,
+      "sum_partner_allocations_eur": 9992086.7,
+      "allocation_gap_eur": 2595.68,
+      "allocation_gap_pct": 0.03,
+      "partner_row_count": 18,
+      "zero_eu_associated_partners": 3,
+      "auto_flags": [
+        "allocation_gap"
+      ],
+      "traffic_light": "blue",
+      "consensus_level": "in_progress",
+      "consensus_label": "In Progress (1 AI check)",
+      "total_audits": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1,
+      "top_category": "grant_amendment_or_unused_ceiling",
+      "has_ai_plain_english": true,
+      "plain_english_what": "An 18-partner European recycling project building circular recovery hubs to reuse fiberglass and carbon-fiber materials from retired wind turbine blades.",
+      "plain_english_summary": "The maximum EU grant ceiling is €9.995 million, while the 18 listed partner budgets add up to €9.992 million—leaving a tiny €2,596 (0.03%) unassigned.",
+      "plain_english_why": "The project is actively running with official reports filed and three nationally funded UK partners. A tiny 0.03% difference usually reflects a minor budget update or unused ceiling, though detailed payment sheets are not public."
+    },
+    {
       "grant_id": "101140638",
       "acronym": "TROPHY",
       "title": "Technological Research On Propulsion by HYdrogen",
@@ -1537,96 +1886,6 @@
       "sum_partner_allocations_eur": 742007.76,
       "allocation_gap_eur": -307958.88,
       "allocation_gap_pct": -70.95,
-      "partner_row_count": 3,
-      "zero_eu_associated_partners": 1,
-      "auto_flags": [
-        "allocation_gap"
-      ],
-      "traffic_light": "gray",
-      "consensus_level": "unchecked",
-      "consensus_label": "Unchecked",
-      "total_audits": 0,
-      "unique_contributors": 0,
-      "unique_ai_brands": 0
-    },
-    {
-      "grant_id": "101279399",
-      "acronym": "MultiOrder",
-      "title": "International Law and Ordering Infrastructures in a Multipolar World",
-      "topic": "Science & Society",
-      "status": "SIGNED",
-      "coordinator_name": "THE UNIVERSITY OF EDINBURGH",
-      "coordinator_id": "999974941",
-      "coordinator_country": "UK",
-      "countries": [
-        "CN",
-        "IN",
-        "UK",
-        "US"
-      ],
-      "eu_grant_ceiling_eur": 430343.4,
-      "sum_partner_allocations_eur": 730512.84,
-      "allocation_gap_eur": -300169.44,
-      "allocation_gap_pct": -69.75,
-      "partner_row_count": 4,
-      "zero_eu_associated_partners": 2,
-      "auto_flags": [
-        "allocation_gap"
-      ],
-      "traffic_light": "gray",
-      "consensus_level": "unchecked",
-      "consensus_label": "Unchecked",
-      "total_audits": 0,
-      "unique_contributors": 0,
-      "unique_ai_brands": 0
-    },
-    {
-      "grant_id": "101207018",
-      "acronym": "PallaVen",
-      "title": "The Palladates Venture",
-      "topic": "Science & Society",
-      "status": "SIGNED",
-      "coordinator_name": "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS",
-      "coordinator_id": "999991722",
-      "coordinator_country": "ES",
-      "countries": [
-        "ES",
-        "US"
-      ],
-      "eu_grant_ceiling_eur": 420966.72,
-      "sum_partner_allocations_eur": 721136.16,
-      "allocation_gap_eur": -300169.44,
-      "allocation_gap_pct": -71.3,
-      "partner_row_count": 2,
-      "zero_eu_associated_partners": 0,
-      "auto_flags": [
-        "allocation_gap"
-      ],
-      "traffic_light": "gray",
-      "consensus_level": "unchecked",
-      "consensus_label": "Unchecked",
-      "total_audits": 0,
-      "unique_contributors": 0,
-      "unique_ai_brands": 0
-    },
-    {
-      "grant_id": "101207180",
-      "acronym": "SPIN-COF",
-      "title": "Chiral covalent organic frameworks for spin-selective processes",
-      "topic": "Science & Society",
-      "status": "SIGNED",
-      "coordinator_name": "MAX-PLANCK-GESELLSCHAFT ZUR FORDERUNG DER WISSENSCHAFTEN EV",
-      "coordinator_id": "999990267",
-      "coordinator_country": "DE",
-      "countries": [
-        "DE",
-        "IT",
-        "US"
-      ],
-      "eu_grant_ceiling_eur": 401232.0,
-      "sum_partner_allocations_eur": 701401.44,
-      "allocation_gap_eur": -300169.44,
-      "allocation_gap_pct": -74.81,
       "partner_row_count": 3,
       "zero_eu_associated_partners": 1,
       "auto_flags": [
@@ -1788,216 +2047,6 @@
       "total_audits": 0,
       "unique_contributors": 0,
       "unique_ai_brands": 0
-    },
-    {
-      "grant_id": "101198735",
-      "acronym": "SCITIZEN",
-      "title": "Science with citizens",
-      "topic": "Science & Society",
-      "status": "SIGNED",
-      "coordinator_name": "UNIVERSITAT DE VALENCIA",
-      "coordinator_id": "999953019",
-      "coordinator_country": "ES",
-      "countries": [
-        "AU",
-        "ES",
-        "US"
-      ],
-      "eu_grant_ceiling_eur": 333129.36,
-      "sum_partner_allocations_eur": 561301.44,
-      "allocation_gap_eur": -228172.08,
-      "allocation_gap_pct": -68.49,
-      "partner_row_count": 3,
-      "zero_eu_associated_partners": 1,
-      "auto_flags": [
-        "allocation_gap"
-      ],
-      "traffic_light": "gray",
-      "consensus_level": "unchecked",
-      "consensus_label": "Unchecked",
-      "total_audits": 0,
-      "unique_contributors": 0,
-      "unique_ai_brands": 0
-    },
-    {
-      "grant_id": "101204560",
-      "acronym": "COSTI",
-      "title": "The Cost of Stigma: Tackling and Responding to Discrimination Against Students in the Sex Industry within Spanish and Italian Universities",
-      "topic": "Science & Society",
-      "status": "SIGNED",
-      "coordinator_name": "UNIVERSITAT ROVIRA I VIRGILI",
-      "coordinator_id": "999880560",
-      "coordinator_country": "ES",
-      "countries": [
-        "ES",
-        "MX",
-        "NL"
-      ],
-      "eu_grant_ceiling_eur": 280513.2,
-      "sum_partner_allocations_eur": 456069.12,
-      "allocation_gap_eur": -175555.92,
-      "allocation_gap_pct": -62.58,
-      "partner_row_count": 3,
-      "zero_eu_associated_partners": 1,
-      "auto_flags": [
-        "allocation_gap"
-      ],
-      "traffic_light": "gray",
-      "consensus_level": "unchecked",
-      "consensus_label": "Unchecked",
-      "total_audits": 0,
-      "unique_contributors": 0,
-      "unique_ai_brands": 0
-    },
-    {
-      "grant_id": "101279286",
-      "acronym": "PANDA",
-      "title": "Partial differntiAl equatioN founDation models and their Application to mobile networks",
-      "topic": "Science & Society",
-      "status": "SIGNED",
-      "coordinator_name": "EIDGENOESSISCHE TECHNISCHE HOCHSCHULE ZUERICH",
-      "coordinator_id": "999979015",
-      "coordinator_country": "CH",
-      "countries": [
-        "CH",
-        "ES"
-      ],
-      "eu_grant_ceiling_eur": 365148.6,
-      "sum_partner_allocations_eur": 438178.32,
-      "allocation_gap_eur": -73029.72,
-      "allocation_gap_pct": -20.0,
-      "partner_row_count": 3,
-      "zero_eu_associated_partners": 1,
-      "auto_flags": [
-        "allocation_gap"
-      ],
-      "traffic_light": "gray",
-      "consensus_level": "unchecked",
-      "consensus_label": "Unchecked",
-      "total_audits": 0,
-      "unique_contributors": 0,
-      "unique_ai_brands": 0
-    },
-    {
-      "grant_id": "101203356",
-      "acronym": "SUPMAB",
-      "title": "SUstainable Preservation of Masonry Arch Bridges",
-      "topic": "Health & Medicine",
-      "status": "SIGNED",
-      "coordinator_name": "UNIVERSITY OF STRATHCLYDE",
-      "coordinator_id": "999974068",
-      "coordinator_country": "UK",
-      "countries": [
-        "IT",
-        "PT",
-        "UK"
-      ],
-      "eu_grant_ceiling_eur": 325434.9,
-      "sum_partner_allocations_eur": 390521.88,
-      "allocation_gap_eur": -65086.98,
-      "allocation_gap_pct": -20.0,
-      "partner_row_count": 3,
-      "zero_eu_associated_partners": 1,
-      "auto_flags": [
-        "allocation_gap"
-      ],
-      "traffic_light": "gray",
-      "consensus_level": "unchecked",
-      "consensus_label": "Unchecked",
-      "total_audits": 0,
-      "unique_contributors": 0,
-      "unique_ai_brands": 0
-    },
-    {
-      "grant_id": "101275761",
-      "acronym": "WElCOME",
-      "title": "Wellbeing in Early Childhoods' Ordinary Microbial Encounters",
-      "topic": "Science & Society",
-      "status": "SIGNED",
-      "coordinator_name": "TAMPEREEN KORKEAKOULUSAATIO SR",
-      "coordinator_id": "902999288",
-      "coordinator_country": "FI",
-      "countries": [
-        "FI"
-      ],
-      "eu_grant_ceiling_eur": 302646.0,
-      "sum_partner_allocations_eur": 363175.2,
-      "allocation_gap_eur": -60529.2,
-      "allocation_gap_pct": -20.0,
-      "partner_row_count": 3,
-      "zero_eu_associated_partners": 1,
-      "auto_flags": [
-        "allocation_gap"
-      ],
-      "traffic_light": "gray",
-      "consensus_level": "unchecked",
-      "consensus_label": "Unchecked",
-      "total_audits": 0,
-      "unique_contributors": 0,
-      "unique_ai_brands": 0
-    },
-    {
-      "grant_id": "101283087",
-      "acronym": "FADO-ME",
-      "title": "Fado between Tradition and Market: Rethinking Heritage Music in Iberia's Cultural Economy.",
-      "topic": "Science & Society",
-      "status": "SIGNED",
-      "coordinator_name": "UNIVERSITAT AUTONOMA DE BARCELONA",
-      "coordinator_id": "999986484",
-      "coordinator_country": "ES",
-      "countries": [
-        "ES"
-      ],
-      "eu_grant_ceiling_eur": 262393.2,
-      "sum_partner_allocations_eur": 314871.84,
-      "allocation_gap_eur": -52478.64,
-      "allocation_gap_pct": -20.0,
-      "partner_row_count": 2,
-      "zero_eu_associated_partners": 0,
-      "auto_flags": [
-        "allocation_gap"
-      ],
-      "traffic_light": "gray",
-      "consensus_level": "unchecked",
-      "consensus_label": "Unchecked",
-      "total_audits": 0,
-      "unique_contributors": 0,
-      "unique_ai_brands": 0
-    },
-    {
-      "grant_id": "101096425",
-      "acronym": "EoLO-HUBs",
-      "title": "Wind turbine blades End of Life through Open HUBs for circular materials in sustainable business models",
-      "topic": "Climate & Nature",
-      "status": "SIGNED",
-      "coordinator_name": "FUNDACION AITIIP",
-      "coordinator_id": "997301427",
-      "coordinator_country": "ES",
-      "countries": [
-        "DE",
-        "DK",
-        "ES",
-        "FR",
-        "IT",
-        "NL",
-        "UK"
-      ],
-      "eu_grant_ceiling_eur": 9994682.38,
-      "sum_partner_allocations_eur": 9992086.7,
-      "allocation_gap_eur": 2595.68,
-      "allocation_gap_pct": 0.03,
-      "partner_row_count": 18,
-      "zero_eu_associated_partners": 3,
-      "auto_flags": [
-        "allocation_gap"
-      ],
-      "traffic_light": "gray",
-      "consensus_level": "unchecked",
-      "consensus_label": "Unchecked",
-      "total_audits": 0,
-      "unique_contributors": 0,
-      "unique_ai_brands": 0,
-      "plain_english_what": "Setting up mobile dismantling and recycling hubs so worn-out giant wind-turbine blades can be recycled into new materials instead of landfilled."
     },
     {
       "grant_id": "101183277",

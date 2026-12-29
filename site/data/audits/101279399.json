@@ -1,0 +1,107 @@
+{
+  "grant_id": "101279399",
+  "consensus": {
+    "grant_id": "101279399",
+    "updated_utc": "2026-12-29T21:44:29.330768Z",
+    "traffic_light": "blue",
+    "consensus_level": "in_progress",
+    "label": "In Progress (1 AI check)",
+    "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+    "leading_status": "explained",
+    "top_category": "other_documented_factor",
+    "total_audits": 1,
+    "unique_contributors": 1,
+    "unique_ai_brands": 1,
+    "ai_brands_used": [
+      "google"
+    ],
+    "status_breakdown": {
+      "explained": {
+        "count": 1,
+        "unique_contributors": 1,
+        "unique_ai_brands": 1
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0,
+    "auto_plain_english": {
+      "source": "auto_from_eu_data",
+      "topic": "Science & Society",
+      "what_is_this": "International Law and Ordering Infrastructures in a Multipolar World",
+      "who_got_the_money": "Up to €430k promised across 4 organisation(s) in 4 country/countries, led by THE UNIVERSITY OF EDINBURGH (United Kingdom).",
+      "whats_the_issue": "Listed partner amounts (€731k) are €300k higher than the recorded EU ceiling (€430k).",
+      "why_might_that_happen": "Usually happens when an official budget update has updated one EU table before the other. Waiting for AI verification."
+    },
+    "ai_plain_english": {
+      "source": "ai_scorecard",
+      "contributor": "VektorError",
+      "ai_brand": "google",
+      "ai_model": "Gemini Pro",
+      "status": "explained",
+      "what_is_this": "A legal research fellowship studying how international law and global institutions are changing as power shifts toward a more multipolar world.",
+      "whats_the_issue": "Adding all four listed partner rows totals €730,513—which is €300,169 (69.8%) above the €430,343 maximum EU grant ceiling.",
+      "why_might_that_happen": "The University of Edinburgh already carries 100% of the €430,343 ceiling, while New York University's overseas-phase share (€300,169) is also printed on its own row—creating a double-count when all rows are added."
+    },
+    "disputed_plain_english": null
+  },
+  "audits": [
+    {
+      "schema_version": "1.0",
+      "grant_id": "101279399",
+      "programme": "HORIZON",
+      "snapshot_date": "2026-12-29",
+      "submitted_at": "2026-12-29T21:44:55Z",
+      "contributor": {
+        "github_handle": "VektorError",
+        "submission_method": "manual_pr"
+      },
+      "ai": {
+        "brand": "google",
+        "model": "Gemini Pro",
+        "prompt_version": "1.0"
+      },
+      "math_check": {
+        "eu_grant_ceiling_eur": 430343.4,
+        "sum_partner_allocations_eur": 730512.84,
+        "allocation_gap_eur": -300169.44,
+        "partner_row_count": 4,
+        "verdict": "reproduced"
+      },
+      "assessment": {
+        "status": "explained",
+        "category": "other_documented_factor",
+        "confidence": "high",
+        "summary": "Official EU CORDIS records for Marie Skłodowska-Curie Global Postdoctoral Fellowship 101279399 (MultiOrder — International Law and Ordering Infrastructures in a Multipolar World, 2026-06-01 to 2029-05-31, 36 months) show a maximum EU grant ceiling of €430,343.40, while summing all 4 partner rows yields €730,512.84—an exact negative gap of -€300,169.44 (-69.75%). Inspecting individual rows completely explains the difference: coordinator The University of Edinburgh (UK) is already listed with 100.00% of the EU grant ceiling (€430,343.40), while outgoing-phase Associated Partner New York University (US) also displays €300,169.44 (with Fudan University and RIS India at €0.00). Summing all rows in the flat CORDIS table double-counts NYU's 24-month outgoing-phase sub-allocation on top of Edinburgh's full ceiling rather than indicating overspending. Amounts are maximum ceilings, not final cash paid.",
+        "limitations": "CORDIS CSV partner exports list MSCA Global Fellowship outgoing-host amounts alongside the coordinator's 100% ceiling without deduplication; actual disbursements occur during 2026–2029."
+      },
+      "plain_english": {
+        "what_is_this": "A legal research fellowship studying how international law and global institutions are changing as power shifts toward a more multipolar world.",
+        "whats_the_issue": "Adding all four listed partner rows totals €730,513—which is €300,169 (69.8%) above the €430,343 maximum EU grant ceiling.",
+        "why_might_that_happen": "The University of Edinburgh already carries 100% of the €430,343 ceiling, while New York University's overseas-phase share (€300,169) is also printed on its own row—creating a double-count when all rows are added."
+      },
+      "sources": [
+        {
+          "url": "https://cordis.europa.eu/project/id/101279399/en",
+          "title": "CORDIS Official Project Fact Sheet — MultiOrder (101279399)",
+          "source_type": "official_eu",
+          "accessed_date": "2026-12-29"
+        }
+      ]
+    }
+  ],
+  "replies": [],
+  "source_incidents": []
+}

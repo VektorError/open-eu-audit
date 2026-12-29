@@ -1,0 +1,119 @@
+{
+  "grant_id": "101096425",
+  "consensus": {
+    "grant_id": "101096425",
+    "updated_utc": "2026-12-29T21:44:29.337556Z",
+    "traffic_light": "blue",
+    "consensus_level": "in_progress",
+    "label": "In Progress (1 AI check)",
+    "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+    "leading_status": "explained",
+    "top_category": "grant_amendment_or_unused_ceiling",
+    "total_audits": 1,
+    "unique_contributors": 1,
+    "unique_ai_brands": 1,
+    "ai_brands_used": [
+      "google"
+    ],
+    "status_breakdown": {
+      "explained": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "unexplained_anomaly": {
+        "count": 0,
+        "unique_contributors": 0,
+        "unique_ai_brands": 0
+      },
+      "insufficient_evidence": {
+        "count": 1,
+        "unique_contributors": 1,
+        "unique_ai_brands": 1
+      }
+    },
+    "needs_fresh_verification": 0,
+    "new_evidence_urls": [],
+    "new_evidence_triggers": [],
+    "has_official_reply": false,
+    "reply_count": 0,
+    "auto_plain_english": {
+      "source": "plain_english_catalog",
+      "topic": "Climate & Nature",
+      "what_is_this": "Setting up mobile dismantling and recycling hubs so worn-out giant wind-turbine blades can be recycled into new materials instead of landfilled.",
+      "who_got_the_money": "Up to €9.99M promised across 18 organisation(s) in 7 country/countries, led by FUNDACION AITIIP (Spain).",
+      "whats_the_issue": "The EU promised up to €9.99M, but listed partners add up to €9.99M — leaving €3k (0.03%) not assigned to anyone on the public list.",
+      "why_might_that_happen": "Possible normal reasons: 3 partner(s) show €0 EU money because their own country (like Switzerland or the UK) pays them separately; or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
+    },
+    "ai_plain_english": {
+      "source": "ai_scorecard",
+      "contributor": "VektorError",
+      "ai_brand": "google",
+      "ai_model": "Gemini Pro",
+      "status": "insufficient_evidence",
+      "what_is_this": "An 18-partner European recycling project building circular recovery hubs to reuse fiberglass and carbon-fiber materials from retired wind turbine blades.",
+      "whats_the_issue": "The maximum EU grant ceiling is €9.995 million, while the 18 listed partner budgets add up to €9.992 million—leaving a tiny €2,596 (0.03%) unassigned.",
+      "why_might_that_happen": "The project is actively running with official reports filed and three nationally funded UK partners. A tiny 0.03% difference usually reflects a minor budget update or unused ceiling, though detailed payment sheets are not public."
+    },
+    "disputed_plain_english": null
+  },
+  "audits": [
+    {
+      "schema_version": "1.0",
+      "grant_id": "101096425",
+      "programme": "HORIZON",
+      "snapshot_date": "2026-12-29",
+      "submitted_at": "2026-12-29T21:44:55Z",
+      "contributor": {
+        "github_handle": "VektorError",
+        "submission_method": "manual_pr"
+      },
+      "ai": {
+        "brand": "google",
+        "model": "Gemini Pro",
+        "prompt_version": "1.0"
+      },
+      "math_check": {
+        "eu_grant_ceiling_eur": 9994682.38,
+        "sum_partner_allocations_eur": 9992086.7,
+        "allocation_gap_eur": 2595.68,
+        "partner_row_count": 18,
+        "verdict": "reproduced"
+      },
+      "assessment": {
+        "status": "insufficient_evidence",
+        "category": "grant_amendment_or_unused_ceiling",
+        "confidence": "medium",
+        "summary": "Official EU CORDIS records for Horizon Europe Innovation Action 101096425 (EoLO-HUBs — Wind turbine blades End of Life through Open HUBs, coordinated by Fundación AITIIP, 2023-01-01 to 2026-12-31) list a maximum EU grant ceiling of €9,994,682.38 while the 18 listed partner rows (including 3 UK Associated Partners at €0 EU contribution: NCC Operations Limited, University of Leeds, and The Manufacturing Technology Centre) sum to €9,992,086.70, reproducing a tiny arithmetic difference of €2,595.68 (0.03%). Live CORDIS reporting confirms active execution with Period 1 reporting and deliverables published, and the official EoLO-HUBs website confirms ongoing circular wind-blade recycling operations with no terminated or ended participations. A 0.03% (€2,595.68) residual across an 18-partner consortium commonly reflects a minor grant amendment or rounding/budget reallocation, but CORDIS does not publish Annex 2 amendment tables to reconcile that exact euro difference. Ceilings represent maximum authorizations, not confirmed final cash disbursements.",
+        "limitations": "CORDIS does not publish Grant Agreement Annex 2 budget updates, minor amendment histories, or final audited cash payments across the 18 partners to reconcile the exact €2,595.68 (0.03%) residual."
+      },
+      "plain_english": {
+        "what_is_this": "An 18-partner European recycling project building circular recovery hubs to reuse fiberglass and carbon-fiber materials from retired wind turbine blades.",
+        "whats_the_issue": "The maximum EU grant ceiling is €9.995 million, while the 18 listed partner budgets add up to €9.992 million—leaving a tiny €2,596 (0.03%) unassigned.",
+        "why_might_that_happen": "The project is actively running with official reports filed and three nationally funded UK partners. A tiny 0.03% difference usually reflects a minor budget update or unused ceiling, though detailed payment sheets are not public."
+      },
+      "sources": [
+        {
+          "url": "https://cordis.europa.eu/project/id/101096425/en",
+          "title": "CORDIS Official Project Fact Sheet — EoLO-HUBs (101096425)",
+          "source_type": "official_eu",
+          "accessed_date": "2026-12-29"
+        },
+        {
+          "url": "https://cordis.europa.eu/project/id/101096425/reporting/en",
+          "title": "CORDIS Official Periodic Reporting — EoLO-HUBs (101096425)",
+          "source_type": "official_eu",
+          "accessed_date": "2026-12-29"
+        },
+        {
+          "url": "https://www.eolo-hubs.eu/",
+          "title": "EoLO-HUBs Official Project Website",
+          "source_type": "official_external_record",
+          "accessed_date": "2026-12-29"
+        }
+      ]
+    }
+  ],
+  "replies": [],
+  "source_incidents": []
+}
