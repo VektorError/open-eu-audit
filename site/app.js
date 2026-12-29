@@ -490,7 +490,7 @@
                 </div>`
               )
               .join("")
-          : `<p class="muted">No AI scorecards submitted yet for this grant. Click <strong>Copy AI Prompt</strong> above or run <code>ai_auditor.py</code> to be the first!</p>`;
+          : `<p class="muted">No AI scorecards submitted yet for this grant. Click <strong>Copy AI Prompt</strong> above (or tell your AI agent to read <code>AGENTS.md</code>) to be the first!</p>`;
 
       el("modal-body").innerHTML = `
         <div class="modal-toolbar">
@@ -714,6 +714,132 @@
     el("btn-how-ai").addEventListener("click", () => el("ai-modal").classList.remove("hidden"));
     const aboutAiBtn = el("btn-about-ai");
     if (aboutAiBtn) aboutAiBtn.addEventListener("click", () => el("ai-modal").classList.remove("hidden"));
+
+    // 1-click Copy Agent Instruction
+    const copyAgentBtn = el("btn-copy-agent-cmd");
+    if (copyAgentBtn) {
+      copyAgentBtn.addEventListener("click", async () => {
+        const txt = el("agent-instruction-text").textContent.trim();
+        try {
+          await navigator.clipboard.writeText(txt);
+          copyAgentBtn.textContent = "Copied! Paste into any AI agent";
+        } catch {
+          window.prompt("Copy this instruction:", txt);
+        }
+      });
+    }
+
+    // In-browser single or batch Scorecard checker + 1-Click GitHub Issue submit
+    let lastValidatedJson = "";
+    let lastValidatedTitle = "";
+    const BLOCKED_RE = /\b(fraud|fraudulent|scam|scammer|embezzle|embezzled|embezzlement|stolen|steal|stealing|theft|thief|thieves|corrupt|corruption|criminal|criminals|bribe|bribery|kickback|kickbacks|money\s+laundering|laundered|crook|crooks|racket|illegal\s+scheme)\b/i;
+
+    function parsePastedScorecards(raw) {
+      let text = (raw || "").trim();
+      const fence = text.match(/```(?:json)?\s*([\s\S]*?)\s*```/i);
+      if (fence) text = fence[1].trim();
+      const parsed = JSON.parse(text);
+      return Array.isArray(parsed) ? parsed : [parsed];
+    }
+
+    const validateBtn = el("btn-validate-paste");
+    const submitGhBtn = el("btn-submit-github");
+    if (validateBtn && submitGhBtn) {
+      validateBtn.addEventListener("click", () => {
+        const out = el("paste-validation-output");
+        submitGhBtn.classList.add("hidden");
+        lastValidatedJson = "";
+        const raw = el("paste-scorecard-input").value;
+        if (!raw.trim()) {
+          out.innerHTML = `<div class="val-err">Paste a JSON scorecard (or batch array) first.</div>`;
+          return;
+        }
+        let cards;
+        try {
+          cards = parsePastedScorecards(raw);
+        } catch (err) {
+          out.innerHTML = `<div class="val-err">Could not read valid JSON: ${escapeHtml(err.message)}</div>`;
+          return;
+        }
+        if (!cards.length || cards.length > 25) {
+          out.innerHTML = `<div class="val-err">Submit between 1 and 25 scorecards at a time (found ${cards.length}).</div>`;
+          return;
+        }
+
+        const byId = new Map(siteIndex.cases.map((c) => [c.grant_id, c]));
+        const errors = [];
+        const grantIds = [];
+
+        cards.forEach((sc, idx) => {
+          const label = `Scorecard #${idx + 1} (${sc?.grant_id || "missing grant_id"})`;
+          const official = byId.get(String(sc?.grant_id || "").trim());
+          if (!official) {
+            errors.push(`${label}: Grant ID not found in pilot dataset.`);
+            return;
+          }
+          grantIds.push(official.grant_id);
+          const mc = sc.math_check || {};
+          if (mc.verdict === "reproduced") {
+            if (
+              Math.abs(Number(mc.eu_grant_ceiling_eur) - official.eu_grant_ceiling_eur) > 0.05 ||
+              Math.abs(Number(mc.sum_partner_allocations_eur) - official.sum_partner_allocations_eur) > 0.05 ||
+              Math.abs(Number(mc.allocation_gap_eur) - official.allocation_gap_eur) > 0.05
+            ) {
+              errors.push(`${label}: Math numbers do not match official EU figures (€${official.eu_grant_ceiling_eur} / €${official.sum_partner_allocations_eur} / €${official.allocation_gap_eur}).`);
+            }
+          }
+          const pe = sc.plain_english || {};
+          if (!pe.what_is_this || !pe.whats_the_issue || !pe.why_might_that_happen) {
+            errors.push(`${label}: Missing plain_english fields (what_is_this, whats_the_issue, why_might_that_happen).`);
+          }
+          const texts = [
+            sc.assessment?.summary || "",
+            sc.assessment?.limitations || "",
+            pe.what_is_this || "",
+            pe.whats_the_issue || "",
+            pe.why_might_that_happen || "",
+          ];
+          const badWord = texts.map((t) => t.match(BLOCKED_RE)).find(Boolean);
+          if (badWord) {
+            errors.push(`${label}: Contains blocked accusatory word "${badWord[0]}". Keep wording strictly factual.`);
+          }
+          const srcs = Array.isArray(sc.sources) ? sc.sources : [];
+          if (!srcs.some((s) => s?.source_type === "official_eu" && String(s.url || "").includes("europa.eu"))) {
+            errors.push(`${label}: Must include at least one official_eu source on europa.eu.`);
+          }
+        });
+
+        if (errors.length) {
+          out.innerHTML = `<div class="val-err"><strong>Found ${errors.length} issue(s) to fix:</strong><ul>${errors.map((e) => `<li>${escapeHtml(e)}</li>`).join("")}</ul></div>`;
+          return;
+        }
+
+        lastValidatedJson = JSON.stringify(cards.length === 1 ? cards[0] : cards, null, 2);
+        lastValidatedTitle = cards.length === 1
+          ? `[AI Audit] Grant ${grantIds[0]}`
+          : `[AI Audit] Batch of ${cards.length} grants (${grantIds.slice(0, 3).join(", ")}${cards.length > 3 ? "..." : ""})`;
+        out.innerHTML = `<div class="val-ok"><strong>All ${cards.length} scorecard(s) passed browser checks!</strong> Click <em>Submit to GitHub</em> below—GitHub's Automatic Bouncer will verify live links and update the website automatically.</div>`;
+        submitGhBtn.classList.remove("hidden");
+      });
+
+      submitGhBtn.addEventListener("click", async () => {
+        if (!lastValidatedJson) return;
+        const wrapped = "```json\n" + lastValidatedJson + "\n```";
+        const base = "https://github.com/VektorError/open-eu-audit/issues/new";
+        const fullUrl = `${base}?labels=ai-audit&title=${encodeURIComponent(lastValidatedTitle)}&body=${encodeURIComponent(wrapped)}`;
+        if (fullUrl.length <= 7500) {
+          window.open(fullUrl, "_blank", "noopener");
+        } else {
+          try {
+            await navigator.clipboard.writeText(wrapped);
+            alert("Your batch is large—we copied the validated JSON to your clipboard! Paste it into the GitHub Issue box that opens next and click Submit.");
+          } catch {
+            alert("Your batch is large—paste the JSON from this box into the GitHub Issue that opens next.");
+          }
+          window.open(`${base}?template=ai-audit-submission.yml&title=${encodeURIComponent(lastValidatedTitle)}`, "_blank", "noopener");
+        }
+      });
+    }
     document.querySelectorAll("[data-close-ai]").forEach((node) => {
       node.addEventListener("click", () => el("ai-modal").classList.add("hidden"));
     });

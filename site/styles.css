@@ -558,8 +558,20 @@ body {
 .audit-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; font-size: 13px; }
 .audit-sources { margin: 8px 0 0; padding-left: 18px; font-size: 13px; }
 
-pre { background: #0f172a; color: #e2e8f0; padding: 12px 14px; border-radius: 8px; overflow-x: auto; font-size: 13px; }
+pre { background: #0f172a; color: #e2e8f0; padding: 12px 14px; border-radius: 8px; overflow-x: auto; font-size: 13px; white-space: pre-wrap; }
 code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 12.5px; }
+.paste-box {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 12.5px;
+  resize: vertical;
+  background: #fff;
+}
+.val-ok { background: var(--green-bg); border: 1px solid var(--green-border); color: var(--green); border-radius: 8px; padding: 10px 12px; font-size: 13px; }
+.val-err { background: var(--red-bg); border: 1px solid var(--red-border); color: var(--red); border-radius: 8px; padding: 10px 12px; font-size: 13px; }
 
 /* About Section */
 html { scroll-behavior: smooth; }

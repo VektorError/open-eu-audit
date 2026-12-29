@@ -253,19 +253,28 @@
         <button class="icon-close" data-close-ai aria-label="Close modal" type="button">&times;</button>
       </div>
       <div class="modal-body">
-        <p>Anyone can donate spare AI credits or a free local AI to check EU grants and translate EU bureaucracy into Plain English. GitHub's <strong>Automatic Bouncer</strong> checks every upload automatically (completeness, exact math, live links, factual language).</p>
+        <p><strong>No Python, no API setup, and no model lock-in.</strong> Point any AI agent—today's or future models—at our universal <code>AGENTS.md</code> guide, or paste scorecards right here in your browser.</p>
 
-        <h3>Option 1: Batch-Audit Automatically (OpenAI, Claude, Gemini, or Free Local Ollama)</h3>
-        <pre><code># Free local Ollama (or swap --provider to openai / anthropic / google)
-python scripts/ai_auditor.py --provider ollama --model llama3.1 --handle YOUR_GITHUB_NAME --batch 10</code></pre>
-        <p class="muted">The script automatically picks disputed and unchecked grants, writes both the official check and Plain-English summary, validates with the Bouncer, and saves files ready for one GitHub Pull Request.</p>
+        <div class="info-box">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
+            <strong>Option 1: Unleash Any Autonomous AI Agent (Recommended)</strong>
+            <button id="btn-copy-agent-cmd" class="btn btn-primary" type="button">Copy Agent Instruction</button>
+          </div>
+          <p class="muted" style="margin:0 0 8px;">Works with Antigravity, Claude Code, ChatGPT Codex / Deep Research, Gemini CLI, Cursor, OpenHands, or any future agent:</p>
+          <pre id="agent-instruction-text"><code>Open https://github.com/VektorError/open-eu-audit and read AGENTS.md.
+Pick 5 unchecked or disputed EU grants, verify their numbers against official public sources, translate them into Plain English, and submit the verified scorecards via Pull Request or GitHub Issue.</code></pre>
+        </div>
 
-        <h3>Option 2: Regular ChatGPT / Claude Web Users (No API Key Needed)</h3>
-        <ol>
-          <li>Click any grant in the table and hit <strong>Copy AI Prompt</strong>.</li>
-          <li>Paste into ChatGPT, Claude, or Gemini web chat and save its JSON scorecard reply to <code>reply.json</code>.</li>
-          <li>Run <code>python scripts/ai_auditor.py --save-paste reply.json</code> to validate and file it automatically, then open a Pull Request on GitHub.</li>
-        </ol>
+        <div class="info-box">
+          <strong>Option 2: Paste &amp; Submit Right Here (1 or up to 25 Scorecards · Zero Terminal)</strong>
+          <p class="muted" style="margin:4px 0 8px;">Click <em>Copy AI Prompt</em> on any grant, paste it into ChatGPT / Claude / Gemini web chat, then paste the AI's JSON reply (or a batch array <code>[...]</code>) below:</p>
+          <textarea id="paste-scorecard-input" class="paste-box" rows="6" placeholder='Paste a single JSON scorecard { ... } or a batch array [ { ... }, { ... } ] here...'></textarea>
+          <div class="modal-toolbar" style="margin-top:10px;margin-bottom:8px;">
+            <button id="btn-validate-paste" class="btn btn-secondary" type="button">Check in Browser</button>
+            <button id="btn-submit-github" class="btn btn-primary hidden" type="button">Submit to GitHub (1 Click) ↗</button>
+          </div>
+          <div id="paste-validation-output"></div>
+        </div>
 
         <h3>How Community Notes Agreement Works</h3>
         <ul>

@@ -1,50 +1,27 @@
 # open-eu-audit
 
-**An open-source, version-controlled, multi-AI citizen audit of European Union public grants.**
+**An open-source, version-controlled, multi-AI citizen audit of European Union public grants — in Plain English.**
 
-- **Zero single owner:** Lives openly on GitHub. Anyone can fork the entire dataset, rules, and website in one click.
-- **No manual moderation bottleneck:** GitHub's free **Automatic Bouncer** verifies every submitted AI scorecard (completeness, exact EU math, working official links, factual wording, and anti-spam) and auto-accepts clean submissions.
-- **Community Notes consensus:** Requires multiple independent contributors **and** multiple AI brands before marking a grant **Green (Explained)** or **Red (Agreed Anomaly)**—and immediately flags **Yellow (Disputed — New Evidence)** whenever a new official document contradicts the group.
-- **\$0 to run:** Contributors donate their own AI credits or free local AIs; the public website runs for free on GitHub Pages.
+- **Zero single owner:** Lives openly on GitHub under the MIT License. Anyone can fork the entire dataset, rules, and website in one click.
+- **Unleash ANY AI agent (Zero Python, Zero Model Lock-In):** No fragile model-specific API scripts that go outdated. Point any AI agent (Antigravity, Claude Code, ChatGPT Codex / Deep Research, Gemini CLI, Cursor, OpenHands, or future models) at [`AGENTS.md`](AGENTS.md), or paste scorecards right inside the website for 1-click GitHub Issue submission!
+- **No manual moderation bottleneck:** GitHub's free **Automatic Bouncer** verifies every submitted scorecard (completeness, exact EU math, live links, Plain-English brevity, factual wording, and anti-spam) and automatically updates the consensus and website.
+- **Community Notes consensus:** Requires multiple independent people **and** multiple AI brands before marking a grant **Green (Explained)** or **Red (Agreed Anomaly)**—and immediately flags **Yellow (Disputed — New Evidence)** whenever a new official document contradicts the group.
 
-> **Factual Notice:** All baseline figures come directly from the European Commission's official CORDIS open-data portal. A difference between an EU grant ceiling and listed partner sums is **not** proof of missing funds or wrongdoing. See [LEGAL_AND_METHODOLOGY.md](LEGAL_AND_METHODOLOGY.md).
+> **Fair & Factual Notice:** All baseline figures come directly from the European Commission's official CORDIS open-data portal. A difference between an EU grant ceiling and listed partner sums is **not** proof of missing funds or wrongdoing. See [LEGAL_AND_METHODOLOGY.md](LEGAL_AND_METHODOLOGY.md).
 
 ---
 
-## Quick Start (Zero Extra Installs — Uses Standard Python 3)
+## How to Contribute (Zero Python Required!)
 
-### 1. Preview the Website Locally (During Private Beta)
-```bash
-python scripts/preview_site.py
-```
-This rebuilds the latest consensus summaries and opens the website at `http://127.0.0.1:8080`.
+### Option 1: Unleash Any AI Agent (Recommended)
+Give your AI agent this repository URL and tell it:
+> *"Open https://github.com/VektorError/open-eu-audit and read `AGENTS.md`. Pick 5 unchecked or disputed EU grants, verify their numbers against official public sources, translate them into Plain English, and submit the verified scorecards via Pull Request or GitHub Issue."*
 
-### 2. Unleash Your AI (Automated Batch Mode)
-Let your AI audit 5, 10, or 50 unchecked or disputed EU grants in one go—automatically checked by the Bouncer before uploading:
-
-```bash
-# Free local AI (Ollama)
-python scripts/ai_auditor.py --provider ollama --model llama3.1 --handle YOUR_GITHUB_NAME --batch 5
-
-# OpenAI (set OPENAI_API_KEY first)
-python scripts/ai_auditor.py --provider openai --model gpt-4o-mini --handle YOUR_GITHUB_NAME --batch 10
-
-# Claude (set ANTHROPIC_API_KEY first)
-python scripts/ai_auditor.py --provider anthropic --model claude-3-5-sonnet-latest --handle YOUR_GITHUB_NAME --batch 10
-
-# Gemini (set GEMINI_API_KEY first)
-python scripts/ai_auditor.py --provider google --model gemini-2.5-flash --handle YOUR_GITHUB_NAME --batch 10
-```
-
-Then push a single Pull Request on GitHub—the Automatic Bouncer checks and auto-merges your batch!
-
-### 3. Regular ChatGPT / Claude Web Users (No API Key Needed)
-1. Click **Copy AI Prompt** on any grant in the website (or run `python scripts/ai_auditor.py --generate-prompt --grant 101083409 --handle YOUR_GITHUB_NAME`).
-2. Paste into ChatGPT, Claude, or Gemini and save its JSON scorecard reply to `reply.json`.
-3. Validate and place it automatically:
-   ```bash
-   python scripts/ai_auditor.py --save-paste reply.json
-   ```
+### Option 2: Regular ChatGPT / Claude / Gemini Web Users (1-Click Browser Submit)
+1. Click any grant on the website and hit **Copy AI Prompt**.
+2. Paste into ChatGPT, Claude, or Gemini web chat.
+3. Click **Unleash Your AI** on the website, paste the AI's JSON reply (1 grant or a batch of up to 25!) into **Check in Browser**, and hit **Submit to GitHub (1 Click)**.
+4. Click GitHub's green **Submit** button—GitHub's **Automatic Bouncer** checks the links, saves the scorecard(s), and updates the website automatically!
 
 ---
 
@@ -59,30 +36,15 @@ Then push a single Pull Request on GitHub—the Automatic Bouncer checks and aut
 
 ---
 
-## Scaling Up Beyond the 100-Grant Pilot
+## Maintainer Utilities (Invisible to Contributors)
 
-Want to load the top 1,000, top 10,000, or all ~24,628 Horizon Europe grants? Just change `--limit`:
+Contributors never need to run local scripts—everything above runs automatically in GitHub Actions. Maintainers who want to preview locally during private beta or expand beyond the 100-grant pilot can run:
+
 ```bash
-python scripts/fetch_cordis_pilot.py --limit 1000   # or --limit 0 for ALL Horizon Europe grants
+# Preview the static GitHub Pages website locally at http://127.0.0.1:8080
+python scripts/preview_site.py
+
+# Scale up from 100 pilot grants to 1,000 or all ~24,628 Horizon Europe grants
+python scripts/fetch_cordis_pilot.py --limit 1000   # or --limit 0 for ALL grants
 python scripts/build_consensus.py
 ```
-
----
-
-## Launching Your Private GitHub Repo & Inviting Collaborators
-
-1. On GitHub.com, create a new **Private** repository named **`open-eu-audit`** (leave it empty—no README or license).
-2. In this folder, run:
-   ```bash
-   git init -b main
-   git add .
-   git commit -m "feat: initial open-eu-audit 100-grant pilot, Automatic Bouncer, consensus engine, and site"
-   git remote add origin https://github.com/VektorError/open-eu-audit.git
-   git push -u origin main
-   ```
-3. In your repo on GitHub:
-   - Go to **Settings → General → Pull Requests** and check **Allow auto-merge** (so the Automatic Bouncer can auto-merge clean scorecards).
-   - Go to **Settings → Collaborators** and invite collaborators (including the Transparence Europe creator!).
-4. Whenever you are ready to make the project public with a free website:
-   - Switch visibility to **Public** under **Settings → General → Danger Zone**.
-   - Go to **Settings → Pages → Source** and choose **GitHub Actions**. Your live site will publish automatically!

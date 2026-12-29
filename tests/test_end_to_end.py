@@ -32,6 +32,7 @@ sys.path.insert(0, str(ROOT_DIR / "scripts"))
 
 from validate_scorecard import validate_scorecard_file  # noqa: E402
 from build_consensus import compute_case_consensus, rebuild_all  # noqa: E402
+from ingest_issue_submission import ingest_issue  # noqa: E402
 
 
 def make_micro_bio_scorecard(
@@ -258,16 +259,28 @@ class TestOpenEuAudit(unittest.TestCase):
         self.assertEqual(c_after_fresh["consensus_level"], "disputed")
         self.assertEqual(c_after_fresh["new_evidence_triggers"], [])
 
-    def test_08_ai_auditor_prompt_generator_and_site_index(self) -> None:
-        proc = subprocess.run(
-            [sys.executable, str(ROOT_DIR / "scripts" / "ai_auditor.py"), "--generate-prompt", "--grant", "101083409", "--handle", "tester"],
-            capture_output=True,
-            text=True,
-            check=True,
-        )
-        self.assertIn("3,924,195.00", proc.stdout)
-        self.assertIn("551,151.25", proc.stdout)
+    def test_08_agents_md_and_issue_batch_intake(self) -> None:
+        agents_md = (ROOT_DIR / "AGENTS.md").read_text(encoding="utf-8")
+        self.assertIn("plain_english", agents_md)
+        self.assertIn("data/cases/", agents_md)
 
+        # Test batch GitHub Issue intake: 1 valid scorecard + 1 bad-math scorecard in one JSON array!
+        good_sc = make_micro_bio_scorecard("spoofed-name", "anthropic", "claude-3-7-sonnet")
+        bad_sc = make_micro_bio_scorecard("spoofed-name", "openai", "gpt-4o", gap_override=999.0)
+        issue_body = "```json\n" + json.dumps([good_sc, bad_sc], indent=2) + "\n```"
+
+        accepted, rejected, report = ingest_issue(issue_body, "real-gh-author", skip_network=True)
+        for p in accepted:
+            self.test_files.append(p)
+
+        self.assertEqual(len(accepted), 1, f"Expected 1 accepted scorecard, got report:\n{report}")
+        self.assertEqual(len(rejected), 1, f"Expected 1 rejected scorecard, got report:\n{report}")
+        saved_data = json.loads(accepted[0].read_text(encoding="utf-8"))
+        # Must bind handle to the real GitHub Issue author (preventing spoofing!)
+        self.assertEqual(saved_data["contributor"]["github_handle"], "real-gh-author")
+
+        # Clean up test file before rebuilding spotless site index
+        accepted[0].unlink(missing_ok=True)
         idx = rebuild_all()
         self.assertEqual(idx["summary"]["total_cases"], 100)
         self.assertTrue((ROOT_DIR / "site" / "data" / "site-index.json").exists())

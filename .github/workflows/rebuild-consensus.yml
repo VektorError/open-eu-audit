@@ -9,7 +9,9 @@ on:
       - "scripts/build_consensus.py"
       - "site/**"
   workflow_run:
-    workflows: ["Automatic Bouncer (Validate & Auto-Merge Scorecards)"]
+    workflows:
+      - "Automatic Bouncer (Validate & Auto-Merge Scorecards)"
+      - "GitHub Issue Auto-Intake (Zero-Git AI Scorecards)"
     types: [completed]
   workflow_dispatch:
 

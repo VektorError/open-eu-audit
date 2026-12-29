@@ -1,0 +1,79 @@
+name: GitHub Issue Auto-Intake (Zero-Git AI Scorecards)
+
+on:
+  issues:
+    types: [opened, edited]
+
+concurrency:
+  group: issue-intake-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    if: >-
+      contains(github.event.issue.labels.*.name, 'ai-audit') ||
+      startsWith(github.event.issue.title, '[AI Audit]')
+    steps:
+      - name: Checkout main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Save issue body and run Automatic Bouncer intake
+        id: run_intake
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          REPO_PRIVATE: ${{ github.event.repository.private }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          printf '%s' "$ISSUE_BODY" > /tmp/issue_body.txt
+          MIN_AGE=0
+          if [ "$REPO_PRIVATE" = "false" ]; then
+            MIN_AGE=30
+          fi
+          set +e
+          python3 scripts/ingest_issue_submission.py \
+            --body-file /tmp/issue_body.txt \
+            --author "$ISSUE_AUTHOR" \
+            --min-account-age "$MIN_AGE" \
+            --report-file /tmp/intake_report.md
+          CODE=$?
+          set -e
+          echo "exit_code=$CODE" >> "$GITHUB_OUTPUT"
+
+      - name: Rebuild consensus, commit accepted scorecards, and push to main
+        if: steps.run_intake.outputs.exit_code == '0'
+        env:
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+        run: |
+          python3 scripts/build_consensus.py
+          git config user.name "open-eu-audit-bot"
+          git config user.email "bot@open-eu-audit.local"
+          git add data/cases/ data/site-index.json site/data/
+          if ! git diff --cached --quiet; then
+            git commit -m "audit: accept scorecard(s) from @${ISSUE_AUTHOR} (issue #${ISSUE_NUMBER})"
+            git push origin main
+          fi
+
+      - name: Post Automatic Bouncer report on the Issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          EXIT_CODE: ${{ steps.run_intake.outputs.exit_code }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body-file /tmp/intake_report.md
+          if [ "$EXIT_CODE" = "0" ]; then
+            gh issue close "$ISSUE_NUMBER" --reason completed
+          fi
