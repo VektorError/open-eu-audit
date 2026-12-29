@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101203667",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:09:55Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 260347.92,
+    "sum_partner_allocations_eur": 260347.92,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101203667 (RESOLUTE — Predicting outcomes of nature based solutions and river reconnection for endangered cold-water fishes in European rivers, coordinated by BOURNEMOUTH UNIVERSITY, scheduled 2026-07-15 to 2028-07-14) reproduce an exact arithmetic match between the maximum EU grant ceiling (€260,347.92) and the sum of allocations across all 1 listed partner row(s) (€260,347.92, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 20 July 2026. No CORDIS Periodic Report or public termination notice is published explaining why the grant ended early. Crucially, €260,347.92 reflects the original maximum EU grant ceiling, not confirmed cash actually disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination on 20 July 2026 for grant 101203667 but does not publish the formal legal termination notice, underlying cause of early closure, or final liquidated EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying predicting outcomes of nature based solutions and river reconnection for endangered cold-water fishes in European rivers.",
+    "whats_the_issue": "The sole beneficiary matches the €260,348 EU ceiling to the cent, but the grant was officially terminated early on 20 July 2026.",
+    "why_might_that_happen": "Official EU records confirm the early termination date, but no public report or legal notice states why the grant stopped or how much of the maximum ceiling was actually spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101203667/en",
+      "title": "CORDIS Official Project Fact Sheet — RESOLUTE (101203667)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
