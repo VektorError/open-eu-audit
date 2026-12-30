@@ -1,6 +1,6 @@
 {
   "grant_id": "101061595",
-  "updated_utc": "2026-12-29T23:25:26.915134Z",
+  "updated_utc": "2026-12-30T00:02:41.239753Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "RECONNECT SCIENCE WITH THE BLUE SOCIETY",
     "who_got_the_money": "Up to €314k promised across 9 organisation(s) in 1 country/countries, led by SVEUCILISTE U SPLITU (Croatia).",
     "whats_the_issue": "All €314k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

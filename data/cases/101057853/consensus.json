@@ -1,6 +1,6 @@
 {
   "grant_id": "101057853",
-  "updated_utc": "2026-12-29T22:22:04.421101Z",
+  "updated_utc": "2026-12-30T00:03:55.049715Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Dual screening by Spectral Artificial Visual Examination (SAVE) for Female Genital Schistosomiasis (FGS) and cervical cancer. Digital, new, low-cost, and simple screening and training.",
     "who_got_the_money": "Up to €7.98M promised across 9 organisation(s) in 6 country/countries, led by OSLO UNIVERSITETSSYKEHUS HF (Norway).",
     "whats_the_issue": "All €7.98M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

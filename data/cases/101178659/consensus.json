@@ -1,6 +1,6 @@
 {
   "grant_id": "101178659",
-  "updated_utc": "2026-12-29T22:19:57.208432Z",
+  "updated_utc": "2026-12-30T00:02:59.592944Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Resource efficient materials for Additive Manufacturing",
     "who_got_the_money": "Up to €10.64M promised across 19 organisation(s) in 8 country/countries, led by KUNGLIGA TEKNISKA HOEGSKOLAN (Sweden).",
     "whats_the_issue": "All €10.64M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

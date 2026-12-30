@@ -1,6 +1,6 @@
 {
   "grant_id": "101160642",
-  "updated_utc": "2026-12-29T22:40:59.007633Z",
+  "updated_utc": "2026-12-30T00:01:49.126170Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "RECYCLING INDUSTRIAL WASTE HEAT THROUGH THE APPLICATION OF THERMOPHOTOVOLTAIC AND THERMOELECTRIC: A NOVEL HYBRID TECHNOLOGY FOR ELECTRICITY GENERATION",
     "who_got_the_money": "Up to €3.08M promised across 6 organisation(s) in 3 country/countries, led by UNIVERSITY COLLEGE CORK -  NATIONAL UNIVERSITY OF IRELAND, CORK (Ireland).",
     "whats_the_issue": "All €3.08M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

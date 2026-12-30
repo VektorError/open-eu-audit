@@ -1,6 +1,6 @@
 {
   "grant_id": "101287162",
-  "updated_utc": "2026-12-29T22:22:04.385566Z",
+  "updated_utc": "2026-12-30T00:03:49.969981Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "AI-Powered 6G Networks: Secure, Energy-Efficient and High-Speed End-to-End Communication supporting Sensing and Mobility",
     "who_got_the_money": "Up to €8.00M promised across 15 organisation(s) in 7 country/countries, led by ORGANISMOS TILEPIKOINONION TIS ELLADOS OTE AE (Greece).",
     "whats_the_issue": "All €8.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

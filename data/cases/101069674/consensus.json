@@ -1,6 +1,6 @@
 {
   "grant_id": "101069674",
-  "updated_utc": "2026-12-29T22:36:56.506310Z",
+  "updated_utc": "2026-12-30T00:03:13.599295Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Flexible and hybrid manufacturing of green aluminium to produce tailored adaptive crash-tolerant structures",
     "who_got_the_money": "Up to €4.57M promised across 12 organisation(s) in 6 country/countries, led by FUNDACIO EURECAT (Spain).",
     "whats_the_issue": "All €4.57M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

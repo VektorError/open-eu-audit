@@ -1,6 +1,6 @@
 {
   "grant_id": "101310312",
-  "updated_utc": "2026-12-29T23:23:51.844629Z",
+  "updated_utc": "2026-12-30T00:03:10.804936Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "First-in-Class Selective Nurr1:RXRα Modulators with a Unique Biophysical Mechanism driving multi-pathway Disease Modification in Parkinson’s Disease.",
     "who_got_the_money": "Up to €492k promised across 1 organisation(s) in 1 country/countries, led by SYNOESIS THERAPEUTICS LTD (Cyprus).",
     "whats_the_issue": "All €492k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

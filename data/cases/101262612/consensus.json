@@ -1,6 +1,6 @@
 {
   "grant_id": "101262612",
-  "updated_utc": "2026-12-29T23:23:50.286935Z",
+  "updated_utc": "2026-12-30T00:02:26.963256Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Funding for the AI in Science Summit 2025",
     "who_got_the_money": "Up to €350k promised across 1 organisation(s) in 1 country/countries, led by KOBENHAVNS UNIVERSITET (Denmark).",
     "whats_the_issue": "All €350k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

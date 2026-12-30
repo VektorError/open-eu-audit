@@ -1,0 +1,13 @@
+{
+  "updated_utc": "2026-12-30T00:06:26.579633Z",
+  "programmes": {
+    "FTS": {
+      "count": 23409,
+      "total_eur": 56120703554.0,
+      "allocation_gap_cases": 756,
+      "terminated_cases": 0,
+      "shards_mb": 42.32,
+      "snapshot_date": "2026-12-30"
+    }
+  }
+}

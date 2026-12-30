@@ -1,6 +1,6 @@
 {
   "grant_id": "101249031",
-  "updated_utc": "2026-12-29T23:22:58.471745Z",
+  "updated_utc": "2026-12-30T00:01:59.826510Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Setting up a training hub in Sub-Saharan Africa to train local disease modellers so countries can track outbreaks like Ebola, Mpox, and cholera.",
     "who_got_the_money": "Up to €1.30M promised across 4 organisation(s) in 3 country/countries, led by EUROPEAN & DEVELOPING COUNTRIES CLINICAL TRIALS PARTNERSHIP (Netherlands).",
     "whats_the_issue": "All €1.30M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

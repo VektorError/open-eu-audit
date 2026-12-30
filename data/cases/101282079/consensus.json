@@ -1,6 +1,6 @@
 {
   "grant_id": "101282079",
-  "updated_utc": "2026-12-29T23:27:42.103787Z",
+  "updated_utc": "2026-12-30T00:02:51.751682Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Uncovering a novel function for NRXN1a using cellular models of early hindbrain neurodevelopment",
     "who_got_the_money": "Up to €236k promised across 1 organisation(s) in 1 country/countries, led by LUNDS UNIVERSITET (Sweden).",
     "whats_the_issue": "All €236k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

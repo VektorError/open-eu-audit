@@ -1,6 +1,6 @@
 {
   "grant_id": "101059266",
-  "updated_utc": "2026-12-29T23:19:37.204545Z",
+  "updated_utc": "2026-12-30T00:01:47.432028Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Twinning to boost the scientific and innovation capacity of the Universiteti i Tiranes to develop sustainable nanosensors for water pollution detection",
     "who_got_the_money": "Up to €1.50M promised across 4 organisation(s) in 4 country/countries, led by UNIVERSITETI I TIRANES (AL).",
     "whats_the_issue": "All €1.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

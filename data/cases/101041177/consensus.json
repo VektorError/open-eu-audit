@@ -1,6 +1,6 @@
 {
   "grant_id": "101041177",
-  "updated_utc": "2026-12-29T21:09:10.523752Z",
+  "updated_utc": "2026-12-30T00:02:36.711243Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Medical research on Herpes Simplex Virus 1 (the common cold-sore virus) to understand how it stays hidden inside cells and later reactivates.",
     "who_got_the_money": "Up to €2.00M promised across 1 organisation(s) in 1 country/countries, led by MEDIZINISCHE HOCHSCHULE HANNOVER (Germany).",
     "whats_the_issue": "The EU promised up to €2.00M, but listed partners add up to €1.42M — leaving €577k (28.86%) not assigned to anyone on the public list.",
-    "why_might_that_happen": "Possible normal reasons: or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
+    "why_might_that_happen": "Possible normal reasons: or a grant amendment / consortium update has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

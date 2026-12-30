@@ -1,6 +1,6 @@
 {
   "grant_id": "101290169",
-  "updated_utc": "2026-12-29T22:39:28.861302Z",
+  "updated_utc": "2026-12-30T00:03:47.870254Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Empowering Libraries to Lead Co-Creation and Innovation through the European Collaborative Cloud for Cultural Heritage",
     "who_got_the_money": "Up to €3.81M promised across 10 organisation(s) in 6 country/countries, led by ATHENS TECHNOLOGY CENTER ANONYMI VIOMICHANIKI EMPORIKI KAI TECHNIKI ETAIREIA EFARMOGON YPSILIS TECHNOLOGIAS (Greece).",
     "whats_the_issue": "All €3.81M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

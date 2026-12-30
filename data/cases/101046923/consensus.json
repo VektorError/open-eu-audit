@@ -1,6 +1,6 @@
 {
   "grant_id": "101046923",
-  "updated_utc": "2026-12-29T22:37:55.741697Z",
+  "updated_utc": "2026-12-30T00:02:06.163377Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Insight into Drug Distribution and Local Concentration using Multispectral Imaging of Fluorescent Drugs in Inflammatory Bowel Diseases",
     "who_got_the_money": "Up to €4.03M promised across 5 organisation(s) in 4 country/countries, led by HELMHOLTZ ZENTRUM MUENCHEN DEUTSCHES FORSCHUNGSZENTRUM FUER GESUNDHEIT UND UMWELT GMBH (Germany).",
     "whats_the_issue": "All €4.03M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

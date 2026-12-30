@@ -1,6 +1,6 @@
 {
   "grant_id": "101292687",
-  "updated_utc": "2026-12-29T22:22:03.642110Z",
+  "updated_utc": "2026-12-30T00:02:16.624399Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Bio-based and Safe-and-Sustainable-by-Design Textile Chemistry for a Circular and Toxic-Free Green Transition in Textile Sector",
     "who_got_the_money": "Up to €6.98M promised across 17 organisation(s) in 8 country/countries, led by INSTITUTO TECNOLOGICO DEL EMBALAJE, TRANSPORTE Y LOGISTICA (Spain).",
     "whats_the_issue": "All €6.98M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

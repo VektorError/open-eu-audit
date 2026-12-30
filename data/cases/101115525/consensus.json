@@ -1,6 +1,6 @@
 {
   "grant_id": "101115525",
-  "updated_utc": "2026-12-29T22:41:37.687376Z",
+  "updated_utc": "2026-12-30T00:01:54.784954Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Blood as energy source to power smart cardiac devices",
     "who_got_the_money": "Up to €2.89M promised across 4 organisation(s) in 3 country/countries, led by I3S - INSTITUTO DE INVESTIGACAO E INOVACAO EM SAUDE DA UNIVERSIDADE DO PORTO (Portugal).",
     "whats_the_issue": "All €2.89M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

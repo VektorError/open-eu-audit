@@ -1,6 +1,6 @@
 {
   "grant_id": "190146453",
-  "updated_utc": "2026-12-29T22:10:28.417663Z",
+  "updated_utc": "2026-12-30T00:02:27.566466Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Scaling Minima ultra-low energy computing technology to make intelligent wireless devices energy efficient",
     "who_got_the_money": "Up to €2.45M promised across 1 organisation(s) in 1 country/countries, led by MINIMA PROCESSOR OY (Finland).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €2.45M).",
-    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

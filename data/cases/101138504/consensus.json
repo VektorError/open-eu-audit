@@ -1,6 +1,6 @@
 {
   "grant_id": "101138504",
-  "updated_utc": "2026-12-29T22:19:56.919046Z",
+  "updated_utc": "2026-12-30T00:02:01.097017Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Combined technologies for water, energy and, solute recovery from industrial process streams",
     "who_got_the_money": "Up to €10.57M promised across 16 organisation(s) in 8 country/countries, led by AALBORG UNIVERSITET (Denmark).",
     "whats_the_issue": "All €10.57M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

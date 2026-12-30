@@ -1,6 +1,6 @@
 {
   "grant_id": "101157621",
-  "updated_utc": "2026-12-29T23:23:01.122847Z",
+  "updated_utc": "2026-12-30T00:03:38.209360Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Building innovation procurement capabilities in Big Science",
     "who_got_the_money": "Up to €999k promised across 7 organisation(s) in 7 country/countries, led by TEKNOLOGISK INSTITUT (Denmark).",
     "whats_the_issue": "All €999k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

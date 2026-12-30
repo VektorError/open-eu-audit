@@ -1,6 +1,6 @@
 {
   "grant_id": "101065819",
-  "updated_utc": "2026-12-29T21:30:31.545762Z",
+  "updated_utc": "2026-12-30T00:02:41.300645Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Bacterial-Derived Therapeutics based on CircRNAs (BacTheRNA)",
     "who_got_the_money": "Up to €173k promised across 1 organisation(s) in 1 country/countries, led by UNIVERSITY COLLEGE DUBLIN, NATIONAL UNIVERSITY OF IRELAND, DUBLIN (Ireland).",
     "whats_the_issue": "This project was cancelled / terminated. The EU ceiling was €173k, with €29k (16.67%) unassigned on the public partner list.",
-    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

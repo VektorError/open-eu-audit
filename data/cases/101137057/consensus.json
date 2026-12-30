@@ -1,6 +1,6 @@
 {
   "grant_id": "101137057",
-  "updated_utc": "2026-12-29T21:30:31.582359Z",
+  "updated_utc": "2026-12-30T00:02:54.846072Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Creating a standard 'quality label' for European medical datasets (HealthData@EU) so researchers know how reliable hospital data is before using it.",
     "who_got_the_money": "Up to €3.90M promised across 41 organisation(s) in 15 country/countries, led by INSTITUTO ARAGONES DE CIENCIAS DE LA SALUD (Spain).",
     "whats_the_issue": "The EU promised up to €3.90M, but listed partners add up to €3.88M — leaving €22k (0.56%) not assigned to anyone on the public list.",
-    "why_might_that_happen": "Possible normal reasons: 2 partner(s) left the project early; 4 partner(s) show €0 EU money because their own country (like Switzerland or the UK) pays them separately; or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
+    "why_might_that_happen": "Possible normal reasons: 2 partner(s) left the project early; 4 partner(s) show €0 EU money because their own country pays them separately; or a grant amendment / consortium update has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

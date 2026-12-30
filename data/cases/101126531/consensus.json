@@ -1,6 +1,6 @@
 {
   "grant_id": "101126531",
-  "updated_utc": "2026-12-29T21:52:38.441661Z",
+  "updated_utc": "2026-12-30T00:01:50.646312Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Late-stage clinical development of Chikungunya vaccines in endemic countries (CHIKV) and  Controlled Human Infection Models for SARS-CoV2 and other beta coronaviruses (CHIM).",
     "who_got_the_money": "Up to €70.00M promised across 1 organisation(s) in 1 country/countries, led by COALITION FOR EPIDEMIC PREPAREDNESS INNOVATIONS (Norway).",
     "whats_the_issue": "All €70.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

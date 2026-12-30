@@ -1,6 +1,6 @@
 {
   "grant_id": "101288915",
-  "updated_utc": "2026-12-29T22:18:08.044830Z",
+  "updated_utc": "2026-12-30T00:02:24.997789Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "CHAMPIONING A EUROPEAN ADVANCED MANUFACTURING PILOT LINE OF ION-TRAPS, SPECIFIC GRANT AGREEMENT 1",
     "who_got_the_money": "Up to €24.99M promised across 21 organisation(s) in 6 country/countries, led by SILICON AUSTRIA LABS GMBH (Austria).",
     "whats_the_issue": "All €24.99M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

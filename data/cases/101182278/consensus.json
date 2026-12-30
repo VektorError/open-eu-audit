@@ -1,6 +1,6 @@
 {
   "grant_id": "101182278",
-  "updated_utc": "2026-12-29T22:35:58.343032Z",
+  "updated_utc": "2026-12-30T00:01:57.412681Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Sustainable exploration and biodiscovery of novel products and processes from extreme aquatic microbiomes to expedite the circular bioeconomy",
     "who_got_the_money": "Up to €5.10M promised across 15 organisation(s) in 9 country/countries, led by NORCE RESEARCH AS (Norway).",
     "whats_the_issue": "All €5.10M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

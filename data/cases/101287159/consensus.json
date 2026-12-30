@@ -1,6 +1,6 @@
 {
   "grant_id": "101287159",
-  "updated_utc": "2026-12-29T22:18:08.509755Z",
+  "updated_utc": "2026-12-30T00:03:43.044441Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "REcurrent urinary tract infection: Efficacy and safety of PHage theRapy and Microbiota transfEr",
     "who_got_the_money": "Up to €15.20M promised across 16 organisation(s) in 8 country/countries, led by JOHANN WOLFGANG GOETHE-UNIVERSITAET FRANKFURT AM MAIN (Germany).",
     "whats_the_issue": "All €15.20M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

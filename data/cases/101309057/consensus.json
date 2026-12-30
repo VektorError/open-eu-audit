@@ -1,6 +1,6 @@
 {
   "grant_id": "101309057",
-  "updated_utc": "2026-12-29T22:40:58.988845Z",
+  "updated_utc": "2026-12-30T00:01:47.153633Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Effective and Law-Compliant Data-Driven Solutions for Addressing Customs Risks",
     "who_got_the_money": "Up to €3.00M promised across 11 organisation(s) in 6 country/countries, led by UNIVERSITA' DEGLI STUDI DI PARMA (Italy).",
     "whats_the_issue": "All €3.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

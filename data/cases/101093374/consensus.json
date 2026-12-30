@@ -1,6 +1,6 @@
 {
   "grant_id": "101093374",
-  "updated_utc": "2026-12-29T22:37:26.665511Z",
+  "updated_utc": "2026-12-30T00:03:57.067295Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "MAterials design at the eXascale",
     "who_got_the_money": "Up to €4.25M promised across 16 organisation(s) in 6 country/countries, led by CONSIGLIO NAZIONALE DELLE RICERCHE (Italy).",
     "whats_the_issue": "All €4.25M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

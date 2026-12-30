@@ -1,6 +1,6 @@
 {
   "grant_id": "101151501",
-  "updated_utc": "2026-12-29T22:09:12.878405Z",
+  "updated_utc": "2026-12-30T00:02:11.582044Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Quantum Sensing with Metal-Organic Frameworks: DFT, Molecular Dynamics and Machine Learning Exploration",
     "who_got_the_money": "Up to €216k promised across 1 organisation(s) in 1 country/countries, led by THE PROVOST, FELLOWS, FOUNDATION SCHOLARS & THE OTHER MEMBERS OF BOARD, OF THE COLLEGE OF THE HOLY & UNDIVIDED TRINITY OF QUEEN ELIZABETH NEAR DUBLIN (Ireland).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €216k).",
-    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

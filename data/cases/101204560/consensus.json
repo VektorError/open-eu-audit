@@ -1,6 +1,6 @@
 {
   "grant_id": "101204560",
-  "updated_utc": "2026-12-29T21:44:29.229654Z",
+  "updated_utc": "2026-12-30T00:02:18.459889Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "The Cost of Stigma: Tackling and Responding to Discrimination Against Students in the Sex Industry within Spanish and Italian Universities",
     "who_got_the_money": "Up to €281k promised across 3 organisation(s) in 3 country/countries, led by UNIVERSITAT ROVIRA I VIRGILI (Spain).",
     "whats_the_issue": "Listed partner amounts (€456k) are €176k higher than the recorded EU ceiling (€281k).",
-    "why_might_that_happen": "Usually happens when an official budget update has updated one EU table before the other. Waiting for AI verification."
+    "why_might_that_happen": "Usually happens when an official budget update changed one EU table before the other. Waiting for AI verification."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

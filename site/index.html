@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>open-eu-audit — Follow EU Grant Money in Plain English</title>
-  <meta name="description" content="Open-source, decentralized, multi-AI citizen audit of European Union Horizon Europe grants using official CORDIS open data. Explore grant budgets, unassigned gaps, and organisation profiles in Plain English." />
+  <meta name="description" content="Open-source, decentralized, multi-AI citizen audit of 118,947 official European Union grants & projects (€464B+) across Horizon Europe, Horizon 2020, FP7, EU Direct Funds (FTS), and Regional Funds (Kohesio) in Plain English." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://vektorerror.github.io/open-eu-audit/" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2545'/%3E%3Crect x='8' y='8' width='48' height='48' rx='10' fill='%23ffd166'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='26' fill='%230b2545'%3EEU%3C/text%3E%3C/svg%3E" />
@@ -19,7 +19,7 @@
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="open-eu-audit — Follow EU Grant Money in Plain English" />
-  <meta name="twitter:description" content="Explore ALL 24,628 official EU Horizon Europe grants (€66.21B), unassigned gaps, and 36,367+ organisation track records in Plain English." />
+  <meta name="twitter:description" content="Explore 118,947 official EU grants & projects (€464B+) across Horizon Europe, Horizon 2020, FP7, FTS, and Kohesio in Plain English." />
 
   <!-- Structured Data (Google Search & Google Dataset Search) -->
   <script type="application/ld+json">
@@ -57,7 +57,7 @@
       } catch(e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261230a" />
+  <link rel="stylesheet" href="styles.css?v=20261230b" />
 </head>
 <body>
   <header class="site-header">
@@ -96,52 +96,52 @@
   </div>
 
   <main class="container">
-    <!-- EU Programme Switcher ("Everything" + Individual EU Funds) -->
+    <!-- EU Programme Switcher ("Everything" + All 5 Live Official EU Funds) -->
     <section class="programme-bar" aria-label="EU funding programmes">
       <div class="programme-bar-head">
-        <span class="viz-eyebrow">EU Funding Programmes</span>
-        <span class="muted" id="programme-bar-note">Showing all loaded EU funds · More official EU databases coming soon</span>
+        <span class="viz-eyebrow">Official EU Funding Programmes · 5 Live Databases</span>
+        <span class="muted" id="programme-bar-note">Click any EU fund to focus, or stay on All EU Funds (Everything) for the combined picture</span>
       </div>
       <div class="programme-tabs" role="tablist" aria-label="Select EU funding programme">
         <button class="prog-tab active" data-programme="all" role="tab" aria-selected="true" type="button">
           <span class="prog-tab-title">All EU Funds (Everything)</span>
-          <span class="prog-tab-meta" id="prog-meta-all">24,628 grants · €66.21B</span>
+          <span class="prog-tab-meta" id="prog-meta-all">Loading totals...</span>
         </button>
         <button class="prog-tab" data-programme="HORIZON" role="tab" aria-selected="false" type="button">
           <span class="prog-tab-title">
             Horizon Europe (2021–2027)
-            <span class="tip-btn" data-tip="The European Union's current flagship research &amp; innovation funding programme running from 2021 to 2027 (official CORDIS data)." role="button" tabindex="0">?</span>
+            <span class="tip-btn" data-tip="The European Union's current flagship research &amp; innovation funding programme (2021–2027, official CORDIS data)." role="button" tabindex="0">?</span>
           </span>
-          <span class="prog-tab-meta" id="prog-meta-HORIZON">24,628 grants · Live</span>
+          <span class="prog-tab-meta" id="prog-meta-HORIZON">Loading...</span>
         </button>
-        <div class="prog-tab coming-soon" aria-disabled="true">
+        <button class="prog-tab" data-programme="H2020" role="tab" aria-selected="false" type="button">
           <span class="prog-tab-title">
             Horizon 2020 (2014–2020)
-            <button class="tip-btn" type="button" data-tip="Previous EU research &amp; innovation programme (2014–2020, ~35,000+ grants, ~€68B+). Same official CORDIS format — next up to add.">?</button>
+            <span class="tip-btn" data-tip="Previous EU research &amp; innovation programme (2014–2020, official CORDIS data)." role="button" tabindex="0">?</span>
           </span>
-          <span class="prog-soon-tag">Coming Soon</span>
-        </div>
-        <div class="prog-tab coming-soon" aria-disabled="true">
+          <span class="prog-tab-meta" id="prog-meta-H2020">Loading...</span>
+        </button>
+        <button class="prog-tab" data-programme="FP7" role="tab" aria-selected="false" type="button">
           <span class="prog-tab-title">
             FP7 (2007–2013)
-            <button class="tip-btn" type="button" data-tip="Seventh EU Framework Programme for Research &amp; Technological Development (2007–2013, ~25,000+ grants, ~€45B+).">?</button>
+            <span class="tip-btn" data-tip="Seventh EU Framework Programme for Research &amp; Technological Development (2007–2013, official CORDIS data)." role="button" tabindex="0">?</span>
           </span>
-          <span class="prog-soon-tag">Coming Soon</span>
-        </div>
-        <div class="prog-tab coming-soon" aria-disabled="true">
+          <span class="prog-tab-meta" id="prog-meta-FP7">Loading...</span>
+        </button>
+        <button class="prog-tab" data-programme="FTS" role="tab" aria-selected="false" type="button">
           <span class="prog-tab-title">
-            EU Direct Funds (FTS)
-            <button class="tip-btn" type="button" data-tip="European Commission Financial Transparency System — direct EU grants &amp; contracts to NGOs, Erasmus+, Digital Europe, humanitarian aid, and contractors.">?</button>
+            EU Direct Funds (FTS 2025)
+            <span class="tip-btn" data-tip="European Commission Financial Transparency System (2025) — direct EU grants &amp; contracts to NGOs, Erasmus+, agencies, humanitarian aid, and contractors." role="button" tabindex="0">?</span>
           </span>
-          <span class="prog-soon-tag">Coming Soon</span>
-        </div>
-        <div class="prog-tab coming-soon" aria-disabled="true">
+          <span class="prog-tab-meta" id="prog-meta-FTS">Loading...</span>
+        </button>
+        <button class="prog-tab" data-programme="KOHESIO" role="tab" aria-selected="false" type="button">
           <span class="prog-tab-title">
-            Regional Funds (Kohesio)
-            <button class="tip-btn" type="button" data-tip="EU Cohesion &amp; Regional Development funds covering infrastructure, roads, railways, hospitals, and local public projects.">?</button>
+            Regional Funds (Kohesio ≥€5M)
+            <span class="tip-btn" data-tip="Major EU Cohesion &amp; Regional Development infrastructure projects (€5M+ EU budget each: roads, rail, hospitals, energy, and local investments)." role="button" tabindex="0">?</span>
           </span>
-          <span class="prog-soon-tag">Coming Soon</span>
-        </div>
+          <span class="prog-tab-meta" id="prog-meta-KOHESIO">Loading...</span>
+        </button>
       </div>
     </section>
 
@@ -379,7 +379,7 @@
         <div class="about-card">
           <h3>3. Decentralized &amp; Forkable</h3>
           <p>
-            The entire project—all <strong>24,628 grants</strong>, all <strong>36,367 organisation records</strong>, every verified AI report, and this website—is
+            The entire project—all <strong>118,947 official EU grants &amp; projects (€464B+)</strong> across Horizon Europe, Horizon 2020, FP7, FTS, and Kohesio, every verified AI report, and this website—is
             free open source under the <strong>MIT License</strong>.
             Anyone in the world can make their own independent copy (<em>Fork</em>) in one click, and every single change has a permanent public history.
           </p>
@@ -528,6 +528,6 @@ Pick 50 unchecked or disputed EU grants, verify their numbers against official p
     </div>
   </footer>
 
-  <script src="app.js?v=20261230a"></script>
+  <script src="app.js?v=20261230b"></script>
 </body>
 </html>

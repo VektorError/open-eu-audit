@@ -1,6 +1,6 @@
 {
   "grant_id": "101087147",
-  "updated_utc": "2026-12-29T22:39:28.289714Z",
+  "updated_utc": "2026-12-30T00:03:15.777831Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Excellence hub in green technologies: Introducing innovation ecosystems in the Mediterranean food value chain",
     "who_got_the_money": "Up to €3.72M promised across 14 organisation(s) in 3 country/countries, led by ETHNIKO KAI KAPODISTRIAKO PANEPISTIMIO ATHINON (Greece).",
     "whats_the_issue": "All €3.72M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

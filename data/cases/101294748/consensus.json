@@ -1,6 +1,6 @@
 {
   "grant_id": "101294748",
-  "updated_utc": "2026-12-29T22:22:03.842047Z",
+  "updated_utc": "2026-12-30T00:02:45.025697Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Smart Clean Aluminium Material Processing - Digital  Sorting, Intelligent Pre-treatment, and Advanced Melt Refining",
     "who_got_the_money": "Up to €7.33M promised across 17 organisation(s) in 8 country/countries, led by BRUNEL UNIVERSITY LONDON (United Kingdom).",
     "whats_the_issue": "All €7.33M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

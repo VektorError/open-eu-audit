@@ -1,6 +1,6 @@
 {
   "grant_id": "101311871",
-  "updated_utc": "2026-12-29T23:23:53.575732Z",
+  "updated_utc": "2026-12-30T00:04:00.242670Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Ukrainian Advanced Silica: Deep-Tech Green Chemistry and Low-Temperature Plasma Transformation of Agricultural Waste into Nanostructured Critical Raw Materials",
     "who_got_the_money": "Up to €479k promised across 1 organisation(s) in 1 country/countries, led by LIMITED LIABILITY COMPANY UCHEMICALS (Ukraine).",
     "whats_the_issue": "All €479k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

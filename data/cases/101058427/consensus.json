@@ -1,6 +1,6 @@
 {
   "grant_id": "101058427",
-  "updated_utc": "2026-12-29T21:30:31.718178Z",
+  "updated_utc": "2026-12-30T00:03:50.358699Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Building a shared European data platform so hospitals and scientists across countries can safely combine cancer research data to speed up treatments.",
     "who_got_the_money": "Up to €7.81M promised across 36 organisation(s) in 13 country/countries, led by BARCELONA SUPERCOMPUTING CENTER CENTRO NACIONAL DE SUPERCOMPUTACION (Spain).",
     "whats_the_issue": "The EU promised up to €7.81M, but listed partners add up to €7.75M — leaving €64k (0.82%) not assigned to anyone on the public list.",
-    "why_might_that_happen": "Possible normal reasons: 2 partner(s) left the project early; 1 partner(s) show €0 EU money because their own country (like Switzerland or the UK) pays them separately; or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
+    "why_might_that_happen": "Possible normal reasons: 2 partner(s) left the project early; 1 partner(s) show €0 EU money because their own country pays them separately; or a grant amendment / consortium update has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

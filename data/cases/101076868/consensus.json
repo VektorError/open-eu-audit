@@ -1,6 +1,6 @@
 {
   "grant_id": "101076868",
-  "updated_utc": "2026-12-29T22:22:03.467493Z",
+  "updated_utc": "2026-12-30T00:01:52.149472Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Safety systems and human-machine interfaces oriented to diverse population towards future scenarios with increasing share of highly automated vehicles",
     "who_got_the_money": "Up to €8.00M promised across 17 organisation(s) in 8 country/countries, led by FUNDACION CENTRO DE TECNOLOGIAS DE INTERACCION VISUAL Y COMUNICACIONES VICOMTECH (Spain).",
     "whats_the_issue": "All €8.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

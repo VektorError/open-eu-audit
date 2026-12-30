@@ -1,6 +1,6 @@
 {
   "grant_id": "101058079",
-  "updated_utc": "2026-12-29T22:44:32.861434Z",
+  "updated_utc": "2026-12-30T00:02:50.129245Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Laser digital transfer of 2D materials enabled photonics: from the lab 2 the fab",
     "who_got_the_money": "Up to €2.50M promised across 5 organisation(s) in 3 country/countries, led by ETHNICON METSOVION POLYTECHNION (Greece).",
     "whats_the_issue": "All €2.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

@@ -45,18 +45,32 @@ jobs:
       - name: Recompute tiered Community Notes consensus & Plain-English site data
         run: python3 scripts/build_consensus.py
 
-      - name: Commit updated consensus & site data if changed
+      - name: Commit updated consensus & site data if changed (with push retry on rapid PR merges)
         run: |
           git config user.name "open-eu-audit-bot"
           git config user.email "bot@open-eu-audit.local"
-          git add data/cases/*/consensus.json data/site-index.json site/data/site-index.json site/data/audits/ site/sitemap.xml
-          if ! git diff --cached --quiet; then
+          for attempt in 1 2 3; do
+            git add -A data/cases/*/consensus.json data/site-index.json site/data/overview.json site/data/index-*.json site/data/audit_shards/ site/sitemap.xml
+            if git diff --cached --quiet; then
+              echo "No consensus changes to commit."
+              break
+            fi
             git commit -m "chore: rebuild consensus and site index"
-            git pull --rebase origin main
-            git push origin main
-          else
-            echo "No consensus changes to commit."
-          fi
+            git pull --rebase origin main || {
+              git rebase --abort || true
+              git fetch origin main
+              git reset --hard origin/main
+              python3 scripts/build_consensus.py
+              continue
+            }
+            if git push origin main; then
+              break
+            fi
+            echo "Push race on attempt $attempt — refreshing main and rebuilding cleanly..."
+            git fetch origin main
+            git reset --hard origin/main
+            python3 scripts/build_consensus.py
+          done
 
       - name: Check whether GitHub Pages is enabled on this repository
         id: check_pages

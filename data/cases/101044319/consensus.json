@@ -1,6 +1,6 @@
 {
   "grant_id": "101044319",
-  "updated_utc": "2026-12-29T23:22:59.830274Z",
+  "updated_utc": "2026-12-30T00:02:50.225845Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "A coherent approach to analysing heterogeneity in network data",
     "who_got_the_money": "Up to €966k promised across 3 organisation(s) in 1 country/countries, led by FONDATION JEAN JACQUES LAFFONT,TOULOUSE SCIENCES ECONOMIQUES (France).",
     "whats_the_issue": "All €966k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

@@ -1,6 +1,6 @@
 {
   "grant_id": "101294454",
-  "updated_utc": "2026-12-29T22:22:04.243029Z",
+  "updated_utc": "2026-12-30T00:03:41.035738Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Circular Innovation for Critical Raw Materials Recycling and Reuse for PCBS, Permanent Magnets and Electronic Components",
     "who_got_the_money": "Up to €7.71M promised across 21 organisation(s) in 9 country/countries, led by ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS (France).",
     "whats_the_issue": "All €7.71M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

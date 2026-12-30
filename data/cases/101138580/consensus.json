@@ -1,6 +1,6 @@
 {
   "grant_id": "101138580",
-  "updated_utc": "2026-12-29T23:38:24.615797Z",
+  "updated_utc": "2026-12-30T00:02:26.149919Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Single-shot, high repetition rate detection of the Carrier-Envelope-Phase of ultrashort laser pulses",
     "who_got_the_money": "Up to €150k promised across 2 organisation(s) in 2 country/countries, led by LUNDS UNIVERSITET (Sweden).",
     "whats_the_issue": "All €150k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

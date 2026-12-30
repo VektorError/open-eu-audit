@@ -1,6 +1,6 @@
 {
   "grant_id": "101069740",
-  "updated_utc": "2026-12-29T21:49:39.462347Z",
+  "updated_utc": "2026-12-30T00:03:17.694817Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "A demonstration system that captures wasted heat from heavy factories and turns it into carbon-free electricity.",
     "who_got_the_money": "Up to €13.99M promised across 16 organisation(s) in 10 country/countries, led by ENERTIME SA (France).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €13.99M).",
-    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

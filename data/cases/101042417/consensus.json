@@ -1,6 +1,6 @@
 {
   "grant_id": "101042417",
-  "updated_utc": "2026-12-29T22:08:02.215062Z",
+  "updated_utc": "2026-12-30T00:03:28.107543Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Secrecy-Preserving Proofs with Solid Foundations",
     "who_got_the_money": "Up to €1.39M promised across 1 organisation(s) in 1 country/countries, led by TEL AVIV UNIVERSITY (Israel).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €1.39M).",
-    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

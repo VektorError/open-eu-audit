@@ -1,6 +1,6 @@
 {
   "grant_id": "101118747",
-  "updated_utc": "2026-12-29T23:25:26.931683Z",
+  "updated_utc": "2026-12-30T00:02:41.942400Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Support to the Vice-Presidents of the ERC Scientific Council 2023",
     "who_got_the_money": "Up to €299k promised across 1 organisation(s) in 1 country/countries, led by KOBENHAVNS UNIVERSITET (Denmark).",
     "whats_the_issue": "All €299k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

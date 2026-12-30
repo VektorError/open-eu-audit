@@ -1,6 +1,6 @@
 {
   "grant_id": "101124992",
-  "updated_utc": "2026-12-29T22:51:00.161423Z",
+  "updated_utc": "2026-12-30T00:01:43.975878Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Migration trajectories, natural experiments and effects of small-area contexts on health: a privacy-preserving linkage study of routine and primary data among resettlement refugees",
     "who_got_the_money": "Up to €2.00M promised across 3 organisation(s) in 1 country/countries, led by UNIVERSITAET BIELEFELD (Germany).",
     "whats_the_issue": "All €2.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

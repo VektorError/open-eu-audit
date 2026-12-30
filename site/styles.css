@@ -606,6 +606,10 @@ body {
 .badge-ai { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; font-weight: 600; font-size: 11px; }
 .badge-topic { background: #f0f9ff; color: #0369a1; border: 1px solid #bae6fd; font-weight: 600; font-size: 11px; margin-left: 6px; vertical-align: middle; }
 .badge-programme { background: #f5f3ff; color: #5b21b6; border: 1px solid #ddd6fe; font-weight: 700; font-size: 11px; margin-left: 6px; vertical-align: middle; }
+.badge-prog-H2020 { background: #eef2ff; color: #3730a3; border-color: #c7d2fe; }
+.badge-prog-FP7 { background: #f1f5f9; color: #334155; border-color: #cbd5e1; }
+.badge-prog-FTS { background: #fff7ed; color: #9a3412; border-color: #fed7aa; }
+.badge-prog-KOHESIO { background: #ecfdf5; color: #065f46; border-color: #a7f3d0; }
 .modal-header .badge-programme { margin-left: 0; }
 
 .project-name { font-weight: 700; color: var(--navy); font-size: 14.5px; }
@@ -1199,6 +1203,10 @@ html[data-theme="dark"] .org-link-btn:hover { color: #bfdbfe; }
 html[data-theme="dark"] .badge-topic,
 html[data-theme="dark"] .tag-normal { background: #102a43; color: #7dd3fc; border-color: #1e4e79; }
 html[data-theme="dark"] .badge-programme { background: #2e1065; color: #ddd6fe; border-color: #5b21b6; }
+html[data-theme="dark"] .badge-prog-H2020 { background: #1e1b4b; color: #c7d2fe; border-color: #4338ca; }
+html[data-theme="dark"] .badge-prog-FP7 { background: #1e293b; color: #cbd5e1; border-color: #475569; }
+html[data-theme="dark"] .badge-prog-FTS { background: #431407; color: #fdba74; border-color: #9a3412; }
+html[data-theme="dark"] .badge-prog-KOHESIO { background: #064e3b; color: #6ee7b7; border-color: #047857; }
 html[data-theme="dark"] .prog-tab { background: #17253b; color: #e2e8f0; border-color: var(--border); }
 html[data-theme="dark"] .prog-tab.active { background: #2563eb; border-color: #2563eb; color: #fff; }
 html[data-theme="dark"] .prog-tab.active .prog-tab-meta { color: #dbeafe; }

@@ -1,6 +1,6 @@
 {
   "grant_id": "101094924",
-  "updated_utc": "2026-12-29T22:20:20.325647Z",
+  "updated_utc": "2026-12-30T00:02:08.871584Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "operAtional seNsing lifE technologies for maRIne ecosystemS",
     "who_got_the_money": "Up to €10.00M promised across 25 organisation(s) in 13 country/countries, led by AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS (Spain).",
     "whats_the_issue": "All €10.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

@@ -1,6 +1,6 @@
 {
   "grant_id": "101106973",
-  "updated_utc": "2026-12-29T23:33:31.050571Z",
+  "updated_utc": "2026-12-30T00:02:45.815072Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Materiality and Cosmology in Plato and the Platonic Tradition",
     "who_got_the_money": "Up to €199k promised across 1 organisation(s) in 1 country/countries, led by UNIVERSITAT WIEN (Austria).",
     "whats_the_issue": "All €199k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

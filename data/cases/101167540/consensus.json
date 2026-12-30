@@ -1,6 +1,6 @@
 {
   "grant_id": "101167540",
-  "updated_utc": "2026-12-29T22:18:08.464091Z",
+  "updated_utc": "2026-12-30T00:03:35.768237Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Active Hybrid Photonic Integrated Circuits for Ultra-Efficient Electro-Optic Conversion and Signal Processing",
     "who_got_the_money": "Up to €14.00M promised across 3 organisation(s) in 2 country/countries, led by KARLSRUHER INSTITUT FUER TECHNOLOGIE (Germany).",
     "whats_the_issue": "All €14.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

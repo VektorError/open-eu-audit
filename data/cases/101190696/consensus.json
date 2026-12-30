@@ -1,6 +1,6 @@
 {
   "grant_id": "101190696",
-  "updated_utc": "2026-12-29T22:22:04.018173Z",
+  "updated_utc": "2026-12-30T00:03:10.431293Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Establishing a Network of Permanent Observatories for Mosquitoes and Mosquito-Borne Diseases in East and Southern Africa (VectorGrid-Africa)",
     "who_got_the_money": "Up to €6.14M promised across 10 organisation(s) in 6 country/countries, led by UNIVERSITY OF GLASGOW (United Kingdom).",
     "whats_the_issue": "All €6.14M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

@@ -1,6 +1,6 @@
 {
   "grant_id": "101071470",
-  "updated_utc": "2026-12-29T22:19:57.316058Z",
+  "updated_utc": "2026-12-30T00:03:22.503867Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Impact of cell shapes on cell behaviour and fate",
     "who_got_the_money": "Up to €10.83M promised across 7 organisation(s) in 2 country/countries, led by CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS (France).",
     "whats_the_issue": "All €10.83M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

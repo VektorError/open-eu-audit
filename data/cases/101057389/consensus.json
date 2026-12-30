@@ -1,6 +1,6 @@
 {
   "grant_id": "101057389",
-  "updated_utc": "2026-12-29T22:35:07.917317Z",
+  "updated_utc": "2026-12-30T00:03:19.655633Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Clinical Validation of an AI-based approach to improve the shared decision-making process and outcomes in Breast Cancer Patients proposed for Locoregional treatment",
     "who_got_the_money": "Up to €5.38M promised across 11 organisation(s) in 5 country/countries, led by FUNDACAO D. ANNA DE SOMMER CHAMPALIMAUD E DR. CARLOS MONTEZ CHAMPALIMAUD (Portugal).",
     "whats_the_issue": "All €5.38M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

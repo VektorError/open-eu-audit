@@ -1,6 +1,6 @@
 {
   "grant_id": "101300802",
-  "updated_utc": "2026-12-29T22:52:43.383657Z",
+  "updated_utc": "2026-12-30T00:01:50.008124Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Single-molecule Nanopore Analysis Platform for RNA Readout",
     "who_got_the_money": "Up to €1.67M promised across 1 organisation(s) in 1 country/countries, led by THE PROVOST, FELLOWS, FOUNDATION SCHOLARS & THE OTHER MEMBERS OF BOARD, OF THE COLLEGE OF THE HOLY & UNDIVIDED TRINITY OF QUEEN ELIZABETH NEAR DUBLIN (Ireland).",
     "whats_the_issue": "All €1.67M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

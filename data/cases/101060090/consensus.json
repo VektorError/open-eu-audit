@@ -1,6 +1,6 @@
 {
   "grant_id": "101060090",
-  "updated_utc": "2026-12-29T23:27:43.453133Z",
+  "updated_utc": "2026-12-30T00:03:48.385034Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Establishment of a Network providing improved professionalised services and support to Euratom National Contact Points and programme applicants.",
     "who_got_the_money": "Up to €250k promised across 8 organisation(s) in 8 country/countries, led by IDRYMA TECHNOLOGIAS KAI EREVNAS (Greece).",
     "whats_the_issue": "All €250k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

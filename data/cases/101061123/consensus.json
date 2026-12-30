@@ -1,6 +1,6 @@
 {
   "grant_id": "101061123",
-  "updated_utc": "2026-12-29T22:40:59.026551Z",
+  "updated_utc": "2026-12-30T00:01:50.190666Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Rethinking Global Supply Chains: measurement, impact and policy",
     "who_got_the_money": "Up to €3.00M promised across 11 organisation(s) in 10 country/countries, led by INSTITUT FUER WELTWIRTSCHAFT LEIBNIZ ZENTRUM ZUR ERFORSCHUNG GLOBALER OKONOMISCHER HERAUSFORDERUNGEN (Germany).",
     "whats_the_issue": "All €3.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

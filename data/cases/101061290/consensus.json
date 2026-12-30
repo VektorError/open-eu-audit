@@ -1,6 +1,6 @@
 {
   "grant_id": "101061290",
-  "updated_utc": "2026-12-29T22:18:08.329459Z",
+  "updated_utc": "2026-12-30T00:03:13.638293Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "The Making and Unmaking of a Colonial Cattle Frontier. Capitalism, Science and Empire in Madagascar, 1870s-1970s",
     "who_got_the_money": "Up to €192k promised across 1 organisation(s) in 1 country/countries, led by UNIVERSITEIT GENT (Belgium).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €192k).",
-    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

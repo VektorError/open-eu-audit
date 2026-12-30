@@ -1,6 +1,6 @@
 {
   "grant_id": "101162227",
-  "updated_utc": "2026-12-29T23:23:52.635123Z",
+  "updated_utc": "2026-12-30T00:03:33.491856Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "MEDITERRANEAN RESEARCHERS' NIGHT (2024 AND 2025 EDITIONS)",
     "who_got_the_money": "Up to €674k promised across 14 organisation(s) in 8 country/countries, led by UNIVERSITA DEGLI STUDI DI MESSINA (Italy).",
     "whats_the_issue": "All €674k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

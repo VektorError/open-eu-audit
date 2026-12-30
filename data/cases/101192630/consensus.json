@@ -1,6 +1,6 @@
 {
   "grant_id": "101192630",
-  "updated_utc": "2026-12-29T22:45:11.286278Z",
+  "updated_utc": "2026-12-30T00:03:40.767627Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "SMART ENERGY HARVESTING AND TRANSMISSION FOR A RELIABLE EUROPEAN ELECTRICITY GRID BASED ON DYNAMIC LINE RATING (DLR) MODEL FOR HIGH TEMPERATURE LOW-SAG (HTLS) POWERLINES",
     "who_got_the_money": "Up to €2.49M promised across 6 organisation(s) in 4 country/countries, led by ENERGIOT DEVICES SL (Spain).",
     "whats_the_issue": "All €2.49M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

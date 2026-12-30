@@ -1,6 +1,6 @@
 {
   "grant_id": "101138367",
-  "updated_utc": "2026-12-29T22:19:57.499245Z",
+  "updated_utc": "2026-12-30T00:03:59.284929Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Textile fibre recycling from mixed streams of PESCO textiles",
     "who_got_the_money": "Up to €10.78M promised across 23 organisation(s) in 11 country/countries, led by TEKNOLOGIAN TUTKIMUSKESKUS VTT OY (Finland).",
     "whats_the_issue": "All €10.78M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

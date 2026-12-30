@@ -1,6 +1,6 @@
 {
   "grant_id": "101139769",
-  "updated_utc": "2026-12-29T22:19:57.435090Z",
+  "updated_utc": "2026-12-30T00:03:47.209451Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "DISTRIBUTED MULTI-SENSOR SYSTEMS FOR HUMAN SAFETY AND HEALTH",
     "who_got_the_money": "Up to €11.27M promised across 53 organisation(s) in 7 country/countries, led by TEKNOLOGIAN TUTKIMUSKESKUS VTT OY (Finland).",
     "whats_the_issue": "All €11.27M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

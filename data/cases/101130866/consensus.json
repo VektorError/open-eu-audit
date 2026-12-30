@@ -1,6 +1,6 @@
 {
   "grant_id": "101130866",
-  "updated_utc": "2026-12-29T22:20:20.797403Z",
+  "updated_utc": "2026-12-30T00:03:31.078456Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Contested Conditions in the Wake of Covid-19: Relations between Autobiography, Media, and Illness",
     "who_got_the_money": "Up to €140k promised across 1 organisation(s) in 1 country/countries, led by UNIWERSYTET WROCLAWSKI (Poland).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €140k).",
-    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

@@ -1,6 +1,6 @@
 {
   "grant_id": "101103627",
-  "updated_utc": "2026-12-29T22:10:28.350426Z",
+  "updated_utc": "2026-12-30T00:02:06.611243Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Evolution and molecular mechanisms of adaptive organ allometry in Atlantic salmon (Salmo salar)",
     "who_got_the_money": "Up to €294k promised across 2 organisation(s) in 2 country/countries, led by HELSINGIN YLIOPISTO (Finland).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €294k).",
-    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

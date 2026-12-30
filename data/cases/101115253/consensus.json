@@ -1,6 +1,6 @@
 {
   "grant_id": "101115253",
-  "updated_utc": "2026-12-29T22:10:28.651746Z",
+  "updated_utc": "2026-12-30T00:03:37.476479Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Proving that digital computer data can be written and stored inside synthetic DNA molecules using ultra-dense semiconductor microchips.",
     "who_got_the_money": "Up to €4.00M promised across 1 organisation(s) in 1 country/countries, led by DNA SCRIPT SAS (France).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €4.00M).",
-    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

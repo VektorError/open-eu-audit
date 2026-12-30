@@ -1,6 +1,6 @@
 {
   "grant_id": "101116257",
-  "updated_utc": "2026-12-29T23:22:59.964653Z",
+  "updated_utc": "2026-12-30T00:02:54.762071Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Contextual Radio Cues for Enhancing Decision Making in Networks of Autonomous Agents",
     "who_got_the_money": "Up to €1.06M promised across 2 organisation(s) in 1 country/countries, led by ALMA MATER STUDIORUM - UNIVERSITA DI BOLOGNA (Italy).",
     "whats_the_issue": "All €1.06M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

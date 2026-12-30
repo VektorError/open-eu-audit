@@ -1,6 +1,6 @@
 {
   "grant_id": "101075398",
-  "updated_utc": "2026-12-29T23:22:58.370293Z",
+  "updated_utc": "2026-12-30T00:01:56.572210Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Support to all stakeholders from the Photovoltaic sector and related sectors to contribute to the SET-Plan",
     "who_got_the_money": "Up to €946k promised across 2 organisation(s) in 2 country/countries, led by EPIA SOLARPOWER EUROPE (Belgium).",
     "whats_the_issue": "All €946k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

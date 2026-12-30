@@ -1,6 +1,6 @@
 {
   "grant_id": "101186826",
-  "updated_utc": "2026-12-29T22:40:59.270183Z",
+  "updated_utc": "2026-12-30T00:02:05.518759Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "NEW TECHNOLOGY FOR 1 MICRON RESOLUTION BIOMEDICAL IMAGING",
     "who_got_the_money": "Up to €3.00M promised across 6 organisation(s) in 3 country/countries, led by KUNGLIGA TEKNISKA HOEGSKOLAN (Sweden).",
     "whats_the_issue": "All €3.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

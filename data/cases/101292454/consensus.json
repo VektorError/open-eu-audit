@@ -1,6 +1,6 @@
 {
   "grant_id": "101292454",
-  "updated_utc": "2026-12-29T22:51:02.044521Z",
+  "updated_utc": "2026-12-30T00:03:06.849297Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "European Alliance for Knowledge Valorisation",
     "who_got_the_money": "Up to €2.05M promised across 6 organisation(s) in 5 country/countries, led by ASSOCIATION OF EUROPEAN SCIENCE & TECHNOLOGY TRANSFER PROFESSIONALS (Netherlands).",
     "whats_the_issue": "All €2.05M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

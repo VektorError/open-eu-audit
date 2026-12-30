@@ -1,6 +1,6 @@
 {
   "grant_id": "101106156",
-  "updated_utc": "2026-12-29T22:18:08.360981Z",
+  "updated_utc": "2026-12-30T00:03:17.890905Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Personalized medicine in ovarian cancer: Design and development of a tool for response prediction to targeted platinated nanocarrier-based treatments",
     "who_got_the_money": "Up to €181k promised across 1 organisation(s) in 1 country/countries, led by UNIVERSIDAD DE OVIEDO (Spain).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €181k).",
-    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

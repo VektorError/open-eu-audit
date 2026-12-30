@@ -1,6 +1,6 @@
 {
   "grant_id": "101119678",
-  "updated_utc": "2026-12-29T22:42:50.954191Z",
+  "updated_utc": "2026-12-30T00:03:57.362017Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "SOCIAL SCIENCES FOR DEMOCRACY: A TRAINING PROGRAM FOR IMPROVING RESEARCH ON ILLIBERAL SYSTEMS AND FINDING WAYS TO BUILD MORE ROBUST DEMOCRACIES",
     "who_got_the_money": "Up to €2.71M promised across 12 organisation(s) in 5 country/countries, led by INSTITUT ZA KRIMINOLOGIJO PRI PRAVNI FAKULTETI V LJUBLJANI (Slovenia).",
     "whats_the_issue": "All €2.71M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

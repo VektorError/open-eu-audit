@@ -1,6 +1,6 @@
 {
   "grant_id": "101212794",
-  "updated_utc": "2026-12-29T22:20:44.075281Z",
+  "updated_utc": "2026-12-30T00:03:49.565439Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "SYSTEMIC TRANSFORMATION TOWARDS LOCAL AND REGIONAL CLIMATE RESILIENCE",
     "who_got_the_money": "Up to €8.75M promised across 19 organisation(s) in 7 country/countries, led by VLAAMSE INSTELLING VOOR TECHNOLOGISCH ONDERZOEK N.V. (Belgium).",
     "whats_the_issue": "All €8.75M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

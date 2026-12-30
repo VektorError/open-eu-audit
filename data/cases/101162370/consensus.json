@@ -1,6 +1,6 @@
 {
   "grant_id": "101162370",
-  "updated_utc": "2026-12-29T23:22:58.158243Z",
+  "updated_utc": "2026-12-30T00:01:49.031169Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "SHAring Researchers’ Passion for Education and Rights - The European Researchers’ Night in Italy 2024-2025",
     "who_got_the_money": "Up to €990k promised across 9 organisation(s) in 1 country/countries, led by PSIQUADRO SOCIETA' COOPERATIVA - IMPRESA SOCIALE (Italy).",
     "whats_the_issue": "All €990k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

@@ -1,6 +1,6 @@
 {
   "grant_id": "101114023",
-  "updated_utc": "2026-12-29T23:23:00.303201Z",
+  "updated_utc": "2026-12-30T00:03:07.933808Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "ATtracting and connecting innovation ecosystem actors for international co-investments in advanced TRACTION of deep-tech companies from Wielkopolska, Lithuania and Andalusia.",
     "who_got_the_money": "Up to €1.15M promised across 8 organisation(s) in 6 country/countries, led by FUNDACJA UNIWERSYTETU IM ADAMA MICKIEWICZA W POZNANIU (Poland).",
     "whats_the_issue": "All €1.15M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

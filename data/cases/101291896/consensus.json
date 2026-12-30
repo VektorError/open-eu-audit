@@ -1,6 +1,6 @@
 {
   "grant_id": "101291896",
-  "updated_utc": "2026-12-29T22:51:03.105730Z",
+  "updated_utc": "2026-12-30T00:03:45.628840Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Enhancing Knowledge Valorisation Capacities in Universities and RPOs through strengthening KTO TTO Capacities for Smart City Research Valorisation and Institutional Transformation Across Europe",
     "who_got_the_money": "Up to €2.00M promised across 17 organisation(s) in 13 country/countries, led by EUROPEAN UNIVERSITY OF TIRANA (AL).",
     "whats_the_issue": "All €2.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

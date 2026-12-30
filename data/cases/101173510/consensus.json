@@ -1,6 +1,6 @@
 {
   "grant_id": "101173510",
-  "updated_utc": "2026-12-29T23:23:49.231765Z",
+  "updated_utc": "2026-12-30T00:01:57.254962Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "EU-UA Nuclear Research and Education Capacity Building",
     "who_got_the_money": "Up to €750k promised across 9 organisation(s) in 2 country/countries, led by NATIONAL SCIENCE CENTER KHARKOV INSTITUTE OF PHYSICS AND TECHNOLOGY (Ukraine).",
     "whats_the_issue": "All €750k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

@@ -1,6 +1,6 @@
 {
   "grant_id": "101078608",
-  "updated_utc": "2026-12-29T22:52:44.268860Z",
+  "updated_utc": "2026-12-30T00:02:17.516760Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Chemical Catalysis with Piezoelectric Materials",
     "who_got_the_money": "Up to €1.55M promised across 1 organisation(s) in 1 country/countries, led by UNIVERZITA KOMENSKEHO V BRATISLAVE (Slovakia).",
     "whats_the_issue": "All €1.55M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

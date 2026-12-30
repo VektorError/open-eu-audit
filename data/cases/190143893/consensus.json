@@ -1,6 +1,6 @@
 {
   "grant_id": "190143893",
-  "updated_utc": "2026-12-29T22:42:49.953137Z",
+  "updated_utc": "2026-12-30T00:02:27.877468Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "PAH-ADVANCE: Accelerating the Clinical Path of NTP42, a disease-modifying drug that will disrupt the future treatment of cardiopulmonary diseases, including pulmonary arterial hypertension (PAH).",
     "who_got_the_money": "Up to €2.50M promised across 1 organisation(s) in 1 country/countries, led by ATXA THERAPEUTICS LTD (Ireland).",
     "whats_the_issue": "All €2.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

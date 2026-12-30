@@ -1,6 +1,6 @@
 {
   "grant_id": "101212177",
-  "updated_utc": "2026-12-29T23:31:21.928152Z",
+  "updated_utc": "2026-12-30T00:02:20.163200Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Gaining Insights and Improving Workplace Performance and Workers’ Well-Being through Wearable Smart Sensor based Devices",
     "who_got_the_money": "Up to €209k promised across 1 organisation(s) in 1 country/countries, led by UNIVERSITA DI PISA (Italy).",
     "whats_the_issue": "All €209k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

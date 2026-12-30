@@ -1,6 +1,6 @@
 {
   "grant_id": "101172850",
-  "updated_utc": "2026-12-29T22:39:28.577522Z",
+  "updated_utc": "2026-12-30T00:03:31.492852Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Biogenic CO2 capture into Sustainable Energy Carriers: A novel photosynthetic and hydrogenotrophic CO2 fixation combined with waste nutrient upcycling for production of carbon negative energy carriers",
     "who_got_the_money": "Up to €3.91M promised across 14 organisation(s) in 6 country/countries, led by CYANOCAPTURE LTD (United Kingdom).",
     "whats_the_issue": "All €3.91M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

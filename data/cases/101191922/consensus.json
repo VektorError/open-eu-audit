@@ -1,6 +1,6 @@
 {
   "grant_id": "101191922",
-  "updated_utc": "2026-12-29T22:18:08.439517Z",
+  "updated_utc": "2026-12-30T00:03:31.603998Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "EXperimental Aircraft for European Leadership In Aviation",
     "who_got_the_money": "Up to €16.23M promised across 23 organisation(s) in 13 country/countries, led by STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM (Netherlands).",
     "whats_the_issue": "All €16.23M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

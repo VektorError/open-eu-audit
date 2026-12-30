@@ -1,6 +1,6 @@
 {
   "grant_id": "101111893",
-  "updated_utc": "2026-12-29T22:42:08.681695Z",
+  "updated_utc": "2026-12-30T00:02:27.913466Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Compatibility Assessment of Non-steel metallic Distribution gas grid materials with Hydrogen",
     "who_got_the_money": "Up to €2.61M promised across 9 organisation(s) in 4 country/countries, led by FUNDACION PARA EL DESARROLLO DE LAS NUEVAS TECNOLOGIAS DEL HIDROGENO EN ARAGON (Spain).",
     "whats_the_issue": "All €2.61M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

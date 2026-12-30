@@ -1,6 +1,6 @@
 {
   "grant_id": "101093054",
-  "updated_utc": "2026-12-29T22:41:00.921617Z",
+  "updated_utc": "2026-12-30T00:03:57.072299Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Center of excellence for weather and climate phase 3",
     "who_got_the_money": "Up to €3.04M promised across 12 organisation(s) in 8 country/countries, led by BARCELONA SUPERCOMPUTING CENTER CENTRO NACIONAL DE SUPERCOMPUTACION (Spain).",
     "whats_the_issue": "All €3.04M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

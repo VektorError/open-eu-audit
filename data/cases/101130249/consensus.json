@@ -1,6 +1,6 @@
 {
   "grant_id": "101130249",
-  "updated_utc": "2026-12-29T22:40:59.236647Z",
+  "updated_utc": "2026-12-30T00:02:03.451273Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "PLASTIC WASTE VALORIZATION TO CLEAN H2 AND DECARBONIZED CHEMICALS BY CATALYTIC DECONSTRUCTION WITH NOVEL IONIC LIQUID-BASED CATALYTIC SYSTEMS",
     "who_got_the_money": "Up to €2.98M promised across 7 organisation(s) in 3 country/countries, led by CENTRO DE INVESTIGACION COOPERATIVA DE ENERGIAS ALTERNATIVAS FUNDACION, CIC ENERGIGUNE FUNDAZIOA (Spain).",
     "whats_the_issue": "All €2.98M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

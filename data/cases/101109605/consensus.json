@@ -1,6 +1,6 @@
 {
   "grant_id": "101109605",
-  "updated_utc": "2026-12-29T21:30:31.602283Z",
+  "updated_utc": "2026-12-30T00:03:02.814284Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Reconstructing Roman Road Network for the understanding of Urban development",
     "who_got_the_money": "Up to €165k promised across 1 organisation(s) in 1 country/countries, led by BARCELONA SUPERCOMPUTING CENTER CENTRO NACIONAL DE SUPERCOMPUTACION (Spain).",
     "whats_the_issue": "The EU promised up to €165k, but listed partners add up to €83k — leaving €83k (50.0%) not assigned to anyone on the public list.",
-    "why_might_that_happen": "Possible normal reasons: or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
+    "why_might_that_happen": "Possible normal reasons: or a grant amendment / consortium update has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

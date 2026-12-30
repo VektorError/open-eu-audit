@@ -1,6 +1,6 @@
 {
   "grant_id": "101112072",
-  "updated_utc": "2026-12-29T22:36:55.663362Z",
+  "updated_utc": "2026-12-30T00:02:00.642371Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "New sustainable proteins for food, feed and non-food bio-based applications",
     "who_got_the_money": "Up to €4.59M promised across 15 organisation(s) in 9 country/countries, led by FUNDACION TECNALIA RESEARCH & INNOVATION (Spain).",
     "whats_the_issue": "All €4.59M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

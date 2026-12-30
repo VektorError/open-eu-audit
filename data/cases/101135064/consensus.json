@@ -1,6 +1,6 @@
 {
   "grant_id": "101135064",
-  "updated_utc": "2026-12-29T23:22:59.406307Z",
+  "updated_utc": "2026-12-30T00:02:35.326982Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Research initiative on Ubiquitous Swarms — large-scale networks of distributed, physical and digital devices and agents embedded directly into environments to perform sensing, computation, or actuation, at the convergence of ubiquitous computing and swarm intelligence",
     "who_got_the_money": "Up to €1.00M promised across 5 organisation(s) in 5 country/countries, led by UNIVERSITEIT GENT (Belgium).",
     "whats_the_issue": "All €1.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

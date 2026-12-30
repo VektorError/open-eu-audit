@@ -1,6 +1,6 @@
 {
   "grant_id": "101208080",
-  "updated_utc": "2026-12-29T23:37:26.202584Z",
+  "updated_utc": "2026-12-30T00:02:18.259336Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Exchange and Creativity in Bavarian Missals, c.900-1200.",
     "who_got_the_money": "Up to €163k promised across 1 organisation(s) in 1 country/countries, led by Instytut Sztuki Polskiej Akademii Nauk (Poland).",
     "whats_the_issue": "All €163k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

@@ -1,6 +1,6 @@
 {
   "grant_id": "101279399",
-  "updated_utc": "2026-12-29T21:44:29.330768Z",
+  "updated_utc": "2026-12-30T00:03:08.831302Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "International Law and Ordering Infrastructures in a Multipolar World",
     "who_got_the_money": "Up to €430k promised across 4 organisation(s) in 4 country/countries, led by THE UNIVERSITY OF EDINBURGH (United Kingdom).",
     "whats_the_issue": "Listed partner amounts (€731k) are €300k higher than the recorded EU ceiling (€430k).",
-    "why_might_that_happen": "Usually happens when an official budget update has updated one EU table before the other. Waiting for AI verification."
+    "why_might_that_happen": "Usually happens when an official budget update changed one EU table before the other. Waiting for AI verification."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

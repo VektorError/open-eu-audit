@@ -1,6 +1,6 @@
 {
   "grant_id": "190160513",
-  "updated_utc": "2026-12-29T22:45:45.879864Z",
+  "updated_utc": "2026-12-30T00:01:45.119005Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "A simple blood test to choose the best treatment for each patient with depression.",
     "who_got_the_money": "Up to €2.50M promised across 1 organisation(s) in 1 country/countries, led by GENETIKAPLUS LTD (Israel).",
     "whats_the_issue": "All €2.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

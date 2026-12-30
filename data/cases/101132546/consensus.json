@@ -1,6 +1,6 @@
 {
   "grant_id": "101132546",
-  "updated_utc": "2026-12-29T22:40:59.002130Z",
+  "updated_utc": "2026-12-30T00:01:48.749522Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Fair and inclusive twin transitions for a stronger social Europe",
     "who_got_the_money": "Up to €3.00M promised across 10 organisation(s) in 6 country/countries, led by TECHNOLOGICAL UNIVERSITY DUBLIN (Ireland).",
     "whats_the_issue": "All €3.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

@@ -1,6 +1,6 @@
 {
   "grant_id": "101300709",
-  "updated_utc": "2026-12-29T23:21:37.541100Z",
+  "updated_utc": "2026-12-30T00:03:04.876993Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Beyond mortality: redefining forest biomass dynamics through structural damage and recovery",
     "who_got_the_money": "Up to €1.49M promised across 1 organisation(s) in 1 country/countries, led by GOETEBORGS UNIVERSITET (Sweden).",
     "whats_the_issue": "All €1.49M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

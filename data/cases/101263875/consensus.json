@@ -1,6 +1,6 @@
 {
   "grant_id": "101263875",
-  "updated_utc": "2026-12-29T22:10:28.301037Z",
+  "updated_utc": "2026-12-30T00:01:51.710412Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Developing low-orbit satellite tracking technology to pinpoint aircraft and vessels more accurately from space.",
     "who_got_the_money": "Up to €8.26M promised across 15 organisation(s) in 11 country/countries, led by THALES LAS FRANCE SAS (France).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €8.26M).",
-    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

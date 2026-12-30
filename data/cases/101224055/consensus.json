@@ -1,6 +1,6 @@
 {
   "grant_id": "101224055",
-  "updated_utc": "2026-12-29T22:18:08.509091Z",
+  "updated_utc": "2026-12-30T00:03:42.851374Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Greenland’s Melting Firn and Ice Sheet Response",
     "who_got_the_money": "Up to €13.01M promised across 4 organisation(s) in 4 country/countries, led by Geological Survey of Denmark and Greenland (Denmark).",
     "whats_the_issue": "All €13.01M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

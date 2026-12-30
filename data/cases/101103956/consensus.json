@@ -1,6 +1,6 @@
 {
   "grant_id": "101103956",
-  "updated_utc": "2026-12-29T22:35:58.616101Z",
+  "updated_utc": "2026-12-30T00:02:25.832914Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Integrated, interoperable, smart and user-centred building automation and control system for better energy performance of non-residential historic buildings coupling physics & data-based approaches",
     "who_got_the_money": "Up to €5.15M promised across 13 organisation(s) in 6 country/countries, led by RINA CONSULTING SPA (Italy).",
     "whats_the_issue": "All €5.15M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

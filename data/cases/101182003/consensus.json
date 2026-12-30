@@ -1,6 +1,6 @@
 {
   "grant_id": "101182003",
-  "updated_utc": "2026-12-29T22:36:56.729399Z",
+  "updated_utc": "2026-12-30T00:03:33.944944Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Furniture Renewal and Alternative New Circular Efficiency Strategies through Creative Approaches",
     "who_got_the_money": "Up to €4.76M promised across 15 organisation(s) in 7 country/countries, led by ASOCIACION EMPRESARIAL DE INVESTIGACION CENTRO TECNOLOGICO DEL MUEBLE Y LA MADERA DE LA REGION DE MURCIA (Spain).",
     "whats_the_issue": "All €4.76M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

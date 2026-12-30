@@ -1,6 +1,6 @@
 {
   "grant_id": "101110955",
-  "updated_utc": "2026-12-29T22:17:17.276834Z",
+  "updated_utc": "2026-12-30T00:03:16.098831Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Design Framework for Single-step Additive Manufacturing of Liquid Metal-based Plasma-facing Surfaces for Fusion Reactors",
     "who_got_the_money": "Up to €203k promised across 2 organisation(s) in 1 country/countries, led by TECHNISCHE UNIVERSITEIT EINDHOVEN (Netherlands).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €203k).",
-    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

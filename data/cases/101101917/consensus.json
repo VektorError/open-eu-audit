@@ -1,6 +1,6 @@
 {
   "grant_id": "101101917",
-  "updated_utc": "2026-12-29T21:56:25.094829Z",
+  "updated_utc": "2026-12-30T00:02:45.735072Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Europe’s Rail Flagship Project 4 - Sustainable and green rail systems",
     "who_got_the_money": "Up to €38.39M promised across 73 organisation(s) in 10 country/countries, led by ALSTOM TRANSPORT SA (France).",
     "whats_the_issue": "All €38.39M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

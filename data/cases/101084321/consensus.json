@@ -1,6 +1,6 @@
 {
   "grant_id": "101084321",
-  "updated_utc": "2026-12-29T21:49:39.418793Z",
+  "updated_utc": "2026-12-30T00:02:54.310885Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Testing a 4.8-megawatt floating offshore wind turbine anchored in 100-meter-deep ocean water using a new concrete floating platform.",
     "who_got_the_money": "Up to €15.46M promised across 10 organisation(s) in 5 country/countries, led by BLUENEWABLES SL (Spain).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €15.46M).",
-    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

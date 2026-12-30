@@ -1,6 +1,6 @@
 {
   "grant_id": "101178074",
-  "updated_utc": "2026-12-29T22:22:03.809037Z",
+  "updated_utc": "2026-12-30T00:02:40.110304Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Alternative Chemicals and Materials integrating Safety, Sustainability, new Production technologies and Socio-economic aspects",
     "who_got_the_money": "Up to €11.94M promised across 29 organisation(s) in 11 country/countries, led by INSTITUTO TECNOLOGICO DEL EMBALAJE, TRANSPORTE Y LOGISTICA (Spain).",
     "whats_the_issue": "All €11.94M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

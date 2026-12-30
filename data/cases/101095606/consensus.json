@@ -1,6 +1,6 @@
 {
   "grant_id": "101095606",
-  "updated_utc": "2026-12-29T22:39:28.715084Z",
+  "updated_utc": "2026-12-30T00:03:39.571694Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Impact and viability of a novel mass PCR testing method as a pandemic-fighting strategy",
     "who_got_the_money": "Up to €3.40M promised across 5 organisation(s) in 4 country/countries, led by KATHOLIEKE UNIVERSITEIT LEUVEN (Belgium).",
     "whats_the_issue": "All €3.40M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

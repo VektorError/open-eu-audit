@@ -1,6 +1,6 @@
 {
   "grant_id": "101194232",
-  "updated_utc": "2026-12-29T22:20:20.883556Z",
+  "updated_utc": "2026-12-30T00:03:44.995938Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Advanced CMOS Technology for 10 A node",
     "who_got_the_money": "Up to €26.22M promised across 32 organisation(s) in 9 country/countries, led by ASML NETHERLANDS B.V. (Netherlands).",
     "whats_the_issue": "All €26.22M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

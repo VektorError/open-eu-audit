@@ -1,6 +1,6 @@
 {
   "grant_id": "101269347",
-  "updated_utc": "2026-12-29T22:35:59.032529Z",
+  "updated_utc": "2026-12-30T00:03:00.266310Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "INVESTABLE STORAGE ATLAS – SUPPORTING INVESTMENTS IN THE DEVELOPMENT OF CO2 STORAGE CAPACITY IN THE EU",
     "who_got_the_money": "Up to €5.00M promised across 36 organisation(s) in 28 country/countries, led by NEDERLANDSE ORGANISATIE VOOR TOEGEPAST NATUURWETENSCHAPPELIJK ONDERZOEK TNO (Netherlands).",
     "whats_the_issue": "All €5.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

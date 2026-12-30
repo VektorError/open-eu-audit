@@ -1,6 +1,6 @@
 {
   "grant_id": "101305226",
-  "updated_utc": "2026-12-29T23:23:49.545578Z",
+  "updated_utc": "2026-12-30T00:02:05.932759Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "WAAITT (We Are All In This Together)",
     "who_got_the_money": "Up to €349k promised across 9 organisation(s) in 1 country/countries, led by VYSOKA SKOLA CHEMICKO-TECHNOLOGICKA V PRAZE (Czechia).",
     "whats_the_issue": "All €349k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

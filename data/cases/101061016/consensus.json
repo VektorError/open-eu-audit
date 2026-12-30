@@ -1,6 +1,6 @@
 {
   "grant_id": "101061016",
-  "updated_utc": "2026-12-29T22:39:27.580433Z",
+  "updated_utc": "2026-12-30T00:02:34.684185Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Virtualisation and Multimodal Exploration of Heritage on Nazi Persecution",
     "who_got_the_money": "Up to €3.98M promised across 11 organisation(s) in 7 country/countries, led by SYDDANSK UNIVERSITET (Denmark).",
     "whats_the_issue": "All €3.98M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

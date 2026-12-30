@@ -1,6 +1,6 @@
 {
   "grant_id": "101215161",
-  "updated_utc": "2026-12-29T22:39:28.856822Z",
+  "updated_utc": "2026-12-30T00:03:47.484058Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "BIOBASED BUILDING BLOCKS FROM BIOREFINERY FOR SAFE DIAMOND-LIKE AND BIOPOLYURETHANE COATING SOLUTIONS UNDER EXTREME AND DEMANDING CONDITIONS OF USE AND END OF LIFE - BIO4COAT",
     "who_got_the_money": "Up to €3.49M promised across 10 organisation(s) in 6 country/countries, led by CEMECON SCANDINAVIA AS (Denmark).",
     "whats_the_issue": "All €3.49M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

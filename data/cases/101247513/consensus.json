@@ -1,6 +1,6 @@
 {
   "grant_id": "101247513",
-  "updated_utc": "2026-12-29T22:47:43.898472Z",
+  "updated_utc": "2026-12-30T00:02:38.197188Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Innovation Activities to mature Turbulence Cancelling Technology for Light and Business Aircraft from TRL 6 to TRL 8 as Key Enabling Technology for the Future of Sustainable Air Mobility",
     "who_got_the_money": "Up to €2.10M promised across 2 organisation(s) in 1 country/countries, led by TURBULENCE SOLUTIONS FLEXCO (Austria).",
     "whats_the_issue": "All €2.10M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

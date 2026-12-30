@@ -1,6 +1,6 @@
 {
   "grant_id": "101289094",
-  "updated_utc": "2026-12-29T22:18:07.888096Z",
+  "updated_utc": "2026-12-30T00:01:57.961289Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Mechanism-Informed Multimodal Generative AI for Causal and Dynamical Modelling in Biomedical Research",
     "who_got_the_money": "Up to €16.94M promised across 22 organisation(s) in 11 country/countries, led by ATHINA-EREVNITIKO KENTRO KAINOTOMIAS STIS TECHNOLOGIES TIS PLIROFORIAS, TON EPIKOINONION KAI TIS GNOSIS (Greece).",
     "whats_the_issue": "All €16.94M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

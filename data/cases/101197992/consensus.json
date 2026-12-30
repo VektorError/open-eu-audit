@@ -1,6 +1,6 @@
 {
   "grant_id": "101197992",
-  "updated_utc": "2026-12-29T22:39:28.193805Z",
+  "updated_utc": "2026-12-30T00:03:10.372726Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "TRAFFIC SAFETY CULTURE - A SYSTEMATIC TRANSITION  TOWARDS SHARED RESPONSIBILITY FOR SAFE AND SUSTAINABLE MOBILITY IN THE EU",
     "who_got_the_money": "Up to €3.49M promised across 13 organisation(s) in 9 country/countries, led by KURATORIUM FUER VERKEHRSSICHERHEIT (Austria).",
     "whats_the_issue": "All €3.49M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

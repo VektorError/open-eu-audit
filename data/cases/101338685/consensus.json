@@ -1,6 +1,6 @@
 {
   "grant_id": "101338685",
-  "updated_utc": "2026-12-29T23:21:38.442139Z",
+  "updated_utc": "2026-12-30T00:03:56.683736Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Twinning towards Excellence in Neuromorphic Ionic-Optoelectronic Memory Devices for Smart Intelligent Sensing",
     "who_got_the_money": "Up to €1.50M promised across 3 organisation(s) in 3 country/countries, led by LATVIJAS UNIVERSITATES CIETVIELU FIZIKAS INSTITUTS (Latvia).",
     "whats_the_issue": "All €1.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

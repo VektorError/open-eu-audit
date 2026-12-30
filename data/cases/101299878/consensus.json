@@ -1,6 +1,6 @@
 {
   "grant_id": "101299878",
-  "updated_utc": "2026-12-29T23:23:51.701059Z",
+  "updated_utc": "2026-12-30T00:03:06.860297Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "RESILIENT ECOSYSTEM AND OCEAN VARIABILITY EXCHANGE FOR REVERSIBILITY AND SUSTAINABILITY ENHANCEMENT",
     "who_got_the_money": "Up to €777k promised across 5 organisation(s) in 5 country/countries, led by UNIVERSIDAD DE LAS PALMAS DE GRAN CANARIA (Spain).",
     "whats_the_issue": "All €777k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

@@ -1,9 +1,14 @@
 (() => {
-  let siteIndex = null;
+  let siteIndex = null; // { generated_utc, snapshot, loaded_programmes, summary, programmes, cases }
+  let overviewData = null;
+  const programmePackCache = new Map(); // prog -> expanded case array
+  let allPacksLoaded = false;
+  let loadingPacksPromise = null;
   const caseShardCache = new Map();
+  const auditShardCache = new Map();
   const orgShardCache = new Map();
   let activeFilter = "all";
-  let activeProgramme = "all"; // "all" (Everything) | "HORIZON" | "H2020" | ...
+  let activeProgramme = "all"; // "all" (Everything) | "HORIZON" | "H2020" | "FP7" | "FTS" | "KOHESIO"
   let readingMode = "plain"; // "plain" | "jargon"
 
   const PROGRAMME_INFO = {
@@ -28,12 +33,12 @@
       tip: "Fifth EU Framework Programme for Research (1998–2002).",
     },
     FTS: {
-      label: "EU Direct Funds (FTS)",
-      tip: "European Commission Financial Transparency System — direct EU grants & contracts.",
+      label: "EU Direct Funds (FTS 2025)",
+      tip: "European Commission Financial Transparency System (2025) — direct EU grants & contracts.",
     },
     KOHESIO: {
-      label: "Regional Funds (Kohesio)",
-      tip: "EU Cohesion & Regional Development funds for infrastructure and local projects.",
+      label: "Regional Funds (Kohesio ≥€5M)",
+      tip: "Major EU Cohesion & Regional Development infrastructure projects (€5M+ EU budget each).",
     },
     ECA_TRANSPORT: {
       label: "EU Transport Infrastructure (ECA)",
@@ -173,14 +178,107 @@
     window.history.replaceState(null, "", nextUrl);
   }
 
+  function officialUrlForCase(grantId, programme) {
+    const p = String(programme || "HORIZON").toUpperCase();
+    if (p === "FTS" || String(grantId).startsWith("FTS")) {
+      return "https://ec.europa.eu/budget/financial-transparency-system/index.html";
+    }
+    if (p === "KOHESIO" || String(grantId).startsWith("KOH-")) {
+      const qid = String(grantId).replace(/^KOH-/, "");
+      return `https://kohesio.ec.europa.eu/en/projects/${qid}`;
+    }
+    return `https://cordis.europa.eu/project/id/${grantId}/en`;
+  }
+
+  function expandColumnarRows(cols, rows) {
+    const out = new Array(rows.length);
+    for (let i = 0; i < rows.length; i++) {
+      const r = rows[i];
+      const obj = {};
+      for (let j = 0; j < cols.length; j++) obj[cols[j]] = r[j];
+      obj.programme = obj.programme || "HORIZON";
+      obj.has_official_reply = Boolean(obj.has_official_reply);
+      obj.has_ai_plain_english = Boolean(obj.has_ai_plain_english);
+      obj.has_source_incidents = Boolean(obj.has_source_incidents);
+      obj.cordis_url = officialUrlForCase(obj.grant_id, obj.programme);
+      obj._search = `${obj.grant_id} ${programmeLabel(obj.programme)} ${obj.acronym} ${obj.topic} ${obj.title} ${obj.plain_english_what || ""} ${obj.plain_english_summary || ""} ${obj.plain_english_why || ""} ${obj.coordinator_name} ${countryName(obj.coordinator_country)}`.toLowerCase();
+      out[i] = obj;
+    }
+    return out;
+  }
+
+  async function ensureProgrammeLoaded(prog) {
+    if (!overviewData) return;
+    if (prog === "all") {
+      if (allPacksLoaded) return;
+      if (!loadingPacksPromise) {
+        const progs = overviewData.loaded_programmes || ["HORIZON"];
+        const missing = progs.filter((p) => !programmePackCache.has(p));
+        loadingPacksPromise = Promise.all(
+          missing.map(async (p) => {
+            const resp = await fetch(`data/index-${encodeURIComponent(p)}.json?t=${Math.floor(Date.now() / 60000)}`, { cache: "no-store" });
+            if (!resp.ok) throw new Error(`HTTP ${resp.status} loading ${p}`);
+            const raw = await resp.json();
+            programmePackCache.set(p, expandColumnarRows(raw.cols, raw.rows));
+          })
+        ).then(() => {
+          allPacksLoaded = true;
+          rebuildCombinedCases();
+        }).finally(() => {
+          loadingPacksPromise = null;
+        });
+      }
+      await loadingPacksPromise;
+      return;
+    }
+    if (programmePackCache.has(prog)) return;
+    const resp = await fetch(`data/index-${encodeURIComponent(prog)}.json?t=${Math.floor(Date.now() / 60000)}`, { cache: "no-store" });
+    if (!resp.ok) throw new Error(`HTTP ${resp.status} loading ${prog}`);
+    const raw = await resp.json();
+    programmePackCache.set(prog, expandColumnarRows(raw.cols, raw.rows));
+    if ((overviewData.loaded_programmes || []).every((p) => programmePackCache.has(p))) {
+      allPacksLoaded = true;
+    }
+    rebuildCombinedCases();
+  }
+
+  function rebuildCombinedCases() {
+    if (!overviewData) return;
+    const combined = [];
+    for (const p of overviewData.loaded_programmes || []) {
+      const list = programmePackCache.get(p);
+      if (list) combined.push(...list);
+    }
+    siteIndex.cases = combined.length ? combined : overviewData.featured_cases;
+  }
+
+  function getActivePool() {
+    if (!siteIndex) return [];
+    if (activeProgramme === "all") {
+      return allPacksLoaded ? siteIndex.cases : (overviewData?.featured_cases || siteIndex.cases);
+    }
+    return programmePackCache.get(activeProgramme) || [];
+  }
+
+  function hasActiveUserFilters() {
+    return (
+      activeFilter !== "all" ||
+      Boolean(el("search-input").value.trim()) ||
+      Boolean(el("topic-select").value) ||
+      Boolean(el("country-select").value) ||
+      Boolean(selectedOrg)
+    );
+  }
+
   function getFilteredCases() {
     if (!siteIndex) return [];
     const q = el("search-input").value.trim().toLowerCase();
     const topic = el("topic-select").value;
     const country = el("country-select").value;
     const sortBy = el("sort-select").value;
+    const pool = getActivePool();
 
-    let items = siteIndex.cases.filter((c) => {
+    let items = pool.filter((c) => {
       if (activeProgramme !== "all" && (c.programme || "HORIZON") !== activeProgramme) return false;
       if (activeFilter === "checked_by_ai" && c.total_audits <= 0) return false;
       if (activeFilter === "red" && c.traffic_light !== "red") return false;
@@ -221,38 +319,58 @@
   }
 
   function renderVisualDashboard(items) {
+    const scopeSummary =
+      activeProgramme === "all"
+        ? siteIndex.summary
+        : (siteIndex.programmes?.[activeProgramme] || siteIndex.summary);
+    const isUnfiltered = !hasActiveUserFilters();
+
     let totalCeiling = 0;
     let activeAssigned = 0;
     let terminatedTotal = 0;
     let unassignedGap = 0;
     let red = 0, yellow = 0, green = 0, blue = 0, gray = 0, audits = 0, auditedCases = 0, earlyOrStrong = 0;
-    const isUnfiltered = items.length === siteIndex.cases.length;
+    let totalShownCount = items.length;
     const countryTotals = {};
     const orgTotals = {};
     const orgIdByName = {};
 
-    for (const c of items) {
-      totalCeiling += c.eu_grant_ceiling_eur;
-      if (c.status === "TERMINATED") {
-        terminatedTotal += c.eu_grant_ceiling_eur;
-      } else {
-        if (c.allocation_gap_eur >= 100) {
-          unassignedGap += c.allocation_gap_eur;
-          activeAssigned += Math.max(0, c.eu_grant_ceiling_eur - c.allocation_gap_eur);
+    if (isUnfiltered && scopeSummary) {
+      totalShownCount = scopeSummary.total_cases;
+      totalCeiling = scopeSummary.total_ceiling_eur;
+      activeAssigned = scopeSummary.active_assigned_eur;
+      terminatedTotal = scopeSummary.total_terminated_ceiling_eur;
+      unassignedGap = scopeSummary.active_unassigned_gap_eur;
+      red = scopeSummary.red || 0;
+      yellow = scopeSummary.yellow || 0;
+      green = scopeSummary.green || 0;
+      blue = scopeSummary.blue || 0;
+      gray = scopeSummary.gray || 0;
+      audits = scopeSummary.total_audits || 0;
+      auditedCases = scopeSummary.cases_with_audits || 0;
+      earlyOrStrong = (scopeSummary.early_agreement || 0) + (scopeSummary.strong_consensus || 0);
+    } else {
+      for (const c of items) {
+        totalCeiling += c.eu_grant_ceiling_eur;
+        if (c.status === "TERMINATED") {
+          terminatedTotal += c.eu_grant_ceiling_eur;
         } else {
-          activeAssigned += c.eu_grant_ceiling_eur;
+          if (c.allocation_gap_eur >= 100) {
+            unassignedGap += c.allocation_gap_eur;
+            activeAssigned += Math.max(0, c.eu_grant_ceiling_eur - c.allocation_gap_eur);
+          } else {
+            activeAssigned += c.eu_grant_ceiling_eur;
+          }
         }
-      }
-      if (c.traffic_light === "red") red++;
-      else if (c.traffic_light === "yellow") yellow++;
-      else if (c.traffic_light === "green") green++;
-      else if (c.traffic_light === "blue") blue++;
-      else gray++;
-      audits += c.total_audits;
-      if (c.total_audits > 0) auditedCases++;
-      if (c.consensus_level === "early_agreement" || c.consensus_level === "strong_consensus") earlyOrStrong++;
+        if (c.traffic_light === "red") red++;
+        else if (c.traffic_light === "yellow") yellow++;
+        else if (c.traffic_light === "green") green++;
+        else if (c.traffic_light === "blue") blue++;
+        else gray++;
+        audits += c.total_audits;
+        if (c.total_audits > 0) auditedCases++;
+        if (c.consensus_level === "early_agreement" || c.consensus_level === "strong_consensus") earlyOrStrong++;
 
-      if (!isUnfiltered) {
         const cList = c.countries && c.countries.length ? c.countries : (c.coordinator_country ? [c.coordinator_country] : []);
         if (cList.length) {
           const share = c.eu_grant_ceiling_eur / cList.length;
@@ -269,13 +387,14 @@
       }
     }
 
+    const totalScopeGrants = scopeSummary?.total_cases || totalShownCount;
     const eyebrowEl = el("viz-eyebrow");
     if (eyebrowEl) {
       const scopeLabel = activeProgramme === "all" ? "All EU Funds (Everything)" : programmeLabel(activeProgramme);
       eyebrowEl.textContent = `${scopeLabel} · Updates Live As You Filter`;
     }
-    el("viz-headline").innerHTML = `${fmtMoney(totalCeiling)} <span class="muted-inline">promised across ${fmtInt(items.length)} grant${items.length === 1 ? "" : "s"}</span>`;
-    el("viz-scope-pill").textContent = `${fmtInt(items.length)} of ${fmtInt(siteIndex.cases.length)} shown`;
+    el("viz-headline").innerHTML = `${fmtMoney(totalCeiling)} <span class="muted-inline">promised across ${fmtInt(totalShownCount)} grant${totalShownCount === 1 ? "" : "s"}</span>`;
+    el("viz-scope-pill").textContent = `${fmtInt(totalShownCount)} of ${fmtInt(siteIndex.summary.total_cases)} total`;
 
     // Stacked bar proportions (give non-zero gap/terminated a tiny min 1.5% sliver so users never miss them)
     const denom = Math.max(totalCeiling, 1);
@@ -312,10 +431,10 @@
     el("stat-gray").textContent = fmtInt(gray);
     el("stat-audits").textContent = `${fmtInt(audits)} verified AI scorecard${audits === 1 ? "" : "s"}`;
 
-    const rawPct = items.length ? (auditedCases / items.length) * 100 : 0;
+    const rawPct = totalShownCount ? (auditedCases / totalShownCount) * 100 : 0;
     const pctText = rawPct === 0 ? "0%" : rawPct < 0.1 ? `${rawPct.toFixed(2)}%` : `${rawPct.toFixed(1)}%`;
     const barWidthPct = auditedCases > 0 ? Math.max(0.6, rawPct) : 0;
-    el("progress-label").textContent = `Collective AI Audit Progress: ${fmtInt(auditedCases)} / ${fmtInt(items.length)} grants checked (${pctText} · ${fmtInt(earlyOrStrong)} agreed)`;
+    el("progress-label").textContent = `Collective AI Audit Progress: ${fmtInt(auditedCases)} / ${fmtInt(totalShownCount)} grants checked (${pctText} · ${fmtInt(earlyOrStrong)} agreed)`;
     el("progress-fill").style.width = `${barWidthPct.toFixed(2)}%`;
 
     // Top Countries vs Top Organisations chart
@@ -326,14 +445,15 @@
     const orgBanner = el("active-org-banner");
     if (selectedOrg) {
       const selPic = selectedOrgId || orgIdByName[selectedOrg] || "";
+      const hasPicProfile = /^\d+$/.test(selPic);
       orgBanner.classList.remove("hidden");
       orgBanner.innerHTML = `
         <span>Grants led by: <strong>${escapeHtml(selectedOrg)}</strong></span>
         <span style="display:inline-flex;gap:10px;align-items:center;">
-          ${selPic ? `<button id="btn-view-org-inline" class="link-btn" type="button">Full Org Profile</button>` : ""}
+          ${hasPicProfile ? `<button id="btn-view-org-inline" class="link-btn" type="button">Full Org Profile</button>` : ""}
           <button id="btn-clear-org-inline" class="link-btn" type="button">Clear ×</button>
         </span>`;
-      if (selPic) {
+      if (hasPicProfile) {
         el("btn-view-org-inline").addEventListener("click", () => openOrgModal(selPic));
       }
       el("btn-clear-org-inline").addEventListener("click", () => {
@@ -349,9 +469,9 @@
 
     const chartEl = el("country-chart");
     if (chartMode === "countries") {
-      el("chart-heading").innerHTML = `Top Countries <span class="muted-inline">(${isUnfiltered ? "all 24,628 grants · " : ""}click a bar to filter)</span>`;
-      const sortedCountries = isUnfiltered && siteIndex.summary?.top_countries
-        ? siteIndex.summary.top_countries.slice(0, 8).map((x) => [x.code, x.total_eur])
+      el("chart-heading").innerHTML = `Top Countries <span class="muted-inline">(${isUnfiltered ? `all ${fmtInt(totalScopeGrants)} grants · ` : ""}click a bar to filter)</span>`;
+      const sortedCountries = isUnfiltered && scopeSummary?.top_countries
+        ? scopeSummary.top_countries.slice(0, 8).map((x) => [x.code, x.total_eur])
         : Object.entries(countryTotals).filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1]).slice(0, 8);
       const maxVal = sortedCountries.length ? sortedCountries[0][1] : 1;
       if (!sortedCountries.length) {
@@ -372,9 +492,10 @@
           .join("");
       }
     } else {
-      el("chart-heading").innerHTML = `Top Organisations <span class="muted-inline">(${isUnfiltered ? "all 36,367 orgs · " : "by lead grants · "}click bar or Profile)</span>`;
-      const sortedOrgs = isUnfiltered && siteIndex.summary?.top_orgs
-        ? siteIndex.summary.top_orgs.slice(0, 8).map((x) => [x.name, x.total_eur, x.organisation_id])
+      const orgCountLabel = fmtInt(scopeSummary?.total_organisations_count || 36367);
+      el("chart-heading").innerHTML = `Top Organisations <span class="muted-inline">(${isUnfiltered ? `${orgCountLabel} orgs · ` : "by lead grants · "}click bar or Profile)</span>`;
+      const sortedOrgs = isUnfiltered && scopeSummary?.top_orgs
+        ? scopeSummary.top_orgs.slice(0, 8).map((x) => [x.name, x.total_eur, x.organisation_id])
         : Object.entries(orgTotals).filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1]).slice(0, 8).map(([n, e]) => [n, e, orgIdByName[n] || ""]);
       const maxVal = sortedOrgs.length ? sortedOrgs[0][1] : 1;
       if (!sortedOrgs.length) {
@@ -384,12 +505,13 @@
           .map(([org, eur, pic]) => {
             const pct = Math.max(2, (eur / maxVal) * 100);
             const isSel = selectedOrg === org ? "selected" : "";
+            const hasPic = /^\d+$/.test(String(pic || ""));
             return `
-              <div class="bar-row org-row ${isSel}" data-org="${escapeHtml(org)}" data-org-id="${escapeHtml(pic)}" title="${escapeHtml(org)}: ${fmtExactEur(eur)} — click bar to filter lead grants or Profile for full dossier">
+              <div class="bar-row org-row ${isSel}" data-org="${escapeHtml(org)}" data-org-id="${escapeHtml(pic)}" title="${escapeHtml(org)}: ${fmtExactEur(eur)} — click bar to filter lead grants">
                 <span class="bar-name">${escapeHtml(org)}</span>
                 <div class="bar-track"><div class="bar-fill" style="width:${pct.toFixed(1)}%;background:#0d9488;"></div></div>
                 <span class="bar-val">${fmtShortEur(eur)}</span>
-                ${pic ? `<button class="profile-mini-btn" type="button" data-open-org="${escapeHtml(pic)}">Profile</button>` : `<span></span>`}
+                ${hasPic ? `<button class="profile-mini-btn" type="button" data-open-org="${escapeHtml(pic)}">Profile</button>` : `<span></span>`}
               </div>
             `;
           })
@@ -399,8 +521,9 @@
   }
 
   function pickNextPriorityGrant() {
-    if (!siteIndex || !siteIndex.cases.length) return null;
-    const ranked = [...siteIndex.cases].sort((a, b) => {
+    const pool = getActivePool();
+    if (!pool || !pool.length) return null;
+    const ranked = [...pool].sort((a, b) => {
       const rank = (c) => {
         if (c.consensus_level === "disputed_new_evidence") return 0;
         if (c.consensus_level === "disputed") return 1;
@@ -419,6 +542,15 @@
   }
 
   function renderTable() {
+    // If on "All EU Funds (Everything)" and the user applies filters/search, smoothly load all 5 packs once
+    if (activeProgramme === "all" && hasActiveUserFilters() && !allPacksLoaded) {
+      el("grants-tbody").innerHTML = `<tr><td colspan="6" class="empty-state">Loading all ${fmtInt(siteIndex.summary.total_cases)} EU grants across 5 programmes for full search &amp; filtering...</td></tr>`;
+      ensureProgrammeLoaded("all").then(() => renderTable()).catch((err) => {
+        el("grants-tbody").innerHTML = `<tr><td colspan="6" class="empty-state">Could not load programme data: ${escapeHtml(err.message)}</td></tr>`;
+      });
+      return;
+    }
+
     const items = getFilteredCases();
     renderVisualDashboard(items);
 
@@ -428,11 +560,14 @@
     const startIdx = pageSize > 0 ? (currentPage - 1) * pageSize : 0;
     const pageItems = pageSize > 0 ? items.slice(startIdx, startIdx + pageSize) : items;
 
-    el("th-project").textContent = readingMode === "plain" ? "Project (Plain English)" : "Project (Official CORDIS Title)";
-    el("th-money").textContent = readingMode === "plain" ? "Money Breakdown" : "ecMaxContribution / Gap";
+    el("th-project").textContent = readingMode === "plain" ? "Project (Plain English)" : "Project (Official EU Title)";
+    el("th-money").textContent = readingMode === "plain" ? "Money Breakdown" : "EU Ceiling / Gap";
+    const previewNote = activeProgramme === "all" && !allPacksLoaded && !hasActiveUserFilters()
+      ? ` — showing top ${fmtInt(items.length)} priority grants across all 5 funds (click any programme tab or search to browse all ${fmtInt(siteIndex.summary.total_cases)})`
+      : ` (${fmtInt(siteIndex.summary.total_cases)} total across all 5 EU funds)`;
     el("results-count").textContent = items.length
-      ? `Showing ${fmtInt(startIdx + 1)}–${fmtInt(startIdx + pageItems.length)} of ${fmtInt(items.length)} matching grant${items.length === 1 ? "" : "s"} (${fmtInt(siteIndex.cases.length)} total)`
-      : `Showing 0 of ${fmtInt(siteIndex.cases.length)} Horizon Europe grants`;
+      ? `Showing ${fmtInt(startIdx + 1)}–${fmtInt(startIdx + pageItems.length)} of ${fmtInt(items.length)} matching grant${items.length === 1 ? "" : "s"}${previewNote}`
+      : `Showing 0 of ${fmtInt(siteIndex.summary.total_cases)} official EU grants`;
 
     el("page-indicator").textContent = `Page ${fmtInt(currentPage)} of ${fmtInt(totalPages)}`;
     el("btn-prev-page").disabled = currentPage <= 1;
@@ -472,7 +607,8 @@
             ? (c.plain_english_what || c.plain_english_summary || c.title)
             : `${c.title.slice(0, 145)}${c.title.length > 145 ? "…" : ""}`;
 
-        const progPill = `<span class="badge badge-programme">${escapeHtml(programmeLabel(c.programme))}</span>`;
+        const progCode = String(c.programme || "HORIZON").toUpperCase();
+        const progPill = `<span class="badge badge-programme badge-prog-${escapeHtml(progCode)}">${escapeHtml(programmeLabel(progCode))}</span>`;
         const topicPill =
           readingMode === "plain" && c.topic
             ? `<span class="badge badge-topic">${escapeHtml(c.topic)}</span>`
@@ -487,7 +623,7 @@
             : c.status;
 
         return `
-          <tr data-grant-id="${escapeHtml(c.grant_id)}">
+          <tr data-grant-id="${escapeHtml(c.grant_id)}" data-programme="${escapeHtml(progCode)}">
             <td>
               <span class="${badgeClass(c.traffic_light)}">${escapeHtml(c.consensus_label)}</span>
               ${c.has_official_reply ? `<div><span class="badge badge-flag">Official Reply</span></div>` : ""}
@@ -499,7 +635,7 @@
               ${readingMode === "plain" && c.plain_english_why ? `<div class="table-finding"><strong>AI Finding:</strong> ${escapeHtml(c.plain_english_why)}</div>` : ""}
             </td>
             <td>
-              <div>${c.coordinator_id ? `<button class="org-link-btn" type="button" data-open-org="${escapeHtml(c.coordinator_id)}">${escapeHtml(c.coordinator_name || "—")}</button>` : escapeHtml(c.coordinator_name || "—")}</div>
+              <div>${/^\d+$/.test(String(c.coordinator_id || "")) ? `<button class="org-link-btn" type="button" data-open-org="${escapeHtml(c.coordinator_id)}">${escapeHtml(c.coordinator_name || "—")}</button>` : escapeHtml(c.coordinator_name || "—")}</div>
               <div class="muted">${escapeHtml(coordCountryDisplay)} · ${escapeHtml(statusFriendly)}</div>
             </td>
             <td class="money-col">
@@ -614,23 +750,55 @@
     };
   }
 
-  async function loadCaseBundle(grantId) {
+  async function loadCaseFromShard(grantId, progHint) {
     const skey = shardHex64(grantId);
-    if (!caseShardCache.has(skey)) {
-      const resp = await fetch(`data/case_shards/${skey}.json`);
-      if (!resp.ok) throw new Error(`HTTP ${resp.status} loading shard ${skey}`);
-      caseShardCache.set(skey, await resp.json());
+    const candidates = [];
+    const hint = String(progHint || "").toUpperCase();
+    if (hint === "HORIZON") candidates.push("");
+    else if (hint && hint !== "ALL") candidates.push(hint);
+    if (String(grantId).startsWith("FTS")) candidates.push("FTS");
+    else if (String(grantId).startsWith("KOH-")) candidates.push("KOHESIO");
+    for (const dir of ["", "H2020", "FP7", "FTS", "KOHESIO"]) {
+      if (!candidates.includes(dir)) candidates.push(dir);
     }
-    const c = caseShardCache.get(skey)?.[grantId];
-    if (!c) throw new Error(`Grant #${grantId} not found in official catalog`);
+    for (const dir of candidates) {
+      const cacheKey = `${dir || "HORIZON"}:${skey}`;
+      if (!caseShardCache.has(cacheKey)) {
+        const url = dir ? `data/case_shards/${dir}/${skey}.json` : `data/case_shards/${skey}.json`;
+        try {
+          const resp = await fetch(url);
+          caseShardCache.set(cacheKey, resp.ok ? await resp.json() : {});
+        } catch {
+          caseShardCache.set(cacheKey, {});
+        }
+      }
+      const found = caseShardCache.get(cacheKey)?.[grantId];
+      if (found) return found;
+    }
+    return null;
+  }
 
-    const indexRow = siteIndex?.cases?.find((r) => r.grant_id === grantId);
-    let auditData = null;
-    if (indexRow && (indexRow.total_audits > 0 || indexRow.has_official_reply || indexRow.has_source_incidents)) {
+  async function loadAuditRecord(grantId) {
+    const skey = shardHex64(grantId);
+    if (!auditShardCache.has(skey)) {
       try {
-        const aResp = await fetch(`data/audits/${encodeURIComponent(grantId)}.json`, { cache: "no-store" });
-        if (aResp.ok) auditData = await aResp.json();
-      } catch {}
+        const resp = await fetch(`data/audit_shards/${skey}.json?t=${Math.floor(Date.now() / 60000)}`, { cache: "no-store" });
+        auditShardCache.set(skey, resp.ok ? await resp.json() : {});
+      } catch {
+        auditShardCache.set(skey, {});
+      }
+    }
+    return auditShardCache.get(skey)?.[grantId] || null;
+  }
+
+  async function loadCaseBundle(grantId, progHint = "") {
+    const indexRow = getActivePool().find((r) => r.grant_id === grantId) || siteIndex?.cases?.find((r) => r.grant_id === grantId);
+    const c = await loadCaseFromShard(grantId, progHint || indexRow?.programme || "");
+    if (!c) throw new Error(`Grant #${grantId} not found in official EU catalog`);
+
+    let auditData = null;
+    if (!indexRow || indexRow.total_audits > 0 || indexRow.has_official_reply || indexRow.has_source_incidents) {
+      auditData = await loadAuditRecord(grantId);
     }
 
     const autoPe = buildClientAutoPlainEnglish(c, indexRow);
@@ -656,7 +824,7 @@
     };
   }
 
-  async function openCaseModal(grantId) {
+  async function openCaseModal(grantId, progHint = "") {
     openGrantId = grantId;
     const modal = el("case-modal");
     modal.classList.remove("hidden");
@@ -664,7 +832,7 @@
     el("modal-body").innerHTML = `<p class="muted">Loading grant #${escapeHtml(grantId)}...</p>`;
 
     try {
-      const bundle = await loadCaseBundle(grantId);
+      const bundle = await loadCaseBundle(grantId, progHint);
       const c = bundle.case;
       const cons = bundle.consensus;
       const fin = c.financials;
@@ -677,13 +845,15 @@
         ? `${topicTag}<span class="badge badge-ai">Translated by AI (${escapeHtml(cons.ai_plain_english.ai_brand)} / @${escapeHtml(cons.ai_plain_english.contributor)})</span>`
         : `${topicTag}<span class="badge badge-gray">Plain-English summary translated from official EU CORDIS description</span>`;
 
-      const progLabel = programmeLabel(c.programme || c.framework_programme);
+      const progCode = String(c.programme || c.framework_programme || "HORIZON").toUpperCase();
+      const progLabel = programmeLabel(progCode);
       el("modal-badge").className = badgeClass(cons.traffic_light);
       el("modal-badge").textContent = cons.label;
       const modalProgBadge = el("modal-programme-badge");
       if (modalProgBadge) {
+        modalProgBadge.className = `badge badge-programme badge-prog-${progCode}`;
         modalProgBadge.textContent = progLabel;
-        modalProgBadge.title = PROGRAMME_INFO[String(c.programme || "HORIZON").toUpperCase()]?.tip || progLabel;
+        modalProgBadge.title = PROGRAMME_INFO[progCode]?.tip || progLabel;
       }
       el("modal-title").textContent = `${c.acronym} (#${c.grant_id})`;
       el("modal-subtitle").textContent = `${progLabel} · ${countryName(c.coordinator.country)} · ${c.status === "TERMINATED" ? "Cancelled / Terminated" : c.status} · ${c.start_date} to ${c.end_date}`;
@@ -840,9 +1010,14 @@
              </div>`
           : "";
 
+      const officialBtnLabel =
+        c.programme === "FTS" ? "Official EU FTS Portal ↗" :
+        c.programme === "KOHESIO" ? "Official EU Kohesio Page ↗" :
+        "Official CORDIS Page ↗";
+
       el("modal-body").innerHTML = `
         <div class="modal-toolbar">
-          <a class="btn btn-secondary" href="${escapeHtml(c.cordis_url)}" target="_blank" rel="noopener">Official CORDIS Page ↗</a>
+          <a class="btn btn-secondary" href="${safeHref(c.cordis_url)}" target="_blank" rel="noopener">${officialBtnLabel}</a>
           <button id="btn-copy-prompt" class="btn btn-primary" type="button">Copy AI Prompt</button>
           <button id="btn-copy-link" class="btn btn-secondary" type="button">Copy Share Link</button>
           <a class="btn btn-secondary" href="https://github.com/VektorError/open-eu-audit/issues/new?template=right-of-reply.yml&title=${encodeURIComponent(`[Right of Reply] Grant ID: ${c.grant_id} (${c.acronym})`)}" target="_blank" rel="noopener">Submit Official Right of Reply ↗</a>
@@ -1231,40 +1406,32 @@
       });
     }
     try {
-      const resp = await fetch(`data/site-index.json?t=${Math.floor(Date.now() / 60000)}`, { cache: "no-store" });
+      const resp = await fetch(`data/overview.json?t=${Math.floor(Date.now() / 60000)}`, { cache: "no-store" });
       const raw = await resp.json();
-      if (raw.format === "columnar_v1" && Array.isArray(raw.cols) && Array.isArray(raw.rows)) {
-        const cols = raw.cols;
-        const cases = new Array(raw.rows.length);
-        for (let i = 0; i < raw.rows.length; i++) {
-          const r = raw.rows[i];
-          const obj = {};
-          for (let j = 0; j < cols.length; j++) obj[cols[j]] = r[j];
-          obj.programme = obj.programme || "HORIZON";
-          obj.has_official_reply = Boolean(obj.has_official_reply);
-          obj.has_ai_plain_english = Boolean(obj.has_ai_plain_english);
-          obj.has_source_incidents = Boolean(obj.has_source_incidents);
-          obj.cordis_url = `https://cordis.europa.eu/project/id/${obj.grant_id}/en`;
-          obj._search = `${obj.grant_id} ${programmeLabel(obj.programme)} ${obj.acronym} ${obj.topic} ${obj.title} ${obj.plain_english_what || ""} ${obj.plain_english_summary || ""} ${obj.plain_english_why || ""} ${obj.coordinator_name} ${countryName(obj.coordinator_country)}`.toLowerCase();
-          cases[i] = obj;
-        }
-        siteIndex = { generated_utc: raw.generated_utc, snapshot: raw.snapshot, summary: raw.summary, cases };
-      } else {
-        raw.cases = (raw.cases || []).map((c) => ({
-          ...c,
-          programme: c.programme || "HORIZON",
-          cordis_url: c.cordis_url || `https://cordis.europa.eu/project/id/${c.grant_id}/en`,
-          _search: `${c.grant_id} ${programmeLabel(c.programme || "HORIZON")} ${c.acronym} ${c.topic || ""} ${c.title} ${c.plain_english_what || ""} ${c.plain_english_summary || ""} ${c.coordinator_name} ${countryName(c.coordinator_country)}`.toLowerCase(),
-        }));
-        siteIndex = raw;
-      }
+      const featuredCases = expandColumnarRows(raw.cols || [], raw.featured_rows || []);
+      overviewData = {
+        generated_utc: raw.generated_utc,
+        snapshot: raw.snapshot,
+        loaded_programmes: raw.loaded_programmes || ["HORIZON"],
+        summary: raw.summary,
+        programmes: raw.programmes || {},
+        featured_cases: featuredCases,
+      };
+      siteIndex = {
+        generated_utc: raw.generated_utc,
+        snapshot: raw.snapshot,
+        loaded_programmes: overviewData.loaded_programmes,
+        summary: raw.summary,
+        programmes: raw.programmes || {},
+        cases: featuredCases,
+      };
     } catch {
-      el("grants-tbody").innerHTML = `<tr><td colspan="6" class="empty-state">Could not load site-index.json. Run <code>python scripts/preview_site.py</code> to view locally.</td></tr>`;
+      el("grants-tbody").innerHTML = `<tr><td colspan="6" class="empty-state">Could not load overview.json. Run <code>python scripts/preview_site.py</code> to view locally.</td></tr>`;
       return;
     }
 
     const s = siteIndex.summary;
-    el("footer-updated").textContent = `CORDIS snapshot ${siteIndex.snapshot?.snapshot_date || ""} · Rebuilt ${siteIndex.generated_utc}`;
+    el("footer-updated").textContent = `Official EU Open Data (${siteIndex.snapshot?.snapshot_date || ""}) · Rebuilt ${siteIndex.generated_utc}`;
     const healthPill = el("source-health-pill");
     if (healthPill) {
       const incCount = Number(s.source_health_incidents_total || 0);
@@ -1279,8 +1446,7 @@
     const aboutSnap = el("about-snapshot-info");
     if (aboutSnap && siteIndex.snapshot?.snapshot_date) {
       const totalAll = fmtInt(s.total_cases);
-      const totalOrgs = fmtInt(s.total_organisations_count || 36367);
-      aboutSnap.textContent = `snapshot ${siteIndex.snapshot.snapshot_date} — ALL ${totalAll} official Horizon Europe grants & ${totalOrgs} organisations`;
+      aboutSnap.textContent = `snapshot ${siteIndex.snapshot.snapshot_date} — ${totalAll} official EU grants & projects across 5 programmes (${fmtShortEur(s.total_ceiling_eur)})`;
     }
 
     const topicSel = el("topic-select");
@@ -1318,29 +1484,43 @@
       if (openGrantId && !el("case-modal").classList.contains("hidden")) openCaseModal(openGrantId);
     });
 
-    // Populate live totals on EU Programme tabs ("All EU Funds" + each loaded programme)
+    // Populate live totals on EU Programme tabs ("All EU Funds" + all 5 live EU programmes)
     const metaAll = el("prog-meta-all");
     if (metaAll) {
       metaAll.textContent = `${fmtInt(s.total_cases)} grants · ${fmtShortEur(s.total_ceiling_eur)} · ${fmtInt(s.cases_with_audits)} checked`;
     }
-    const horizonCases = siteIndex.cases.filter((c) => (c.programme || "HORIZON") === "HORIZON");
-    const metaHorizon = el("prog-meta-HORIZON");
-    if (metaHorizon) {
-      const hCeil = horizonCases.reduce((acc, c) => acc + c.eu_grant_ceiling_eur, 0);
-      metaHorizon.textContent = `${fmtInt(horizonCases.length)} grants · ${fmtShortEur(hCeil)} · Live`;
+    for (const prog of overviewData.loaded_programmes || []) {
+      const ps = overviewData.programmes?.[prog];
+      const metaEl = el(`prog-meta-${prog}`);
+      if (metaEl && ps) {
+        const chkPart = ps.cases_with_audits > 0 ? ` · ${fmtInt(ps.cases_with_audits)} checked` : " · Live";
+        metaEl.textContent = `${fmtInt(ps.total_cases)} · ${fmtShortEur(ps.total_ceiling_eur)}${chkPart}`;
+      }
+    }
+    async function selectProgramme(prog) {
+      activeProgramme = prog || "all";
+      currentPage = 1;
+      document.querySelectorAll(".prog-tab[data-programme]").forEach((b) => {
+        const on = b.dataset.programme === activeProgramme;
+        b.classList.toggle("active", on);
+        b.setAttribute("aria-selected", String(on));
+      });
+      if (activeProgramme !== "all" && !programmePackCache.has(activeProgramme)) {
+        renderVisualDashboard([]);
+        el("grants-tbody").innerHTML = `<tr><td colspan="6" class="empty-state">Loading ${escapeHtml(programmeLabel(activeProgramme))}...</td></tr>`;
+        try {
+          await ensureProgrammeLoaded(activeProgramme);
+        } catch (err) {
+          el("grants-tbody").innerHTML = `<tr><td colspan="6" class="empty-state">Could not load ${escapeHtml(activeProgramme)}: ${escapeHtml(err.message)}</td></tr>`;
+          return;
+        }
+      }
+      renderTable();
     }
     document.querySelectorAll(".prog-tab[data-programme]").forEach((btn) => {
       btn.addEventListener("click", (e) => {
         if (e.target.closest(".tip-btn")) return;
-        document.querySelectorAll(".prog-tab[data-programme]").forEach((b) => {
-          b.classList.remove("active");
-          b.setAttribute("aria-selected", "false");
-        });
-        btn.classList.add("active");
-        btn.setAttribute("aria-selected", "true");
-        activeProgramme = btn.dataset.programme || "all";
-        currentPage = 1;
-        renderTable();
+        selectProgramme(btn.dataset.programme || "all");
       });
     });
 
@@ -1453,7 +1633,7 @@
         return;
       }
       const row = e.target.closest("tr[data-grant-id]");
-      if (row) openCaseModal(row.dataset.grantId);
+      if (row) openCaseModal(row.dataset.grantId, row.dataset.programme || "");
     });
 
     // Global delegated clicks inside modals for organisation profiles and jumping back to a pilot grant
@@ -1570,7 +1750,7 @@
 
         const byId = new Map(siteIndex.cases.map((c) => [c.grant_id, c]));
         const VALID_BRANDS = new Set(["openai", "anthropic", "google", "xai", "mistral", "meta_llama", "deepseek", "qwen", "other"]);
-        const VALID_PROGRAMMES = new Set(["HORIZON", "H2020", "FP7", "FP6", "FP5", "ECA_TRANSPORT"]);
+        const VALID_PROGRAMMES = new Set(["HORIZON", "H2020", "FP7", "FP6", "FP5", "FTS", "KOHESIO", "ECA_TRANSPORT"]);
         const VALID_VERDICTS = new Set(["reproduced", "disputed", "not_applicable"]);
         const VALID_STATUSES = new Set(["explained", "unexplained_anomaly", "insufficient_evidence"]);
         const VALID_CATS = new Set([
@@ -1771,18 +1951,6 @@
       el("tab-countries").classList.remove("active");
     }
     const urlProg = params.get("programme");
-    if (urlProg) {
-      const pTab = document.querySelector(`.prog-tab[data-programme="${CSS.escape(urlProg)}"]`);
-      if (pTab) {
-        document.querySelectorAll(".prog-tab[data-programme]").forEach((b) => {
-          b.classList.remove("active");
-          b.setAttribute("aria-selected", "false");
-        });
-        pTab.classList.add("active");
-        pTab.setAttribute("aria-selected", "true");
-        activeProgramme = urlProg;
-      }
-    }
     const urlFilter = params.get("filter");
     if (urlFilter) {
       const pill = document.querySelector(`.pill[data-filter="${CSS.escape(urlFilter)}"]`);
@@ -1798,11 +1966,15 @@
     if (params.get("q")) el("search-input").value = params.get("q");
     if (params.get("sort")) el("sort-select").value = params.get("sort");
 
-    renderTable();
+    if (urlProg && document.querySelector(`.prog-tab[data-programme="${CSS.escape(urlProg)}"]`)) {
+      await selectProgramme(urlProg);
+    } else {
+      renderTable();
+    }
 
     const urlGrant = params.get("grant");
-    if (urlGrant && siteIndex.cases.some((c) => c.grant_id === urlGrant)) {
-      openCaseModal(urlGrant);
+    if (urlGrant) {
+      openCaseModal(urlGrant, urlProg || "");
     }
     const urlOrgId = params.get("org_id");
     if (urlOrgId) {

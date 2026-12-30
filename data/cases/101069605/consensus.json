@@ -1,6 +1,6 @@
 {
   "grant_id": "101069605",
-  "updated_utc": "2026-12-29T22:41:00.125510Z",
+  "updated_utc": "2026-12-30T00:03:02.481168Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Formate for Renewable Energy Storage",
     "who_got_the_money": "Up to €2.99M promised across 8 organisation(s) in 6 country/countries, led by CONSIGLIO NAZIONALE DELLE RICERCHE (Italy).",
     "whats_the_issue": "All €2.99M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

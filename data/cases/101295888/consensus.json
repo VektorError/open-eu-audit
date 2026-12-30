@@ -1,6 +1,6 @@
 {
   "grant_id": "101295888",
-  "updated_utc": "2026-12-29T22:36:55.849326Z",
+  "updated_utc": "2026-12-30T00:02:18.839887Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "INTEGRATED TERRESTRIAL AND MARINE DECISION SUPPORT TOOL FOR THE ASSESSMENT OF RESOURCE USE TRADE-OFFS IN EUROPE",
     "who_got_the_money": "Up to €4.46M promised across 8 organisation(s) in 8 country/countries, led by IST-ID ASSOCIACAO DO INSTITUTO SUPERIOR TECNICO PARA A INVESTIGACAO E O DESENVOLVIMENTO (Portugal).",
     "whats_the_issue": "All €4.46M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

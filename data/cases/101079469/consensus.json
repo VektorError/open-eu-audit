@@ -1,6 +1,6 @@
 {
   "grant_id": "101079469",
-  "updated_utc": "2026-12-29T22:52:46.032972Z",
+  "updated_utc": "2026-12-30T00:03:19.583631Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Photovoltaics Reliability Operations and Maintenance Innovative Solutions for Energy Alliance",
     "who_got_the_money": "Up to €1.50M promised across 7 organisation(s) in 6 country/countries, led by FOUNDATION FOR INNOVATION AND RESEARCH - MALTA (Malta).",
     "whats_the_issue": "All €1.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

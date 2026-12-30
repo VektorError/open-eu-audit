@@ -1,6 +1,6 @@
 {
   "grant_id": "101135216",
-  "updated_utc": "2026-12-29T22:47:44.495027Z",
+  "updated_utc": "2026-12-30T00:03:26.756464Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Building blOcks for iOdine thruSTer",
     "who_got_the_money": "Up to €2.17M promised across 7 organisation(s) in 4 country/countries, led by ALMA MATER STUDIORUM - UNIVERSITA DI BOLOGNA (Italy).",
     "whats_the_issue": "All €2.17M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

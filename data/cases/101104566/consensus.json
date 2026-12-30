@@ -1,6 +1,6 @@
 {
   "grant_id": "101104566",
-  "updated_utc": "2026-12-29T22:18:08.486927Z",
+  "updated_utc": "2026-12-30T00:03:39.813235Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Assessing the impact of climate fluctuations on hibernation phenology using novel dental biomarkers",
     "who_got_the_money": "Up to €190k promised across 4 organisation(s) in 3 country/countries, led by JOHANN WOLFGANG GOETHE-UNIVERSITAET FRANKFURT AM MAIN (Germany).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €190k).",
-    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

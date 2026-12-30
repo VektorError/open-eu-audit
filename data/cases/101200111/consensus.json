@@ -1,6 +1,6 @@
 {
   "grant_id": "101200111",
-  "updated_utc": "2026-12-29T22:39:28.473253Z",
+  "updated_utc": "2026-12-30T00:03:25.464396Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Directing Stem Cell Activity through Mechanical Stimulation of Metamaterial 3D Scaffolds",
     "who_got_the_money": "Up to €3.50M promised across 1 organisation(s) in 1 country/countries, led by UNIVERSITEIT MAASTRICHT (Netherlands).",
     "whats_the_issue": "All €3.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

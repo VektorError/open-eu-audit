@@ -1,6 +1,6 @@
 {
   "grant_id": "101112089",
-  "updated_utc": "2026-12-29T22:18:08.125116Z",
+  "updated_utc": "2026-12-30T00:02:37.422407Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Artificial Intelligence in Manufacturing leading to Sustainability and Industry5.0",
     "who_got_the_money": "Up to €17.94M promised across 54 organisation(s) in 12 country/countries, led by INFINEON TECHNOLOGIES AG (Germany).",
     "whats_the_issue": "All €17.94M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

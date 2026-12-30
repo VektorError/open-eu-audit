@@ -1,6 +1,6 @@
 {
   "grant_id": "101249013",
-  "updated_utc": "2026-12-29T23:23:01.149813Z",
+  "updated_utc": "2026-12-30T00:03:39.147887Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "STRENGTHENING PUBLIC HEALTH EDUCATION IN RESEARCH & EPIDEMIOLOGY IN AFRICA (SPHERE-AFRICA)",
     "who_got_the_money": "Up to €1.24M promised across 9 organisation(s) in 8 country/countries, led by EUROPEAN & DEVELOPING COUNTRIES CLINICAL TRIALS PARTNERSHIP (Netherlands).",
     "whats_the_issue": "All €1.24M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

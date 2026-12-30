@@ -1,6 +1,6 @@
 {
   "grant_id": "101070772",
-  "updated_utc": "2026-12-29T23:23:52.685731Z",
+  "updated_utc": "2026-12-30T00:03:34.618557Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Preparation of a joint action plan to support the emergence and growth of silver ECOnomy European ECOsystems  and strengthening their efficiency, capacity, interconNECTivity and inclusivity.",
     "who_got_the_money": "Up to €497k promised across 6 organisation(s) in 5 country/countries, led by EURASANTE (France).",
     "whats_the_issue": "All €497k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

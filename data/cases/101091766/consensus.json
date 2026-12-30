@@ -1,6 +1,6 @@
 {
   "grant_id": "101091766",
-  "updated_utc": "2026-12-29T22:36:56.786498Z",
+  "updated_utc": "2026-12-30T00:03:39.609233Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "A novel multi-functional elastin-like recombinant hydrogel for the prevention of scar tissue formation following a myocardial infarction: \"\"ELR-SCAR\"\"\"\"",
     "who_got_the_money": "Up to €4.46M promised across 8 organisation(s) in 7 country/countries, led by UNIVERSITY OF GALWAY (Ireland).",
     "whats_the_issue": "All €4.46M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

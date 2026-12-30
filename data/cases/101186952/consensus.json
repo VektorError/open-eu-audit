@@ -1,6 +1,6 @@
 {
   "grant_id": "101186952",
-  "updated_utc": "2026-12-29T22:39:27.004008Z",
+  "updated_utc": "2026-12-30T00:02:01.528405Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Hybrid endoscope for esophageal in vivo histology and histochemistry",
     "who_got_the_money": "Up to €3.64M promised across 5 organisation(s) in 5 country/countries, led by MEDIZINISCHE UNIVERSITAET WIEN (Austria).",
     "whats_the_issue": "All €3.64M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

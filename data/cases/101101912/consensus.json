@@ -1,6 +1,6 @@
 {
   "grant_id": "101101912",
-  "updated_utc": "2026-12-29T21:46:41.942126Z",
+  "updated_utc": "2026-12-30T00:02:35.106345Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "A 3-year EU innovation funding plan (EIT Food) backing startups, training, and projects for healthier food, sustainable farming, and alternative proteins.",
     "who_got_the_money": "Up to €196.11M promised across 7 organisation(s) in 5 country/countries, led by EIT FOOD (Belgium).",
     "whats_the_issue": "All €196.11M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

@@ -1,6 +1,6 @@
 {
   "grant_id": "101269551",
-  "updated_utc": "2026-12-29T22:20:43.968345Z",
+  "updated_utc": "2026-12-30T00:03:25.770040Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "ALTERNATIVE SILICON WAFER GROWTH TECHNOLOGY FOR LOW-COST HIGH-EFFICIENCY PHOTOVOLTAICS",
     "who_got_the_money": "Up to €8.98M promised across 14 organisation(s) in 9 country/countries, led by INSTITUTT FOR ENERGITEKNIKK STI (Norway).",
     "whats_the_issue": "All €8.98M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

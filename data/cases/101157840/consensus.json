@@ -1,6 +1,6 @@
 {
   "grant_id": "101157840",
-  "updated_utc": "2026-12-29T22:35:07.275645Z",
+  "updated_utc": "2026-12-30T00:02:18.039840Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Synthesis of Bio-based and Biodegradable polymers from monomers from renewable Biowastes via Biocatalysis and Green Chemistry to contribute to European Circular Bioeconomy",
     "who_got_the_money": "Up to €5.26M promised across 13 organisation(s) in 7 country/countries, led by IST-ID ASSOCIACAO DO INSTITUTO SUPERIOR TECNICO PARA A INVESTIGACAO E O DESENVOLVIMENTO (Portugal).",
     "whats_the_issue": "All €5.26M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

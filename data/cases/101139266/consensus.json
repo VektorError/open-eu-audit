@@ -1,6 +1,6 @@
 {
   "grant_id": "101139266",
-  "updated_utc": "2026-12-29T22:37:55.565996Z",
+  "updated_utc": "2026-12-30T00:01:48.802523Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Intent-driven NaTive AI architecturE supporting Compute-Network abstraction and Sensing at the Deep Edge",
     "who_got_the_money": "Up to €4.00M promised across 11 organisation(s) in 8 country/countries, led by ATHINA-EREVNITIKO KENTRO KAINOTOMIAS STIS TECHNOLOGIES TIS PLIROFORIAS, TON EPIKOINONION KAI TIS GNOSIS (Greece).",
     "whats_the_issue": "All €4.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

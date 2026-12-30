@@ -1,6 +1,6 @@
 {
   "grant_id": "101209787",
-  "updated_utc": "2026-12-29T23:27:43.523652Z",
+  "updated_utc": "2026-12-30T00:03:51.490921Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Multi-Dimensional Resource Management for 6G IoT Networks with Generative Artificial Intelligence",
     "who_got_the_money": "Up to €236k promised across 1 organisation(s) in 1 country/countries, led by KUNGLIGA TEKNISKA HOEGSKOLAN (Sweden).",
     "whats_the_issue": "All €236k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

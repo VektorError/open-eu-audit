@@ -1,6 +1,6 @@
 {
   "grant_id": "101134225",
-  "updated_utc": "2026-12-29T23:23:50.032038Z",
+  "updated_utc": "2026-12-30T00:02:19.627833Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Connecting Pockets of MetaCity Excellence around the Baltic Sea Region",
     "who_got_the_money": "Up to €500k promised across 8 organisation(s) in 6 country/countries, led by 28DIGITAL (Belgium).",
     "whats_the_issue": "All €500k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

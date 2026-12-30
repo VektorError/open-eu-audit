@@ -1,6 +1,6 @@
 {
   "grant_id": "101205959",
-  "updated_utc": "2026-12-29T22:20:20.271400Z",
+  "updated_utc": "2026-12-30T00:01:59.343254Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Revolutionary SquarE-Phase 2D Materials for AdvanCed NIR-active AntimicrObial CoATings (REDCOAT)",
     "who_got_the_money": "Up to €163k promised across 2 organisation(s) in 2 country/countries, led by POLITECHNIKA LODZKA (Poland).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €163k).",
-    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

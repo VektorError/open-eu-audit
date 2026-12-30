@@ -1,6 +1,6 @@
 {
   "grant_id": "101101978",
-  "updated_utc": "2026-12-29T22:18:08.133906Z",
+  "updated_utc": "2026-12-30T00:02:39.169232Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Fuselage, Rear Fuselage and Empennage with Cabin and Cargo Architecture Solution validation and Technologies for H2 integration",
     "who_got_the_money": "Up to €23.32M promised across 36 organisation(s) in 9 country/countries, led by AIRBUS OPERATIONS GMBH (Germany).",
     "whats_the_issue": "All €23.32M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

@@ -1,6 +1,6 @@
 {
   "grant_id": "101107625",
-  "updated_utc": "2026-12-29T22:20:20.680844Z",
+  "updated_utc": "2026-12-30T00:03:11.689455Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Study on the influence of nitroxyl (HNO) and nitric oxide (NO) bioactivity on potato defense against pathogens: on the lookout for improving the global food supply.",
     "who_got_the_money": "Up to €156k promised across 2 organisation(s) in 1 country/countries, led by UNIWERSYTET IM. ADAMA MICKIEWICZA WPOZNANIU (Poland).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €156k).",
-    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

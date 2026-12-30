@@ -1,6 +1,6 @@
 {
   "grant_id": "101187961",
-  "updated_utc": "2026-12-29T23:23:53.118654Z",
+  "updated_utc": "2026-12-30T00:03:47.275451Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Gender Equality Plans for INclusivity: engines of Change",
     "who_got_the_money": "Up to €750k promised across 7 organisation(s) in 7 country/countries, led by ECOLE D'ECONOMIE DE PARIS (France).",
     "whats_the_issue": "All €750k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

@@ -1,6 +1,6 @@
 {
   "grant_id": "101288867",
-  "updated_utc": "2026-12-29T22:35:07.716933Z",
+  "updated_utc": "2026-12-30T00:03:00.295873Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "PERSONALISED NUTRITIONAL CARE FOR OLDER PATIENTS WITH LEUKAEMIA OR PANCREATIC CANCER – A PRAGMATIC IMPLEMENTATION TRIAL TO IMPROVE QUALITY OF LIFE",
     "who_got_the_money": "Up to €5.30M promised across 14 organisation(s) in 9 country/countries, led by UNIVERSITETET I BERGEN (Norway).",
     "whats_the_issue": "All €5.30M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

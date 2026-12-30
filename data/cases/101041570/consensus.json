@@ -1,6 +1,6 @@
 {
   "grant_id": "101041570",
-  "updated_utc": "2026-12-29T21:30:31.585431Z",
+  "updated_utc": "2026-12-30T00:02:56.478188Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Engineering biological proteins that can be switched on or off in real time using light or chemicals, for future biotech and medical tools.",
     "who_got_the_money": "Up to €1.62M promised across 1 organisation(s) in 1 country/countries, led by RUPRECHT-KARLS-UNIVERSITAET HEIDELBERG (Germany).",
     "whats_the_issue": "The EU promised up to €1.62M, but listed partners add up to €1.37M — leaving €248k (15.29%) not assigned to anyone on the public list.",
-    "why_might_that_happen": "Possible normal reasons: or a grant amendment / partner replacement has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
+    "why_might_that_happen": "Possible normal reasons: or a grant amendment / consortium update has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

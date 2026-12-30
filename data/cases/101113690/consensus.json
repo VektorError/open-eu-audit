@@ -1,6 +1,6 @@
 {
   "grant_id": "101113690",
-  "updated_utc": "2026-12-29T22:18:08.135070Z",
+  "updated_utc": "2026-12-30T00:02:39.407233Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Programmable Atomic Large-scale Quantum Simulation 2 - SGA1",
     "who_got_the_money": "Up to €16.59M promised across 31 organisation(s) in 8 country/countries, led by MAX-PLANCK-GESELLSCHAFT ZUR FORDERUNG DER WISSENSCHAFTEN EV (Germany).",
     "whats_the_issue": "All €16.59M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

@@ -1,6 +1,6 @@
 {
   "grant_id": "101159944",
-  "updated_utc": "2026-12-29T23:22:58.506216Z",
+  "updated_utc": "2026-12-30T00:02:01.261711Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Smart Sustainable Cities Moving forward with Digital Twins",
     "who_got_the_money": "Up to €1.27M promised across 3 organisation(s) in 3 country/countries, led by UNIVERSIDADE NOVA DE LISBOA (Portugal).",
     "whats_the_issue": "All €1.27M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

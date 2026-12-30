@@ -1,6 +1,6 @@
 {
   "grant_id": "101167219",
-  "updated_utc": "2026-12-29T22:20:20.812137Z",
+  "updated_utc": "2026-12-30T00:03:33.855855Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Phonological cognisance and allied linguistic representations: acquisition, bilingualism, change and script",
     "who_got_the_money": "Up to €10.09M promised across 3 organisation(s) in 3 country/countries, led by STICHTING RADBOUD UNIVERSITEIT (Netherlands).",
     "whats_the_issue": "All €10.09M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

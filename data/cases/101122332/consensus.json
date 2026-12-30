@@ -1,6 +1,6 @@
 {
   "grant_id": "101122332",
-  "updated_utc": "2026-12-29T22:10:28.472894Z",
+  "updated_utc": "2026-12-30T00:02:43.840486Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Developing better recycling methods to recover valuable silicon and glass from old, broken solar panels and turn them back into new products.",
     "who_got_the_money": "Up to €6.94M promised across 21 organisation(s) in 10 country/countries, led by INSTITUTT FOR ENERGITEKNIKK STI (Norway).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €6.94M).",
-    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

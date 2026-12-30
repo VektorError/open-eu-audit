@@ -1,6 +1,6 @@
 {
   "grant_id": "101304714",
-  "updated_utc": "2026-12-29T22:22:03.569368Z",
+  "updated_utc": "2026-12-30T00:02:06.043311Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Cooperation across Regional Innovation Valleys fostering Digital Transformation in Circular and Resilient Manufacturing Value-Chains and Data Cooperation",
     "who_got_the_money": "Up to €7.76M promised across 13 organisation(s) in 7 country/countries, led by EIT MANUFACTURING EAST GMBH (Austria).",
     "whats_the_issue": "All €7.76M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

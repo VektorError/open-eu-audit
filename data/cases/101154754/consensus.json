@@ -1,6 +1,6 @@
 {
   "grant_id": "101154754",
-  "updated_utc": "2026-12-29T23:33:29.405114Z",
+  "updated_utc": "2026-12-30T00:01:48.979170Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Deciphering the Recognition, Recruitment and Modification of structured lncRNAs by the methyl-transferase complex METTL3/METTL14 and its cofactors",
     "who_got_the_money": "Up to €190k promised across 1 organisation(s) in 1 country/countries, led by HELMHOLTZ ZENTRUM MUENCHEN DEUTSCHES FORSCHUNGSZENTRUM FUER GESUNDHEIT UND UMWELT GMBH (Germany).",
     "whats_the_issue": "All €190k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

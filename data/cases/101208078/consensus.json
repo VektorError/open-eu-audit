@@ -1,6 +1,6 @@
 {
   "grant_id": "101208078",
-  "updated_utc": "2026-12-29T22:10:28.374260Z",
+  "updated_utc": "2026-12-30T00:02:13.751279Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Medicines shortages configurations: understanding pharmaceutical supply chains interdependencies, vulnerabilities, and anticipatory strategies",
     "who_got_the_money": "Up to €315k promised across 3 organisation(s) in 2 country/countries, led by UNIVERSITAT DE BARCELONA (Spain).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €315k).",
-    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

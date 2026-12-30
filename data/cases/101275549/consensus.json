@@ -1,6 +1,6 @@
 {
   "grant_id": "101275549",
-  "updated_utc": "2026-12-29T21:49:39.404374Z",
+  "updated_utc": "2026-12-30T00:02:47.043598Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "AI-guided design and optimization of recycled polymer blends for high-performance and sustainable composites",
     "who_got_the_money": "Up to €396k promised across 3 organisation(s) in 3 country/countries, led by UNIVERSIDADE DO PORTO (Portugal).",
     "whats_the_issue": "Listed partner amounts (€696k) are €300k higher than the recorded EU ceiling (€396k).",
-    "why_might_that_happen": "Usually happens when an official budget update has updated one EU table before the other. Waiting for AI verification."
+    "why_might_that_happen": "Usually happens when an official budget update changed one EU table before the other. Waiting for AI verification."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

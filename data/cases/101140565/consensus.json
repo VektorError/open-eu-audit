@@ -1,6 +1,6 @@
 {
   "grant_id": "101140565",
-  "updated_utc": "2026-12-29T22:41:38.153942Z",
+  "updated_utc": "2026-12-30T00:02:28.588831Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Resurrecting, re-evolving and re-inventing Rubisco: From the evolutionary past of Earth’s No. 1 CO2-fixing enzyme to its synthetic future",
     "who_got_the_money": "Up to €2.84M promised across 1 organisation(s) in 1 country/countries, led by MAX-PLANCK-GESELLSCHAFT ZUR FORDERUNG DER WISSENSCHAFTEN EV (Germany).",
     "whats_the_issue": "All €2.84M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

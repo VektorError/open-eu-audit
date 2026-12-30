@@ -1,6 +1,6 @@
 {
   "grant_id": "101079119",
-  "updated_utc": "2026-12-29T23:21:36.488553Z",
+  "updated_utc": "2026-12-30T00:02:14.491827Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Development of innovative priming technologies safeguarding yield security in soft fruit crops through a cutting-edge technological approach",
     "who_got_the_money": "Up to €1.50M promised across 5 organisation(s) in 5 country/countries, led by TECHNOLOGIKO PANEPISTIMIO KYPROU (Cyprus).",
     "whats_the_issue": "All €1.50M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

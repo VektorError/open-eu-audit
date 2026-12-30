@@ -1,6 +1,6 @@
 {
   "grant_id": "101061179",
-  "updated_utc": "2026-12-29T23:25:28.400601Z",
+  "updated_utc": "2026-12-30T00:03:50.183615Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Science Goes To School",
     "who_got_the_money": "Up to €296k promised across 10 organisation(s) in 1 country/countries, led by ATAMA ESTRATEGIA RESPONSABLE SL (Spain).",
     "whats_the_issue": "All €296k matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

@@ -1,6 +1,6 @@
 {
   "grant_id": "101161301",
-  "updated_utc": "2026-12-29T22:19:57.053707Z",
+  "updated_utc": "2026-12-30T00:02:28.569831Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "PeRsonalised medicine Empowerment Connecting Innovation ecoSystems across EUrope",
     "who_got_the_money": "Up to €11.34M promised across 28 organisation(s) in 12 country/countries, led by BIOCAT LA FUNDACIO BIOREGIO DE CATALUNYA (Spain).",
     "whats_the_issue": "All €11.34M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

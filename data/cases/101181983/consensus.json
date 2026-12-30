@@ -1,6 +1,6 @@
 {
   "grant_id": "101181983",
-  "updated_utc": "2026-12-29T22:37:25.699104Z",
+  "updated_utc": "2026-12-30T00:02:51.476281Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "IMPROVING MODELLING METHODS TO PRODUCE CLIMATE SERVICES FOR RESILIENT EUROPEAN SEAS AND COASTS IN A DECADAL TO MULTI-DECADAL HORIZON",
     "who_got_the_money": "Up to €4.36M promised across 11 organisation(s) in 7 country/countries, led by ISTITUTO NAZIONALE DI OCEANOGRAFIA E DI GEOFISICA SPERIMENTALE (Italy).",
     "whats_the_issue": "All €4.36M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

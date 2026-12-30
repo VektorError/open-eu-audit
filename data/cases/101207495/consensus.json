@@ -1,6 +1,6 @@
 {
   "grant_id": "101207495",
-  "updated_utc": "2026-12-29T23:21:36.207645Z",
+  "updated_utc": "2026-12-30T00:01:59.394252Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "THE EUROPEAN NETWORK OF HE CLUSTER 4 INDUSTRY NATIONAL CONTACT POINTS",
     "who_got_the_money": "Up to €1.49M promised across 21 organisation(s) in 19 country/countries, led by AGENZIA PER LA PROMOZIONE DELLA RICERCA EUROPEA (Italy).",
     "whats_the_issue": "All €1.49M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

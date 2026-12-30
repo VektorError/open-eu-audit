@@ -1,6 +1,6 @@
 {
   "grant_id": "101136462",
-  "updated_utc": "2026-12-29T22:35:58.499664Z",
+  "updated_utc": "2026-12-30T00:02:13.354724Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Transition to safe & sustainable food systems through new & innovative detection methods & digital solutions for plant-based products derived from new genomic techniques, under a co-creation approach",
     "who_got_the_money": "Up to €5.00M promised across 16 organisation(s) in 11 country/countries, led by NORCE RESEARCH AS (Norway).",
     "whats_the_issue": "All €5.00M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

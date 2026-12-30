@@ -1,6 +1,6 @@
 {
   "grant_id": "101155885",
-  "updated_utc": "2026-12-29T22:22:04.093224Z",
+  "updated_utc": "2026-12-30T00:03:20.766297Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "NEW STRATEGIES FOR THE EARLY DIAGNOSIS, RISK STRATIFICATION AND CO-MANAGEMENT OF FAMILIAL HYPERCHOLESTEROLEMIA",
     "who_got_the_money": "Up to €7.29M promised across 15 organisation(s) in 9 country/countries, led by Associação para Investigação e Desenvolvimento da Faculdade de Medicina (Portugal).",
     "whats_the_issue": "All €7.29M matches the listed partner amounts cleanly on the public EU spreadsheet.",
-    "why_might_that_happen": "No math gap detected in the official EU numbers. Included as a clean check for AI agents to verify."
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",

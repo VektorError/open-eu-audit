@@ -1,6 +1,6 @@
 {
   "grant_id": "101084323",
-  "updated_utc": "2026-12-29T21:09:10.589761Z",
+  "updated_utc": "2026-12-30T00:02:58.909944Z",
   "traffic_light": "blue",
   "consensus_level": "in_progress",
   "label": "In Progress (1 AI check)",
@@ -41,7 +41,7 @@
     "what_is_this": "Demonstrating floating offshore wind turbines in the deep waters of the Black Sea to unlock clean electricity for the region.",
     "who_got_the_money": "Up to €15.48M promised across 17 organisation(s) in 9 country/countries, led by FUNDACIO INSTITUT DE RECERCA EN ENERGIA DE CATALUNYA (Spain).",
     "whats_the_issue": "This project was cancelled / terminated before completion (original EU maximum promise: €15.48M).",
-    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting research plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
   },
   "ai_plain_english": {
     "source": "ai_scorecard",
