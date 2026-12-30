@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "824173",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T10:15:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1500000.0,
+    "sum_partner_allocations_eur": 1499998.75,
+    "allocation_gap_eur": 1.25,
+    "partner_row_count": 7,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official Horizon 2020 records for 824173 (Catalogue of Research Infrastructure Services, lead beneficiary FONDATION EUROPEENNE DE LA SCIENCE) reproduce an arithmetic allocation gap of €1.25: the headline EU ceiling is €1,500,000.00, whereas all 7 listed beneficiary row(s) sum to €1,499,998.75. Public summary extracts do not provide the line-by-line reconciliation for this difference; headline ceilings represent maximum EU commitments, not confirmed final cash disbursed.",
+    "limitations": "The public Horizon 2020 summary record for 824173 does not disclose signed amendments, multi-year tranche breakdowns, or final audited cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 7-partner European research project working on catalogue of Research Infrastructure Services.",
+    "whats_the_issue": "Of the €1.50 million headline EU ceiling, €1 is not assigned across the 7 listed beneficiary row(s).",
+    "why_might_that_happen": "Public EU summary records do not publish signed amendments, multi-year tranche splits, or privacy-redacted shares that could explain unassigned portions. Ceilings are not cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/824173/en",
+      "title": "CORDIS Official Project Fact Sheet — CatRIS (824173)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
