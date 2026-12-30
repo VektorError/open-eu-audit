@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "KOH-Q2023290",
+  "programme": "KOHESIO",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T01:19:28Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 65730000.0,
+    "sum_partner_allocations_eur": 65730000.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU Cohesion Policy (Kohesio) records for regional project KOH-Q2023290 (MAJOR PROJECT TO COMPLETE THE CIVIL WORKS AND TO CARRY OUT THE TECHNOLOGICAL WORKS UNDER LINE 1 OF THE NAPLES UNDERGROUND RAILWAY — PURCHASE OF 10 ELECTRO-TRAINS, beneficiary Sergio Negro, fund ERDF) reproduce an exact arithmetic match: the headline EU support ceiling of €65,730,000.00 equals the exact sum of listed beneficiary allocations across all 1 row(s) (€65,730,000.00, allocation gap €0.00), with no termination or anomaly flags. Live verification confirms the official Kohesio project page is valid. As a clean-control check, this confirms the published regional funding table reconciles to the cent; headline amounts represent planned EU support ceilings rather than audited final cash disbursements.",
+    "limitations": "Kohesio publishes planned EU regional support amounts and total project costs for KOH-Q2023290, but does not disclose interim payment tranches, national co-financing settlement statements, or regional audit reports."
+  },
+  "plain_english": {
+    "what_is_this": "An EU regional development project supporting major project to complete the civil works and to carry out the technological works under line 1 of the naples underground railway — purchase of 10 electro-trains.",
+    "whats_the_issue": "No discrepancy: the listed regional beneficiary allocation matches the €65.73 million EU support ceiling to the cent with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public EU regional funding record adds up exactly to the headline ceiling. Planned EU ceilings are maximum support limits, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://kohesio.ec.europa.eu/en/projects/Q2023290",
+      "title": "Kohesio Official EU Cohesion Project Record — KOH-Q2023290",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
