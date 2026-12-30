@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "848056",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 19970827.26,
+    "sum_partner_allocations_eur": 19980980.26,
+    "allocation_gap_eur": -10153.0,
+    "partner_row_count": 28,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 848056 (CoroPrevention — Personalized Prevention for Coronary Heart Disease, coordinated by TAMPEREEN KORKEAKOULUSAATIO SR) reproduce a negative allocation gap of €-10,153.00: the maximum EU grant ceiling is €19,970,827.26, while net EU allocations across all 28 listed partner row(s) sum to €19,980,980.26 (€10,153.00 above the headline ceiling). The partner table includes 3 ended participation row(s), which may reflect partners leaving or restructuring without a fully reconciled public table. Public CORDIS records do not explain this reporting mismatch; ceilings represent maximum EU grant limits rather than confirmed cash disbursements.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 848056, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 28-partner European research project working on personalized Prevention for Coronary Heart Disease.",
+    "whats_the_issue": "The 28 listed partner budgets add up to €19.98 million, which is €10,153 higher than the €19.97 million headline EU ceiling.",
+    "why_might_that_happen": "Partner allocations exceeding a headline ceiling usually stem from grant amendments, partner transfers, or export discrepancies not reconciled in the public summary table. Ceilings are not cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/848056/en",
+      "title": "CORDIS Official Project Fact Sheet — CoroPrevention (848056)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
