@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "999904",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:38:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 109548840.0,
+    "sum_partner_allocations_eur": 109548840.31,
+    "allocation_gap_eur": -0.31,
+    "partner_row_count": 37,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) JTI-CS grant 999904 (SGO — JTI-Clean Sky 1-Systems For Green Operations-Integrated Technology Demonstrator, coordinated by THALES AVS FRANCE SAS) reproduce an arithmetic allocation gap of €-0.31: the maximum EU grant ceiling is €109,548,840.00, while net EU allocations across all 37 listed partner row(s) sum to €109,548,840.31. Public CORDIS records do not disclose how this difference was reallocated, amended, or reconciled. Crucially, €109,548,840.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 999904, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 37-partner European research project working on JTI-Clean Sky 1-Systems For Green Operations-Integrated Technology Demonstrator.",
+    "whats_the_issue": "The 37 listed partner budgets differ from the €109.55 million maximum EU grant ceiling by €0.",
+    "why_might_that_happen": "Public EU records do not publish signed grant amendments showing whether the difference was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/999904/en",
+      "title": "CORDIS Official Project Fact Sheet — SGO (999904)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
