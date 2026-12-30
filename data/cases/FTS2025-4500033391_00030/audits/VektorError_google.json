@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "FTS2025-4500033391_00030",
+  "programme": "FTS",
+  "snapshot_date": "2026-12-30",
+  "submitted_at": "2026-12-30T00:38:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 29856171.0,
+    "sum_partner_allocations_eur": 29856161.56,
+    "allocation_gap_eur": 9.44,
+    "partner_row_count": 58,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU Financial Transparency System (FTS 2025) records for commitment FTS2025-4500033391_00030 (A CLIMATE NEUTRAL, SUSTAINABLE AND PRODUCTIVE BLUE ECONOMY PARTNERSHIP, lead beneficiary REPUBBLICA ITALIANA - COMMISSION) reproduce an unassigned arithmetic gap of €9.44: the headline EU commitment ceiling is €29,856,171.00, whereas the 58 listed beneficiary row(s) sum to €29,856,161.56. In FTS open-data extracts, a positive difference can reflect multi-year tranches, privacy-redacted natural-person shares, or unitemized commitment portions not broken down in the public summary. Importantly, FTS records reflect EU budget commitments, not final cash disbursed.",
+    "limitations": "The public FTS 2025 summary portal for FTS2025-4500033391_00030 publishes commitment ceilings and beneficiary rows, but does not provide individual contract amendments, multi-year tranche reconciliations, or audited final cash payments."
+  },
+  "plain_english": {
+    "what_is_this": "A 58-entry EU direct budget grant or contract funding a climate neutral, sustainable and productive blue economy partnership.",
+    "whats_the_issue": "Of the €29.86 million headline EU commitment, €9 is not assigned across the 58 listed beneficiary row(s).",
+    "why_might_that_happen": "In EU budget transparency exports, portions of a commitment may be redacted for privacy, split across years, or not fully itemized by beneficiary. Commitments are not final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/index.html",
+      "title": "EU Financial Transparency System (FTS 2025) Portal — FTS2025-4500033391_00030",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
