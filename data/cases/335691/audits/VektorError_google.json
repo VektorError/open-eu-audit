@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "335691",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1446315.7,
+    "sum_partner_allocations_eur": 1446315.8,
+    "allocation_gap_eur": -0.1,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official Seventh Framework Programme (FP7) records for 335691 (EFFECTOMICS- elucidating the toolbox of biotrophic pathogens, lead beneficiary GREGOR MENDEL INSTITUT FUR MOLEKULARE PFLANZENBIOLOGIE GMBH) reproduce an arithmetic difference: the headline EU commitment ceiling is €1,446,315.70, while the sum of all 1 listed beneficiary row(s) totals €1,446,315.80 (allocation gap €-0.10, €0.10 above the headline figure). In annual EU open-data extracts, negative gaps often arise when multiple tranches or amendments share one ID; however, the public summary does not explicitly reconcile them. Commitments are not final cash paid.",
+    "limitations": "The public Seventh Framework Programme (FP7) summary record for 335691 does not disclose signed amendments, multi-year tranche breakdowns, or final audited cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A frontier European research project investigating elucidating the toolbox of biotrophic pathogens.",
+    "whats_the_issue": "The 1 listed beneficiary entries total €1.45 million, which is €0 above the €1.45 million headline EU commitment.",
+    "why_might_that_happen": "In EU budget open-data exports, multiple annual tranches or amendments can share one ID and exceed the single headline figure without a line-by-line public reconciliation."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/335691/en",
+      "title": "CORDIS Official Project Fact Sheet — EFFECTOMICS (335691)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
