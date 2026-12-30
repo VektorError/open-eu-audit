@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "217873",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 674364.0,
+    "sum_partner_allocations_eur": 674363.0,
+    "allocation_gap_eur": 1.0,
+    "partner_row_count": 5,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official Seventh Framework Programme (FP7) records for 217873 (Reinforcing capacity towards industrially relevant research on bio-inspired materials and delivery mechanisms, lead beneficiary PROCTER & GAMBLE ITALIA SPA) reproduce an arithmetic allocation gap of €1.00: the headline EU ceiling is €674,364.00, whereas all 5 listed beneficiary row(s) sum to €674,363.00. Public summary extracts do not provide the line-by-line reconciliation for this difference; headline ceilings represent maximum EU commitments, not confirmed final cash disbursed.",
+    "limitations": "The public Seventh Framework Programme (FP7) summary record for 217873 does not disclose signed amendments, multi-year tranche breakdowns, or final audited cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 5-partner European research training network studying reinforcing capacity towards industrially relevant research on bio-inspired materials and delivery mechanisms.",
+    "whats_the_issue": "Of the €674,364 headline EU ceiling, €1 is not assigned across the 5 listed beneficiary row(s).",
+    "why_might_that_happen": "Public EU summary records do not publish signed amendments, multi-year tranche splits, or privacy-redacted shares that could explain unassigned portions. Ceilings are not cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/217873/en",
+      "title": "CORDIS Official Project Fact Sheet — BLUE4GLUE (217873)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
