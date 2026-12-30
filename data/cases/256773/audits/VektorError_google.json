@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "256773",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1385219.0,
+    "sum_partner_allocations_eur": 1385219.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 15,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) JTI-CP-FCH grant 256773 (HYQ — Hydrogen fuel Quality requirements for transportation and other energy applications, coordinated by COMMISSARIAT A L ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES, scheduled 2011-03-01 to 2014-02-28) reproduce an exact arithmetic match between the maximum EU grant ceiling (€1,385,219.00) and the sum of net EU allocations across all 15 listed partner row(s) (€1,385,219.00, gap €0.00). However, official CORDIS records confirm the grant was officially marked TERMINATED without publishing the underlying reason. Crucially, €1,385,219.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 256773 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A 15-partner European research project working on hydrogen fuel Quality requirements for transportation and other energy applications.",
+    "whats_the_issue": "All 15 partner budgets match the €1.39 million EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/256773/en",
+      "title": "CORDIS Official Project Fact Sheet — HYQ (256773)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

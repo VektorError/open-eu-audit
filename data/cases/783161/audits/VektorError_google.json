@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "783161",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 818050.0,
+    "sum_partner_allocations_eur": 818050.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 4,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 783161 (AUDIO — Airspace User supporting Demonstrations of Integrated Airport Operations, coordinated by DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV, scheduled 2019-05-01 to 2021-10-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€818,050.00) and the sum of net EU allocations across all 4 listed partner row(s) (€818,050.00, gap €0.00). However, official CORDIS records confirm the grant was terminated on 10 September 2021 without publishing the underlying reason. Crucially, €818,050.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 783161 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A 4-partner European research project working on airspace User supporting Demonstrations of Integrated Airport Operations.",
+    "whats_the_issue": "All 4 partner budgets match the €818,050 EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/783161/en",
+      "title": "CORDIS Official Project Fact Sheet — AUDIO (783161)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

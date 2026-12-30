@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "232139",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1038003.0,
+    "sum_partner_allocations_eur": 1038003.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 8,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) BSG-SME grant 232139 (BRAVIS — Development of a Haptic Display and Vision System for the Blind, coordinated by BAUM Engineering srl, scheduled 2009-09-16 to 2011-09-15) reproduce an exact arithmetic match between the maximum EU grant ceiling (€1,038,003.00) and the sum of net EU allocations across all 8 listed partner row(s) (€1,038,003.00, gap €0.00). However, official CORDIS records confirm the grant was officially marked TERMINATED without publishing the underlying reason. Crucially, €1,038,003.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 232139 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A 8-partner European business innovation project developing development of a Haptic Display and Vision System for the Blind.",
+    "whats_the_issue": "All 8 partner budgets match the €1.04 million EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/232139/en",
+      "title": "CORDIS Official Project Fact Sheet — BRAVIS (232139)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

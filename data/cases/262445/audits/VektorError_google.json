@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "262445",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1093778.0,
+    "sum_partner_allocations_eur": 1093778.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 7,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) BSG-SME grant 262445 (POWERAMP — Clean Energy Production through Roadway Surface Power Harvesting Systems for Increased Safety in the Transportation Sector, coordinated by RINA CONSULTING SPA, scheduled 2010-06-01 to 2012-05-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€1,093,778.00) and the sum of net EU allocations across all 7 listed partner row(s) (€1,093,778.00, gap €0.00). However, official CORDIS records confirm the grant was officially marked TERMINATED without publishing the underlying reason. Crucially, €1,093,778.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 262445 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A 7-partner European business innovation project developing clean Energy Production through Roadway Surface Power Harvesting Systems for Increased Safety in the Transportation Sector.",
+    "whats_the_issue": "All 7 partner budgets match the €1.09 million EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/262445/en",
+      "title": "CORDIS Official Project Fact Sheet — POWERAMP (262445)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
