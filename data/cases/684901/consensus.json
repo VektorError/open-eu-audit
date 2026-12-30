@@ -1,0 +1,57 @@
+{
+  "grant_id": "684901",
+  "updated_utc": "2026-12-30T13:48:46.607287Z",
+  "traffic_light": "blue",
+  "consensus_level": "in_progress",
+  "label": "In Progress · Looks Normal (1 check)",
+  "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+  "leading_status": "explained",
+  "top_category": "clean_match",
+  "total_audits": 1,
+  "unique_contributors": 1,
+  "unique_ai_brands": 1,
+  "ai_brands_used": [
+    "google"
+  ],
+  "status_breakdown": {
+    "explained": {
+      "count": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1
+    },
+    "unexplained_anomaly": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    },
+    "insufficient_evidence": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    }
+  },
+  "needs_fresh_verification": 0,
+  "new_evidence_urls": [],
+  "new_evidence_triggers": [],
+  "has_official_reply": false,
+  "reply_count": 0,
+  "auto_plain_english": {
+    "source": "auto_from_eu_data",
+    "topic": "Science & Society",
+    "what_is_this": "Sustainable and Standalone Oxyhydrogen powered heat generator box",
+    "who_got_the_money": "Up to €50k promised across 1 organisation(s) in 1 country/countries, led by INSTALACIONES DE SISTEMAS ENERGETICOS EFICIENTES SL (Spain).",
+    "whats_the_issue": "All €50k matches the listed partner amounts cleanly on the public EU spreadsheet.",
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
+  },
+  "ai_plain_english": {
+    "source": "ai_scorecard",
+    "contributor": "VektorError",
+    "ai_brand": "google",
+    "ai_model": "Gemini Pro",
+    "status": "explained",
+    "what_is_this": "A European small-business innovation project developing sustainable and Standalone Oxyhydrogen powered heat generator box.",
+    "whats_the_issue": "No discrepancy: the sole beneficiary match the €50,000 maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "disputed_plain_english": null
+}

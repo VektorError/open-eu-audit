@@ -1,0 +1,57 @@
+{
+  "grant_id": "FTS2025-4500074566_00010",
+  "updated_utc": "2026-12-30T13:48:54.006102Z",
+  "traffic_light": "orange",
+  "consensus_level": "suspected_anomaly",
+  "label": "Suspected: Unexplained Gap (1 check)",
+  "reason": "Early AI flag (1 contributor(s), 1 AI brand(s)) found an unexplained anomaly. Needs at least 3 independent contributors across 2+ AI brands to confirm or explain.",
+  "leading_status": "unexplained_anomaly",
+  "top_category": "unexplained_allocation_gap",
+  "total_audits": 1,
+  "unique_contributors": 1,
+  "unique_ai_brands": 1,
+  "ai_brands_used": [
+    "google"
+  ],
+  "status_breakdown": {
+    "explained": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    },
+    "unexplained_anomaly": {
+      "count": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1
+    },
+    "insufficient_evidence": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    }
+  },
+  "needs_fresh_verification": 0,
+  "new_evidence_urls": [],
+  "new_evidence_triggers": [],
+  "has_official_reply": false,
+  "reply_count": 0,
+  "auto_plain_english": {
+    "source": "auto_from_eu_data",
+    "topic": "External Aid & Borders",
+    "what_is_this": "TECHNICAL AND LOGISTICAL SUPPORT FOR DG HOME POLICY AREA ACTIVITIES",
+    "who_got_the_money": "Up to €112k promised across 1 organisation(s) in 1 country/countries, led by GLOBAL BUSINESS TRAVEL (Belgium).",
+    "whats_the_issue": "All €112k matches the listed partner amounts cleanly on the public EU spreadsheet.",
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
+  },
+  "ai_plain_english": {
+    "source": "ai_scorecard",
+    "contributor": "VektorError",
+    "ai_brand": "google",
+    "ai_model": "Gemini Pro",
+    "status": "unexplained_anomaly",
+    "what_is_this": "An EU direct budget grant or contract funding technical and logistical support for dg home policy area activities.",
+    "whats_the_issue": "The 1 listed beneficiary entries total €111,532, which is €0 above the €111,532 headline EU commitment.",
+    "why_might_that_happen": "In EU budget open-data exports, multiple annual tranches or amendments can share one ID and exceed the single headline figure without a line-by-line public reconciliation."
+  },
+  "disputed_plain_english": null
+}

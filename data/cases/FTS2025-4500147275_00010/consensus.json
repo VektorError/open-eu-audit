@@ -1,0 +1,57 @@
+{
+  "grant_id": "FTS2025-4500147275_00010",
+  "updated_utc": "2026-12-30T13:48:53.809967Z",
+  "traffic_light": "orange",
+  "consensus_level": "suspected_anomaly",
+  "label": "Suspected: Unexplained Gap (1 check)",
+  "reason": "Early AI flag (1 contributor(s), 1 AI brand(s)) found an unexplained anomaly. Needs at least 3 independent contributors across 2+ AI brands to confirm or explain.",
+  "leading_status": "unexplained_anomaly",
+  "top_category": "unexplained_allocation_gap",
+  "total_audits": 1,
+  "unique_contributors": 1,
+  "unique_ai_brands": 1,
+  "ai_brands_used": [
+    "google"
+  ],
+  "status_breakdown": {
+    "explained": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    },
+    "unexplained_anomaly": {
+      "count": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1
+    },
+    "insufficient_evidence": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    }
+  },
+  "needs_fresh_verification": 0,
+  "new_evidence_urls": [],
+  "new_evidence_triggers": [],
+  "has_official_reply": false,
+  "reply_count": 0,
+  "auto_plain_english": {
+    "source": "auto_from_eu_data",
+    "topic": "EU Direct Grants & Contracts",
+    "what_is_this": "JUSTICE THROUGH HIGHEST DIALOGUE: STRENGTHENING AND STRUCTURING THE FUNCTIONING OF THE NETWORK OF PUBLIC PROSECUTORS OR EQUIVALENT INSTITUTIONS AT THE SUPREME JUDICIAL COURTS OF THE MEMBER STATES OF THE EUROPEAN UNION WI",
+    "who_got_the_money": "Up to €151k promised across 1 organisation(s) in 1 country/countries, led by RESEAU DES PROCUREURS GENERAUX OU I NSTITUTIONS EQUIVALENTES PRES LES C (France).",
+    "whats_the_issue": "All €151k matches the listed partner amounts cleanly on the public EU spreadsheet.",
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
+  },
+  "ai_plain_english": {
+    "source": "ai_scorecard",
+    "contributor": "VektorError",
+    "ai_brand": "google",
+    "ai_model": "Gemini Pro",
+    "status": "unexplained_anomaly",
+    "what_is_this": "An EU direct budget grant or contract funding justice through highest dialogue: strengthening and structuring the functioning of the network of public prosecutors or equivalent institutions at the supreme judicial courts of the member states of the.",
+    "whats_the_issue": "The 1 listed beneficiary entries total €151,276, which is €0 above the €151,276 headline EU commitment.",
+    "why_might_that_happen": "In EU budget open-data exports, multiple annual tranches or amendments can share one ID and exceed the single headline figure without a line-by-line public reconciliation."
+  },
+  "disputed_plain_english": null
+}
