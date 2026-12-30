@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "KOH-Q3706586",
+  "programme": "KOHESIO",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 18789777.41,
+    "sum_partner_allocations_eur": 18789777.41,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU Cohesion Policy (Kohesio) records for regional project KOH-Q3706586 (Social and professional integration of young volunteers, beneficiary Ministère du travail, de l'emploi, de la formation professionnelle dialogue social / Délégation générale à l'emploi et à la formation professionnelle DGEFP / Sous-Direction du FSE, fund ESF) reproduce an exact arithmetic match: the headline EU support ceiling of €18,789,777.41 equals the exact sum of listed beneficiary allocations across all 1 row(s) (€18,789,777.41, allocation gap €0.00), with no termination or anomaly flags. Live verification confirms the official Kohesio project page is accessible. As a clean-control check, this confirms the published regional funding table reconciles to the cent; headline amounts represent planned EU support ceilings rather than audited final cash disbursements.",
+    "limitations": "Kohesio publishes planned EU regional support amounts and total project costs for KOH-Q3706586, but does not disclose interim payment tranches, national co-financing settlement statements, or regional audit reports."
+  },
+  "plain_english": {
+    "what_is_this": "An EU Social Fund regional programme supporting social and professional integration of young volunteers.",
+    "whats_the_issue": "No discrepancy: the listed regional beneficiary allocation matches the €18.79 million EU support ceiling to the cent with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public EU regional funding record adds up exactly to the headline ceiling. Planned EU ceilings are maximum support limits, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://kohesio.ec.europa.eu/en/projects/Q3706586",
+      "title": "Kohesio Official EU Cohesion Project Record — KOH-Q3706586",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
