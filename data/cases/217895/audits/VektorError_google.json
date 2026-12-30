@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "217895",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 430690.0,
+    "sum_partner_allocations_eur": 430689.0,
+    "allocation_gap_eur": 1.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official Seventh Framework Programme (FP7) records for 217895 (Metabolomics: defining the standards for sample preparation of small molecules, lead beneficiary QIAGEN GMBH) reproduce an arithmetic allocation gap of €1.00: the headline EU ceiling is €430,690.00, whereas all 2 listed beneficiary row(s) sum to €430,689.00. Public summary extracts do not provide the line-by-line reconciliation for this difference; headline ceilings represent maximum EU commitments, not confirmed final cash disbursed.",
+    "limitations": "The public Seventh Framework Programme (FP7) summary record for 217895 does not disclose signed amendments, multi-year tranche breakdowns, or final audited cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 2-partner European research training network studying metabolomics: defining the standards for sample preparation of small molecules.",
+    "whats_the_issue": "Of the €430,690 headline EU ceiling, €1 is not assigned across the 2 listed beneficiary row(s).",
+    "why_might_that_happen": "Public EU summary records do not publish signed amendments, multi-year tranche splits, or privacy-redacted shares that could explain unassigned portions. Ceilings are not cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/217895/en",
+      "title": "CORDIS Official Project Fact Sheet — METABOLOMICSSTANDARD (217895)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
