@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "749978",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 195454.8,
+    "sum_partner_allocations_eur": 195454.8,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-IF grant 749978 (MATESI — Multi-modal Approaches for Treatment and Evaluation of Swallowing Insufficiencies, coordinated by THE MANCHESTER METROPOLITAN UNIVERSITY, scheduled 2018-08-20 to 2020-08-19) reproduce an exact arithmetic match between the maximum EU grant ceiling (€195,454.80) and the sum of net EU allocations across all 1 listed partner row(s) (€195,454.80, gap €0.00). However, official CORDIS records confirm the grant was terminated on 25 April 2019 without publishing the underlying reason. Crucially, €195,454.80 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 749978 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European research fellowship studying multi-modal Approaches for Treatment and Evaluation of Swallowing Insufficiencies.",
+    "whats_the_issue": "The sole beneficiary matches the €195,455 EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/749978/en",
+      "title": "CORDIS Official Project Fact Sheet — MATESI (749978)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
