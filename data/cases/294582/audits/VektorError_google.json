@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "294582",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T10:15:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2238616.4,
+    "sum_partner_allocations_eur": 2238616.5,
+    "allocation_gap_eur": -0.1,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official Seventh Framework Programme (FP7) records for 294582 (Multimodal Molecular Imaging, lead beneficiary KLINIKUM DER TECHNISCHEN UNIVERSITÄT MÜNCHEN (TUM KLINIKUM)) reproduce an arithmetic difference: the headline EU commitment ceiling is €2,238,616.40, while the sum of all 1 listed beneficiary row(s) totals €2,238,616.50 (allocation gap €-0.10, €0.10 above the headline figure). In annual EU open-data extracts, negative gaps often arise when multiple tranches or amendments share one ID; however, the public summary does not explicitly reconcile them. Commitments are not final cash paid.",
+    "limitations": "The public Seventh Framework Programme (FP7) summary record for 294582 does not disclose signed amendments, multi-year tranche breakdowns, or final audited cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A frontier European research project investigating multimodal Molecular Imaging.",
+    "whats_the_issue": "The 1 listed beneficiary entries total €2.24 million, which is €0 above the €2.24 million headline EU commitment.",
+    "why_might_that_happen": "In EU budget open-data exports, multiple annual tranches or amendments can share one ID and exceed the single headline figure without a line-by-line public reconciliation."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/294582/en",
+      "title": "CORDIS Official Project Fact Sheet — MUMI (294582)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
