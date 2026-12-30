@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "FTS2025-EAS_585985",
+  "programme": "FTS",
+  "snapshot_date": "2026-12-30",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 919448.0,
+    "sum_partner_allocations_eur": 557078.53,
+    "allocation_gap_eur": 362369.47,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU Financial Transparency System (FTS 2025) records for commitment FTS2025-EAS_585985 (ASESORIAS LEGALES DIVERSAS, lead beneficiary INMUEBLES LIMATAMBO SA*) reproduce an unassigned arithmetic gap of €362,369.47: the headline EU commitment ceiling is €919,448.00, whereas the 2 listed beneficiary row(s) sum to €557,078.53. In FTS open-data extracts, a positive difference can reflect multi-year tranches, privacy-redacted natural-person shares, or unitemized commitment portions not broken down in the public summary. Importantly, FTS records reflect EU budget commitments, not final cash disbursed.",
+    "limitations": "The public FTS 2025 summary portal for FTS2025-EAS_585985 publishes commitment ceilings and beneficiary rows, but does not provide individual contract amendments, multi-year tranche reconciliations, or audited final cash payments."
+  },
+  "plain_english": {
+    "what_is_this": "A 2-entry EU direct budget grant or contract funding asesorias legales diversas.",
+    "whats_the_issue": "Of the €919,448 headline EU commitment, €362,369 is not assigned across the 2 listed beneficiary row(s).",
+    "why_might_that_happen": "In EU budget transparency exports, portions of a commitment may be redacted for privacy, split across years, or not fully itemized by beneficiary. Commitments are not final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/index.html",
+      "title": "EU Financial Transparency System (FTS 2025) Portal — FTS2025-EAS_585985",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

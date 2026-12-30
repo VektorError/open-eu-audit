@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "872384",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1228200.0,
+    "sum_partner_allocations_eur": 763600.01,
+    "allocation_gap_eur": 464599.99,
+    "partner_row_count": 15,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-RISE grant 872384 (UNDERTREES — Creating knowledge for UNDERsTanding ecosystem seRvicEs of agroforEStry systems through a holistic methodological framework, coordinated by SCUOLA SUPERIORE DI STUDI UNIVERSITARI E DI PERFEZIONAMENTO S ANNA) reproduce an arithmetic allocation gap of €464,599.99: the maximum EU grant ceiling is €1,228,200.00, while net EU allocations across all 15 listed partner row(s) sum to €763,600.01. Public CORDIS records do not disclose how this €464,599.99 difference was reallocated, amended, or left unused. Crucially, €1,228,200.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 872384, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 15-partner European research training network studying creating knowledge for UNDERsTanding ecosystem seRvicEs of agroforEStry systems through a holistic methodological framework.",
+    "whats_the_issue": "Of the €1.23 million maximum EU grant ceiling, €464,600 is not assigned across the 15 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/872384/en",
+      "title": "CORDIS Official Project Fact Sheet — UNDERTREES (872384)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
