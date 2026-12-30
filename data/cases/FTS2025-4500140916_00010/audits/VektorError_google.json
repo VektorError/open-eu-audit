@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "FTS2025-4500140916_00010",
+  "programme": "FTS",
+  "snapshot_date": "2026-12-30",
+  "submitted_at": "2026-12-30T10:15:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1566745.0,
+    "sum_partner_allocations_eur": 1566744.83,
+    "allocation_gap_eur": 0.17,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU Financial Transparency System (FTS 2025) records for FTS2025-4500140916_00010 (PROJET D’APPUI À LA DIGITALISATION DU DOSSIER PATIENT À TRAVERS UNE INFRASTRUCTURE NUMÉRIQUE ROBUSTE ET INTEROPÉRABLE AVEC LE DHIS2 PERMETTANT D’AMÉLIORER LA QUALITÉ, L’EFFICACITÉ ET L’ACCESSIBILITÉ DES SOINS DE SANTÉ PR, lead beneficiary UNITED NATIONS CHILDREN'S FUND FONDS DES NATIONS UNIES POUR L'ENFA) reproduce an arithmetic allocation gap of €0.17: the headline EU ceiling is €1,566,745.00, whereas all 1 listed beneficiary row(s) sum to €1,566,744.83. Public summary extracts do not provide the line-by-line reconciliation for this difference; headline ceilings represent maximum EU commitments, not confirmed final cash disbursed.",
+    "limitations": "The public EU Financial Transparency System (FTS 2025) summary record for FTS2025-4500140916_00010 does not disclose signed amendments, multi-year tranche breakdowns, or final audited cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "An EU direct budget grant or contract funding projet d’appui à la digitalisation du dossier patient à travers une infrastructure numérique robuste et interopérable avec le dhis2 permettant d’améliorer la qualité, l’efficacité et l’accessibilité des.",
+    "whats_the_issue": "Of the €1.57 million headline EU ceiling, €0 is not assigned across the 1 listed beneficiary row(s).",
+    "why_might_that_happen": "Public EU summary records do not publish signed amendments, multi-year tranche splits, or privacy-redacted shares that could explain unassigned portions. Ceilings are not cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/index.html",
+      "title": "EU Financial Transparency System (FTS 2025) Portal — FTS2025-4500140916_00010",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
