@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "217997",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 524760.0,
+    "sum_partner_allocations_eur": 524762.0,
+    "allocation_gap_eur": -2.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official Seventh Framework Programme (FP7) records for 217997 (Spatio-Temporal Engineering of Light. Ultimate Multiphoton Microscopy, lead beneficiary FUNDACIO INSTITUT DE CIENCIES FOTONIQUES) reproduce an arithmetic difference: the headline EU commitment ceiling is €524,760.00, while the sum of all 2 listed beneficiary row(s) totals €524,762.00 (allocation gap €-2.00, €2.00 above the headline figure). In annual EU open-data extracts, negative gaps often arise when multiple tranches or amendments share one ID; however, the public summary does not explicitly reconcile them. Commitments are not final cash paid.",
+    "limitations": "The public Seventh Framework Programme (FP7) summary record for 217997 does not disclose signed amendments, multi-year tranche breakdowns, or final audited cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 2-partner European research training network studying spatio-Temporal Engineering of Light. Ultimate Multiphoton Microscopy.",
+    "whats_the_issue": "The 2 listed beneficiary entries total €524,762, which is €2 above the €524,760 headline EU commitment.",
+    "why_might_that_happen": "In EU budget open-data exports, multiple annual tranches or amendments can share one ID and exceed the single headline figure without a line-by-line public reconciliation."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/217997/en",
+      "title": "CORDIS Official Project Fact Sheet — STELUM (217997)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
