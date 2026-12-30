@@ -57,7 +57,7 @@
       } catch(e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261230b" />
+  <link rel="stylesheet" href="styles.css?v=20261230e" />
 </head>
 <body>
   <header class="site-header">
@@ -203,9 +203,10 @@
 
         <div class="mini-consensus-strip">
           <span class="mini-stat"><span class="dot dot-red"></span><strong id="stat-red">0</strong> Agreed Anomaly</span>
+          <span class="mini-stat"><span class="dot dot-orange"></span><strong id="stat-orange">0</strong> Suspected Anomaly</span>
           <span class="mini-stat"><span class="dot dot-yellow"></span><strong id="stat-yellow">0</strong> Disputed</span>
           <span class="mini-stat"><span class="dot dot-green"></span><strong id="stat-green">0</strong> Explained</span>
-          <span class="mini-stat"><span class="dot dot-blue"></span><strong id="stat-blue">0</strong> In Progress</span>
+          <span class="mini-stat"><span class="dot dot-blue"></span><strong id="stat-blue">0</strong> Looks Normal (1–2 checks)</span>
           <span class="mini-stat"><span class="dot dot-gray"></span><strong id="stat-gray">0</strong> Unchecked</span>
           <span class="mini-stat muted" id="stat-audits">0 AI scorecards</span>
         </div>
@@ -235,6 +236,7 @@
       <div class="question-label">Ask a quick question:</div>
       <div class="quick-filters" role="group" aria-label="Quick question filters">
         <button class="pill active" data-filter="all" type="button">All Grants</button>
+        <button class="pill pill-orange" data-filter="orange" type="button">Orange · Suspected Anomalies</button>
         <button class="pill pill-blue" data-filter="checked_by_ai" type="button">Checked by AI</button>
         <button class="pill pill-gap" data-filter="unassigned_gaps" type="button">Biggest unassigned gaps</button>
         <button class="pill" data-filter="terminated" type="button">Cancelled / terminated</button>
@@ -528,6 +530,6 @@ Pick 50 priority EU grants following the Verify-First queue (cross-checking disp
     </div>
   </footer>
 
-  <script src="app.js?v=20261230d"></script>
+  <script src="app.js?v=20261230e"></script>
 </body>
 </html>

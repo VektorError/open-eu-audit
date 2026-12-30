@@ -138,6 +138,7 @@
 
   function badgeClass(light) {
     if (light === "red") return "badge badge-red";
+    if (light === "orange") return "badge badge-orange";
     if (light === "yellow") return "badge badge-yellow";
     if (light === "green") return "badge badge-green";
     if (light === "blue") return "badge badge-blue";
@@ -282,6 +283,7 @@
     let items = pool.filter((c) => {
       if (activeProgramme !== "all" && (c.programme || "HORIZON") !== activeProgramme) return false;
       if (activeFilter === "checked_by_ai" && c.total_audits <= 0) return false;
+      if (activeFilter === "orange" && c.traffic_light !== "orange") return false;
       if (activeFilter === "red" && c.traffic_light !== "red") return false;
       if (activeFilter === "yellow" && c.traffic_light !== "yellow") return false;
       if (activeFilter === "green" && c.traffic_light !== "green") return false;
@@ -302,7 +304,7 @@
       return true;
     });
 
-    const lightOrder = { red: 0, yellow: 1, green: 2, blue: 3, gray: 4 };
+    const lightOrder = { red: 0, yellow: 1, orange: 2, green: 3, blue: 4, gray: 5 };
     items = [...items].sort((a, b) => {
       if (sortBy === "gap_desc") return b.allocation_gap_eur - a.allocation_gap_eur;
       if (sortBy === "ceiling_desc") return b.eu_grant_ceiling_eur - a.eu_grant_ceiling_eur;
@@ -330,7 +332,7 @@
     let activeAssigned = 0;
     let terminatedTotal = 0;
     let unassignedGap = 0;
-    let red = 0, yellow = 0, green = 0, blue = 0, gray = 0, audits = 0, auditedCases = 0, earlyOrStrong = 0;
+    let red = 0, orange = 0, yellow = 0, green = 0, blue = 0, gray = 0, audits = 0, auditedCases = 0, earlyOrStrong = 0;
     let totalShownCount = items.length;
     const countryTotals = {};
     const orgTotals = {};
@@ -343,6 +345,7 @@
       terminatedTotal = scopeSummary.total_terminated_ceiling_eur;
       unassignedGap = scopeSummary.active_unassigned_gap_eur;
       red = scopeSummary.red || 0;
+      orange = scopeSummary.orange || 0;
       yellow = scopeSummary.yellow || 0;
       green = scopeSummary.green || 0;
       blue = scopeSummary.blue || 0;
@@ -364,6 +367,7 @@
           }
         }
         if (c.traffic_light === "red") red++;
+        else if (c.traffic_light === "orange") orange++;
         else if (c.traffic_light === "yellow") yellow++;
         else if (c.traffic_light === "green") green++;
         else if (c.traffic_light === "blue") blue++;
@@ -426,6 +430,7 @@
     el("leg-gap").title = fmtExactEur(unassignedGap);
 
     el("stat-red").textContent = fmtInt(red);
+    if (el("stat-orange")) el("stat-orange").textContent = fmtInt(orange);
     el("stat-yellow").textContent = fmtInt(yellow);
     el("stat-green").textContent = fmtInt(green);
     if (el("stat-blue")) el("stat-blue").textContent = fmtInt(blue);
@@ -525,16 +530,18 @@
     const pool = getActivePool();
     if (!pool || !pool.length) return null;
     const ranked = [...pool].sort((a, b) => {
-      // Verify-First order: Disputed -> In Progress (2 checks, then 1 check, flagged first) -> Early Agreement (<5) -> Unchecked flagged -> Unchecked clean
+      // Verify-First order: Disputed -> Suspected Anomaly (Orange, 2 then 1) -> In Progress (Blue, 2 then 1) -> Early Agreement (<5) -> Unchecked
       const rank = (c) => {
         if (c.consensus_level === "disputed_new_evidence") return 0;
         if (c.consensus_level === "disputed") return 1;
-        if (c.traffic_light === "blue" && c.total_audits >= 2) return 2;
-        if (c.traffic_light === "blue") return 3;
-        if (c.consensus_level === "early_agreement" && c.total_audits < 5) return 4;
-        if (c.total_audits === 0 && (c.auto_flags || []).length > 0) return 5;
-        if (c.total_audits === 0) return 6;
-        return 7;
+        if (c.traffic_light === "orange" && c.total_audits >= 2) return 2;
+        if (c.traffic_light === "orange") return 3;
+        if (c.traffic_light === "blue" && c.total_audits >= 2) return 4;
+        if (c.traffic_light === "blue") return 5;
+        if (c.consensus_level === "early_agreement" && c.total_audits < 5) return 6;
+        if (c.total_audits === 0 && (c.auto_flags || []).length > 0) return 7;
+        if (c.total_audits === 0) return 8;
+        return 9;
       };
       const aFlag = (a.auto_flags || []).includes("allocation_gap") ? 0 : (a.status === "TERMINATED" ? 1 : 2);
       const bFlag = (b.auto_flags || []).includes("allocation_gap") ? 0 : (b.status === "TERMINATED" ? 1 : 2);
@@ -1549,7 +1556,7 @@
         btn.classList.add("active");
         activeFilter = btn.dataset.filter;
         currentPage = 1;
-        if (activeFilter === "unassigned_gaps") el("sort-select").value = "gap_desc";
+        if (activeFilter === "unassigned_gaps" || activeFilter === "orange") el("sort-select").value = "gap_desc";
         else if (activeFilter === "terminated") el("sort-select").value = "ceiling_desc";
         else el("sort-select").value = "status";
         renderTable();

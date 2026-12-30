@@ -325,6 +325,8 @@ def compute_case_consensus(
     needs_fresh_verification = 0
     new_evidence_urls: list[str] = []
 
+    top_category = max(categories_count.items(), key=lambda kv: kv[1])[0] if categories_count else None
+
     if total_audits == 0:
         pass
     elif new_evidence_triggers:
@@ -356,17 +358,32 @@ def compute_case_consensus(
         consensus_level = "early_agreement"
         label = "Early Agreement: Explained" if traffic_light == "green" else "Early Agreement: Agreed Anomaly"
         reason = f"{lead_people} independent contributors across {lead_brands} AI brands agree ({leading_status}). Need 5+ people & 3+ AI brands for Strong Consensus."
+    elif decisive_total > 0 and leading_status == "unexplained_anomaly":
+        traffic_light = "orange"
+        consensus_level = "suspected_anomaly"
+        plural = "s" if total_audits != 1 else ""
+        if top_category == "unexplained_allocation_gap":
+            label = f"Suspected: Unexplained Gap ({total_audits} check{plural})"
+        elif top_category == "unexplained_termination":
+            label = f"Suspected: Unexplained Cancel ({total_audits} check{plural})"
+        else:
+            label = f"Suspected Anomaly ({total_audits} check{plural})"
+        reason = (
+            f"Early AI flag ({len(unique_contributors)} contributor(s), {len(unique_ai_brands)} AI brand(s)) found an unexplained anomaly. "
+            "Needs at least 3 independent contributors across 2+ AI brands to confirm or explain."
+        )
     else:
         traffic_light = "blue"
         consensus_level = "in_progress"
         plural = "s" if total_audits != 1 else ""
-        label = f"In Progress ({total_audits} AI check{plural})"
+        if decisive_total > 0 and leading_status == "explained":
+            label = f"In Progress · Looks Normal ({total_audits} check{plural})"
+        else:
+            label = f"In Progress ({total_audits} AI check{plural})"
         reason = (
             f"{len(unique_contributors)} contributor(s) and {len(unique_ai_brands)} AI brand(s) checked so far. "
             "Need at least 3 contributors across 2+ AI brands for Early Agreement."
         )
-
-    top_category = max(categories_count.items(), key=lambda kv: kv[1])[0] if categories_count else None
 
     auto_pe = build_auto_plain_english(case_data, catalog=catalog)
     ai_pe = pick_plain_english_from_group(by_status.get(leading_status, [])) if total_audits > 0 else None
@@ -614,12 +631,14 @@ def summarize_bucket(
         "cases_with_replies": stats["cases_with_replies"],
         "red": stats["light_red"],
         "yellow": stats["light_yellow"],
+        "orange": stats["light_orange"],
         "green": stats["light_green"],
         "blue": stats["light_blue"],
         "gray": stats["light_gray"],
         "strong_consensus": stats["level_strong_consensus"],
         "early_agreement": stats["level_early_agreement"],
         "disputed_new_evidence": stats["level_disputed_new_evidence"],
+        "suspected_anomaly": stats["level_suspected_anomaly"],
         "in_progress": stats["level_in_progress"],
         "total_ceiling_eur": round(total_ceiling, 2),
         "total_partner_sum_eur": round(total_partner_sum, 2),
@@ -816,7 +835,7 @@ def rebuild_all() -> dict[str, Any]:
     if SITE_AUDITS_DIR.exists():
         shutil.rmtree(SITE_AUDITS_DIR, ignore_errors=True)
 
-    light_order = {"red": 0, "yellow": 1, "green": 2, "blue": 3, "gray": 4}
+    light_order = {"red": 0, "yellow": 1, "orange": 2, "green": 3, "blue": 4, "gray": 5}
     def sort_key(item: dict[str, Any]) -> tuple[Any, ...]:
         return (
             light_order.get(item["traffic_light"], 9),
@@ -881,10 +900,13 @@ def rebuild_all() -> dict[str, Any]:
         write_json_if_changed(SITE_DATA_DIR / f"index-{prog}.json", pack_payload, compact=True)
 
     # Write tiny (~30 KB) site/data/overview.json for instant "All EU Funds (Everything)" startup
+    # Surface Red/Yellow first, then Orange (Suspected Anomalies — gaps first), then unchecked gaps across all 5 funds
     featured_items = sorted(
         index_items,
         key=lambda it: (
-            0 if it["traffic_light"] in ("red", "yellow") else 1,
+            0 if it["traffic_light"] in ("red", "yellow") else (
+                1 if it["traffic_light"] == "orange" else 2
+            ),
             0 if "allocation_gap" in it["auto_flags"] else 1,
             -abs(it["allocation_gap_eur"]),
             -it["eu_grant_ceiling_eur"],
@@ -908,20 +930,24 @@ def rebuild_all() -> dict[str, Any]:
         legacy_site_idx.unlink()
 
     # Verify-First Priority Queue for autonomous AI agents (data/site-index.json):
-    #   1) verify_first   : Yellow (Disputed) -> Blue (In Progress, 2 checks before 1 check, flagged first)
-    #                       -> Early Agreement (3-4 checks, close to Strong Consensus)
+    #   1) verify_first   : Yellow (Disputed) -> Orange (Suspected Anomaly, 2 checks then 1 check, gaps first)
+    #                       -> Blue (In Progress, 2 checks then 1 check) -> Early Agreement (<5 checks)
     #   2) unchecked_next : Unchecked math-gap -> Unchecked terminated -> Unchecked biggest budgets
     verify_candidates = [
         it for it in index_items
-        if it["traffic_light"] in ("yellow", "blue")
+        if it["traffic_light"] in ("yellow", "orange", "blue")
         or (it["consensus_level"] == "early_agreement" and it["total_audits"] < 5)
     ]
     verify_candidates.sort(
         key=lambda it: (
             0 if it["consensus_level"] == "disputed_new_evidence" else (
                 1 if it["traffic_light"] == "yellow" else (
-                    2 if it["traffic_light"] == "blue" and it["total_audits"] >= 2 else (
-                        3 if it["traffic_light"] == "blue" else 4
+                    2 if it["traffic_light"] == "orange" and it["total_audits"] >= 2 else (
+                        3 if it["traffic_light"] == "orange" else (
+                            4 if it["traffic_light"] == "blue" and it["total_audits"] >= 2 else (
+                                5 if it["traffic_light"] == "blue" else 6
+                            )
+                        )
                     )
                 )
             ),

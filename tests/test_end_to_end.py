@@ -188,14 +188,14 @@ class TestOpenEuAudit(unittest.TestCase):
         self.assertEqual(c_zero["traffic_light"], "gray")
         self.assertEqual(c_zero["consensus_level"], "unchecked")
 
-        # 5 bots all using SAME AI brand (openai) -> MUST stay Blue ("in_progress"), never consensus!
+        # 5 bots all using SAME AI brand (openai) voting unexplained_anomaly -> MUST stay Orange ("suspected_anomaly"), never Red consensus!
         same_brand_audits = [
             make_micro_bio_scorecard(f"bot-{i}", "openai", "gpt-4o-mini", submitted_at=f"2026-12-29T10:0{i}:00Z")
             for i in range(5)
         ]
         c_same = compute_case_consensus(self.micro_case, same_brand_audits, [])
-        self.assertEqual(c_same["traffic_light"], "blue")
-        self.assertEqual(c_same["consensus_level"], "in_progress")
+        self.assertEqual(c_same["traffic_light"], "orange")
+        self.assertEqual(c_same["consensus_level"], "suspected_anomaly")
 
         # 3 different people across 2 AI brands -> Early Agreement (Red)
         early_audits = [
