@@ -21,6 +21,7 @@ import math
 import os
 import re
 import sys
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -38,6 +39,8 @@ from get_case import load_case  # noqa: E402
 DEFAULT_LINK_TIMEOUT_SECONDS = 90
 DEFAULT_LINK_RETRIES = 2
 MAX_HEALTH_LOG_ENTRIES = 500
+MAX_CONCURRENT_PER_HOST = 3
+WAF_BLOCK_RE = re.compile(r"\bHTTP (403|429)\b")
 
 VALID_PROGRAMMES = {"HORIZON", "H2020", "FP7", "FP6", "FP5", "FTS", "KOHESIO", "ECA_TRANSPORT"}
 VALID_SUBMISSION_METHODS = {"ai_auditor_cli", "web_paste_tool", "manual_pr"}
@@ -113,6 +116,11 @@ def is_official_eu_url(url: str) -> bool:
     except ValueError:
         return False
     return any(host == d or host.endswith("." + d) for d in OFFICIAL_EU_DOMAINS)
+
+
+def is_waf_or_rate_limit_error(msg: str) -> bool:
+    """Return True only when an HTTP check failed with 403 (WAF block) or 429 (rate-limit)."""
+    return bool(WAF_BLOCK_RE.search(msg or ""))
 
 
 def record_source_incident(
@@ -207,7 +215,7 @@ def check_url_live(
                 if method == "HEAD" and exc.code in (403, 405, 501):
                     continue
                 last_err = f"HTTP {exc.code}"
-                if exc.code >= 500 and attempt < retries - 1:
+                if (exc.code >= 500 or exc.code == 429) and attempt < retries - 1:
                     break
                 return False, last_err, attempts_made
             except Exception as exc:
@@ -255,6 +263,7 @@ def validate_scorecard_file(
     health_log_path: Path | None = SOURCE_HEALTH_LOG_PATH,
     url_cache: dict[str, tuple[bool, str, int]] | None = None,
     account_age_cache: dict[str, tuple[bool, str]] | None = None,
+    warnings: list[str] | None = None,
 ) -> list[str]:
     errors: list[str] = []
     scorecard_path = scorecard_path.resolve()
@@ -501,6 +510,7 @@ def validate_scorecard_file(
 
     # 6. Sources validation & live link checks
     sources = data.get("sources")
+    canonical_url = str(case_data.get("cordis_url") or "").strip() if isinstance(case_data, dict) else ""
     if not isinstance(sources, list) or not (1 <= len(sources) <= 15):
         errors.append("sources must be a list of 1 to 15 source objects")
     else:
@@ -548,22 +558,51 @@ def validate_scorecard_file(
                     if url_cache is not None:
                         url_cache[url] = (ok_url, msg_url, attempts_made)
                 if not ok_url:
-                    if health_log_path is not None:
-                        record_source_incident(
-                            grant_id=grant_id,
-                            url=url,
-                            error=msg_url,
-                            attempts=attempts_made,
-                            timeout_seconds=link_timeout_seconds,
-                            contributor_handle=handle if isinstance(handle, str) else "",
-                            ai_brand=str(ai.get("brand", "")) if isinstance(ai, dict) else "",
-                            ai_model=str(ai.get("model", "")) if isinstance(ai, dict) else "",
-                            log_path=health_log_path,
-                        )
-                    errors.append(
-                        f"sources[{idx}].url failed live link check ({msg_url}): {url} "
-                        "(logged in data/source_health_log.json for cross-checking)"
+                    is_canonical_waf_waiver = (
+                        stype == "official_eu"
+                        and is_official_eu_url(url)
+                        and bool(canonical_url)
+                        and url == canonical_url
+                        and is_waf_or_rate_limit_error(msg_url)
                     )
+                    if is_canonical_waf_waiver:
+                        if health_log_path is not None:
+                            record_source_incident(
+                                grant_id=grant_id,
+                                url=url,
+                                error=f"{msg_url} (waived: canonical official_eu URL blocked by cloud WAF/rate-limit)",
+                                attempts=attempts_made,
+                                timeout_seconds=link_timeout_seconds,
+                                contributor_handle=handle if isinstance(handle, str) else "",
+                                ai_brand=str(ai.get("brand", "")) if isinstance(ai, dict) else "",
+                                ai_model=str(ai.get("model", "")) if isinstance(ai, dict) else "",
+                                log_path=health_log_path,
+                            )
+                        warn_msg = (
+                            f"sources[{idx}].url returned {msg_url} (cloud WAF/rate-limit) on canonical "
+                            f"official_eu catalog URL for {grant_id}; waived without rejecting scorecard: {url}"
+                        )
+                        if warnings is not None:
+                            warnings.append(warn_msg)
+                        else:
+                            print(f"[WARNING]  {scorecard_path}: {warn_msg}")
+                    else:
+                        if health_log_path is not None:
+                            record_source_incident(
+                                grant_id=grant_id,
+                                url=url,
+                                error=msg_url,
+                                attempts=attempts_made,
+                                timeout_seconds=link_timeout_seconds,
+                                contributor_handle=handle if isinstance(handle, str) else "",
+                                ai_brand=str(ai.get("brand", "")) if isinstance(ai, dict) else "",
+                                ai_model=str(ai.get("model", "")) if isinstance(ai, dict) else "",
+                                log_path=health_log_path,
+                            )
+                        errors.append(
+                            f"sources[{idx}].url failed live link check ({msg_url}): {url} "
+                            "(logged in data/source_health_log.json for cross-checking)"
+                        )
 
         if not has_official_eu:
             errors.append("At least one official_eu source on europa.eu (e.g., the CORDIS grant page) is required")
@@ -607,10 +646,26 @@ def main() -> int:
                 continue
         if len(unique_urls) > 1:
             workers = min(12, len(unique_urls))
-            print(f"Checking {len(unique_urls)} unique source URL(s) in parallel ({workers} workers)...")
+            host_semaphores: dict[str, threading.Semaphore] = {}
+            host_sem_lock = threading.Lock()
+
+            def _check_with_host_limit(target_url: str) -> tuple[bool, str, int]:
+                host = (urllib.parse.urlparse(target_url).hostname or "").lower()
+                with host_sem_lock:
+                    sem = host_semaphores.get(host)
+                    if sem is None:
+                        sem = threading.Semaphore(MAX_CONCURRENT_PER_HOST)
+                        host_semaphores[host] = sem
+                with sem:
+                    return check_url_live(target_url, args.link_timeout, DEFAULT_LINK_RETRIES)
+
+            print(
+                f"Checking {len(unique_urls)} unique source URL(s) in parallel "
+                f"({workers} workers, max {MAX_CONCURRENT_PER_HOST}/host)..."
+            )
             with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
                 future_map = {
-                    pool.submit(check_url_live, u, args.link_timeout, DEFAULT_LINK_RETRIES): u
+                    pool.submit(_check_with_host_limit, u): u
                     for u in unique_urls
                 }
                 for fut in concurrent.futures.as_completed(future_map):
@@ -622,6 +677,7 @@ def main() -> int:
 
     failed = 0
     for path in targets:
+        file_warnings: list[str] = []
         errs = validate_scorecard_file(
             path,
             skip_network=args.skip_network,
@@ -631,7 +687,10 @@ def main() -> int:
             health_log_path=None if args.no_health_log else SOURCE_HEALTH_LOG_PATH,
             url_cache=url_cache,
             account_age_cache=account_age_cache,
+            warnings=file_warnings,
         )
+        for w in file_warnings:
+            print(f"[WARNING]  {path}: {w}")
         if errs:
             failed += 1
             print(f"[REJECTED] {path}")

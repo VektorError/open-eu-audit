@@ -22,6 +22,7 @@ import tempfile
 import threading
 import time
 import unittest
+from unittest import mock
 from decimal import Decimal
 from pathlib import Path
 from typing import Any
@@ -147,6 +148,156 @@ class TestRound1SourceHealthAndRetry(unittest.TestCase):
             self.assertEqual(inc["attempts"], 2)
             self.assertEqual(inc["timeout_seconds"], 90)
             self.assertEqual(inc["ai_brand"], "anthropic")
+
+    def test_r1_canonical_official_eu_waf_waiver_and_strict_rejections(self) -> None:
+        """
+        Verify canonical official_eu WAF/rate-limit (HTTP 403/429) waiver:
+          1. Canonical case["cordis_url"] on kohesio.ec.europa.eu returning HTTP 403 -> passes with warning.
+          2. Canonical case["cordis_url"] returning HTTP 429 -> passes with warning.
+          3. Canonical case["cordis_url"] returning HTTP 404 or 410 -> still rejected.
+          4. Non-canonical official_eu URL returning HTTP 403 -> still rejected.
+          5. External URL (official_external_record / news_or_third_party) returning HTTP 403 -> still rejected.
+        """
+        gid = "KOH-Q85989"
+        canonical_url = "https://kohesio.ec.europa.eu/en/projects/Q85989"
+        base_card = build_valid_scorecard_for_grant(
+            gid,
+            "qa-waf-bot",
+            "google",
+            "gemini-2.5-pro",
+            "explained",
+            "clean_match",
+            "Modernizing Poland's Warsaw-Otwock railway section under EU regional cohesion funding.",
+            "The €316.64M EU grant ceiling matches the single Polish ministry beneficiary allocation exactly.",
+            "All listed figures align cleanly with no unassigned difference in the public Cohesion record.",
+            "Verified official EU Kohesio record for KOH-Q85989: €316,636,975.10 EU grant ceiling matches the listed beneficiary allocation of €316,636,975.10 out of €372,514,088.36 total project cost. Grant ceilings represent maximum EU commitments, not final disbursed cash.",
+        )
+
+        audits_dir = CASES_DIR / gid / "audits"
+        audits_dir.mkdir(parents=True, exist_ok=True)
+        sc_path = audits_dir / "_qa_waf_test_google.json"
+
+        try:
+            # 1. Canonical Kohesio URL returning HTTP 403 -> passes with warning & logs waived incident
+            sc_path.write_text(json.dumps(base_card, indent=2), encoding="utf-8")
+            with tempfile.TemporaryDirectory() as tmp:
+                log_path = Path(tmp) / "source_health_log.json"
+                warnings: list[str] = []
+                with mock.patch(
+                    "validate_scorecard.check_url_live",
+                    return_value=(False, "HTTP 403", 1),
+                ):
+                    errs = validate_scorecard_file(
+                        sc_path,
+                        skip_network=False,
+                        health_log_path=log_path,
+                        warnings=warnings,
+                    )
+                self.assertEqual(errs, [], f"Expected canonical 403 waiver to pass, got errors: {errs}")
+                self.assertEqual(len(warnings), 1)
+                self.assertIn("HTTP 403", warnings[0])
+                self.assertIn(canonical_url, warnings[0])
+                logged = json.loads(log_path.read_text(encoding="utf-8"))
+                self.assertEqual(len(logged["incidents"]), 1)
+                self.assertIn("waived", logged["incidents"][0]["error"])
+
+            # 2. Canonical Kohesio URL returning HTTP 429 -> passes with warning
+            warnings_429: list[str] = []
+            with mock.patch(
+                "validate_scorecard.check_url_live",
+                return_value=(False, "HTTP 429", 2),
+            ):
+                errs_429 = validate_scorecard_file(
+                    sc_path,
+                    skip_network=False,
+                    health_log_path=None,
+                    warnings=warnings_429,
+                )
+            self.assertEqual(errs_429, [], f"Expected canonical 429 waiver to pass, got errors: {errs_429}")
+            self.assertEqual(len(warnings_429), 1)
+            self.assertIn("HTTP 429", warnings_429[0])
+
+            # 3. Canonical URL returning HTTP 404 or HTTP 410 -> MUST still be rejected
+            for bad_code in ("HTTP 404", "HTTP 410"):
+                warnings_bad: list[str] = []
+                with mock.patch(
+                    "validate_scorecard.check_url_live",
+                    return_value=(False, bad_code, 1),
+                ):
+                    errs_bad = validate_scorecard_file(
+                        sc_path,
+                        skip_network=False,
+                        health_log_path=None,
+                        warnings=warnings_bad,
+                    )
+                self.assertTrue(
+                    any("failed live link check" in e and bad_code in e for e in errs_bad),
+                    f"Expected canonical {bad_code} to be rejected, got: {errs_bad}",
+                )
+                self.assertEqual(warnings_bad, [])
+
+            # 4. Non-canonical official_eu URL returning HTTP 403 -> MUST still be rejected
+            non_canon = copy.deepcopy(base_card)
+            non_canon["sources"][0]["url"] = "https://kohesio.ec.europa.eu/en/projects/Q999999999"
+            sc_path.write_text(json.dumps(non_canon, indent=2), encoding="utf-8")
+            warnings_nc: list[str] = []
+            with mock.patch(
+                "validate_scorecard.check_url_live",
+                return_value=(False, "HTTP 403", 1),
+            ):
+                errs_nc = validate_scorecard_file(
+                    sc_path,
+                    skip_network=False,
+                    health_log_path=None,
+                    warnings=warnings_nc,
+                )
+            self.assertTrue(
+                any("failed live link check (HTTP 403)" in e for e in errs_nc),
+                f"Expected non-canonical official_eu 403 to be rejected, got: {errs_nc}",
+            )
+            self.assertEqual(warnings_nc, [])
+
+            # 5. External URLs (official_external_record & news_or_third_party) returning HTTP 403 -> MUST still be rejected
+            for ext_type in ("official_external_record", "news_or_third_party"):
+                ext_card = copy.deepcopy(base_card)
+                ext_url = "https://example.org/project-notice"
+                ext_card["sources"].append(
+                    {
+                        "url": ext_url,
+                        "title": "External Project Record",
+                        "source_type": ext_type,
+                        "accessed_date": "2026-12-29",
+                    }
+                )
+                sc_path.write_text(json.dumps(ext_card, indent=2), encoding="utf-8")
+
+                def _fake_check(url: str, timeout: int = 90, retries: int = 2) -> tuple[bool, str, int]:
+                    if url == canonical_url:
+                        return (False, "HTTP 403", 1)
+                    return (False, "HTTP 403", 1)
+
+                warnings_ext: list[str] = []
+                with mock.patch("validate_scorecard.check_url_live", side_effect=_fake_check):
+                    errs_ext = validate_scorecard_file(
+                        sc_path,
+                        skip_network=False,
+                        health_log_path=None,
+                        warnings=warnings_ext,
+                    )
+                self.assertTrue(
+                    any(ext_url in e and "HTTP 403" in e for e in errs_ext),
+                    f"Expected external ({ext_type}) HTTP 403 to be rejected, got: {errs_ext}",
+                )
+                # Canonical source was waived, while the external source caused rejection
+                self.assertEqual(len(warnings_ext), 1)
+        finally:
+            sc_path.unlink(missing_ok=True)
+            # Remove empty directories created solely for this test
+            try:
+                audits_dir.rmdir()
+                (CASES_DIR / gid).rmdir()
+            except OSError:
+                pass
 
 
 class TestRound2ConsensusAndGameTheory(unittest.TestCase):
