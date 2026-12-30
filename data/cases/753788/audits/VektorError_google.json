@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "753788",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 269857.8,
+    "sum_partner_allocations_eur": 269857.8,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-IF grant 753788 (CMEQIP — Cavity-mediated entanglement of trapped-ion qubit arrays for quantum information processing, coordinated by THE CHANCELLOR, MASTERS AND SCHOLARS OF THE UNIVERSITY OF OXFORD, scheduled 2018-11-01 to 2021-10-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€269,857.80) and the sum of net EU allocations across all 2 listed partner row(s) (€269,857.80, gap €0.00). However, official CORDIS records confirm the grant was terminated on 7 February 2018 without publishing the underlying reason. Crucially, €269,857.80 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 753788 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A 2-partner European research training network studying cavity-mediated entanglement of trapped-ion qubit arrays for quantum information processing.",
+    "whats_the_issue": "All 2 partner budgets match the €269,858 EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/753788/en",
+      "title": "CORDIS Official Project Fact Sheet — CMEQIP (753788)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
