@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "872718",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 841800.0,
+    "sum_partner_allocations_eur": 510600.0,
+    "allocation_gap_eur": 331200.0,
+    "partner_row_count": 7,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-RISE grant 872718 (TPAAE — Transcultural Perspective in Art and Art Education, coordinated by AKADEMIA SZTUKI W SZCZECINIE) reproduce an arithmetic allocation gap of €331,200.00: the maximum EU grant ceiling is €841,800.00, while net EU allocations across all 7 listed partner row(s) sum to €510,600.00. The partner table includes 1 ended participation row(s), which may reflect partners leaving or restructuring without a fully reconciled public table. Public CORDIS records do not disclose how this €331,200.00 difference was reallocated, amended, or left unused. Crucially, €841,800.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 872718, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 7-partner European research training network studying transcultural Perspective in Art and Art Education.",
+    "whats_the_issue": "Of the €841,800 maximum EU grant ceiling, €331,200 is not assigned across the 7 listed partners.",
+    "why_might_that_happen": "The partner list shows 1 partner(s) ended participation, and public EU records do not publish the amendment showing whether the unassigned ceiling was cut, reallocated, or never spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/872718/en",
+      "title": "CORDIS Official Project Fact Sheet — TPAAE (872718)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

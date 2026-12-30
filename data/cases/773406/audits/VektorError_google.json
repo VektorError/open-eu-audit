@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "773406",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 21207868.71,
+    "sum_partner_allocations_eur": 20945368.71,
+    "allocation_gap_eur": 262500.0,
+    "partner_row_count": 51,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 773406 (OSMOSE — Optimal System-Mix Of flexibility Solutions for European electricity, coordinated by RTE RESEAU DE TRANSPORT D'ELECTRICITE) reproduce an arithmetic allocation gap of €262,500.00: the maximum EU grant ceiling is €21,207,868.71, while net EU allocations across all 51 listed partner row(s) sum to €20,945,368.71. Public CORDIS records do not disclose how this €262,500.00 difference was reallocated, amended, or left unused. Crucially, €21,207,868.71 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 773406, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 51-partner European research project working on optimal System-Mix Of flexibility Solutions for European electricity.",
+    "whats_the_issue": "Of the €21.21 million maximum EU grant ceiling, €262,500 is not assigned across the 51 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/773406/en",
+      "title": "CORDIS Official Project Fact Sheet — OSMOSE (773406)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
