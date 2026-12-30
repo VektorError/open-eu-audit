@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "671457",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1998339.3,
+    "sum_partner_allocations_eur": 1998339.3,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 13,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 CSA grant 671457 (HY4ALL — Hydrogen For All of Europe (HY4ALL), coordinated by AIR LIQUIDE ADVANCED TECHNOLOGIES SA, scheduled 2015-09-01 to 2018-08-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€1,998,339.30) and the sum of net EU allocations across all 13 listed partner row(s) (€1,998,339.30, gap €0.00). However, official CORDIS records confirm the grant was terminated on 2 September 2017 without publishing the underlying reason. Crucially, €1,998,339.30 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 671457 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A 13-partner European research project working on hydrogen For All of Europe.",
+    "whats_the_issue": "All 13 partner budgets match the €2.00 million EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/671457/en",
+      "title": "CORDIS Official Project Fact Sheet — HY4ALL (671457)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
