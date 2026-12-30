@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "952966",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 6499589.75,
+    "sum_partner_allocations_eur": 6804548.64,
+    "allocation_gap_eur": -304958.89,
+    "partner_row_count": 14,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 952966 (FIBREGY — Development, engineering, production and life-cycle management of improved FIBRE-based material solutions for structure and functional components of large offshore wind enerGY and tidal power platform, coordinated by CENTRE INTERNACIONAL DE METODES NUMERICS EN ENGINYERIA) reproduce a negative allocation gap of €-304,958.89: the maximum EU grant ceiling is €6,499,589.75, while net EU allocations across all 14 listed partner row(s) sum to €6,804,548.64 (€304,958.89 above the headline ceiling). Public CORDIS records do not explain this reporting mismatch; ceilings represent maximum EU grant limits rather than confirmed cash disbursements.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 952966, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 14-partner European research project working on development, engineering, production and life-cycle management of improved FIBRE-based material solutions for structure and functional components of large offshore wind enerGY and tidal power platform.",
+    "whats_the_issue": "The 14 listed partner budgets add up to €6.80 million, which is €304,959 higher than the €6.50 million headline EU ceiling.",
+    "why_might_that_happen": "Partner allocations exceeding a headline ceiling usually stem from grant amendments, partner transfers, or export discrepancies not reconciled in the public summary table. Ceilings are not cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/952966/en",
+      "title": "CORDIS Official Project Fact Sheet — FIBREGY (952966)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
