@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "609395",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:38:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 8459325.44,
+    "sum_partner_allocations_eur": 8459325.0,
+    "allocation_gap_eur": 0.44,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) MC-COFUND grant 609395 (TTF — Technology Transfer Fellowships, coordinated by SERVICE PUBLIC DE WALLONIE) reproduce an arithmetic allocation gap of €0.44: the maximum EU grant ceiling is €8,459,325.44, while net EU allocations across all 1 listed partner row(s) sum to €8,459,325.00. Public CORDIS records do not disclose how this difference was reallocated, amended, or reconciled. Crucially, €8,459,325.44 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 609395, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A European research fellowship studying technology Transfer Fellowships.",
+    "whats_the_issue": "The 1 listed partner budgets differ from the €8.46 million maximum EU grant ceiling by €0.",
+    "why_might_that_happen": "Public EU records do not publish signed grant amendments showing whether the difference was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/609395/en",
+      "title": "CORDIS Official Project Fact Sheet — TTF (609395)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
