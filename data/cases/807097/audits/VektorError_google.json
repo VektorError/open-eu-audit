@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "807097",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 184973049.81,
+    "sum_partner_allocations_eur": 119286498.05,
+    "allocation_gap_eur": 65686551.76,
+    "partner_row_count": 70,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 807097 (LPA GAM 2018 — Large Passenger Aircraft, coordinated by AIRBUS SAS) reproduce an arithmetic allocation gap of €65,686,551.76: the maximum EU grant ceiling is €184,973,049.81, while net EU allocations across all 70 listed partner row(s) sum to €119,286,498.05. The partner table includes 3 ended participation row(s), which may reflect partners leaving or restructuring without a fully reconciled public table. Public CORDIS records do not disclose how this €65,686,551.76 difference was reallocated, amended, or left unused. Crucially, €184,973,049.81 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 807097, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 70-partner European research project working on large Passenger Aircraft.",
+    "whats_the_issue": "Of the €184.97 million maximum EU grant ceiling, €65.69 million is not assigned across the 70 listed partners.",
+    "why_might_that_happen": "The partner list shows 3 partner(s) ended participation, and public EU records do not publish the amendment showing whether the unassigned ceiling was cut, reallocated, or never spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/807097/en",
+      "title": "CORDIS Official Project Fact Sheet — LPA GAM 2018 (807097)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
