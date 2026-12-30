@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "840829",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 224933.76,
+    "sum_partner_allocations_eur": 224933.76,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-IF grant 840829 (AGENT — Ancient genetics (AGENT): Capturing signatures of nutrient stress tolerance from extant landraces to unlock the production potential of marginal lands, coordinated by THE JAMES HUTTON INSTITUTE, scheduled 2020-08-03 to 2022-09-06) reproduce an exact arithmetic match between the maximum EU grant ceiling (€224,933.76) and the sum of net EU allocations across all 1 listed partner row(s) (€224,933.76, gap €0.00). However, official CORDIS records confirm the grant was terminated on 31 August 2021 without publishing the underlying reason. Crucially, €224,933.76 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 840829 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European research fellowship studying ancient genetics: Capturing signatures of nutrient stress tolerance from extant landraces to unlock the production potential of marginal lands.",
+    "whats_the_issue": "The sole beneficiary matches the €224,934 EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/840829/en",
+      "title": "CORDIS Official Project Fact Sheet — AGENT (840829)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
