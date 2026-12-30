@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "FTS2025-4500121491_00010",
+  "programme": "FTS",
+  "snapshot_date": "2026-12-30",
+  "submitted_at": "2026-12-30T10:15:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 4498162.0,
+    "sum_partner_allocations_eur": 4498162.2,
+    "allocation_gap_eur": -0.2,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU Financial Transparency System (FTS 2025) records for FTS2025-4500121491_00010 (STRENGTHENING THE INNOVATION CAPACITIES OF THE UKRAINIAN DEFENCE TECHNOLOGICAL INDUSTRIAL BASE, lead beneficiary NGO BETTER REGULATION DELIVERY OFFI CE) reproduce an arithmetic difference: the headline EU commitment ceiling is €4,498,162.00, while the sum of all 1 listed beneficiary row(s) totals €4,498,162.20 (allocation gap €-0.20, €0.20 above the headline figure). In annual EU open-data extracts, negative gaps often arise when multiple tranches or amendments share one ID; however, the public summary does not explicitly reconcile them. Commitments are not final cash paid.",
+    "limitations": "The public EU Financial Transparency System (FTS 2025) summary record for FTS2025-4500121491_00010 does not disclose signed amendments, multi-year tranche breakdowns, or final audited cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "An EU direct budget grant or contract funding strengthening the innovation capacities of the ukrainian defence technological industrial base.",
+    "whats_the_issue": "The 1 listed beneficiary entries total €4.50 million, which is €0 above the €4.50 million headline EU commitment.",
+    "why_might_that_happen": "In EU budget open-data exports, multiple annual tranches or amendments can share one ID and exceed the single headline figure without a line-by-line public reconciliation."
+  },
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/index.html",
+      "title": "EU Financial Transparency System (FTS 2025) Portal — FTS2025-4500121491_00010",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
