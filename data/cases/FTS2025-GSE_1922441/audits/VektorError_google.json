@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "FTS2025-GSE_1922441",
+  "programme": "FTS",
+  "snapshot_date": "2026-12-30",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 25481961.0,
+    "sum_partner_allocations_eur": 25481961.43,
+    "allocation_gap_eur": -0.43,
+    "partner_row_count": 27,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU Financial Transparency System (FTS 2025) records for commitment FTS2025-GSE_1922441 (101194170 - STARLIGHT - 300MM SILICON TECHNOLOGY FOR APPLICATIONS RELYING ON LIGHT WITH PHOTONICS DEVICES, lead beneficiary STMICROELECTRONICS CROLLES 2 SAS*) reproduce an arithmetic discrepancy: the headline EU commitment ceiling is €25,481,961.00, while the sum of all 27 listed beneficiary row(s) totals €25,481,961.43 (allocation gap €-0.43, meaning listed beneficiary rows exceed the headline figure by €0.43). In FTS annual open-data exports, negative gaps commonly arise when multiple tranches, amendments, or sub-commitments share one reference ID while the headline reflects one entry; however, the public extract does not explicitly reconcile the difference. FTS amounts represent budget commitments, not audited final cash paid.",
+    "limitations": "The public FTS 2025 summary portal for FTS2025-GSE_1922441 publishes commitment ceilings and beneficiary rows, but does not provide individual contract amendments, multi-year tranche reconciliations, or audited final cash payments."
+  },
+  "plain_english": {
+    "what_is_this": "A 27-entry EU direct budget grant or contract funding 101194170 - starlight - 300mm silicon technology for applications relying on light with photonics devices.",
+    "whats_the_issue": "The 27 listed beneficiary entries add up to €25.48 million, which is €0 above the €25.48 million headline EU commitment.",
+    "why_might_that_happen": "In annual EU budget transparency exports, multiple contract tranches or amendments can share one ID and exceed the single headline figure. The public summary does not show the line-by-line reconciliation."
+  },
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/index.html",
+      "title": "EU Financial Transparency System (FTS 2025) Portal — FTS2025-GSE_1922441",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
