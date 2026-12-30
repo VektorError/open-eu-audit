@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101008099",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1642200.0,
+    "sum_partner_allocations_eur": 1573200.0,
+    "allocation_gap_eur": 69000.0,
+    "partner_row_count": 27,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-RISE grant 101008099 (CompSafeNano — NanoInformatics Approaches for Safe-by-Design NanoMaterials, coordinated by NOVAMECHANICS LIMITED) reproduce an arithmetic allocation gap of €69,000.00: the maximum EU grant ceiling is €1,642,200.00, while net EU allocations across all 27 listed partner row(s) sum to €1,573,200.00. The partner table includes 1 ended participation row(s), which may reflect partners leaving or restructuring without a fully reconciled public table. Public CORDIS records do not disclose how this €69,000.00 difference was reallocated, amended, or left unused. Crucially, €1,642,200.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 101008099, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 27-partner European research training network studying nanoInformatics Approaches for Safe-by-Design NanoMaterials.",
+    "whats_the_issue": "Of the €1.64 million maximum EU grant ceiling, €69,000 is not assigned across the 27 listed partners.",
+    "why_might_that_happen": "The partner list shows 1 partner(s) ended participation, and public EU records do not publish the amendment showing whether the unassigned ceiling was cut, reallocated, or never spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101008099/en",
+      "title": "CORDIS Official Project Fact Sheet — CompSafeNano (101008099)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

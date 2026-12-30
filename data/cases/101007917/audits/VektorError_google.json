@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101007917",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1380000.0,
+    "sum_partner_allocations_eur": 1311000.0,
+    "allocation_gap_eur": 69000.0,
+    "partner_row_count": 18,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-RISE grant 101007917 (CypTox — Training next level scientists and researchers to develop highly selective and safe insecticides, coordinated by IDRYMA TECHNOLOGIAS KAI EREVNAS) reproduce an arithmetic allocation gap of €69,000.00: the maximum EU grant ceiling is €1,380,000.00, while net EU allocations across all 18 listed partner row(s) sum to €1,311,000.00. Public CORDIS records do not disclose how this €69,000.00 difference was reallocated, amended, or left unused. Crucially, €1,380,000.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 101007917, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 18-partner European research training network studying training next level scientists and researchers to develop highly selective and safe insecticides.",
+    "whats_the_issue": "Of the €1.38 million maximum EU grant ceiling, €69,000 is not assigned across the 18 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101007917/en",
+      "title": "CORDIS Official Project Fact Sheet — CypTox (101007917)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
