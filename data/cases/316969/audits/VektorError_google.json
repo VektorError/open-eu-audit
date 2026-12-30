@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "316969",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T10:15:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 4111645.0,
+    "sum_partner_allocations_eur": 4111645.07,
+    "allocation_gap_eur": -0.07,
+    "partner_row_count": 11,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official Seventh Framework Programme (FP7) records for 316969 (Dereverberation and Reverberation of Audio, Music, and Speech\"\", lead beneficiary KATHOLIEKE UNIVERSITEIT LEUVEN) reproduce an arithmetic difference: the headline EU commitment ceiling is €4,111,645.00, while the sum of all 11 listed beneficiary row(s) totals €4,111,645.07 (allocation gap €-0.07, €0.07 above the headline figure). In annual EU open-data extracts, negative gaps often arise when multiple tranches or amendments share one ID; however, the public summary does not explicitly reconcile them. Commitments are not final cash paid.",
+    "limitations": "The public Seventh Framework Programme (FP7) summary record for 316969 does not disclose signed amendments, multi-year tranche breakdowns, or final audited cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 11-partner European research training network studying dereverberation and Reverberation of Audio, Music, and Speech.",
+    "whats_the_issue": "The 11 listed beneficiary entries total €4.11 million, which is €0 above the €4.11 million headline EU commitment.",
+    "why_might_that_happen": "In EU budget open-data exports, multiple annual tranches or amendments can share one ID and exceed the single headline figure without a line-by-line public reconciliation."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/316969/en",
+      "title": "CORDIS Official Project Fact Sheet — DREAMS (316969)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
