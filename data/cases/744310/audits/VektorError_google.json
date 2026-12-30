@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "744310",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 22007931.38,
+    "sum_partner_allocations_eur": 22007931.38,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 14,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 744310 (AgriChemWhey — An integrated biorefinery for the conversion of dairy side streams to high value bio-based chemicals, coordinated by TIRLÁN LIMITED, scheduled 2018-01-01 to 2027-04-30) reproduce an exact arithmetic match between the maximum EU grant ceiling (€22,007,931.38) and the sum of net EU allocations across all 14 listed partner row(s) (€22,007,931.38, gap €0.00). However, official CORDIS records confirm the grant was terminated on 20 January 2025 without publishing the underlying reason. Crucially, €22,007,931.38 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 744310 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A 14-partner European research project working on an integrated biorefinery for the conversion of dairy side streams to high value bio-based chemicals.",
+    "whats_the_issue": "All 14 partner budgets match the €22.01 million EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/744310/en",
+      "title": "CORDIS Official Project Fact Sheet — AgriChemWhey (744310)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "665318",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2578386.0,
+    "sum_partner_allocations_eur": 2578386.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 5,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 RIA grant 665318 (HELENIC-REF — Hybrid Electric Energy Integrated Cluster concerning Renewable Fuels, coordinated by ETHNICON METSOVION POLYTECHNION, scheduled 2015-06-01 to 2018-05-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€2,578,386.00) and the sum of net EU allocations across all 5 listed partner row(s) (€2,578,386.00, gap €0.00). However, official CORDIS records confirm the grant was terminated on 27 February 2018 without publishing the underlying reason. Crucially, €2,578,386.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 665318 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A 5-partner European research project working on hybrid Electric Energy Integrated Cluster concerning Renewable Fuels.",
+    "whats_the_issue": "All 5 partner budgets match the €2.58 million EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/665318/en",
+      "title": "CORDIS Official Project Fact Sheet — HELENIC-REF (665318)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

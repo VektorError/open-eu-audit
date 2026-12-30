@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "769974",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 8984735.2,
+    "sum_partner_allocations_eur": 8984735.2,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 17,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 769974 (COLHD — Commercial vehicles using Optimised Liquid biofuels and HVO Drivetrains, coordinated by IDIADA AUTOMOTIVE TECHNOLOGY SA, scheduled 2017-11-01 to 2020-10-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€8,984,735.20) and the sum of net EU allocations across all 17 listed partner row(s) (€8,984,735.20, gap €0.00). However, official CORDIS records confirm the grant was terminated on 15 March 2019 without publishing the underlying reason. Crucially, €8,984,735.20 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 769974 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A 17-partner European research project working on commercial vehicles using Optimised Liquid biofuels and HVO Drivetrains.",
+    "whats_the_issue": "All 17 partner budgets match the €8.98 million EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/769974/en",
+      "title": "CORDIS Official Project Fact Sheet — COLHD (769974)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

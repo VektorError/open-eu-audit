@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101006774",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 4999441.75,
+    "sum_partner_allocations_eur": 4999441.75,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 16,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 101006774 (CoacHyfied — Coaches with hydrogen fuel cell powertrains for regional and long-distance passenger transport with energy optimized powertrains and cost optimized design – “CoacHyfied”, coordinated by FEV EUROPE GMBH, scheduled 2021-01-01 to 2025-12-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€4,999,441.75) and the sum of net EU allocations across all 16 listed partner row(s) (€4,999,441.75, gap €0.00). However, official CORDIS records confirm the grant was terminated on 13 May 2025 without publishing the underlying reason. Crucially, €4,999,441.75 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 101006774 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A 16-partner European research project working on coaches with hydrogen fuel cell powertrains for regional and long-distance passenger transport with energy optimized powertrains and cost optimized design – “CoacHyfied”.",
+    "whats_the_issue": "All 16 partner budgets match the €5.00 million EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101006774/en",
+      "title": "CORDIS Official Project Fact Sheet — CoacHyfied (101006774)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

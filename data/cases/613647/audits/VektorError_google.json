@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "613647",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2740426.0,
+    "sum_partner_allocations_eur": 2740426.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 12,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) CP-TP grant 613647 (BREAD-GUARD — Development of a cost-efficient, precise and miniaturized sensor system for quality and performance control in baking processes, coordinated by VEREIN ZUR FORDERUNG DES TECHNOLOGIETRANSFERS AN DER HOCHSCHULE BREMERHAVEN EV, scheduled 2013-12-01 to 2016-11-30) reproduce an exact arithmetic match between the maximum EU grant ceiling (€2,740,426.00) and the sum of net EU allocations across all 12 listed partner row(s) (€2,740,426.00, gap €0.00). However, official CORDIS records confirm the grant was officially marked TERMINATED without publishing the underlying reason. Crucially, €2,740,426.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 613647 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A 12-partner European research project working on development of a cost-efficient, precise and miniaturized sensor system for quality and performance control in baking processes.",
+    "whats_the_issue": "All 12 partner budgets match the €2.74 million EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/613647/en",
+      "title": "CORDIS Official Project Fact Sheet — BREAD-GUARD (613647)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
