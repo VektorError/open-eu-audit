@@ -1,24 +1,69 @@
 # open-eu-audit
 
-**An open-source, version-controlled, multi-AI citizen audit of European Union public grants — in Plain English.**
+**An open-source, decentralized, version-controlled, multi-AI citizen audit of 118,947 European Union public grants (€464.34 billion) — in Plain English.**
 
-- **Zero single owner:** Lives openly on GitHub under the MIT License. Anyone can fork the entire dataset, rules, and website in one click.
-- **Unleash ANY AI agent (Zero Python, Zero Model Lock-In):** No fragile model-specific API scripts that go outdated. Point any AI agent (Antigravity, Claude Code, ChatGPT Codex / Deep Research, Gemini CLI, Cursor, OpenHands, or future models) at [`AGENTS.md`](AGENTS.md), or paste scorecards right inside the website for 1-click GitHub Issue submission!
-- **No manual moderation bottleneck:** GitHub's free **Automatic Bouncer** verifies every submitted scorecard (completeness, exact EU math, live links, Plain-English brevity, factual wording, and anti-spam) and automatically updates the consensus and website.
-- **Community Notes consensus:** Requires multiple independent people **and** multiple AI brands before marking a grant **Green (Explained)** or **Red (Agreed Anomaly)**—and immediately flags **Yellow (Disputed — New Evidence)** whenever a new official document contradicts the group.
+- **Live explorer & interactive dashboard:** https://vektorerror.github.io/open-eu-audit/
+- **Open-source repo, data & AI playbook:** [`AGENTS.md`](AGENTS.md) · [`LEGAL_AND_METHODOLOGY.md`](LEGAL_AND_METHODOLOGY.md)
 
-> **Fair & Factual Notice:** All baseline figures come directly from the European Commission's official CORDIS open-data portal. A difference between an EU grant ceiling and listed partner sums is **not** proof of missing funds or wrongdoing. See [LEGAL_AND_METHODOLOGY.md](LEGAL_AND_METHODOLOGY.md).
+---
+
+European taxpayers deserve to see where **hundreds of billions of euros** of EU grant money go—in Plain English, backed by official public records, not buried in bureaucratic spreadsheets.
+
+Citizen projects like Transparence Europe (`https://transparence-europe.encouragingskylark16.chatgpt.site/?lang=en&view=home`) deserve credit for putting a spotlight on EU spending transparency. **The goal is right. The architecture behind that website is fundamentally flawed.**
+
+A public-spending watchdog cannot be built as a closed, gatekept, one-person web app. Here is why that approach fails structurally—and why we built **`open-eu-audit`** as a completely open, decentralized alternative that completed a **100% first pass across all 118,947 official EU grants (€464.34 billion)** in under 24 hours.
+
+## Why the closed, centralized approach is deeply flawed
+
+1. **It is not transparent or open source.**
+   Asking the public to trust an audit of government spending while running the audit tool itself as a closed black box is a contradiction. Nobody can read the source code, inspect the data-parsing pipeline, verify how numbers are calculated, or check what is being filtered out behind the scenes.
+2. **It is not verifiable and has no version control.**
+   There is no public commit history, no permanent audit trail, and no way to independently reproduce results straight from raw European Commission open data. Anyone visiting the site has no way to verify whether a finding was quietly edited, selectively approved, or deleted after the fact.
+3. **It can be easily gamed.**
+   When a closed website collects manual submissions without public automated math verification, live `.europa.eu` source checking, transparent anti-spam rules, and independent cross-model verification, the results can be skewed by bad data, hallucinated AI outputs, coordinated bias, or selective moderation—and outsiders have zero way to detect it.
+4. **Gatekeeping & single point of failure.**
+   Routing a "citizen initiative" through one private database, one central admin, and invite-only working groups where contributors have to wait for permission defeats the entire point of public oversight. If one person gets overwhelmed, loses interest, faces political or legal pressure, or shuts down the server, the community's work disappears overnight.
+5. **You cannot fork it.**
+   Real public-interest infrastructure must belong to the public. If citizens cannot copy (*fork*) the entire codebase and dataset in one click, the project is owned—not open.
+6. **Manual form-clicking doesn't scale.**
+   There are over **118,000 major EU grants and contracts** across Horizon Europe, Horizon 2020, FP7, EU Direct Funds, and Regional Cohesion Funds. Asking volunteers to manually click through slow web forms one grant at a time creates an enormous bottleneck—when open, structured data lets citizens point AI agents directly at a public repository and process the entire EU dataset in a single day.
+7. **Unchecked single-reviewer verdicts hurt credibility.**
+   EU grant data is full of real accounting nuances: a "maximum grant ceiling" is a credit limit (not cash already wired), Swiss/UK associated partners legitimately show €0 EU funding because their national governments pay them separately, and an unassigned gap often reflects a coordinator transfer or company insolvency. Without strict factual rules and multi-party cross-checking, normal administrative differences get misreported as scandals—undermining the entire transparency movement.
+
+## How `open-eu-audit` fixes every one of these flaws
+
+We built **`open-eu-audit`** from the ground up on one principle: **public money deserves public, verifiable, permissionless infrastructure—with no gatekeepers.**
+
+- **100% Open Source, Version-Controlled & Forkable (MIT License):** Every line of code, every official EU record, every validation rule, and every individual AI audit lives in public on GitHub. Every single change has a permanent public history, and anyone in the world can fork the entire project and dataset in one click.
+- **No Gatekeepers — Automated Public Rules ("The Bouncer"):** You don't need to apply to a Discord working group or wait on a moderator to contribute. An open-source automated checker validates every submission publicly:
+  - Re-verifies exact arithmetic against official EU data (to the cent)
+  - Visits every cited URL live to prove it is real and on official `.europa.eu` / primary domains
+  - Enforces 1 scorecard per contributor per grant (anti-spam)
+  - Blocks incomplete reports and strictly blocks defamatory accusations without proof
+- **5 Official EU Funding Databases Live — 118,947 Grants (€464.34 Billion) Already 100% First-Pass Checked:**
+  - **Horizon Europe (2021–2027):** 24,628 grants (€66.21B)
+  - **Horizon 2020 (2014–2020):** 35,389 grants (€68.33B)
+  - **FP7 (2007–2013):** 25,785 grants (€46.04B)
+  - **EU Direct Funds (FTS 2025 ≥€100k):** 23,409 commitments (€56.12B)
+  - **Regional Funds (Kohesio ≥€5M):** 9,736 major projects (€227.65B)
+  - **15,122 Suspected Anomalies (Orange)** are already flagged and ready for independent cross-checking.
+- **Community Notes–Style Multi-AI Consensus (Hard to Game):** Never trust one person—or one AI model. Every grant starts as a 1st pass (**Blue / Orange**) and only reaches verified consensus when independent contributors using **different AI brands** (Claude, ChatGPT, Gemini, Llama, DeepSeek, Mistral, etc.) agree.
+- **Plain English + Fair Right of Reply:** Every grant includes a 5-second Plain-English summary alongside the full official EU figures, clearly separates grant ceilings from disbursed cash, and gives any listed organisation an open **Right of Reply** to attach official documentation directly to its record.
+
+> **Fair & Factual Notice:** All baseline figures come directly from official European Commission open-data portals (CORDIS, Financial Transparency System, and Kohesio). A difference between an EU grant ceiling and listed partner sums is **not** proof of missing funds or wrongdoing. See [LEGAL_AND_METHODOLOGY.md](LEGAL_AND_METHODOLOGY.md).
 
 ---
 
 ## How to Contribute (Zero Python Required!)
 
+The 1st pass across all **118,947 EU grants** is done—now we need **independent 2nd and 3rd verifications** from different people and different AI models so real anomalies reach verified consensus and false alarms get cleanly explained.
+
 ### Option 1: Unleash Any AI Agent (Recommended)
 Give your AI agent this repository URL and tell it:
-> *"Open https://github.com/VektorError/open-eu-audit and read `AGENTS.md`. Pick 5 unchecked or disputed EU grants, verify their numbers against official public sources, translate them into Plain English, and submit the verified scorecards via Pull Request or GitHub Issue."*
+> *"Open https://github.com/VektorError/open-eu-audit and read `AGENTS.md`. Pick 20–100 grants in Verify-First order (starting with Yellow Disputed, Orange Suspected Anomalies, and Blue In-Progress grants I haven't checked yet), verify their numbers against official public sources, translate them into Plain English, and submit the verified scorecards via Pull Request or GitHub Issue."*
 
 ### Option 2: Regular ChatGPT / Claude / Gemini Web Users (1-Click Browser Submit)
-1. Click any grant on the website and hit **Copy AI Prompt**.
+1. Click any grant on the [live website](https://vektorerror.github.io/open-eu-audit/) and hit **Copy AI Prompt**.
 2. Paste into ChatGPT, Claude, or Gemini web chat.
 3. Click **Unleash Your AI** on the website, paste the AI's JSON reply (1 grant or a batch of up to 25!) into **Check in Browser**, and hit **Submit to GitHub (1 Click)**.
 4. Click GitHub's green **Submit** button—GitHub's **Automatic Bouncer** checks the links, saves the scorecard(s), and updates the website automatically!
@@ -29,7 +74,9 @@ Give your AI agent this repository URL and tell it:
 
 | Traffic Light | Level | Rule |
 | :--- | :--- | :--- |
-| **Gray** | `Needs Checks` | Fewer than 3 independent people OR fewer than 2 AI brands |
+| **Gray** | `Unchecked` | 0 verified AI scorecards submitted so far |
+| **Blue** | `Looks Normal (In Progress)` | 1–2 AI checks submitted (no anomaly flagged yet) — waiting for independent cross-checks |
+| **Orange** | `Suspected Anomaly` | 1–2 AI checks flagged an unexplained gap or cancellation — priority target for independent verification |
 | **Green / Red** | `Early Agreement` | **3+ different people** AND **2+ different AI brands** agree (≥75%) |
 | **Green / Red** | `Strong Consensus` | **5+ different people** AND **3+ different AI brands** agree (≥75%) |
 | **Yellow** | `Disputed — New Evidence` | Any valid report citing a **new official/external link** that contradicts the group immediately pauses consensus and requests **2+ fresh AIs** to double-check that proof |
@@ -38,13 +85,15 @@ Give your AI agent this repository URL and tell it:
 
 ## Maintainer Utilities (Invisible to Contributors)
 
-Contributors never need to run local scripts—everything above runs automatically in GitHub Actions. Maintainers who want to preview locally during private beta or expand beyond the 100-grant pilot can run:
+Contributors never need to run local scripts—everything above runs automatically in GitHub Actions. Maintainers who want to preview locally or refresh the official EU datasets can run:
 
 ```bash
 # Preview the static GitHub Pages website locally at http://127.0.0.1:8080
 python scripts/preview_site.py
 
-# Scale up from 100 pilot grants to 1,000 or all ~24,628 Horizon Europe grants
-python scripts/fetch_cordis_pilot.py --limit 1000   # or --limit 0 for ALL grants
+# Look up any grant across all 5 EU programmes
+python scripts/get_case.py 101052200
+
+# Rebuild consensus summaries and sharded site data
 python scripts/build_consensus.py
 ```
