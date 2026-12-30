@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "FTS2025-EAS_CMM_2025_19048",
+  "programme": "FTS",
+  "snapshot_date": "2026-12-30",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 347460.0,
+    "sum_partner_allocations_eur": 347460.09,
+    "allocation_gap_eur": -0.09,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU Financial Transparency System (FTS 2025) records for FTS2025-EAS_CMM_2025_19048 (RM.SCS.5 - FWC DI/07890 (NATACHA IV) - NPX - OF3_06122 - CISCO PHONE - ROOM BAR (SPARES), lead beneficiary NTT BELGIUM) reproduce an arithmetic difference: the headline EU commitment ceiling is €347,460.00, while the sum of all 2 listed beneficiary row(s) totals €347,460.09 (allocation gap €-0.09, €0.09 above the headline figure). In annual EU open-data extracts, negative gaps often arise when multiple tranches or amendments share one ID; however, the public summary does not explicitly reconcile them. Commitments are not final cash paid.",
+    "limitations": "The public EU Financial Transparency System (FTS 2025) summary record for FTS2025-EAS_CMM_2025_19048 does not disclose signed amendments, multi-year tranche breakdowns, or final audited cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 2-entry EU direct budget grant or contract funding rm.scs.5 - fwc di/07890 (natacha iv) - npx - of3_06122 - cisco phone - room bar.",
+    "whats_the_issue": "The 2 listed beneficiary entries total €347,460, which is €0 above the €347,460 headline EU commitment.",
+    "why_might_that_happen": "In EU budget open-data exports, multiple annual tranches or amendments can share one ID and exceed the single headline figure without a line-by-line public reconciliation."
+  },
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/index.html",
+      "title": "EU Financial Transparency System (FTS 2025) Portal — FTS2025-EAS_CMM_2025_19048",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
