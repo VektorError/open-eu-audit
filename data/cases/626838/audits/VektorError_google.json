@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "626838",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 197811.6,
+    "sum_partner_allocations_eur": 197811.6,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) MC-IEF grant 626838 (ShoahStat — A quantitative analysis of the micro-dynamics of persecution using biographic data of the Jews of Munich (1933-1945), coordinated by STIFTELSEN STOCKHOLMS INTERNATIONELLA FREDSFORSKNINGSINSTITUT, scheduled to ) reproduce an exact arithmetic match between the maximum EU grant ceiling (€197,811.60) and the sum of net EU allocations across all 1 listed partner row(s) (€197,811.60, gap €0.00). However, official CORDIS records confirm the grant was officially marked TERMINATED without publishing the underlying reason. Crucially, €197,811.60 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 626838 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European research fellowship studying A quantitative analysis of the micro-dynamics of persecution using biographic data of the Jews of Munich.",
+    "whats_the_issue": "The sole beneficiary matches the €197,812 EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/626838/en",
+      "title": "CORDIS Official Project Fact Sheet — ShoahStat (626838)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
