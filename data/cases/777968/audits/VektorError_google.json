@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "777968",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1318500.0,
+    "sum_partner_allocations_eur": 777780.0,
+    "allocation_gap_eur": 540720.0,
+    "partner_row_count": 14,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-RISE grant 777968 (INFINITE-CELL — International cooperation for the development of cost-efficient kesterite/c-Si thin film next generation tandem solar cells, coordinated by FUNDACIO INSTITUT DE RECERCA EN ENERGIA DE CATALUNYA) reproduce an arithmetic allocation gap of €540,720.00: the maximum EU grant ceiling is €1,318,500.00, while net EU allocations across all 14 listed partner row(s) sum to €777,780.00. The partner table includes 2 ended participation row(s), which may reflect partners leaving or restructuring without a fully reconciled public table. Public CORDIS records do not disclose how this €540,720.00 difference was reallocated, amended, or left unused. Crucially, €1,318,500.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 777968, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 14-partner European research training network studying international cooperation for the development of cost-efficient kesterite/c-Si thin film next generation tandem solar cells.",
+    "whats_the_issue": "Of the €1.32 million maximum EU grant ceiling, €540,720 is not assigned across the 14 listed partners.",
+    "why_might_that_happen": "The partner list shows 2 partner(s) ended participation, and public EU records do not publish the amendment showing whether the unassigned ceiling was cut, reallocated, or never spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/777968/en",
+      "title": "CORDIS Official Project Fact Sheet — INFINITE-CELL (777968)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
