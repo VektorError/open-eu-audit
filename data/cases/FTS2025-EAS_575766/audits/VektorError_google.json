@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "FTS2025-EAS_575766",
+  "programme": "FTS",
+  "snapshot_date": "2026-12-30",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 551494.0,
+    "sum_partner_allocations_eur": 551493.89,
+    "allocation_gap_eur": 0.11,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU Financial Transparency System (FTS 2025) records for FTS2025-EAS_575766 (CPCC4 -CST -FWC EEAS/2023/OP/0277 -2024 -SPECIFIC CONTRACT NO 5- ERP CONSULTANCY SERVICES, lead beneficiary CST ADVISORY) reproduce an arithmetic allocation gap of €0.11: the headline EU ceiling is €551,494.00, whereas all 2 listed beneficiary row(s) sum to €551,493.89. Public summary extracts do not provide the line-by-line reconciliation for this difference; headline ceilings represent maximum EU commitments, not confirmed final cash disbursed.",
+    "limitations": "The public EU Financial Transparency System (FTS 2025) summary record for FTS2025-EAS_575766 does not disclose signed amendments, multi-year tranche breakdowns, or final audited cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 2-entry EU direct budget grant or contract funding 2024 -specific contract no 5- erp consultancy services.",
+    "whats_the_issue": "Of the €551,494 headline EU ceiling, €0 is not assigned across the 2 listed beneficiary row(s).",
+    "why_might_that_happen": "Public EU summary records do not publish signed amendments, multi-year tranche splits, or privacy-redacted shares that could explain unassigned portions. Ceilings are not cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/index.html",
+      "title": "EU Financial Transparency System (FTS 2025) Portal — FTS2025-EAS_575766",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
