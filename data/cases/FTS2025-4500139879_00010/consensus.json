@@ -1,0 +1,57 @@
+{
+  "grant_id": "FTS2025-4500139879_00010",
+  "updated_utc": "2026-12-30T12:02:21.567670Z",
+  "traffic_light": "orange",
+  "consensus_level": "suspected_anomaly",
+  "label": "Suspected: Unexplained Gap (1 check)",
+  "reason": "Early AI flag (1 contributor(s), 1 AI brand(s)) found an unexplained anomaly. Needs at least 3 independent contributors across 2+ AI brands to confirm or explain.",
+  "leading_status": "unexplained_anomaly",
+  "top_category": "unexplained_allocation_gap",
+  "total_audits": 1,
+  "unique_contributors": 1,
+  "unique_ai_brands": 1,
+  "ai_brands_used": [
+    "google"
+  ],
+  "status_breakdown": {
+    "explained": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    },
+    "unexplained_anomaly": {
+      "count": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1
+    },
+    "insufficient_evidence": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    }
+  },
+  "needs_fresh_verification": 0,
+  "new_evidence_urls": [],
+  "new_evidence_triggers": [],
+  "has_official_reply": false,
+  "reply_count": 0,
+  "auto_plain_english": {
+    "source": "auto_from_eu_data",
+    "topic": "Clean Energy",
+    "what_is_this": "UPSKILLING AND RESKILLING ITALIAN AEC PROFESSIONALS AND WORKERS ENHANCING QUALIFICATIONS AND TRAINING PROGRAMS WITH MICRO-SKILLS TO SUPPORT BUILDING STOCK DECARBONIZATION",
+    "who_got_the_money": "Up to €1.43M promised across 5 organisation(s) in 1 country/countries, led by R2M SOLUTION SRL (Italy).",
+    "whats_the_issue": "All €1.43M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
+  },
+  "ai_plain_english": {
+    "source": "ai_scorecard",
+    "contributor": "VektorError",
+    "ai_brand": "google",
+    "ai_model": "Gemini Pro",
+    "status": "unexplained_anomaly",
+    "what_is_this": "A 5-entry EU direct budget grant or contract funding upskilling and reskilling italian aec professionals and workers enhancing qualifications and training programs with micro-skills to support building stock decarbonization.",
+    "whats_the_issue": "The 5 listed beneficiary entries total €1.43 million, which is €0 above the €1.43 million headline EU commitment.",
+    "why_might_that_happen": "In EU budget open-data exports, multiple annual tranches or amendments can share one ID and exceed the single headline figure without a line-by-line public reconciliation."
+  },
+  "disputed_plain_english": null
+}
