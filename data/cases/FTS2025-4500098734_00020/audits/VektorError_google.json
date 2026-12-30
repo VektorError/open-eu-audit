@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "FTS2025-4500098734_00020",
+  "programme": "FTS",
+  "snapshot_date": "2026-12-30",
+  "submitted_at": "2026-12-30T00:38:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 22448781.0,
+    "sum_partner_allocations_eur": 22448781.08,
+    "allocation_gap_eur": -0.08,
+    "partner_row_count": 18,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU Financial Transparency System (FTS 2025) records for commitment FTS2025-4500098734_00020 (GRANT AGREEMENT - DIVERSIBUS VIIS PLURIMA SOLVO / DVPS, lead beneficiary TRANSLATED SRL) reproduce an arithmetic discrepancy: the headline EU commitment ceiling is €22,448,781.00, while the sum of all 18 listed beneficiary row(s) totals €22,448,781.08 (allocation gap €-0.08, meaning listed beneficiary rows exceed the headline figure by €0.08). In FTS annual open-data exports, negative gaps commonly arise when multiple tranches, amendments, or sub-commitments share one reference ID while the headline reflects one entry; however, the public extract does not explicitly reconcile the difference. FTS amounts represent budget commitments, not audited final cash paid.",
+    "limitations": "The public FTS 2025 summary portal for FTS2025-4500098734_00020 publishes commitment ceilings and beneficiary rows, but does not provide individual contract amendments, multi-year tranche reconciliations, or audited final cash payments."
+  },
+  "plain_english": {
+    "what_is_this": "A 18-entry EU direct budget grant or contract funding grant agreement - diversibus viis plurima solvo / dvps.",
+    "whats_the_issue": "The 18 listed beneficiary entries add up to €22.45 million, which is €0 above the €22.45 million headline EU commitment.",
+    "why_might_that_happen": "In annual EU budget transparency exports, multiple contract tranches or amendments can share one ID and exceed the single headline figure. The public summary does not show the line-by-line reconciliation."
+  },
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/index.html",
+      "title": "EU Financial Transparency System (FTS 2025) Portal — FTS2025-4500098734_00020",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
