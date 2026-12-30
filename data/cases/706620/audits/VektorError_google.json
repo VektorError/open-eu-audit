@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "706620",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 112926.72,
+    "sum_partner_allocations_eur": 112926.72,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-IF grant 706620 (IEA — International Environmental Agreements -An Integrated Approach, coordinated by UNIVERSITY OF MACEDONIA, scheduled 2017-07-01 to 2019-06-30) reproduce an exact arithmetic match between the maximum EU grant ceiling (€112,926.72) and the sum of net EU allocations across all 1 listed partner row(s) (€112,926.72, gap €0.00). However, official CORDIS records confirm the grant was terminated on 6 July 2018 without publishing the underlying reason. Crucially, €112,926.72 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 706620 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European research fellowship studying international Environmental Agreements -An Integrated Approach.",
+    "whats_the_issue": "The sole beneficiary matches the €112,927 EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/706620/en",
+      "title": "CORDIS Official Project Fact Sheet — IEA (706620)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
