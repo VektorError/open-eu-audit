@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "FTS2025-4500106175_00010",
+  "programme": "FTS",
+  "snapshot_date": "2026-12-30",
+  "submitted_at": "2026-12-30T00:38:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 7964473.0,
+    "sum_partner_allocations_eur": 7964472.84,
+    "allocation_gap_eur": 0.16,
+    "partner_row_count": 18,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU Financial Transparency System (FTS 2025) records for commitment FTS2025-4500106175_00010 (INTERGENERATIONAL OPEN GEOSPATIAL CARBON REGISTRY - OPEN-SOURCE TOOLS FOR CONNECTING EU AGRICULTURAL POLICIES (CAP) AND CARBON REMOVALS AND CARBON FARMING (CRCF) REGULATION TO NATIONAL INVENTORIES AND CARBON MARKETS, lead beneficiary STICHTING OPENGEOHUB) reproduce an unassigned arithmetic gap of €0.16: the headline EU commitment ceiling is €7,964,473.00, whereas the 18 listed beneficiary row(s) sum to €7,964,472.84. In FTS open-data extracts, a positive difference can reflect multi-year tranches, privacy-redacted natural-person shares, or unitemized commitment portions not broken down in the public summary. Importantly, FTS records reflect EU budget commitments, not final cash disbursed.",
+    "limitations": "The public FTS 2025 summary portal for FTS2025-4500106175_00010 publishes commitment ceilings and beneficiary rows, but does not provide individual contract amendments, multi-year tranche reconciliations, or audited final cash payments."
+  },
+  "plain_english": {
+    "what_is_this": "A 18-entry EU direct budget grant or contract funding intergenerational open geospatial carbon registry - open-source tools for connecting eu agricultural policies and carbon removals and carbon farming regulation to national inventories and carbon.",
+    "whats_the_issue": "Of the €7.96 million headline EU commitment, €0 is not assigned across the 18 listed beneficiary row(s).",
+    "why_might_that_happen": "In EU budget transparency exports, portions of a commitment may be redacted for privacy, split across years, or not fully itemized by beneficiary. Commitments are not final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/index.html",
+      "title": "EU Financial Transparency System (FTS 2025) Portal — FTS2025-4500106175_00010",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
