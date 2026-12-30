@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "KOH-Q3095706",
+  "programme": "KOHESIO",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T01:15:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "gemini-3-pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1561994752.0,
+    "sum_partner_allocations_eur": 1561994752.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU Kohesio record for KOH-Q3095706 (Rehabilitation of the Border–Curtici–Simeria Railway Line, Sections 2 and 3, Romania, 2013-12-13 to 2023-11-30, Cohesion Fund) reproduces cleanly with zero allocation gap: the EUR 1,561,994,752.00 EU funding ceiling equals 100% of the single listed Romanian Ministry of Regional Development allocation out of EUR 1,837,640,908.80 total project cost (~85% EU co-financing). Published Kohesio amounts reflect maximum EU commitments rather than final audited cash payouts.",
+    "limitations": "Kohesio reports the managing-ministry allocation ceiling and project status, without contractor-level payment schedules or final audited disbursement totals."
+  },
+  "plain_english": {
+    "what_is_this": "Rebuilding sections of Romania's Curtici-to-Simeria railway corridor so trains can run safely at up to 160 kilometers per hour.",
+    "whats_the_issue": "No math gap: the EUR 1.56 billion EU grant ceiling matches the Romanian regional-development ministry allocation exactly.",
+    "why_might_that_happen": "All listed public numbers match cleanly; regional transport projects list the national ministry as sole beneficiary rather than construction contractors."
+  },
+  "sources": [
+    {
+      "url": "https://kohesio.ec.europa.eu/en/projects/Q3095706",
+      "title": "EU Kohesio Official Project Page — Rehabilitation of Border–Curtici–Simeria Railway Line",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
