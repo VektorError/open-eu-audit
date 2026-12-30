@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "201549",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T10:15:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2986998.0,
+    "sum_partner_allocations_eur": 2986997.8,
+    "allocation_gap_eur": 0.2,
+    "partner_row_count": 13,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official Seventh Framework Programme (FP7) records for 201549 (The Pathophysiology and Natural Course of Patients with Primary Antibody Deficiencies (PAD), lead beneficiary UNIVERSITY COLLEGE LONDON) reproduce an arithmetic allocation gap of €0.20: the headline EU ceiling is €2,986,998.00, whereas all 13 listed beneficiary row(s) sum to €2,986,997.80. Public summary extracts do not provide the line-by-line reconciliation for this difference; headline ceilings represent maximum EU commitments, not confirmed final cash disbursed.",
+    "limitations": "The public Seventh Framework Programme (FP7) summary record for 201549 does not disclose signed amendments, multi-year tranche breakdowns, or final audited cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 13-partner European research project working on the Pathophysiology and Natural Course of Patients with Primary Antibody Deficiencies.",
+    "whats_the_issue": "Of the €2.99 million headline EU ceiling, €0 is not assigned across the 13 listed beneficiary row(s).",
+    "why_might_that_happen": "Public EU summary records do not publish signed amendments, multi-year tranche splits, or privacy-redacted shares that could explain unassigned portions. Ceilings are not cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/201549/en",
+      "title": "CORDIS Official Project Fact Sheet — EURO-PADNET (201549)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
