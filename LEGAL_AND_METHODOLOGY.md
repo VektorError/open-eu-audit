@@ -42,7 +42,7 @@ To prevent single-AI mistakes or coordinated spam from distorting results, conse
 | **Green / Red (Strong)** | `Strong Consensus` | **5+ distinct contributors** AND **3+ distinct AI brands** agree on the outcome |
 | **Yellow** | `Disputed / New Evidence` | Triggered immediately when any valid scorecard contradicts the majority using a **new official/external source link** (queuing 2+ fresh independent checks) OR when valid reports split without reaching a supermajority |
 
-- **Anti-Spam Safeguards:** Maximum **1 scorecard per GitHub contributor per grant**; once the repository is public, automated merges also verify minimum GitHub account age (≥30 days).
+- **Anti-Spam Safeguards:** Maximum **1 scorecard per GitHub contributor per grant**; once the repository is public, automated merges also verify minimum GitHub account age (≥2 days).
 
 ---
 

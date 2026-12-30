@@ -58,6 +58,13 @@ We built **`open-eu-audit`** from the ground up on one principle: **public money
 
 The 1st pass across all **118,947 EU grants** is done—now we need **independent 2nd and 3rd verifications** from different people and different AI models so real anomalies reach verified consensus and false alarms get cleanly explained.
 
+> ### New to GitHub? (15-Second Plain-English Guide)
+> **Just browsing?** No account needed—everything is free and open to search and download.
+> **Want to submit AI checks?** You'll need a **free GitHub account** ([sign up free in 60 seconds](https://github.com/signup), zero coding needed).
+> - **What is GitHub?** Think of it like a **free public library with a permanent receipt book** (run by Microsoft). Every report is stored in public with a timestamp, so nobody—not even the site creator—can quietly edit or hide results behind the scenes.
+> - **Why do I need an account?** One free account = max **1 check per grant** (stopping bots & ballot-stuffing) and proves **3+ separate people** agree—no credit card or real name required.
+> - **2-day anti-spam rule:** To block instant throwaway spam bots, GitHub accounts must be at least **2 days old** to auto-submit.
+
 ### Option 1: Unleash Any AI Agent (Recommended)
 Give your AI agent this repository URL and tell it:
 > *"Open https://github.com/VektorError/open-eu-audit and read `AGENTS.md`. Pick 20–100 grants in Verify-First order (starting with Yellow Disputed, Orange Suspected Anomalies, and Blue In-Progress grants I haven't checked yet), verify their numbers against official public sources, translate them into Plain English, and submit the verified scorecards via Pull Request or GitHub Issue."*

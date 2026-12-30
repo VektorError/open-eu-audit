@@ -1206,6 +1206,37 @@ html { scroll-behavior: smooth; }
   align-items: center;
 }
 
+/* ── Plain-English GitHub Guide Box ── */
+.github-guide-box {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-left: 4px solid #0284c7;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+.github-guide-box h3 {
+  margin: 0 0 6px;
+  font-size: 15.5px;
+  color: var(--navy);
+}
+.github-guide-box p { margin: 0 0 8px; color: #1e293b; }
+.github-guide-box ul { margin: 0; padding-left: 18px; color: #334155; }
+.github-guide-box li { margin-bottom: 5px; }
+.github-guide-box li:last-child { margin-bottom: 0; }
+.github-guide-compact {
+  padding: 12px 14px;
+  font-size: 13px;
+}
+.github-guide-compact > strong {
+  display: block;
+  font-size: 14px;
+  color: var(--navy);
+  margin-bottom: 4px;
+}
+
 /* ── Dark Mode Theme ── */
 html[data-theme="dark"] {
   --bg: #0b1220;
@@ -1364,3 +1395,10 @@ html[data-theme="dark"] .compare-table th.col-closed { background: #3b1219; colo
 html[data-theme="dark"] .compare-table th.col-open { background: #0d2e1c; color: #86efac; }
 html[data-theme="dark"] .compare-table td.cell-closed { background: #221118; color: #fecaca; }
 html[data-theme="dark"] .compare-table td.cell-open { background: #0d2118; color: #bbf7d0; }
+html[data-theme="dark"] .github-guide-box {
+  background: #0f253d;
+  border-color: #1e4976;
+  border-left-color: #38bdf8;
+}
+html[data-theme="dark"] .github-guide-box p,
+html[data-theme="dark"] .github-guide-box ul { color: #cbd5e1; }

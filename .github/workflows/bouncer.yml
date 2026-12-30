@@ -72,7 +72,7 @@ jobs:
         run: |
           MIN_AGE=0
           if [ "$REPO_PRIVATE" = "false" ]; then
-            MIN_AGE=30
+            MIN_AGE=2
           fi
           mapfile -t FILES < /tmp/scorecard_files.txt
           python3 scripts/validate_scorecard.py \

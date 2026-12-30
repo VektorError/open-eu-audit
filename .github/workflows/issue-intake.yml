@@ -41,7 +41,7 @@ jobs:
           printf '%s' "$ISSUE_BODY" > /tmp/issue_body.txt
           MIN_AGE=0
           if [ "$REPO_PRIVATE" = "false" ]; then
-            MIN_AGE=30
+            MIN_AGE=2
           fi
           set +e
           python3 scripts/ingest_issue_submission.py \

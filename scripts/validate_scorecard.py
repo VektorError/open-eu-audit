@@ -615,7 +615,7 @@ def main() -> int:
     parser.add_argument("files", nargs="*", help="Specific scorecard JSON file(s) to validate. If omitted, validates all audits.")
     parser.add_argument("--skip-network", action="store_true", help="Skip live HTTP link and GitHub account-age checks (for offline testing).")
     parser.add_argument("--pr-author", default=None, help="GitHub username of the Pull Request author (enforces handle match).")
-    parser.add_argument("--min-account-age", type=int, default=0, help="Minimum GitHub account age in days (set 30 for public repo).")
+    parser.add_argument("--min-account-age", type=int, default=0, help="Minimum GitHub account age in days (set 2 for public repo).")
     parser.add_argument("--link-timeout", type=int, default=DEFAULT_LINK_TIMEOUT_SECONDS, help="HTTP timeout per attempt in seconds (default: 90).")
     parser.add_argument("--no-health-log", action="store_true", help="Do not write failed URL checks to data/source_health_log.json.")
     args = parser.parse_args()
