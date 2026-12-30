@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30T01:25:25.591468Z",
+  "generated_utc": "2026-12-30T01:27:49.583509Z",
   "priority_policy": "verify_first_then_unchecked",
   "note": "Verify-First priority queue across ALL 118,947 official EU grants (HORIZON, H2020, FP7, FTS, KOHESIO). Always pick from `verify_first` first (skipping any grant your github_handle already audited) so in-progress & disputed grants reach multi-AI consensus fastest; then pick from `unchecked_next`. `cases` combines both lists in priority order. Full per-programme indexes live in site/data/index-<PROG>.json; look up any grant via `python scripts/get_case.py <grant-id>`.",
   "snapshot": {
@@ -36,8 +36,8 @@
   ],
   "summary": {
     "total_cases": 118947,
-    "total_audits": 35631,
-    "cases_with_audits": 35631,
+    "total_audits": 36631,
+    "cases_with_audits": 36631,
     "auto_flagged_cases": 4745,
     "allocation_gap_cases": 1340,
     "terminated_cases": 3407,
@@ -46,18 +46,18 @@
     "yellow": 0,
     "orange": 5024,
     "green": 0,
-    "blue": 30607,
-    "gray": 83316,
+    "blue": 31607,
+    "gray": 82316,
     "strong_consensus": 0,
     "early_agreement": 0,
     "disputed_new_evidence": 0,
     "suspected_anomaly": 5024,
-    "in_progress": 30607,
+    "in_progress": 31607,
     "total_ceiling_eur": 464344831955.05,
-    "total_partner_sum_eur": 463220302392.95,
+    "total_partner_sum_eur": 463220302392.94,
     "total_unassigned_gap_eur": 1680712927.9,
     "total_terminated_ceiling_eur": 1934178272.07,
-    "active_assigned_eur": 460730448051.47,
+    "active_assigned_eur": 460730448051.46,
     "active_unassigned_gap_eur": 1680205631.52,
     "total_organisations_count": 99302,
     "countries": [
@@ -645,7 +645,7 @@
     },
     "KOHESIO": {
       "total_cases": 9736,
-      "cases_with_audits": 1073,
+      "cases_with_audits": 2073,
       "total_ceiling_eur": 227645461734.77,
       "allocation_gap_cases": 0,
       "terminated_cases": 0
