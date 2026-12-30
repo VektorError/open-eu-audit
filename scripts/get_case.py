@@ -10,6 +10,7 @@ from pathlib import Path
 ROOT_DIR = Path(__file__).resolve().parent.parent
 CASE_SHARDS_DIR = ROOT_DIR / "site" / "data" / "case_shards"
 EXTRA_PROGRAMME_DIRS = ("H2020", "FP7", "FTS", "KOHESIO")
+_SHARD_CACHE: dict[Path, dict] = {}
 
 
 def shard_hex(grant_id: str, num_shards: int = 64) -> str:
@@ -32,7 +33,10 @@ def load_case(grant_id: str) -> dict | None:
     for base in search_dirs:
         shard_path = base / f"{skey}.json"
         if shard_path.exists():
-            bucket = json.loads(shard_path.read_text(encoding="utf-8"))
+            bucket = _SHARD_CACHE.get(shard_path)
+            if bucket is None:
+                bucket = json.loads(shard_path.read_text(encoding="utf-8"))
+                _SHARD_CACHE[shard_path] = bucket
             if gid in bucket:
                 return bucket[gid]
 

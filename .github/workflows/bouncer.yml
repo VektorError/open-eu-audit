@@ -13,10 +13,14 @@ jobs:
   bouncer:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout PR branch (shallow for fast startup)
+      - name: Checkout PR branch (sparse + shallow for fast startup)
         uses: actions/checkout@v4
         with:
           fetch-depth: 1
+          sparse-checkout: |
+            scripts
+            site/data/case_shards
+          sparse-checkout-cone-mode: true
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -56,6 +60,9 @@ jobs:
             exit 1
           fi
           printf '%s\n' "${SCORE_FILES[@]}" > /tmp/scorecard_files.txt
+          mapfile -t CASE_DIRS < <(awk -F/ '{print $1"/"$2"/"$3}' /tmp/scorecard_files.txt | sort -u)
+          echo "Checking out ${#CASE_DIRS[@]} touched grant folder(s) via sparse-checkout..."
+          git sparse-checkout add "${CASE_DIRS[@]}"
 
       - name: Run Automatic Bouncer checks (completeness, math, live links, legal safety, anti-spam)
         env:
@@ -73,10 +80,31 @@ jobs:
             --min-account-age "$MIN_AGE" \
             "${FILES[@]}"
 
-      - name: Auto-merge clean scorecard PR (when enabled in repo settings)
+      - name: Auto-merge clean scorecard PR (with retry on concurrent merges)
         if: success() && github.event.pull_request.draft == false
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PR_NUMBER: ${{ github.event.pull_request.number }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
         run: |
-          gh pr merge "$PR_NUMBER" --squash --auto || echo "Auto-merge skipped (enable 'Allow auto-merge' in GitHub Repo Settings to merge automatically)."
+          for attempt in 1 2 3 4 5 6; do
+            STATE=$(gh pr view "$PR_NUMBER" --json state --jq .state 2>/dev/null || echo "")
+            if [ "$STATE" = "MERGED" ]; then
+              echo "PR #$PR_NUMBER is already merged."
+              exit 0
+            fi
+            if gh pr merge "$PR_NUMBER" --squash; then
+              echo "PR #$PR_NUMBER merged cleanly on attempt $attempt."
+              if [ "$HEAD_REPO" = "${{ github.repository }}" ] && [ -n "$HEAD_REF" ] && [ "$HEAD_REF" != "main" ]; then
+                gh api -X DELETE "repos/${{ github.repository }}/git/refs/heads/${HEAD_REF}" >/dev/null 2>&1 || true
+              fi
+              exit 0
+            fi
+            if [ "$attempt" -lt 6 ]; then
+              SLEEP_SECS=$((attempt * 3 + (RANDOM % 3)))
+              echo "Merge attempt $attempt did not complete yet (likely concurrent merge on main); retrying in ${SLEEP_SECS}s..."
+              sleep "$SLEEP_SECS"
+            fi
+          done
+          gh pr merge "$PR_NUMBER" --squash --auto || echo "Auto-merge skipped (check repo merge/branch-protection settings)."
