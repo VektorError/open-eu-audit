@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "606878",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T10:15:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2571864.79,
+    "sum_partner_allocations_eur": 2571864.72,
+    "allocation_gap_eur": 0.07,
+    "partner_row_count": 8,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official Seventh Framework Programme (FP7) records for 606878 (New ceramic technologies and novel multifunctional ceramic devices and structures, lead beneficiary UNIVERSITA DEGLI STUDI DI TRENTO) reproduce an arithmetic allocation gap of €0.07: the headline EU ceiling is €2,571,864.79, whereas all 8 listed beneficiary row(s) sum to €2,571,864.72. Public summary extracts do not provide the line-by-line reconciliation for this difference; headline ceilings represent maximum EU commitments, not confirmed final cash disbursed.",
+    "limitations": "The public Seventh Framework Programme (FP7) summary record for 606878 does not disclose signed amendments, multi-year tranche breakdowns, or final audited cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 8-partner European research training network studying new ceramic technologies and novel multifunctional ceramic devices and structures.",
+    "whats_the_issue": "Of the €2.57 million headline EU ceiling, €0 is not assigned across the 8 listed beneficiary row(s).",
+    "why_might_that_happen": "Public EU summary records do not publish signed amendments, multi-year tranche splits, or privacy-redacted shares that could explain unassigned portions. Ceilings are not cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/606878/en",
+      "title": "CORDIS Official Project Fact Sheet — CERMAT2 (606878)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
