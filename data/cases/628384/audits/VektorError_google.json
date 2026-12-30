@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "628384",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 168794.4,
+    "sum_partner_allocations_eur": 168794.4,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) MC-IEF grant 628384 (Majorana — Identifying and manipulating the elusive Majorana fermions in topological insulators and superconductors, coordinated by FREIE UNIVERSITAET BERLIN, scheduled to ) reproduce an exact arithmetic match between the maximum EU grant ceiling (€168,794.40) and the sum of net EU allocations across all 1 listed partner row(s) (€168,794.40, gap €0.00). However, official CORDIS records confirm the grant was officially marked TERMINATED without publishing the underlying reason. Crucially, €168,794.40 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 628384 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European research fellowship studying identifying and manipulating the elusive Majorana fermions in topological insulators and superconductors.",
+    "whats_the_issue": "The sole beneficiary matches the €168,794 EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/628384/en",
+      "title": "CORDIS Official Project Fact Sheet — Majorana (628384)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
