@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "FTS2025-4500090176_00010",
+  "programme": "FTS",
+  "snapshot_date": "2026-12-30",
+  "submitted_at": "2026-12-30T13:00:49Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 114466.0,
+    "sum_partner_allocations_eur": 114465.72,
+    "allocation_gap_eur": 0.28,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU Financial Transparency System (FTS 2025) records for FTS2025-4500090176_00010 (HOME.F.2. - HOME-2025-HOEU-PR-FW-OP-0008-CECOFORMA-3 - CERIS DRS DAYS 19-21 MAY 2025, lead beneficiary CONCEPTION, ETUDES ET COOPERATION D E FORMATION) reproduce an arithmetic allocation gap of €0.28: the headline EU ceiling is €114,466.00, whereas all 1 listed beneficiary row(s) sum to €114,465.72. Public summary extracts do not provide the line-by-line reconciliation for this difference; headline ceilings represent maximum EU commitments, not confirmed final cash disbursed.",
+    "limitations": "The public EU Financial Transparency System (FTS 2025) summary record for FTS2025-4500090176_00010 does not disclose signed amendments, multi-year tranche breakdowns, or final audited cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "An EU direct budget grant or contract funding home.f.2. - home-2025-hoeu-pr-fw-op-0008-cecoforma-3 - ceris drs days 19-21 may 2025.",
+    "whats_the_issue": "Of the €114,466 headline EU ceiling, €0 is not assigned across the 1 listed beneficiary row(s).",
+    "why_might_that_happen": "Public EU summary records do not publish signed amendments, multi-year tranche splits, or privacy-redacted shares that could explain unassigned portions. Ceilings are not cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/index.html",
+      "title": "EU Financial Transparency System (FTS 2025) Portal — FTS2025-4500090176_00010",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
