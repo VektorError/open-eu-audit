@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "823886",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2226400.0,
+    "sum_partner_allocations_eur": 294400.0,
+    "allocation_gap_eur": 1932000.0,
+    "partner_row_count": 16,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-RISE grant 823886 (REFRACT — Repeat protein Function Refinement, Annotation and Classification of Topologies, coordinated by UNIVERSITA DEGLI STUDI DI PADOVA) reproduce an arithmetic allocation gap of €1,932,000.00: the maximum EU grant ceiling is €2,226,400.00, while net EU allocations across all 16 listed partner row(s) sum to €294,400.00. Public CORDIS records do not disclose how this €1,932,000.00 difference was reallocated, amended, or left unused. Crucially, €2,226,400.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 823886, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 16-partner European research training network studying repeat protein Function Refinement, Annotation and Classification of Topologies.",
+    "whats_the_issue": "Of the €2.23 million maximum EU grant ceiling, €1.93 million is not assigned across the 16 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/823886/en",
+      "title": "CORDIS Official Project Fact Sheet — REFRACT (823886)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

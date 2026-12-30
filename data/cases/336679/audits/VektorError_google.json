@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "336679",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1498800.0,
+    "sum_partner_allocations_eur": 2997600.0,
+    "allocation_gap_eur": -1498800.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) ERC-SG grant 336679 (FOPS-water — Fundamentals Of Photocatalytic Splitting of Water, coordinated by UNIVERSITAT WIEN) reproduce a negative allocation gap of €-1,498,800.00: the maximum EU grant ceiling is €1,498,800.00, while net EU allocations across all 2 listed partner row(s) sum to €2,997,600.00 (€1,498,800.00 above the headline ceiling). The partner table includes 1 ended participation row(s), which may reflect partners leaving or restructuring without a fully reconciled public table. Public CORDIS records do not explain this reporting mismatch; ceilings represent maximum EU grant limits rather than confirmed cash disbursements.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 336679, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A frontier European research project investigating fundamentals Of Photocatalytic Splitting of Water.",
+    "whats_the_issue": "The 2 listed partner budgets add up to €3.00 million, which is €1.50 million higher than the €1.50 million headline EU ceiling.",
+    "why_might_that_happen": "Partner allocations exceeding a headline ceiling usually stem from grant amendments, partner transfers, or export discrepancies not reconciled in the public summary table. Ceilings are not cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/336679/en",
+      "title": "CORDIS Official Project Fact Sheet — FOPS-water (336679)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

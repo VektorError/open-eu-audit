@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "FTS2025-EAS_570024",
+  "programme": "FTS",
+  "snapshot_date": "2026-12-30",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2844718.0,
+    "sum_partner_allocations_eur": 5117049.84,
+    "allocation_gap_eur": -2272331.84,
+    "partner_row_count": 15,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU Financial Transparency System (FTS 2025) records for commitment FTS2025-EAS_570024 (SCS5-SEIDOR-EAS/2023/OP/0471-ISDLS3-CS 2025-003 AMENDMENT N°4 WITH FINANCIAL IMPACT, lead beneficiary SEIDOR CONSULTING SL) reproduce an arithmetic discrepancy: the headline EU commitment ceiling is €2,844,718.00, while the sum of all 15 listed beneficiary row(s) totals €5,117,049.84 (allocation gap €-2,272,331.84, meaning listed beneficiary rows exceed the headline figure by €2,272,331.84). In FTS annual open-data exports, negative gaps commonly arise when multiple tranches, amendments, or sub-commitments share one reference ID while the headline reflects one entry; however, the public extract does not explicitly reconcile the difference. FTS amounts represent budget commitments, not audited final cash paid.",
+    "limitations": "The public FTS 2025 summary portal for FTS2025-EAS_570024 publishes commitment ceilings and beneficiary rows, but does not provide individual contract amendments, multi-year tranche reconciliations, or audited final cash payments."
+  },
+  "plain_english": {
+    "what_is_this": "A 15-entry EU direct budget grant or contract funding scs5-seidor-eas/2023/op/0471-isdls3-cs 2025-003 amendment n°4 with financial impact.",
+    "whats_the_issue": "The 15 listed beneficiary entries add up to €5.12 million, which is €2.27 million above the €2.84 million headline EU commitment.",
+    "why_might_that_happen": "In annual EU budget transparency exports, multiple contract tranches or amendments can share one ID and exceed the single headline figure. The public summary does not show the line-by-line reconciliation."
+  },
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/index.html",
+      "title": "EU Financial Transparency System (FTS 2025) Portal — FTS2025-EAS_570024",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

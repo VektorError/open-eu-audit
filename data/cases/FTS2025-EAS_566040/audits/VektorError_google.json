@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "FTS2025-EAS_566040",
+  "programme": "FTS",
+  "snapshot_date": "2026-12-30",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 3386200.0,
+    "sum_partner_allocations_eur": 1895272.37,
+    "allocation_gap_eur": 1490927.63,
+    "partner_row_count": 3,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU Financial Transparency System (FTS 2025) records for commitment FTS2025-EAS_566040 (SCS6 - ELECTRABEL - EEAS/SCS.6/2024/UCA 24/039 - FOURNITURE D'ÉNERGIE ÉLECTRIQUE VERTE HAUTE TENSION ET BASSE TENSION POUR LES BÂTIMENTS DES INSTITUTIONS EUROPÉENNES ET DES ENTITÉS PARTICIPANTES SITUÉES EN RÉGION DE BRUX, lead beneficiary ELECTRABEL) reproduce an unassigned arithmetic gap of €1,490,927.63: the headline EU commitment ceiling is €3,386,200.00, whereas the 3 listed beneficiary row(s) sum to €1,895,272.37. In FTS open-data extracts, a positive difference can reflect multi-year tranches, privacy-redacted natural-person shares, or unitemized commitment portions not broken down in the public summary. Importantly, FTS records reflect EU budget commitments, not final cash disbursed.",
+    "limitations": "The public FTS 2025 summary portal for FTS2025-EAS_566040 publishes commitment ceilings and beneficiary rows, but does not provide individual contract amendments, multi-year tranche reconciliations, or audited final cash payments."
+  },
+  "plain_english": {
+    "what_is_this": "A 3-entry EU direct budget grant or contract funding scs6 - electrabel - eeas/scs.6/2024/uca 24/039 - fourniture d'énergie électrique verte haute tension et basse tension pour les bâtiments des institutions européennes et des entités participantes.",
+    "whats_the_issue": "Of the €3.39 million headline EU commitment, €1.49 million is not assigned across the 3 listed beneficiary row(s).",
+    "why_might_that_happen": "In EU budget transparency exports, portions of a commitment may be redacted for privacy, split across years, or not fully itemized by beneficiary. Commitments are not final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/index.html",
+      "title": "EU Financial Transparency System (FTS 2025) Portal — FTS2025-EAS_566040",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
