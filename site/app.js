@@ -2036,8 +2036,8 @@
     const collapseManifestoBtn = el("btn-collapse-manifesto");
     const manifestoAiBtn = el("btn-manifesto-ai");
     const manifestoOrangeEl = el("manifesto-orange-count");
-    if (manifestoOrangeEl && overview && overview.summary && typeof overview.summary.orange === "number") {
-      manifestoOrangeEl.textContent = Number(overview.summary.orange).toLocaleString("en-US");
+    if (manifestoOrangeEl && overviewData && overviewData.summary && typeof overviewData.summary.orange === "number") {
+      manifestoOrangeEl.textContent = Number(overviewData.summary.orange).toLocaleString("en-US");
     }
     if (toggleManifestoBtn && manifestoBody) {
       const setManifestoOpen = (open) => {
