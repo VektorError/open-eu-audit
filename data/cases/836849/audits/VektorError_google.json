@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "836849",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 191149.44,
+    "sum_partner_allocations_eur": 191149.44,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-IF grant 836849 (D3AiSF — Screening Database to Discover Donor-Acceptor copolymers for intramolecular Singlet Fission, coordinated by ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE, scheduled 2020-02-01 to 2022-05-03) reproduce an exact arithmetic match between the maximum EU grant ceiling (€191,149.44) and the sum of net EU allocations across all 1 listed partner row(s) (€191,149.44, gap €0.00). However, official CORDIS records confirm the grant was terminated on 31 March 2022 without publishing the underlying reason. Crucially, €191,149.44 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 836849 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European research fellowship studying screening Database to Discover Donor-Acceptor copolymers for intramolecular Singlet Fission.",
+    "whats_the_issue": "The sole beneficiary matches the €191,149 EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/836849/en",
+      "title": "CORDIS Official Project Fact Sheet — D3AiSF (836849)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

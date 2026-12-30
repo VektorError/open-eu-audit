@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "794047",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 187866.0,
+    "sum_partner_allocations_eur": 187866.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-IF grant 794047 (UNBRACE — Investigating the Role of the Unfolded Protein Response as a Novel Targetable Pathway in BRAF Mutant Colorectal Cancer, coordinated by CELL STRESS DISCOVERIES LIMITED, scheduled 2019-02-01 to 2021-01-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€187,866.00) and the sum of net EU allocations across all 1 listed partner row(s) (€187,866.00, gap €0.00). However, official CORDIS records confirm the grant was terminated on 22 March 2020 without publishing the underlying reason. Crucially, €187,866.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 794047 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European research fellowship studying investigating the Role of the Unfolded Protein Response as a Novel Targetable Pathway in BRAF Mutant Colorectal Cancer.",
+    "whats_the_issue": "The sole beneficiary matches the €187,866 EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/794047/en",
+      "title": "CORDIS Official Project Fact Sheet — UNBRACE (794047)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
