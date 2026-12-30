@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "600177",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:38:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 6942016.2,
+    "sum_partner_allocations_eur": 6942016.0,
+    "allocation_gap_eur": 0.2,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) MC-COFUND grant 600177 (HERMES — Humboldt in Europe: Researcher Mobility on an Enhanced Scale, coordinated by ALEXANDER VON HUMBOLDT-STIFTUNG) reproduce an arithmetic allocation gap of €0.20: the maximum EU grant ceiling is €6,942,016.20, while net EU allocations across all 1 listed partner row(s) sum to €6,942,016.00. Public CORDIS records do not disclose how this difference was reallocated, amended, or reconciled. Crucially, €6,942,016.20 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 600177, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A European research fellowship studying humboldt in Europe: Researcher Mobility on an Enhanced Scale.",
+    "whats_the_issue": "The 1 listed partner budgets differ from the €6.94 million maximum EU grant ceiling by €0.",
+    "why_might_that_happen": "Public EU records do not publish signed grant amendments showing whether the difference was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/600177/en",
+      "title": "CORDIS Official Project Fact Sheet — HERMES (600177)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
