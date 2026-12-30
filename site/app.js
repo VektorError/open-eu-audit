@@ -2031,6 +2031,38 @@
         }
       });
     }
+    const toggleManifestoBtn = el("btn-toggle-manifesto");
+    const manifestoBody = el("manifesto-body");
+    const collapseManifestoBtn = el("btn-collapse-manifesto");
+    const manifestoAiBtn = el("btn-manifesto-ai");
+    const manifestoOrangeEl = el("manifesto-orange-count");
+    if (manifestoOrangeEl && overview && overview.summary && typeof overview.summary.orange === "number") {
+      manifestoOrangeEl.textContent = Number(overview.summary.orange).toLocaleString("en-US");
+    }
+    if (toggleManifestoBtn && manifestoBody) {
+      const setManifestoOpen = (open) => {
+        manifestoBody.classList.toggle("hidden", !open);
+        toggleManifestoBtn.setAttribute("aria-expanded", open ? "true" : "false");
+        toggleManifestoBtn.textContent = open
+          ? "Hide comparison ↑"
+          : "Why this instead of Transparence Europe? ↓";
+      };
+      toggleManifestoBtn.addEventListener("click", () => {
+        setManifestoOpen(manifestoBody.classList.contains("hidden"));
+      });
+      if (collapseManifestoBtn) {
+        collapseManifestoBtn.addEventListener("click", () => {
+          setManifestoOpen(false);
+          el("why-open").scrollIntoView({ behavior: "smooth", block: "nearest" });
+        });
+      }
+      if (manifestoAiBtn) {
+        manifestoAiBtn.addEventListener("click", () => {
+          el("ai-modal").classList.remove("hidden");
+        });
+      }
+    }
+
     document.querySelectorAll("[data-close-ai]").forEach((node) => {
       node.addEventListener("click", () => el("ai-modal").classList.add("hidden"));
     });

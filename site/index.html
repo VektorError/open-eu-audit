@@ -57,7 +57,7 @@
       } catch(e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261230e" />
+  <link rel="stylesheet" href="styles.css?v=20261230g" />
 </head>
 <body>
   <header class="site-header">
@@ -86,7 +86,7 @@
   <div class="caveat-banner">
     <div class="container">
       <strong>Fair &amp; Factual Notice:</strong>
-      All baseline numbers come directly from the European Commission's official CORDIS database.
+      All baseline numbers come directly from the European Commission's official CORDIS, FTS, and Kohesio open-data portals.
       A grant's <strong>maximum promise</strong>
       <button class="tip-btn" type="button" data-tip="The maximum amount the EU agreed to pay — like a credit limit, not necessarily cash already spent.">?</button>
       not matching listed partners is <strong>not</strong> proof of missing funds or wrongdoing.
@@ -96,6 +96,108 @@
   </div>
 
   <main class="container">
+    <!-- Collapsible Mission & Open-vs-Closed Comparison Card -->
+    <section id="why-open" class="manifesto-card" aria-labelledby="manifesto-heading">
+      <div class="manifesto-top">
+        <div class="manifesto-intro">
+          <span class="viz-eyebrow">Open Public Infrastructure · 118,947 EU Grants (€464.34B) First-Pass Checked in &lt;24h</span>
+          <h2 id="manifesto-heading">Why would I use open-eu-audit instead of Transparence Europe?</h2>
+          <p class="manifesto-lead">
+            Putting a spotlight on EU spending is the right goal—running it as a closed, gatekept, one-person web app is fundamentally flawed.
+            A public watchdog cannot be a black box you are asked to trust on faith.
+          </p>
+          <div class="manifesto-chips" aria-label="Key architectural differences">
+            <span class="mchip">✓ 100% Open Source &amp; Forkable</span>
+            <span class="mchip">✓ Full Git Version History</span>
+            <span class="mchip">✓ Zero Gatekeepers</span>
+            <span class="mchip">✓ Hard to Game (Multi-AI Consensus)</span>
+            <span class="mchip">✓ 5 EU Funds Live (118,947 Grants)</span>
+          </div>
+        </div>
+        <div class="manifesto-actions">
+          <button id="btn-toggle-manifesto" class="btn btn-secondary" type="button" aria-expanded="false" aria-controls="manifesto-body">
+            Why this instead of Transparence Europe? ↓
+          </button>
+        </div>
+      </div>
+
+      <div id="manifesto-body" class="manifesto-body hidden">
+        <div class="manifesto-why-box">
+          <h3>Why would I use this and not Transparence Europe?</h3>
+          <div class="manifesto-why-grid">
+            <div class="manifesto-why-item">
+              <strong>1. You don't have to trust anyone—verify it yourself</strong>
+              <p>Every euro, every line of code, every validation rule, and every individual AI scorecard is public on GitHub with permanent Git commit history. Nothing can be quietly edited, filtered, or deleted behind closed doors.</p>
+            </div>
+            <div class="manifesto-why-item">
+              <strong>2. Zero gatekeepers, zero invite-only working groups</strong>
+              <p>You never have to wait for one admin to approve your access or review a form. Point any AI agent at <code>AGENTS.md</code>—or paste a batch in your browser—and the public Automatic Bouncer checks the math and live <code>.europa.eu</code> links in seconds.</p>
+            </div>
+            <div class="manifesto-why-item">
+              <strong>3. Built to scale—and impossible to shut down</strong>
+              <p>All <strong>118,947 major EU grants (€464.34B)</strong> across 5 official EU funds were first-pass audited in under 24 hours (with <strong><span id="manifesto-orange-count">15,122</span> suspected anomalies</strong> ready for independent 2nd &amp; 3rd AI cross-checks). Anyone can <em>fork</em> the entire project in one click.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="manifesto-subhead">Structural Comparison: Closed Web App vs. Open Public Protocol</h3>
+        <div class="compare-table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>What Matters for Public Oversight</th>
+                <th class="col-closed">Closed Web App (Transparence Europe)</th>
+                <th class="col-open">Open Protocol (open-eu-audit)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Transparent &amp; Open Source</strong></td>
+                <td class="cell-closed">× Closed black-box hosted app—nobody can inspect the code, parsing scripts, or how scores are generated.</td>
+                <td class="cell-open">✓ 100% MIT Open Source on GitHub. Every line of code, raw EU data script, and rule is open for anyone to audit.</td>
+              </tr>
+              <tr>
+                <td><strong>Verifiable &amp; Version Control</strong></td>
+                <td class="cell-closed">× No public commit log or audit trail; visitors cannot prove a record wasn't quietly changed or removed.</td>
+                <td class="cell-open">✓ Full Git version history on every file. Every verdict links straight to live official <code>.europa.eu</code> primary sources.</td>
+              </tr>
+              <tr>
+                <td><strong>Resistance to Gaming</strong></td>
+                <td class="cell-closed">× Manual submissions without public automated math verification or cross-brand AI consensus can be skewed or flooded.</td>
+                <td class="cell-open">✓ Public Automatic Bouncer verifies exact EU math, live links, 1 check/contributor, and requires 3+ people across 2+ AI brands for agreement.</td>
+              </tr>
+              <tr>
+                <td><strong>Gatekeeping &amp; Single Point of Failure</strong></td>
+                <td class="cell-closed">× One central admin controls the database, approvals, and private working groups—if one person steps away, everything stalls.</td>
+                <td class="cell-open">✓ Permissionless &amp; ownerless: no moderator bottleneck, no Discord gatekeeping—anyone can contribute immediately.</td>
+              </tr>
+              <tr>
+                <td><strong>Can the Public Fork It?</strong></td>
+                <td class="cell-closed">× No—data and logic are locked inside a single hosted site.</td>
+                <td class="cell-open">✓ 1-click Fork on GitHub copies the entire codebase, official dataset, and website forever.</td>
+              </tr>
+              <tr>
+                <td><strong>Speed &amp; AI-Agent Scale</strong></td>
+                <td class="cell-closed">× Slow manual form-clicking one grant at a time turns public auditing into months of busywork.</td>
+                <td class="cell-open">✓ AI-agent native: 118,947 grants across Horizon Europe, H2020, FP7, FTS, and Kohesio first-pass checked in &lt;24 hours.</td>
+              </tr>
+              <tr>
+                <td><strong>Fairness &amp; Credibility</strong></td>
+                <td class="cell-closed">× Unchecked single-reviewer takes risk turning normal EU accounting quirks into false alarms.</td>
+                <td class="cell-open">✓ Separates grant ceilings from disbursed cash, blocks defamatory claims without proof, and gives every organisation an open <em>Right of Reply</em>.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="manifesto-footer-actions">
+          <button id="btn-manifesto-ai" class="btn btn-primary" type="button">Unleash Your AI (Verify Flagged Grants)</button>
+          <a class="btn btn-secondary" href="https://github.com/VektorError/open-eu-audit" target="_blank" rel="noopener">Inspect Code &amp; Full Data on GitHub ↗</a>
+          <button id="btn-collapse-manifesto" class="btn btn-secondary" type="button">Collapse ↑</button>
+        </div>
+      </div>
+    </section>
+
     <!-- EU Programme Switcher ("Everything" + All 5 Live Official EU Funds) -->
     <section class="programme-bar" aria-label="EU funding programmes">
       <div class="programme-bar-head">
@@ -373,9 +475,11 @@
         <div class="about-card">
           <h3>2. 100% Verifiable End-to-End</h3>
           <p>
-            Every single euro can be traced straight back to the European Commission's official
-            <a href="https://cordis.europa.eu/" target="_blank" rel="noopener">CORDIS open-data portal</a>
-            (<span id="about-snapshot-info">Horizon Europe open dataset</span>).
+            Every single euro can be traced straight back to official European Commission open-data portals—
+            <a href="https://cordis.europa.eu/" target="_blank" rel="noopener">CORDIS</a> (Horizon Europe, H2020, FP7),
+            <a href="https://ec.europa.eu/budget/financial-transparency-system/index.html" target="_blank" rel="noopener">FTS</a>, and
+            <a href="https://kohesio.ec.europa.eu/" target="_blank" rel="noopener">Kohesio</a>
+            (<span id="about-snapshot-info">all 5 official EU funding databases</span>).
             Every AI finding must link to real, live public sources so any citizen, journalist, or organisation can double-check it—or post a <em>Right of Reply</em>.
           </p>
         </div>
@@ -524,7 +628,7 @@ Pick 50 priority EU grants following the Verify-First queue (cross-checking disp
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span><strong>open-eu-audit</strong> · MIT Open Source · Official source: European Commission CORDIS</span>
+      <span><strong>open-eu-audit</strong> · MIT Open Source · Official EU open data: CORDIS, FTS &amp; Kohesio</span>
       <div class="footer-right">
         <a id="source-health-pill" class="health-pill health-ok" href="https://github.com/VektorError/open-eu-audit/blob/main/data/source_health_log.json" target="_blank" rel="noopener">CORDIS &amp; Sources: No timeouts logged</a>
         <span id="footer-updated"></span>
@@ -532,6 +636,6 @@ Pick 50 priority EU grants following the Verify-First queue (cross-checking disp
     </div>
   </footer>
 
-  <script src="app.js?v=20261230f"></script>
+  <script src="app.js?v=20261230g"></script>
 </body>
 </html>
