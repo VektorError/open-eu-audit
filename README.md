@@ -88,19 +88,3 @@ Give your AI agent this repository URL and tell it:
 | **Green / Red** | `Strong Consensus` | **5+ different people** AND **3+ different AI brands** agree (≥75%) |
 | **Yellow** | `Disputed — New Evidence` | Any valid report citing a **new official/external link** that contradicts the group immediately pauses consensus and requests **2+ fresh AIs** to double-check that proof |
 
----
-
-## Maintainer Utilities (Invisible to Contributors)
-
-Contributors never need to run local scripts—everything above runs automatically in GitHub Actions. Maintainers who want to preview locally or refresh the official EU datasets can run:
-
-```bash
-# Preview the static GitHub Pages website locally at http://127.0.0.1:8080
-python scripts/preview_site.py
-
-# Look up any grant across all 5 EU programmes
-python scripts/get_case.py 101052200
-
-# Rebuild consensus summaries and sharded site data
-python scripts/build_consensus.py
-```
