@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "FTS2025-4500112425_00010",
+  "programme": "FTS",
+  "snapshot_date": "2026-12-30",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 399968.0,
+    "sum_partner_allocations_eur": 399967.48,
+    "allocation_gap_eur": 0.52,
+    "partner_row_count": 15,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU Financial Transparency System (FTS 2025) records for FTS2025-4500112425_00010 (ENHANCING MLTC MANAGEMENT FOR HIV POPULATIONS THROUGH IMPLEMENTATION RESEARCH, EVIDENCE-BASED INTERVENTIONS, AND INTEGRATION OF NCD CARE IN LMIC CONTEXTS WITH A FOCUS ON VIABILITY AND EQUITY., lead beneficiary EDEX - EDUCATIONAL EXCELLENCE CORPO RATION LIMITED) reproduce an arithmetic allocation gap of €0.52: the headline EU ceiling is €399,968.00, whereas all 15 listed beneficiary row(s) sum to €399,967.48. Public summary extracts do not provide the line-by-line reconciliation for this difference; headline ceilings represent maximum EU commitments, not confirmed final cash disbursed.",
+    "limitations": "The public EU Financial Transparency System (FTS 2025) summary record for FTS2025-4500112425_00010 does not disclose signed amendments, multi-year tranche breakdowns, or final audited cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 15-entry EU direct budget grant or contract funding enhancing mltc management for hiv populations through implementation research, evidence-based interventions, and integration of ncd care in lmic contexts with a focus on viability and equity.",
+    "whats_the_issue": "Of the €399,968 headline EU ceiling, €1 is not assigned across the 15 listed beneficiary row(s).",
+    "why_might_that_happen": "Public EU summary records do not publish signed amendments, multi-year tranche splits, or privacy-redacted shares that could explain unassigned portions. Ceilings are not cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/index.html",
+      "title": "EU Financial Transparency System (FTS 2025) Portal — FTS2025-4500112425_00010",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
