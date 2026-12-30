@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "838014",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 3999840.0,
+    "sum_partner_allocations_eur": 3999840.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 14,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 RIA grant 838014 (C2FUEL — Carbon Captured Fuel and Energy Carriers for an Intensified Steel Off-Gases based Electricity Generation in a Smarter Industrial Ecosystem, coordinated by ENGIE, scheduled 2019-06-01 to 2023-11-30) reproduce an exact arithmetic match between the maximum EU grant ceiling (€3,999,840.00) and the sum of net EU allocations across all 14 listed partner row(s) (€3,999,840.00, gap €0.00). However, official CORDIS records confirm the grant was terminated on 17 October 2023 without publishing the underlying reason. Crucially, €3,999,840.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 838014 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A 14-partner European research project working on carbon Captured Fuel and Energy Carriers for an Intensified Steel Off-Gases based Electricity Generation in a Smarter Industrial Ecosystem.",
+    "whats_the_issue": "All 14 partner budgets match the €4.00 million EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/838014/en",
+      "title": "CORDIS Official Project Fact Sheet — C2FUEL (838014)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101022829",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 3534033.75,
+    "sum_partner_allocations_eur": 3534033.75,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 11,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 RIA grant 101022829 (EUCANwin — European – Canadian partnership for climate-positive heat and power generation through improved biomass feedstock supply and innovative conversion technologies, coordinated by RISE RESEARCH INSTITUTES OF SWEDEN AB, scheduled 2021-04-01 to 2025-03-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€3,534,033.75) and the sum of net EU allocations across all 11 listed partner row(s) (€3,534,033.75, gap €0.00). However, official CORDIS records confirm the grant was terminated on 13 December 2024 without publishing the underlying reason. Crucially, €3,534,033.75 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 101022829 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A 11-partner European research project working on European – Canadian partnership for climate-positive heat and power generation through improved biomass feedstock supply and innovative conversion technologies.",
+    "whats_the_issue": "All 11 partner budgets match the €3.53 million EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101022829/en",
+      "title": "CORDIS Official Project Fact Sheet — EUCANwin (101022829)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "304855",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2097373.0,
+    "sum_partner_allocations_eur": 2097373.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 6,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) CP-FP grant 304855 (PREVENTIT — ASSURED Point-of-Care Device for Syphilis and HIV in Pregnant Women and New Born, coordinated by HET KONINKLIJK INSTITUUT VOOR DE TROPEN, scheduled 2012-09-01 to 2016-07-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€2,097,373.00) and the sum of net EU allocations across all 6 listed partner row(s) (€2,097,373.00, gap €0.00). However, official CORDIS records confirm the grant was officially marked TERMINATED without publishing the underlying reason. Crucially, €2,097,373.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 304855 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A 6-partner European research project working on ASSURED Point-of-Care Device for Syphilis and HIV in Pregnant Women and New Born.",
+    "whats_the_issue": "All 6 partner budgets match the €2.10 million EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/304855/en",
+      "title": "CORDIS Official Project Fact Sheet — PREVENTIT (304855)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

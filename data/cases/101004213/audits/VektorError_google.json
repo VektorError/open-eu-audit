@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101004213",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 3287999.7,
+    "sum_partner_allocations_eur": 3287999.7,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 5,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 PCP grant 101004213 (BroadGNSS — Pre-Commercial Procurement (PCP) of Deployed Applications, Synchronisation and Monitoring of Critical Mobile Broadband Communication Infrastructure and Information Assets for PPDR, coordinated by PUBLIC SAFETY COMMUNICATION EUROPE FORUM AISBL, scheduled 2020-12-01 to 2024-03-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€3,287,999.70) and the sum of net EU allocations across all 5 listed partner row(s) (€3,287,999.70, gap €0.00). However, official CORDIS records confirm the grant was terminated on 11 October 2023 without publishing the underlying reason. Crucially, €3,287,999.70 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 101004213 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A 5-partner European research project working on pre-Commercial Procurement of Deployed Applications, Synchronisation and Monitoring of Critical Mobile Broadband Communication Infrastructure and Information Assets for PPDR.",
+    "whats_the_issue": "All 5 partner budgets match the €3.29 million EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101004213/en",
+      "title": "CORDIS Official Project Fact Sheet — BroadGNSS (101004213)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

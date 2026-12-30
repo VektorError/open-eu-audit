@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "669065",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 13125940.15,
+    "sum_partner_allocations_eur": 13125940.15,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 5,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 669065 (ValChem — ValChem - Value added Chemical building blocks and lignin from wood, coordinated by UPM-KYMMENE OYJ, scheduled 2015-07-01 to 2019-06-30) reproduce an exact arithmetic match between the maximum EU grant ceiling (€13,125,940.15) and the sum of net EU allocations across all 5 listed partner row(s) (€13,125,940.15, gap €0.00). However, official CORDIS records confirm the grant was terminated on 30 June 2018 without publishing the underlying reason. Crucially, €13,125,940.15 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 669065 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A 5-partner European research project working on value added Chemical building blocks and lignin from wood.",
+    "whats_the_issue": "All 5 partner budgets match the €13.13 million EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/669065/en",
+      "title": "CORDIS Official Project Fact Sheet — ValChem (669065)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

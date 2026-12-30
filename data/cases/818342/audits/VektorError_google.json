@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "818342",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 8978433.75,
+    "sum_partner_allocations_eur": 8978433.75,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 19,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 818342 (PVadapt — Prefabrication, Recyclability and Modularity for cost reductions in Smart BIPV systems, coordinated by MERIT CONSULTING HOUSE, scheduled 2018-10-01 to 2022-03-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€8,978,433.75) and the sum of net EU allocations across all 19 listed partner row(s) (€8,978,433.75, gap €0.00). However, official CORDIS records confirm the grant was terminated on 13 December 2021 without publishing the underlying reason. Crucially, €8,978,433.75 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 818342 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A 19-partner European research project working on prefabrication, Recyclability and Modularity for cost reductions in Smart BIPV systems.",
+    "whats_the_issue": "All 19 partner budgets match the €8.98 million EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/818342/en",
+      "title": "CORDIS Official Project Fact Sheet — PVadapt (818342)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
