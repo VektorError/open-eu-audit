@@ -100,6 +100,9 @@ class TestAdversarialQA(unittest.TestCase):
     def tearDown(self) -> None:
         for p in self.created_files:
             p.unlink(missing_ok=True)
+
+    @classmethod
+    def tearDownClass(cls) -> None:
         rebuild_all()
 
     def write_temp_audit(self, grant_id: str, filename: str, payload: Any) -> Path:

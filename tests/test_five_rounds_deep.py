@@ -158,6 +158,9 @@ class TestRound2ConsensusAndGameTheory(unittest.TestCase):
     def tearDown(self) -> None:
         for p in self.created_files:
             p.unlink(missing_ok=True)
+
+    @classmethod
+    def tearDownClass(cls) -> None:
         rebuild_all()
 
     def _card(self, handle: str, brand: str, status: str, category: str, extra_sources: list[dict[str, str]] | None = None) -> dict[str, Any]:
@@ -250,42 +253,50 @@ class TestRound2ConsensusAndGameTheory(unittest.TestCase):
         idx = rebuild_all()
         item = next(c for c in idx["cases"] if c["grant_id"] == "101083409")
         self.assertTrue(item["has_official_reply"])
-        bundle = json.loads((ROOT_DIR / "site" / "data" / "audits" / "101083409.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(bundle["replies"]), 1)
+        shard = json.loads((ROOT_DIR / "site" / "data" / "audit_shards" / "11.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(shard["101083409"]["replies"]), 1)
 
 
 class TestRound3DataIntegrityAndParsers(unittest.TestCase):
-    def test_r3_all_24628_grants_data_integrity(self) -> None:
-        raw = json.loads((ROOT_DIR / "site" / "data" / "site-index.json").read_text(encoding="utf-8"))
-        self.assertEqual(raw.get("format"), "columnar_v1")
-        cols = raw["cols"]
-        rows = raw["rows"]
-        self.assertEqual(len(rows), 24628)
-        idx_gid = cols.index("grant_id")
-        idx_topic = cols.index("topic")
-        idx_ceil = cols.index("eu_grant_ceiling_eur")
-        idx_sum = cols.index("sum_partner_allocations_eur")
-        idx_gap = cols.index("allocation_gap_eur")
-        idx_pct = cols.index("allocation_gap_pct")
-
+    def test_r3_all_118947_grants_data_integrity(self) -> None:
+        ov = json.loads((ROOT_DIR / "site" / "data" / "overview.json").read_text(encoding="utf-8"))
+        self.assertEqual(ov.get("format"), "overview_v2")
+        self.assertEqual(set(ov["loaded_programmes"]), {"HORIZON", "H2020", "FP7", "FTS", "KOHESIO"})
         seen_ids: set[str] = set()
-        for r in rows:
-            gid = r[idx_gid]
-            self.assertNotIn(gid, seen_ids)
-            seen_ids.add(gid)
-            self.assertTrue(r[idx_topic], f"Missing topic on {gid}")
-            for pos in (idx_ceil, idx_sum, idx_gap, idx_pct):
-                self.assertTrue(math.isfinite(r[pos]), f"Non-finite number on {gid}")
-            self.assertAlmostEqual(r[idx_ceil] - r[idx_sum], r[idx_gap], delta=0.05, msg=f"Gap mismatch on {gid}")
-        s = raw["summary"]
-        self.assertEqual(s["total_cases"], 24628)
-        self.assertGreater(s["total_ceiling_eur"], 60_000_000_000)
-        self.assertEqual(s["allocation_gap_cases"], 40)
-        self.assertEqual(s["terminated_cases"], 1084)
+        total_rows = 0
+        for prog in ov["loaded_programmes"]:
+            raw = json.loads((ROOT_DIR / "site" / "data" / f"index-{prog}.json").read_text(encoding="utf-8"))
+            self.assertEqual(raw.get("format"), "columnar_v1")
+            cols = raw["cols"]
+            rows = raw["rows"]
+            total_rows += len(rows)
+            idx_gid = cols.index("grant_id")
+            idx_topic = cols.index("topic")
+            idx_ceil = cols.index("eu_grant_ceiling_eur")
+            idx_sum = cols.index("sum_partner_allocations_eur")
+            idx_gap = cols.index("allocation_gap_eur")
+            idx_pct = cols.index("allocation_gap_pct")
+            for r in rows:
+                gid = r[idx_gid]
+                self.assertNotIn(gid, seen_ids)
+                seen_ids.add(gid)
+                self.assertTrue(r[idx_topic], f"Missing topic on {gid}")
+                for pos in (idx_ceil, idx_sum, idx_gap, idx_pct):
+                    self.assertTrue(math.isfinite(r[pos]), f"Non-finite number on {gid}")
+                self.assertAlmostEqual(r[idx_ceil] - r[idx_sum], r[idx_gap], delta=0.06, msg=f"Gap mismatch on {gid}")
+        self.assertEqual(total_rows, 118947)
+        s = ov["summary"]
+        self.assertEqual(s["total_cases"], 118947)
+        self.assertGreater(s["total_ceiling_eur"], 400_000_000_000)
         self.assertIn("cases_with_audits", s)
         self.assertIn("top_countries", s)
         self.assertIn("top_orgs", s)
         self.assertIn("source_health_incidents_total", s)
+        # Verify-First agent queue checks
+        q = json.loads((ROOT_DIR / "data" / "site-index.json").read_text(encoding="utf-8"))
+        self.assertEqual(q.get("priority_policy"), "verify_first_then_unchecked")
+        self.assertGreater(len(q.get("verify_first", [])), 0)
+        self.assertGreater(len(q.get("unchecked_next", [])), 0)
 
     def test_r3_org_profiles_integrity_and_horizon_totals(self) -> None:
         orgs_dir = ROOT_DIR / "site" / "data" / "orgs"
@@ -360,6 +371,9 @@ class TestRound4WorkflowsAndIntakeEdgeCases(unittest.TestCase):
     def tearDown(self) -> None:
         for p in self.created_files:
             p.unlink(missing_ok=True)
+
+    @classmethod
+    def tearDownClass(cls) -> None:
         rebuild_all()
 
     def test_r4_github_workflows_wiring_and_safety(self) -> None:

@@ -266,7 +266,8 @@
       Boolean(el("search-input").value.trim()) ||
       Boolean(el("topic-select").value) ||
       Boolean(el("country-select").value) ||
-      Boolean(selectedOrg)
+      Boolean(selectedOrg) ||
+      (el("sort-select").value && el("sort-select").value !== "status")
     );
   }
 
@@ -701,12 +702,22 @@
         why_might_that_happen: "20-320 chars everyday English giving the factual likely reason or what public document is missing.",
       },
       sources: [
-        { url: c.cordis_url, title: `CORDIS Official Fact Sheet — ${c.acronym}`, source_type: "official_eu", accessed_date: today },
+        {
+          url: c.cordis_url,
+          title: c.programme === "FTS"
+            ? `EU Financial Transparency System (FTS) — ${c.acronym}`
+            : c.programme === "KOHESIO"
+            ? `EU Kohesio Project Page — ${c.acronym}`
+            : `CORDIS Official Fact Sheet — ${c.acronym}`,
+          source_type: "official_eu",
+          accessed_date: today,
+        },
       ],
     };
 
-    return `Audit EU Horizon Europe grant ${c.grant_id} (${c.acronym}) for open-eu-audit.\n` +
-      `Official CORDIS URL: ${c.cordis_url}\n` +
+    const pLbl = programmeLabel(c.programme);
+    return `Audit EU ${pLbl} grant ${c.grant_id} (${c.acronym}) for open-eu-audit.\n` +
+      `Official EU Source URL: ${c.cordis_url}\n` +
       `Ceiling: EUR ${fin.eu_grant_ceiling_eur} | Sum of ${fin.partner_row_count} partners: EUR ${fin.sum_partner_allocations_eur} | Difference: EUR ${fin.allocation_gap_eur} (${fin.allocation_gap_pct}%)\n` +
       `Partners:\n${partners}\n\n` +
       `RULES: Return ONLY valid JSON matching the template below. Be 100% factual (never accuse anyone of fraud/scam/theft). Write plain_english in simple everyday language with zero acronyms. Cite real https:// URLs.\n\n` +
@@ -1154,7 +1165,7 @@
       const org = store.organisations?.[orgId];
       if (!org) {
         el("org-modal-title").textContent = `Organisation #${orgId}`;
-        el("org-modal-body").innerHTML = `<p class="muted">Full profile not found in the pilot organisation index.</p>`;
+        el("org-modal-body").innerHTML = `<p class="muted">This organisation appears in earlier EU programmes (such as Horizon 2020 or FP7) and does not have a Horizon Europe (2021–2027) organisation profile yet. You can still inspect its grants directly from the dashboard or on CORDIS.</p>`;
         return;
       }
 
@@ -1734,7 +1745,7 @@
     const validateBtn = el("btn-validate-paste");
     const submitGhBtn = el("btn-submit-github");
     if (validateBtn && submitGhBtn) {
-      validateBtn.addEventListener("click", () => {
+      validateBtn.addEventListener("click", async () => {
         const out = el("paste-validation-output");
         submitGhBtn.classList.add("hidden");
         lastValidatedJson = "";
@@ -1755,7 +1766,27 @@
           return;
         }
 
+        out.innerHTML = `<p class="muted">Checking ${cards.length} scorecard(s) against official EU catalog...</p>`;
         const byId = new Map(siteIndex.cases.map((c) => [c.grant_id, c]));
+        // Look up any grant not currently in memory directly from the 64-way official shards (covers all 118,947 grants!)
+        for (const sc of cards) {
+          const gid = String(sc?.grant_id || "").trim();
+          if (gid && !byId.has(gid)) {
+            const fullCase = await loadCaseFromShard(gid, sc?.programme || "");
+            if (fullCase) {
+              const fin = fullCase.financials || {};
+              byId.set(gid, {
+                grant_id: fullCase.grant_id,
+                programme: fullCase.programme,
+                status: fullCase.status,
+                eu_grant_ceiling_eur: fin.eu_grant_ceiling_eur,
+                sum_partner_allocations_eur: fin.sum_partner_allocations_eur,
+                allocation_gap_eur: fin.allocation_gap_eur,
+                partner_row_count: fin.partner_row_count,
+              });
+            }
+          }
+        }
         const VALID_BRANDS = new Set(["openai", "anthropic", "google", "xai", "mistral", "meta_llama", "deepseek", "qwen", "other"]);
         const VALID_PROGRAMMES = new Set(["HORIZON", "H2020", "FP7", "FP6", "FP5", "FTS", "KOHESIO", "ECA_TRANSPORT"]);
         const VALID_VERDICTS = new Set(["reproduced", "disputed", "not_applicable"]);
@@ -1788,7 +1819,7 @@
           if (!ISO_TS_RE.test(String(sc.submitted_at || ""))) errors.push(`${label}: submitted_at must be an ISO-8601 timestamp (e.g. 2026-12-29T16:15:00Z).`);
           const official = byId.get(String(sc?.grant_id || "").trim());
           if (!official) {
-            errors.push(`${label}: Grant ID not found in pilot dataset.`);
+            errors.push(`${label}: Grant ID not found in official EU catalog.`);
             return;
           }
           if (seenGrantsInBatch.has(official.grant_id)) {

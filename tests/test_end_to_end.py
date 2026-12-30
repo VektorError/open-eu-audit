@@ -292,9 +292,10 @@ class TestOpenEuAudit(unittest.TestCase):
         # Clean up test file before rebuilding spotless site index
         accepted[0].unlink(missing_ok=True)
         idx = rebuild_all()
-        self.assertEqual(idx["summary"]["total_cases"], 24628)
-        self.assertTrue((ROOT_DIR / "site" / "data" / "site-index.json").exists())
-        self.assertTrue((ROOT_DIR / "site" / "data" / "audits" / "101083409.json").exists())
+        self.assertEqual(idx["summary"]["total_cases"], 118947)
+        self.assertEqual(set(idx["loaded_programmes"]), {"HORIZON", "H2020", "FP7", "FTS", "KOHESIO"})
+        self.assertTrue((ROOT_DIR / "site" / "data" / "overview.json").exists())
+        self.assertTrue((ROOT_DIR / "site" / "data" / "audit_shards" / "11.json").exists())
 
     def test_09_security_path_traversal_and_idempotent_rebuild(self) -> None:
         # Path traversal attempt in grant_id via GitHub Issue MUST be rejected cleanly
@@ -305,10 +306,9 @@ class TestOpenEuAudit(unittest.TestCase):
         self.assertEqual(len(rejected), 1)
 
         # Running rebuild_all() twice with no data changes should NOT modify timestamps/files
+        before = (ROOT_DIR / "site" / "data" / "overview.json").read_text(encoding="utf-8")
         rebuild_all()
-        before = (ROOT_DIR / "site" / "data" / "site-index.json").read_text(encoding="utf-8")
-        rebuild_all()
-        after = (ROOT_DIR / "site" / "data" / "site-index.json").read_text(encoding="utf-8")
+        after = (ROOT_DIR / "site" / "data" / "overview.json").read_text(encoding="utf-8")
         self.assertEqual(before, after, "rebuild_all() should be idempotent and avoid noisy timestamp-only diffs")
 
 
