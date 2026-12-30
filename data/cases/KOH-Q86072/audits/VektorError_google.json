@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "KOH-Q86072",
+  "programme": "KOHESIO",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T10:15:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 21792361.05,
+    "sum_partner_allocations_eur": 21792361.05,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU Cohesion Policy (Kohesio) records for regional project KOH-Q86072 (Integrated Project for the modernisation and development of tram infrastructure in the Śląsko-Zagłębiska Agglomeration with the purchase of tram rolling stock – stage II, beneficiary Ministerstwo obsługujące ministra właściwego ds. rozwoju regionalnego, fund CF) reproduce an exact arithmetic match: the headline EU support ceiling of €21,792,361.05 equals the exact sum of listed beneficiary allocations across all 1 row(s) (€21,792,361.05, allocation gap €0.00), with no termination or anomaly flags. Live verification confirms the official Kohesio project page is valid. As a clean-control check, this confirms the published regional funding table reconciles to the cent; headline amounts represent planned EU support ceilings rather than audited final cash disbursements.",
+    "limitations": "Kohesio publishes planned EU regional support amounts and total project costs for KOH-Q86072, but does not disclose interim payment tranches, national co-financing settlement statements, or regional audit reports."
+  },
+  "plain_english": {
+    "what_is_this": "An EU Cohesion Fund regional infrastructure project supporting integrated Project for the modernisation and development of tram infrastructure in the Śląsko-Zagłębiska Agglomeration with the purchase of tram rolling stock – stage II.",
+    "whats_the_issue": "No discrepancy: the listed regional beneficiary allocation matches the €21.79 million EU support ceiling to the cent with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public EU regional funding record adds up exactly to the headline ceiling. Planned EU ceilings are maximum support limits, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://kohesio.ec.europa.eu/en/projects/Q86072",
+      "title": "Kohesio Official EU Cohesion Project Record — KOH-Q86072",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
