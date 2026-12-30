@@ -907,30 +907,53 @@ def rebuild_all() -> dict[str, Any]:
     if legacy_site_idx.exists():
         legacy_site_idx.unlink()
 
-    # Priority queue for autonomous AI agents (data/site-index.json):
-    # Prioritize disputed -> unchecked math-gap -> unchecked terminated -> unchecked biggest -> in-progress
-    agent_ranked = sorted(
-        index_items,
+    # Verify-First Priority Queue for autonomous AI agents (data/site-index.json):
+    #   1) verify_first   : Yellow (Disputed) -> Blue (In Progress, 2 checks before 1 check, flagged first)
+    #                       -> Early Agreement (3-4 checks, close to Strong Consensus)
+    #   2) unchecked_next : Unchecked math-gap -> Unchecked terminated -> Unchecked biggest budgets
+    verify_candidates = [
+        it for it in index_items
+        if it["traffic_light"] in ("yellow", "blue")
+        or (it["consensus_level"] == "early_agreement" and it["total_audits"] < 5)
+    ]
+    verify_candidates.sort(
         key=lambda it: (
-            0 if it["traffic_light"] == "yellow" else (
-                1 if it["total_audits"] == 0 and "allocation_gap" in it["auto_flags"] else (
-                    2 if it["total_audits"] == 0 and it["status"] == "TERMINATED" else (
-                        3 if it["total_audits"] == 0 else (
-                            4 if it["total_audits"] < 5 else 5
-                        )
+            0 if it["consensus_level"] == "disputed_new_evidence" else (
+                1 if it["traffic_light"] == "yellow" else (
+                    2 if it["traffic_light"] == "blue" and it["total_audits"] >= 2 else (
+                        3 if it["traffic_light"] == "blue" else 4
                     )
                 )
             ),
+            0 if "allocation_gap" in it["auto_flags"] else (1 if it["status"] == "TERMINATED" else 2),
+            -it["total_audits"],
             -abs(it["allocation_gap_eur"]),
             -it["eu_grant_ceiling_eur"],
-        ),
+        )
     )
+    verify_first = verify_candidates[:300]
+
+    unchecked_candidates = [it for it in index_items if it["total_audits"] == 0]
+    unchecked_candidates.sort(
+        key=lambda it: (
+            0 if "allocation_gap" in it["auto_flags"] else (
+                1 if it["status"] == "TERMINATED" else 2
+            ),
+            -abs(it["allocation_gap_eur"]),
+            -it["eu_grant_ceiling_eur"],
+        )
+    )
+    unchecked_next = unchecked_candidates[:300]
+
+    combined_queue = verify_first + unchecked_next
     agent_queue_index = {
         "generated_utc": now_iso,
+        "priority_policy": "verify_first_then_unchecked",
         "note": (
-            f"Priority queue of top {min(500, len(agent_ranked))} grants across ALL {len(index_items):,} official EU grants "
-            f"({', '.join(loaded_programmes)}). Full per-programme indexes live in site/data/index-<PROG>.json; "
-            "look up any grant via `python scripts/get_case.py <grant-id>`."
+            f"Verify-First priority queue across ALL {len(index_items):,} official EU grants ({', '.join(loaded_programmes)}). "
+            "Always pick from `verify_first` first (skipping any grant your github_handle already audited) so in-progress & disputed grants reach multi-AI consensus fastest; "
+            "then pick from `unchecked_next`. `cases` combines both lists in priority order. "
+            "Full per-programme indexes live in site/data/index-<PROG>.json; look up any grant via `python scripts/get_case.py <grant-id>`."
         ),
         "snapshot": snapshot_meta,
         "loaded_programmes": loaded_programmes,
@@ -945,7 +968,9 @@ def rebuild_all() -> dict[str, Any]:
             }
             for p, ps in programmes_summary.items()
         },
-        "cases": agent_ranked[:500],
+        "verify_first": verify_first,
+        "unchecked_next": unchecked_next,
+        "cases": combined_queue,
     }
     write_json_if_changed(ROOT_DIR / "data" / "site-index.json", agent_queue_index, compact=False)
 

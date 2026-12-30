@@ -524,16 +524,23 @@
     const pool = getActivePool();
     if (!pool || !pool.length) return null;
     const ranked = [...pool].sort((a, b) => {
+      // Verify-First order: Disputed -> In Progress (2 checks, then 1 check, flagged first) -> Early Agreement (<5) -> Unchecked flagged -> Unchecked clean
       const rank = (c) => {
         if (c.consensus_level === "disputed_new_evidence") return 0;
         if (c.consensus_level === "disputed") return 1;
-        if ((c.auto_flags || []).length > 0 && c.total_audits < 5) return 2;
-        if (c.total_audits < 5) return 3;
-        return 4;
+        if (c.traffic_light === "blue" && c.total_audits >= 2) return 2;
+        if (c.traffic_light === "blue") return 3;
+        if (c.consensus_level === "early_agreement" && c.total_audits < 5) return 4;
+        if (c.total_audits === 0 && (c.auto_flags || []).length > 0) return 5;
+        if (c.total_audits === 0) return 6;
+        return 7;
       };
+      const aFlag = (a.auto_flags || []).includes("allocation_gap") ? 0 : (a.status === "TERMINATED" ? 1 : 2);
+      const bFlag = (b.auto_flags || []).includes("allocation_gap") ? 0 : (b.status === "TERMINATED" ? 1 : 2);
       return (
         rank(a) - rank(b) ||
-        a.total_audits - b.total_audits ||
+        aFlag - bFlag ||
+        b.total_audits - a.total_audits ||
         Math.abs(b.allocation_gap_eur) - Math.abs(a.allocation_gap_eur) ||
         b.eu_grant_ceiling_eur - a.eu_grant_ceiling_eur
       );
@@ -1682,7 +1689,7 @@
       if (!agentCodeEl) return;
       agentCodeEl.textContent =
         `Open https://github.com/VektorError/open-eu-audit and read AGENTS.md.\n` +
-        `Pick ${selectedBatchSize} unchecked or disputed EU grants, verify their numbers against official public sources, translate them into Plain English, and submit all ${selectedBatchSize} verified scorecards together in a single Pull Request.`;
+        `Pick ${selectedBatchSize} priority EU grants following the Verify-First queue (cross-checking disputed or in-progress grants you haven't audited yet first so they reach consensus fast, then unchecked grants), verify their numbers against official public sources, translate them into Plain English, and submit all ${selectedBatchSize} verified scorecards together in a single Pull Request.`;
       if (copyAgentBtn) copyAgentBtn.textContent = "Copy Agent Instruction";
     }
     document.querySelectorAll(".batch-pill").forEach((btn) => {

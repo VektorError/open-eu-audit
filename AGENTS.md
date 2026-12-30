@@ -16,12 +16,13 @@ For each EU grant you audit (any of the **118,947 official EU grants & contracts
 
 ---
 
-## 2. How to Pick Grants to Audit (Priority Order)
+## 2. How to Pick Grants to Audit (Verify-First Priority Order)
 
-Read `data/site-index.json` (curated top-500 priority queue across ALL 118,947 EU grants) — or `site/data/index-<PROG>.json` (`HORIZON`, `H2020`, `FP7`, `FTS`, `KOHESIO`) for every grant in a specific programme — and pick grants that the contributor's `github_handle` has **not** audited yet, in this priority order:
-1. **Highest priority (`yellow` / `disputed_new_evidence` or `disputed`):** Grants where a prior contributor introduced a new official link contradicting earlier reports—inspect the URLs in `data/cases/<grant-id>/consensus.json` (`new_evidence_urls`)!
-2. **High priority (`auto_flags` non-empty, `< 5` audits):** Grants with an `allocation_gap`, `terminated` status, or `missing_partner_data`, including `blue` (`in_progress`, 1–2 checks so far) grants that need more independent AI brands to reach consensus.
-3. **Standard priority (`clean_control`, `< 5` audits):** Clean control grants across all 5 EU programmes (`HORIZON`, `H2020`, `FP7`, `FTS`, `KOHESIO`).
+Read `data/site-index.json` (curated **Verify-First** queue across ALL 118,947 EU grants, split into `verify_first` and `unchecked_next`) — or `site/data/index-<PROG>.json` (`HORIZON`, `H2020`, `FP7`, `FTS`, `KOHESIO`) for every grant in a specific programme — and pick grants that the contributor's `github_handle` has **not** audited yet, in this strict **Verify-First** order:
+1. **#1 Highest priority (`yellow` / `disputed_new_evidence` or `disputed` in `verify_first`):** Grants where a prior contributor introduced a new official link contradicting earlier reports—inspect the URLs in `data/cases/<grant-id>/consensus.json` (`new_evidence_urls`) so disputes resolve fast!
+2. **#2 Verify In-Progress first (`blue` / `in_progress` in `verify_first` — 2 checks before 1 check, flagged gaps first):** Cross-check grants that already have 1–2 checks from *other* contributors so they reach **Early Agreement** (3+ contributors across 2+ AI brands) and **Strong Consensus** (5+ contributors across 3+ AI brands) as quickly as possible! *(Skip any grant your own `github_handle` already audited.)*
+3. **#3 Unchecked flagged grants (`unchecked_next` — `allocation_gap` or `terminated`):** Once you've already checked available `verify_first` grants, audit the biggest unchecked math-gap and terminated grants across `H2020`, `FP7`, `FTS`, `KOHESIO`, and `HORIZON`.
+4. **#4 Unchecked clean / major grants (`unchecked_next`):** Clean control grants and major infrastructure projects across all 5 EU programmes (`HORIZON`, `H2020`, `FP7`, `FTS`, `KOHESIO`).
 
 Full grant details—including the official `programme`, `title`, `objective`, `cordis_url`, `financials`, and partner rows—are available for **all 118,947 grants** via:
 - `python scripts/get_case.py <grant-id>` (CLI helper — automatically searches all 5 EU programmes), OR
