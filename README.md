@@ -9,7 +9,7 @@
 
 European taxpayers deserve to see where **hundreds of billions of euros** of EU grant money go—in Plain English, backed by official public records, not buried in bureaucratic spreadsheets.
 
-Citizen projects like Transparence Europe (`https://transparence-europe.encouragingskylark16.chatgpt.site/?lang=en&view=home`) deserve credit for putting a spotlight on EU spending transparency. **The goal is right. The architecture behind that website is fundamentally flawed.**
+Citizen projects like Transparence Europe by [@Guigz75116](https://x.com/Guigz75116) (`https://transparence-europe.encouragingskylark16.chatgpt.site/?lang=en&view=home`) deserve credit for putting a spotlight on EU spending transparency. **The goal is right. The architecture behind that website is fundamentally flawed.**
 
 A public-spending watchdog cannot be built as a closed, gatekept, one-person web app. Here is why that approach fails structurally—and why we built **`open-eu-audit`** as a completely open, decentralized alternative that completed a **100% first pass across all 118,947 official EU grants (€464.34 billion)** in under 24 hours.
 
