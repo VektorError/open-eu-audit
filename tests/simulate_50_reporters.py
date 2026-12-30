@@ -8,6 +8,7 @@ inspect individual grant dossiers, and pull full 24,628-grant organisation profi
 from __future__ import annotations
 
 import concurrent.futures
+import gzip
 import json
 import random
 import statistics
@@ -41,6 +42,12 @@ def fetch_url(path: str, timeout: int = 30) -> tuple[int, bytes, float]:
     return code, body, (time.perf_counter() - t0) * 1000.0
 
 
+def decode_json_bytes(raw: bytes) -> Any:
+    if len(raw) >= 2 and raw[0] == 0x1F and raw[1] == 0x8B:
+        raw = gzip.decompress(raw)
+    return json.loads(raw.decode("utf-8"))
+
+
 def shard_hex_64(key: str) -> str:
     s = str(key or "").strip()
     idx = int(s) % 64 if s.isdigit() else sum(ord(ch) for ch in s) % 64
@@ -59,7 +66,7 @@ def simulate_one_reporter(reporter_id: int) -> dict[str, Any]:
         # 1. Load landing page + assets + tiny overview.json + a rotating EU programme pack!
         progs = ["HORIZON", "H2020", "FP7", "FTS", "KOHESIO"]
         chosen_prog = progs[reporter_id % len(progs)]
-        for asset in ("/", "/styles.css?v=20261230b", "/app.js?v=20261230d", "/data/overview.json", f"/data/index-{chosen_prog}.json"):
+        for asset in ("/", "/styles.css?v=20261230h", "/app.js?v=20261230i", "/data/overview.json", f"/data/index-{chosen_prog}.json.gz"):
             code, body, ms = fetch_url(asset)
             requests_made += 1
             latencies.append(ms)
@@ -67,11 +74,11 @@ def simulate_one_reporter(reporter_id: int) -> dict[str, Any]:
             if code != 200 or not body:
                 errors.append(f"{asset}: HTTP {code} (len={len(body)})")
             if asset == "/data/overview.json":
-                ov_data = json.loads(body.decode("utf-8"))
+                ov_data = decode_json_bytes(body)
                 if ov_data.get("summary", {}).get("total_cases") != 118947:
                     errors.append(f"Expected 118,947 total grants in overview.json, got {ov_data.get('summary', {}).get('total_cases')}")
             if asset.startswith("/data/index-"):
-                index_data = json.loads(body.decode("utf-8"))
+                index_data = decode_json_bytes(body)
 
         cols = index_data.get("cols", [])
         rows = index_data.get("rows", [])
@@ -99,7 +106,7 @@ def simulate_one_reporter(reporter_id: int) -> dict[str, Any]:
         org_ids_to_check: list[str] = []
         for g in sample_grants:
             skey = shard_hex_64(g["grant_id"])
-            shard_url = f"/data/case_shards/{skey}.json" if chosen_prog == "HORIZON" else f"/data/case_shards/{chosen_prog}/{skey}.json"
+            shard_url = f"/data/case_shards/{skey}.json.gz" if chosen_prog == "HORIZON" else f"/data/case_shards/{chosen_prog}/{skey}.json.gz"
             code, body, ms = fetch_url(shard_url)
             requests_made += 1
             latencies.append(ms)
@@ -107,7 +114,7 @@ def simulate_one_reporter(reporter_id: int) -> dict[str, Any]:
             if code != 200:
                 errors.append(f"{shard_url}: HTTP {code}")
                 continue
-            shard_bucket = json.loads(body.decode("utf-8"))
+            shard_bucket = decode_json_bytes(body)
             cdata = shard_bucket.get(g["grant_id"])
             if not cdata:
                 errors.append(f"Grant {g['grant_id']} missing in {shard_url}")
@@ -116,11 +123,11 @@ def simulate_one_reporter(reporter_id: int) -> dict[str, Any]:
             if abs((fin["eu_grant_ceiling_eur"] - fin["sum_partner_allocations_eur"]) - fin["allocation_gap_eur"]) > 0.06:
                 errors.append(f"Math mismatch in case {g['grant_id']}")
             if chosen_prog == "HORIZON" and g.get("total_audits", 0) > 0:
-                acode, abody, ams = fetch_url(f"/data/audit_shards/{skey}.json")
+                acode, abody, ams = fetch_url(f"/data/audit_shards/{skey}.json.gz")
                 requests_made += 1
                 latencies.append(ams)
                 bytes_received += len(abody)
-                if acode != 200 or g["grant_id"] not in json.loads(abody.decode("utf-8")):
+                if acode != 200 or g["grant_id"] not in decode_json_bytes(abody):
                     errors.append(f"Audit shard missing {g['grant_id']}")
             for p in cdata.get("partners", []):
                 oid = str(p.get("organisation_id") or "")
@@ -132,14 +139,14 @@ def simulate_one_reporter(reporter_id: int) -> dict[str, Any]:
         checked_orgs = 0
         for oid in org_ids_to_check[:2]:
             skey = shard_hex_64(oid)
-            code, body, ms = fetch_url(f"/data/orgs/{skey}.json")
+            code, body, ms = fetch_url(f"/data/orgs/{skey}.json.gz")
             requests_made += 1
             latencies.append(ms)
             bytes_received += len(body)
             if code != 200:
-                errors.append(f"orgs/{skey}.json: HTTP {code}")
+                errors.append(f"orgs/{skey}.json.gz: HTTP {code}")
                 continue
-            org_store = json.loads(body.decode("utf-8"))
+            org_store = decode_json_bytes(body)
             prof = org_store.get("organisations", {}).get(oid)
             if not prof:
                 errors.append(f"Org profile missing for PIC {oid}")

@@ -32,7 +32,7 @@ CASES_DIR = ROOT_DIR / "data" / "cases"
 sys.path.insert(0, str(ROOT_DIR / "scripts"))
 sys.path.insert(0, str(ROOT_DIR / "tests"))
 
-from get_case import load_case  # noqa: E402
+from get_case import load_case, read_json_maybe_gz  # noqa: E402
 from validate_scorecard import (  # noqa: E402
     DEFAULT_LINK_RETRIES,
     DEFAULT_LINK_TIMEOUT_SECONDS,
@@ -404,7 +404,8 @@ class TestRound2ConsensusAndGameTheory(unittest.TestCase):
         idx = rebuild_all()
         item = next(c for c in idx["cases"] if c["grant_id"] == "101083409")
         self.assertTrue(item["has_official_reply"])
-        shard = json.loads((ROOT_DIR / "site" / "data" / "audit_shards" / "11.json").read_text(encoding="utf-8"))
+        shard_path = ROOT_DIR / "site" / "data" / "audit_shards" / "11.json.gz"
+        shard = read_json_maybe_gz(shard_path)
         self.assertEqual(len(shard["101083409"]["replies"]), 1)
 
 
@@ -416,7 +417,8 @@ class TestRound3DataIntegrityAndParsers(unittest.TestCase):
         seen_ids: set[str] = set()
         total_rows = 0
         for prog in ov["loaded_programmes"]:
-            raw = json.loads((ROOT_DIR / "site" / "data" / f"index-{prog}.json").read_text(encoding="utf-8"))
+            gz_path = ROOT_DIR / "site" / "data" / f"index-{prog}.json.gz"
+            raw = read_json_maybe_gz(gz_path if gz_path.exists() else ROOT_DIR / "site" / "data" / f"index-{prog}.json")
             self.assertEqual(raw.get("format"), "columnar_v1")
             cols = raw["cols"]
             rows = raw["rows"]
@@ -451,12 +453,12 @@ class TestRound3DataIntegrityAndParsers(unittest.TestCase):
 
     def test_r3_org_profiles_integrity_and_horizon_totals(self) -> None:
         orgs_dir = ROOT_DIR / "site" / "data" / "orgs"
-        shard_files = sorted(orgs_dir.glob("*.json"))
+        shard_files = sorted(orgs_dir.glob("*.json.gz")) or sorted(orgs_dir.glob("*.json"))
         self.assertEqual(len(shard_files), 64, "Expected 64 sharded org profile files")
         orgs: dict[str, Any] = {}
         total_analyzed = 0
         for sf in shard_files:
-            sd = json.loads(sf.read_text(encoding="utf-8"))
+            sd = read_json_maybe_gz(sf)
             total_analyzed = sd["total_horizon_grants_analyzed"]
             orgs.update(sd["organisations"])
         self.assertGreaterEqual(len(orgs), 36000)

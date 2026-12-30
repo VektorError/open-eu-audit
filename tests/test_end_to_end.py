@@ -30,7 +30,7 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 CASES_DIR = ROOT_DIR / "data" / "cases"
 sys.path.insert(0, str(ROOT_DIR / "scripts"))
 
-from get_case import load_case  # noqa: E402
+from get_case import load_case, read_json_maybe_gz  # noqa: E402
 from validate_scorecard import validate_scorecard_file  # noqa: E402
 from build_consensus import compute_case_consensus, rebuild_all  # noqa: E402
 from ingest_issue_submission import ingest_issue  # noqa: E402
@@ -124,9 +124,11 @@ class TestOpenEuAudit(unittest.TestCase):
         return path
 
     def test_01_full_horizon_catalog_integrity(self) -> None:
-        case_shards = sorted((ROOT_DIR / "site" / "data" / "case_shards").glob("*.json"))
+        case_shards = sorted((ROOT_DIR / "site" / "data" / "case_shards").glob("*.json.gz")) or sorted(
+            (ROOT_DIR / "site" / "data" / "case_shards").glob("*.json")
+        )
         self.assertEqual(len(case_shards), 64, "Expected 64 official Horizon Europe case shards")
-        total_grants = sum(len(json.loads(p.read_text(encoding="utf-8"))) for p in case_shards)
+        total_grants = sum(len(read_json_maybe_gz(p)) for p in case_shards)
         self.assertEqual(total_grants, 24628, "Full catalog should contain all 24,628 official Horizon Europe grants")
         fin = self.micro_case["financials"]
         self.assertAlmostEqual(fin["eu_grant_ceiling_eur"], 3924195.0, places=2)
@@ -295,7 +297,7 @@ class TestOpenEuAudit(unittest.TestCase):
         self.assertEqual(idx["summary"]["total_cases"], 118947)
         self.assertEqual(set(idx["loaded_programmes"]), {"HORIZON", "H2020", "FP7", "FTS", "KOHESIO"})
         self.assertTrue((ROOT_DIR / "site" / "data" / "overview.json").exists())
-        self.assertTrue((ROOT_DIR / "site" / "data" / "audit_shards" / "11.json").exists())
+        self.assertTrue((ROOT_DIR / "site" / "data" / "audit_shards" / "11.json.gz").exists())
 
     def test_09_security_path_traversal_and_idempotent_rebuild(self) -> None:
         # Path traversal attempt in grant_id via GitHub Issue MUST be rejected cleanly

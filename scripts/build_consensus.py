@@ -21,6 +21,7 @@ Zero external dependencies (Python 3 standard library only).
 
 from __future__ import annotations
 
+import gzip
 import json
 import os
 import shutil
@@ -462,6 +463,44 @@ def write_json_if_changed(
     return True
 
 
+def write_json_gz_if_changed(
+    path: Path,
+    payload: Any,
+    *,
+    ignore_keys: tuple[str, ...] = ("updated_utc", "generated_utc"),
+    compresslevel: int = 6,
+) -> bool:
+    """Write compact gzipped JSON (.json.gz) atomically if semantic content changed."""
+    if path.exists():
+        try:
+            with gzip.open(path, "rt", encoding="utf-8") as fh:
+                existing = json.load(fh)
+            def strip_ts(obj: Any) -> Any:
+                if isinstance(obj, dict):
+                    return {k: strip_ts(v) for k, v in obj.items() if k not in ignore_keys}
+                if isinstance(obj, list):
+                    return [strip_ts(x) for x in obj]
+                return obj
+            if strip_ts(existing) == strip_ts(payload):
+                return False
+        except Exception:
+            pass
+    path.parent.mkdir(parents=True, exist_ok=True)
+    raw_bytes = json.dumps(payload, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+    tmp_path = path.with_suffix(path.suffix + ".tmp")
+    tmp_path.write_bytes(gzip.compress(raw_bytes, compresslevel=compresslevel, mtime=0))
+    for attempt in range(5):
+        try:
+            os.replace(tmp_path, path)
+            return True
+        except OSError:
+            if attempt == 4:
+                tmp_path.unlink(missing_ok=True)
+                raise
+            time.sleep(0.15)
+    return True
+
+
 def iter_all_cases() -> list[dict[str, Any]]:
     cases: list[dict[str, Any]] = []
     seen: set[str] = set()
@@ -469,8 +508,20 @@ def iter_all_cases() -> list[dict[str, Any]]:
     for sdir in shard_dirs:
         if not sdir.exists():
             continue
+        # Prefer .json.gz shards; fall back to plain .json if not yet compressed
+        shard_files: dict[str, Path] = {}
         for sp in sorted(sdir.glob("*.json")):
-            bucket = json.loads(sp.read_text(encoding="utf-8"))
+            shard_files[sp.stem] = sp
+        for sp in sorted(sdir.glob("*.json.gz")):
+            stem = sp.name[:-len(".json.gz")]
+            shard_files[stem] = sp
+        for stem in sorted(shard_files):
+            sp = shard_files[stem]
+            if sp.suffix == ".gz":
+                with gzip.open(sp, "rt", encoding="utf-8") as fh:
+                    bucket = json.load(fh)
+            else:
+                bucket = json.loads(sp.read_text(encoding="utf-8"))
             for gid, cdata in bucket.items():
                 if gid not in seen:
                     seen.add(gid)
@@ -693,25 +744,6 @@ def rebuild_all() -> dict[str, Any]:
         has_activity = bool(audits or replies or incidents)
         if has_activity:
             consensus = compute_case_consensus(case_data, audits, replies, catalog=catalog)
-            # Only write per-case consensus.json when disputed/yellow or missing/changed (keeps 100k-grant builds blazing fast)
-            if audits or replies:
-                cpath = CASES_DIR / gid / "consensus.json"
-                need_write = not cpath.exists()
-                if not need_write:
-                    try:
-                        prev = json.loads(cpath.read_text(encoding="utf-8"))
-                        need_write = (
-                            prev.get("total_audits") != consensus["total_audits"]
-                            or prev.get("traffic_light") != consensus["traffic_light"]
-                            or prev.get("consensus_level") != consensus["consensus_level"]
-                            or prev.get("reply_count") != consensus["reply_count"]
-                            or prev.get("new_evidence_urls") != consensus["new_evidence_urls"]
-                        )
-                    except Exception:
-                        need_write = True
-                if need_write:
-                    cpath.parent.mkdir(parents=True, exist_ok=True)
-                    cpath.write_text(json.dumps(consensus, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
             audit_shards[shard_hex(gid)][gid] = {
                 "grant_id": gid,
                 "consensus": consensus,
@@ -727,6 +759,7 @@ def rebuild_all() -> dict[str, Any]:
             unique_contributors = consensus["unique_contributors"]
             unique_ai_brands = consensus["unique_ai_brands"]
             needs_fresh = consensus["needs_fresh_verification"]
+            new_ev_urls = consensus.get("new_evidence_urls") or []
             has_reply = consensus["has_official_reply"]
             has_ai_pe = consensus["ai_plain_english"] is not None
             ai_pe_what = (consensus["ai_plain_english"] or {}).get("what_is_this", "")
@@ -744,6 +777,7 @@ def rebuild_all() -> dict[str, Any]:
             unique_contributors = 0
             unique_ai_brands = 0
             needs_fresh = 0
+            new_ev_urls = []
             has_reply = False
             has_ai_pe = False
             ai_pe_what = ""
@@ -812,6 +846,8 @@ def rebuild_all() -> dict[str, Any]:
             row["top_category"] = top_category
         if needs_fresh:
             row["needs_fresh_verification"] = needs_fresh
+        if new_ev_urls:
+            row["new_evidence_urls"] = new_ev_urls
         if has_reply:
             row["has_official_reply"] = True
         if has_ai_pe:
@@ -827,9 +863,12 @@ def rebuild_all() -> dict[str, Any]:
         index_items.append(row)
         by_prog_items[prog].append(row)
 
-    # Write 64 compact sharded audit bundles (replaces 24,628+ individual files in site/data/audits/)
+    # Write 64 compact gzipped sharded audit bundles (cuts site/data/audit_shards ~80% for GitHub Pages!)
     for skey, bucket in audit_shards.items():
-        write_json_if_changed(SITE_AUDIT_SHARDS_DIR / f"{skey}.json", bucket, compact=True)
+        write_json_gz_if_changed(SITE_AUDIT_SHARDS_DIR / f"{skey}.json.gz", bucket)
+        legacy_uncompressed = SITE_AUDIT_SHARDS_DIR / f"{skey}.json"
+        if legacy_uncompressed.exists():
+            legacy_uncompressed.unlink()
 
     # Clean up legacy per-grant site/data/audits/ directory so Pages stays fast & lean
     if SITE_AUDITS_DIR.exists():
@@ -897,7 +936,10 @@ def rebuild_all() -> dict[str, Any]:
             "cols": SITE_COLS,
             "rows": [row_to_columnar(it) for it in p_items],
         }
-        write_json_if_changed(SITE_DATA_DIR / f"index-{prog}.json", pack_payload, compact=True)
+        write_json_gz_if_changed(SITE_DATA_DIR / f"index-{prog}.json.gz", pack_payload)
+        legacy_idx = SITE_DATA_DIR / f"index-{prog}.json"
+        if legacy_idx.exists():
+            legacy_idx.unlink()
 
     # Write tiny (~30 KB) site/data/overview.json for instant "All EU Funds (Everything)" startup
     # Surface Red/Yellow first, then Orange (Suspected Anomalies — gaps first), then unchecked gaps across all 5 funds
@@ -979,7 +1021,7 @@ def rebuild_all() -> dict[str, Any]:
             f"Verify-First priority queue across ALL {len(index_items):,} official EU grants ({', '.join(loaded_programmes)}). "
             "Always pick from `verify_first` first (skipping any grant your github_handle already audited) so in-progress & disputed grants reach multi-AI consensus fastest; "
             "then pick from `unchecked_next`. `cases` combines both lists in priority order. "
-            "Full per-programme indexes live in site/data/index-<PROG>.json; look up any grant via `python scripts/get_case.py <grant-id>`."
+            "Full per-programme indexes live in site/data/index-<PROG>.json.gz; look up any grant via `python scripts/get_case.py <grant-id>`."
         ),
         "snapshot": snapshot_meta,
         "loaded_programmes": loaded_programmes,

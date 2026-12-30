@@ -97,6 +97,40 @@
 
   const el = (id) => document.getElementById(id);
 
+  // Bulletproof JSON loader supporting both gzip-compressed (.json.gz) and plain (.json) shards.
+  // Checks gzip magic bytes (0x1f 0x8b) so it works identically on GitHub Pages, local http.server,
+  // and any CDN regardless of whether Content-Encoding: gzip is set.
+  async function fetchJson(url, opts = {}) {
+    const resp = await fetch(url, opts);
+    if (!resp.ok) {
+      const err = new Error(`HTTP ${resp.status} loading ${url}`);
+      err.status = resp.status;
+      throw err;
+    }
+    const buf = await resp.arrayBuffer();
+    const bytes = new Uint8Array(buf);
+    if (bytes.length >= 2 && bytes[0] === 0x1f && bytes[1] === 0x8b) {
+      if (typeof DecompressionStream === "undefined") {
+        throw new Error("Your browser does not support built-in gzip decompression (DecompressionStream). Please update your browser.");
+      }
+      const ds = new DecompressionStream("gzip");
+      const decompressed = new Response(new Blob([buf]).stream().pipeThrough(ds));
+      return await decompressed.json();
+    }
+    return JSON.parse(new TextDecoder("utf-8").decode(bytes));
+  }
+
+  async function fetchJsonPreferGz(baseNoExt, queryStr = "", opts = {}) {
+    try {
+      return await fetchJson(`${baseNoExt}.json.gz${queryStr}`, opts);
+    } catch (err) {
+      if (err && err.status === 404) {
+        return await fetchJson(`${baseNoExt}.json${queryStr}`, opts);
+      }
+      throw err;
+    }
+  }
+
   function countryName(code) {
     if (!code) return "Unknown";
     return COUNTRY_NAMES[code.toUpperCase()] || code;
@@ -217,9 +251,11 @@
         const missing = progs.filter((p) => !programmePackCache.has(p));
         loadingPacksPromise = Promise.all(
           missing.map(async (p) => {
-            const resp = await fetch(`data/index-${encodeURIComponent(p)}.json?t=${Math.floor(Date.now() / 60000)}`, { cache: "no-store" });
-            if (!resp.ok) throw new Error(`HTTP ${resp.status} loading ${p}`);
-            const raw = await resp.json();
+            const raw = await fetchJsonPreferGz(
+              `data/index-${encodeURIComponent(p)}`,
+              `?t=${Math.floor(Date.now() / 60000)}`,
+              { cache: "no-store" }
+            );
             programmePackCache.set(p, expandColumnarRows(raw.cols, raw.rows));
           })
         ).then(() => {
@@ -233,9 +269,11 @@
       return;
     }
     if (programmePackCache.has(prog)) return;
-    const resp = await fetch(`data/index-${encodeURIComponent(prog)}.json?t=${Math.floor(Date.now() / 60000)}`, { cache: "no-store" });
-    if (!resp.ok) throw new Error(`HTTP ${resp.status} loading ${prog}`);
-    const raw = await resp.json();
+    const raw = await fetchJsonPreferGz(
+      `data/index-${encodeURIComponent(prog)}`,
+      `?t=${Math.floor(Date.now() / 60000)}`,
+      { cache: "no-store" }
+    );
     programmePackCache.set(prog, expandColumnarRows(raw.cols, raw.rows));
     if ((overviewData.loaded_programmes || []).every((p) => programmePackCache.has(p))) {
       allPacksLoaded = true;
@@ -851,10 +889,9 @@
     for (const dir of candidates) {
       const cacheKey = `${dir || "HORIZON"}:${skey}`;
       if (!caseShardCache.has(cacheKey)) {
-        const url = dir ? `data/case_shards/${dir}/${skey}.json` : `data/case_shards/${skey}.json`;
+        const base = dir ? `data/case_shards/${dir}/${skey}` : `data/case_shards/${skey}`;
         try {
-          const resp = await fetch(url);
-          caseShardCache.set(cacheKey, resp.ok ? await resp.json() : {});
+          caseShardCache.set(cacheKey, await fetchJsonPreferGz(base));
         } catch {
           caseShardCache.set(cacheKey, {});
         }
@@ -869,8 +906,10 @@
     const skey = shardHex64(grantId);
     if (!auditShardCache.has(skey)) {
       try {
-        const resp = await fetch(`data/audit_shards/${skey}.json?t=${Math.floor(Date.now() / 60000)}`, { cache: "no-store" });
-        auditShardCache.set(skey, resp.ok ? await resp.json() : {});
+        auditShardCache.set(
+          skey,
+          await fetchJsonPreferGz(`data/audit_shards/${skey}`, `?t=${Math.floor(Date.now() / 60000)}`, { cache: "no-store" })
+        );
       } catch {
         auditShardCache.set(skey, {});
       }
@@ -1206,9 +1245,7 @@
   async function loadOrgProfile(orgId) {
     const skey = shardHex64(orgId);
     if (!orgShardCache.has(skey)) {
-      const resp = await fetch(`data/orgs/${skey}.json`);
-      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-      orgShardCache.set(skey, await resp.json());
+      orgShardCache.set(skey, await fetchJsonPreferGz(`data/orgs/${skey}`));
     }
     return orgShardCache.get(skey);
   }
