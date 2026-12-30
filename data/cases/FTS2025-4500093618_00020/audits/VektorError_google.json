@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "FTS2025-4500093618_00020",
+  "programme": "FTS",
+  "snapshot_date": "2026-12-30",
+  "submitted_at": "2026-12-30T13:00:49Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 141488.0,
+    "sum_partner_allocations_eur": 141487.58,
+    "allocation_gap_eur": 0.42,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU Financial Transparency System (FTS 2025) records for FTS2025-4500093618_00020 (ELUCIDATING THE MOLECULAR MECHANISM BY WHICH BTN3A3 MEDIATES HOST RESTRICTION AGAINST ZOONOTIC INFLUENZA VIRUS INFECTION., lead beneficiary UNIVERSITATSKLINIKUM HEIDELBERG) reproduce an arithmetic allocation gap of €0.42: the headline EU ceiling is €141,488.00, whereas all 1 listed beneficiary row(s) sum to €141,487.58. Public summary extracts do not provide the line-by-line reconciliation for this difference; headline ceilings represent maximum EU commitments, not confirmed final cash disbursed.",
+    "limitations": "The public EU Financial Transparency System (FTS 2025) summary record for FTS2025-4500093618_00020 does not disclose signed amendments, multi-year tranche breakdowns, or final audited cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "An EU direct budget grant or contract funding elucidating the molecular mechanism by which btn3a3 mediates host restriction against zoonotic influenza virus infection.",
+    "whats_the_issue": "Of the €141,488 headline EU ceiling, €0 is not assigned across the 1 listed beneficiary row(s).",
+    "why_might_that_happen": "Public EU summary records do not publish signed amendments, multi-year tranche splits, or privacy-redacted shares that could explain unassigned portions. Ceilings are not cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/index.html",
+      "title": "EU Financial Transparency System (FTS 2025) Portal — FTS2025-4500093618_00020",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
