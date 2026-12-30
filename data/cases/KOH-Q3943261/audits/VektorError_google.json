@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "KOH-Q3943261",
+  "programme": "KOHESIO",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T01:19:28Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 34840044.67,
+    "sum_partner_allocations_eur": 34840044.67,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU Cohesion Policy (Kohesio) records for regional project KOH-Q3943261 (Installation of fire-extinguishing vehicle injectors, beneficiary Nemzeti Fejlesztési Minisztérium, Környezetvédelmi és Energiahatékonysági Programokért Felelős Helyettes Államtitkárság, fund ERDF) reproduce an exact arithmetic match: the headline EU support ceiling of €34,840,044.67 equals the exact sum of listed beneficiary allocations across all 1 row(s) (€34,840,044.67, allocation gap €0.00), with no termination or anomaly flags. Live verification confirms the official Kohesio project page is valid. As a clean-control check, this confirms the published regional funding table reconciles to the cent; headline amounts represent planned EU support ceilings rather than audited final cash disbursements.",
+    "limitations": "Kohesio publishes planned EU regional support amounts and total project costs for KOH-Q3943261, but does not disclose interim payment tranches, national co-financing settlement statements, or regional audit reports."
+  },
+  "plain_english": {
+    "what_is_this": "An EU regional development project supporting installation of fire-extinguishing vehicle injectors.",
+    "whats_the_issue": "No discrepancy: the listed regional beneficiary allocation matches the €34.84 million EU support ceiling to the cent with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public EU regional funding record adds up exactly to the headline ceiling. Planned EU ceilings are maximum support limits, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://kohesio.ec.europa.eu/en/projects/Q3943261",
+      "title": "Kohesio Official EU Cohesion Project Record — KOH-Q3943261",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
