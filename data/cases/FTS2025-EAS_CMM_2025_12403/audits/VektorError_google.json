@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "FTS2025-EAS_CMM_2025_12403",
+  "programme": "FTS",
+  "snapshot_date": "2026-12-30",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 8584000.0,
+    "sum_partner_allocations_eur": 3881883.1,
+    "allocation_gap_eur": 4702116.9,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU Financial Transparency System (FTS 2025) records for commitment FTS2025-EAS_CMM_2025_12403 (NP/093/07/2025 - SATGURU - PURCHASE OF FLIGHT TICKET FOR LOVEMARY MABASA FOR HER MISSION TO BRUSESLS FROM 07 - 20 NOVEMBER 2025, lead beneficiary GLOBAL BUSINESS TRAVEL) reproduce an unassigned arithmetic gap of €4,702,116.90: the headline EU commitment ceiling is €8,584,000.00, whereas the 1 listed beneficiary row(s) sum to €3,881,883.10. In FTS open-data extracts, a positive difference can reflect multi-year tranches, privacy-redacted natural-person shares, or unitemized commitment portions not broken down in the public summary. Importantly, FTS records reflect EU budget commitments, not final cash disbursed.",
+    "limitations": "The public FTS 2025 summary portal for FTS2025-EAS_CMM_2025_12403 publishes commitment ceilings and beneficiary rows, but does not provide individual contract amendments, multi-year tranche reconciliations, or audited final cash payments."
+  },
+  "plain_english": {
+    "what_is_this": "An EU direct budget grant or contract funding np/093/07/2025 - satguru - purchase of flight ticket for lovemary mabasa for her mission to brusesls from 07 - 20 november 2025.",
+    "whats_the_issue": "Of the €8.58 million headline EU commitment, €4.70 million is not assigned across the 1 listed beneficiary row(s).",
+    "why_might_that_happen": "In EU budget transparency exports, portions of a commitment may be redacted for privacy, split across years, or not fully itemized by beneficiary. Commitments are not final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/index.html",
+      "title": "EU Financial Transparency System (FTS 2025) Portal — FTS2025-EAS_CMM_2025_12403",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
