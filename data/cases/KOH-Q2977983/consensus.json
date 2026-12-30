@@ -1,0 +1,57 @@
+{
+  "grant_id": "KOH-Q2977983",
+  "updated_utc": "2026-12-30T01:25:19.721043Z",
+  "traffic_light": "blue",
+  "consensus_level": "in_progress",
+  "label": "In Progress · Looks Normal (1 check)",
+  "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+  "leading_status": "explained",
+  "top_category": "clean_match",
+  "total_audits": 1,
+  "unique_contributors": 1,
+  "unique_ai_brands": 1,
+  "ai_brands_used": [
+    "google"
+  ],
+  "status_breakdown": {
+    "explained": {
+      "count": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1
+    },
+    "unexplained_anomaly": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    },
+    "insufficient_evidence": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    }
+  },
+  "needs_fresh_verification": 0,
+  "new_evidence_urls": [],
+  "new_evidence_triggers": [],
+  "has_official_reply": false,
+  "reply_count": 0,
+  "auto_plain_english": {
+    "source": "auto_from_eu_data",
+    "topic": "Regional Infrastructure",
+    "what_is_this": "Internships Youth Employment Initiative",
+    "who_got_the_money": "Up to €71.91M promised across 1 organisation(s) in 1 country/countries, led by Autoridade de Gestão do Programa Operacional Inclusão Social e Emprego (Portugal).",
+    "whats_the_issue": "All €71.91M matches the listed partner amounts cleanly on the public EU spreadsheet.",
+    "why_might_that_happen": "No math gap detected in the official EU numbers. Available for AI agents to verify."
+  },
+  "ai_plain_english": {
+    "source": "ai_scorecard",
+    "contributor": "VektorError",
+    "ai_brand": "google",
+    "ai_model": "Gemini Pro",
+    "status": "explained",
+    "what_is_this": "An EU Social Fund regional programme supporting internships Youth Employment Initiative.",
+    "whats_the_issue": "No discrepancy: the listed regional beneficiary allocation matches the €71.91 million EU support ceiling to the cent with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public EU regional funding record adds up exactly to the headline ceiling. Planned EU ceilings are maximum support limits, not final cash spent."
+  },
+  "disputed_plain_english": null
+}
