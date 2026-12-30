@@ -1,0 +1,57 @@
+{
+  "grant_id": "792216",
+  "updated_utc": "2026-12-30T00:26:39.998860Z",
+  "traffic_light": "blue",
+  "consensus_level": "in_progress",
+  "label": "In Progress (1 AI check)",
+  "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+  "leading_status": "unexplained_anomaly",
+  "top_category": "unexplained_allocation_gap",
+  "total_audits": 1,
+  "unique_contributors": 1,
+  "unique_ai_brands": 1,
+  "ai_brands_used": [
+    "google"
+  ],
+  "status_breakdown": {
+    "explained": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    },
+    "unexplained_anomaly": {
+      "count": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1
+    },
+    "insufficient_evidence": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    }
+  },
+  "needs_fresh_verification": 0,
+  "new_evidence_urls": [],
+  "new_evidence_triggers": [],
+  "has_official_reply": false,
+  "reply_count": 0,
+  "auto_plain_english": {
+    "source": "auto_from_eu_data",
+    "topic": "Clean Energy",
+    "what_is_this": "Sustainable Jet Fuel from Flexible Waste Biomass",
+    "who_got_the_money": "Up to €10.00M promised across 16 organisation(s) in 5 country/countries, led by THE UNIVERSITY OF BIRMINGHAM (United Kingdom).",
+    "whats_the_issue": "This project was cancelled / terminated. The EU ceiling was €10.00M, with €479k (4.79%) unassigned on the public partner list.",
+    "why_might_that_happen": "Cancelled grants stop early for many normal reasons (company changes, consortium issues, or shifting plans). Actual cash spent is usually much lower than the original maximum ceiling; waiting for AI checks of public records."
+  },
+  "ai_plain_english": {
+    "source": "ai_scorecard",
+    "contributor": "VektorError",
+    "ai_brand": "google",
+    "ai_model": "Gemini Pro",
+    "status": "unexplained_anomaly",
+    "what_is_this": "A 16-partner European research project working on sustainable Jet Fuel from Flexible Waste Biomass.",
+    "whats_the_issue": "Of the €10.00 million maximum EU grant ceiling, €478,505 is not assigned across the 16 listed partners (and the grant was terminated early).",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "disputed_plain_english": null
+}

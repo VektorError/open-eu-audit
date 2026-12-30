@@ -1,0 +1,57 @@
+{
+  "grant_id": "101007896",
+  "updated_utc": "2026-12-30T00:26:40.002756Z",
+  "traffic_light": "blue",
+  "consensus_level": "in_progress",
+  "label": "In Progress (1 AI check)",
+  "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+  "leading_status": "unexplained_anomaly",
+  "top_category": "unexplained_allocation_gap",
+  "total_audits": 1,
+  "unique_contributors": 1,
+  "unique_ai_brands": 1,
+  "ai_brands_used": [
+    "google"
+  ],
+  "status_breakdown": {
+    "explained": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    },
+    "unexplained_anomaly": {
+      "count": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1
+    },
+    "insufficient_evidence": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    }
+  },
+  "needs_fresh_verification": 0,
+  "new_evidence_urls": [],
+  "new_evidence_triggers": [],
+  "has_official_reply": false,
+  "reply_count": 0,
+  "auto_plain_english": {
+    "source": "auto_from_eu_data",
+    "topic": "Climate & Nature",
+    "what_is_this": "Chiral Metamaterials for THz Polarisation Control",
+    "who_got_the_money": "Up to €727k promised across 13 organisation(s) in 9 country/countries, led by ITA-SUOMEN YLIOPISTO (Finland).",
+    "whats_the_issue": "The EU promised up to €727k, but listed partners add up to €718k — leaving €9k (1.27%) not assigned to anyone on the public list.",
+    "why_might_that_happen": "Possible normal reasons: 2 partner(s) left the project early; or a grant amendment / consortium update has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
+  },
+  "ai_plain_english": {
+    "source": "ai_scorecard",
+    "contributor": "VektorError",
+    "ai_brand": "google",
+    "ai_model": "Gemini Pro",
+    "status": "unexplained_anomaly",
+    "what_is_this": "A 13-partner European research training network studying chiral Metamaterials for THz Polarisation Control.",
+    "whats_the_issue": "Of the €726,800 maximum EU grant ceiling, €9,200 is not assigned across the 13 listed partners.",
+    "why_might_that_happen": "The partner list shows 2 partner(s) ended participation, and public EU records do not publish the amendment showing whether the unassigned ceiling was cut, reallocated, or never spent."
+  },
+  "disputed_plain_english": null
+}

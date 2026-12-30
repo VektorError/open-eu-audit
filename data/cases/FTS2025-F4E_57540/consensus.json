@@ -1,0 +1,57 @@
+{
+  "grant_id": "FTS2025-F4E_57540",
+  "updated_utc": "2026-12-30T00:26:40.792146Z",
+  "traffic_light": "blue",
+  "consensus_level": "in_progress",
+  "label": "In Progress (1 AI check)",
+  "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+  "leading_status": "unexplained_anomaly",
+  "top_category": "unexplained_allocation_gap",
+  "total_audits": 1,
+  "unique_contributors": 1,
+  "unique_ai_brands": 1,
+  "ai_brands_used": [
+    "google"
+  ],
+  "status_breakdown": {
+    "explained": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    },
+    "unexplained_anomaly": {
+      "count": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1
+    },
+    "insufficient_evidence": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    }
+  },
+  "needs_fresh_verification": 0,
+  "new_evidence_urls": [],
+  "new_evidence_triggers": [],
+  "has_official_reply": false,
+  "reply_count": 0,
+  "auto_plain_english": {
+    "source": "auto_from_eu_data",
+    "topic": "Industry & Materials",
+    "what_is_this": "SUPPLY CONTRACT FOR TECHNICAL APPLICANTIONS",
+    "who_got_the_money": "Up to €988k promised across 2 organisation(s) in 1 country/countries, led by WALISCHMILLER ENGINEERING GMBH (Germany).",
+    "whats_the_issue": "Listed partner amounts (€1.05M) are €60k higher than the recorded EU ceiling (€988k).",
+    "why_might_that_happen": "Usually happens when an official budget update changed one EU table before the other. Waiting for AI verification."
+  },
+  "ai_plain_english": {
+    "source": "ai_scorecard",
+    "contributor": "VektorError",
+    "ai_brand": "google",
+    "ai_model": "Gemini Pro",
+    "status": "unexplained_anomaly",
+    "what_is_this": "A 2-entry EU direct budget grant or contract funding supply contract for technical applicantions.",
+    "whats_the_issue": "The 2 listed beneficiary entries add up to €1.05 million, which is €59,522 above the €988,203 headline EU commitment.",
+    "why_might_that_happen": "In annual EU budget transparency exports, multiple contract tranches or amendments can share one ID and exceed the single headline figure. The public summary does not show the line-by-line reconciliation."
+  },
+  "disputed_plain_english": null
+}

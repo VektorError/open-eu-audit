@@ -1,0 +1,57 @@
+{
+  "grant_id": "FTS2025-EEA_42565",
+  "updated_utc": "2026-12-30T00:26:40.828030Z",
+  "traffic_light": "blue",
+  "consensus_level": "in_progress",
+  "label": "In Progress (1 AI check)",
+  "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+  "leading_status": "unexplained_anomaly",
+  "top_category": "unexplained_allocation_gap",
+  "total_audits": 1,
+  "unique_contributors": 1,
+  "unique_ai_brands": 1,
+  "ai_brands_used": [
+    "google"
+  ],
+  "status_breakdown": {
+    "explained": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    },
+    "unexplained_anomaly": {
+      "count": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1
+    },
+    "insufficient_evidence": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    }
+  },
+  "needs_fresh_verification": 0,
+  "new_evidence_urls": [],
+  "new_evidence_triggers": [],
+  "has_official_reply": false,
+  "reply_count": 0,
+  "auto_plain_english": {
+    "source": "auto_from_eu_data",
+    "topic": "EU Direct Grants & Contracts",
+    "what_is_this": "EUROPEAN TOPIC CENTRE ON DATA INTEGRATION AND DIGITALISATION",
+    "who_got_the_money": "Up to €233k promised across 17 organisation(s) in 1 country/countries, led by UMWELTBUNDESAMT GESELLSCHAFT MIT BESCHRANKTER HAFTUNG (UBA GMBH) (Austria).",
+    "whats_the_issue": "Listed partner amounts (€925k) are €691k higher than the recorded EU ceiling (€233k).",
+    "why_might_that_happen": "Usually happens when an official budget update changed one EU table before the other. Waiting for AI verification."
+  },
+  "ai_plain_english": {
+    "source": "ai_scorecard",
+    "contributor": "VektorError",
+    "ai_brand": "google",
+    "ai_model": "Gemini Pro",
+    "status": "unexplained_anomaly",
+    "what_is_this": "A 17-entry EU direct budget grant or contract funding european topic centre on data integration and digitalisation.",
+    "whats_the_issue": "The 17 listed beneficiary entries add up to €924,797, which is €691,493 above the €233,304 headline EU commitment.",
+    "why_might_that_happen": "In annual EU budget transparency exports, multiple contract tranches or amendments can share one ID and exceed the single headline figure. The public summary does not show the line-by-line reconciliation."
+  },
+  "disputed_plain_english": null
+}

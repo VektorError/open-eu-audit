@@ -1,0 +1,57 @@
+{
+  "grant_id": "101008129",
+  "updated_utc": "2026-12-30T00:26:39.793862Z",
+  "traffic_light": "blue",
+  "consensus_level": "in_progress",
+  "label": "In Progress (1 AI check)",
+  "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+  "leading_status": "unexplained_anomaly",
+  "top_category": "unexplained_allocation_gap",
+  "total_audits": 1,
+  "unique_contributors": 1,
+  "unique_ai_brands": 1,
+  "ai_brands_used": [
+    "google"
+  ],
+  "status_breakdown": {
+    "explained": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    },
+    "unexplained_anomaly": {
+      "count": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1
+    },
+    "insufficient_evidence": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    }
+  },
+  "needs_fresh_verification": 0,
+  "new_evidence_urls": [],
+  "new_evidence_triggers": [],
+  "has_official_reply": false,
+  "reply_count": 0,
+  "auto_plain_english": {
+    "source": "auto_from_eu_data",
+    "topic": "Industry & Materials",
+    "what_is_this": "Joining forces to exploit the mycobiota of Asia, Africa and Europe for beneficial metabolites and potential biocontrol agents, using -OMICS techniques",
+    "who_got_the_money": "Up to €1.38M promised across 8 organisation(s) in 7 country/countries, led by HELMHOLTZ-ZENTRUM FUR INFEKTIONSFORSCHUNG GMBH (Germany).",
+    "whats_the_issue": "The EU promised up to €1.38M, but listed partners add up to €501k — leaving €874k (63.55%) not assigned to anyone on the public list.",
+    "why_might_that_happen": "Possible normal reasons: or a grant amendment / consortium update has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
+  },
+  "ai_plain_english": {
+    "source": "ai_scorecard",
+    "contributor": "VektorError",
+    "ai_brand": "google",
+    "ai_model": "Gemini Pro",
+    "status": "unexplained_anomaly",
+    "what_is_this": "A 8-partner European research training network studying joining forces to exploit the mycobiota of Asia, Africa and Europe for beneficial metabolites and potential biocontrol agents, using -OMICS techniques.",
+    "whats_the_issue": "Of the €1.38 million maximum EU grant ceiling, €874,000 is not assigned across the 8 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "disputed_plain_english": null
+}

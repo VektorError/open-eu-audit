@@ -1,0 +1,57 @@
+{
+  "grant_id": "873127",
+  "updated_utc": "2026-12-30T00:26:40.132408Z",
+  "traffic_light": "blue",
+  "consensus_level": "in_progress",
+  "label": "In Progress (1 AI check)",
+  "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+  "leading_status": "unexplained_anomaly",
+  "top_category": "unexplained_allocation_gap",
+  "total_audits": 1,
+  "unique_contributors": 1,
+  "unique_ai_brands": 1,
+  "ai_brands_used": [
+    "google"
+  ],
+  "status_breakdown": {
+    "explained": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    },
+    "unexplained_anomaly": {
+      "count": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1
+    },
+    "insufficient_evidence": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    }
+  },
+  "needs_fresh_verification": 0,
+  "new_evidence_urls": [],
+  "new_evidence_triggers": [],
+  "has_official_reply": false,
+  "reply_count": 0,
+  "auto_plain_english": {
+    "source": "auto_from_eu_data",
+    "topic": "Health & Medicine",
+    "what_is_this": "Integrative structural biology of pathological tau protein, an appealing therapeutic target for Alzheimer´s disease modifying drugs",
+    "who_got_the_money": "Up to €1.06M promised across 14 organisation(s) in 10 country/countries, led by Masarykova univerzita (Czechia).",
+    "whats_the_issue": "The EU promised up to €1.06M, but listed partners add up to €704k — leaving €354k (33.48%) not assigned to anyone on the public list.",
+    "why_might_that_happen": "Possible normal reasons: 3 partner(s) left the project early; or a grant amendment / consortium update has not been fully detailed in the public EU spreadsheet. Waiting for AI agents to check public records."
+  },
+  "ai_plain_english": {
+    "source": "ai_scorecard",
+    "contributor": "VektorError",
+    "ai_brand": "google",
+    "ai_model": "Gemini Pro",
+    "status": "unexplained_anomaly",
+    "what_is_this": "A 14-partner European research training network studying integrative structural biology of pathological tau protein, an appealing therapeutic target for Alzheimer´s disease modifying drugs.",
+    "whats_the_issue": "Of the €1.06 million maximum EU grant ceiling, €354,200 is not assigned across the 14 listed partners.",
+    "why_might_that_happen": "The partner list shows 3 partner(s) ended participation, and public EU records do not publish the amendment showing whether the unassigned ceiling was cut, reallocated, or never spent."
+  },
+  "disputed_plain_english": null
+}

@@ -1,0 +1,57 @@
+{
+  "grant_id": "FTS2025-EAS_CMM_2025_18009",
+  "updated_utc": "2026-12-30T00:26:40.781085Z",
+  "traffic_light": "blue",
+  "consensus_level": "in_progress",
+  "label": "In Progress (1 AI check)",
+  "reason": "1 contributor(s) and 1 AI brand(s) checked so far. Need at least 3 contributors across 2+ AI brands for Early Agreement.",
+  "leading_status": "unexplained_anomaly",
+  "top_category": "unexplained_allocation_gap",
+  "total_audits": 1,
+  "unique_contributors": 1,
+  "unique_ai_brands": 1,
+  "ai_brands_used": [
+    "google"
+  ],
+  "status_breakdown": {
+    "explained": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    },
+    "unexplained_anomaly": {
+      "count": 1,
+      "unique_contributors": 1,
+      "unique_ai_brands": 1
+    },
+    "insufficient_evidence": {
+      "count": 0,
+      "unique_contributors": 0,
+      "unique_ai_brands": 0
+    }
+  },
+  "needs_fresh_verification": 0,
+  "new_evidence_urls": [],
+  "new_evidence_triggers": [],
+  "has_official_reply": false,
+  "reply_count": 0,
+  "auto_plain_english": {
+    "source": "auto_from_eu_data",
+    "topic": "EU Direct Grants & Contracts",
+    "what_is_this": "RM.SCS.5 -COMPUMATICA SECURE NETWORKS - EEAS/2023/NP/0377 - ENCRYPTION DEVICES, SECURE COMMUNICATION SOLUTIONS AND RELATED SUPPORT -OF 08 - COMPUCRYPT MACHINES",
+    "who_got_the_money": "Up to €172k promised across 3 organisation(s) in 1 country/countries, led by COMPUMATICA SECURE NETWORKS B.V. (Netherlands).",
+    "whats_the_issue": "Listed partner amounts (€326k) are €154k higher than the recorded EU ceiling (€172k).",
+    "why_might_that_happen": "Usually happens when an official budget update changed one EU table before the other. Waiting for AI verification."
+  },
+  "ai_plain_english": {
+    "source": "ai_scorecard",
+    "contributor": "VektorError",
+    "ai_brand": "google",
+    "ai_model": "Gemini Pro",
+    "status": "unexplained_anomaly",
+    "what_is_this": "A 3-entry EU direct budget grant or contract funding rm.scs.5 -compumatica secure networks - eeas/2023/np/0377 - encryption devices, secure communication solutions and related support -of 08 - compucrypt machines.",
+    "whats_the_issue": "The 3 listed beneficiary entries add up to €325,875, which is €153,898 above the €171,977 headline EU commitment.",
+    "why_might_that_happen": "In annual EU budget transparency exports, multiple contract tranches or amendments can share one ID and exceed the single headline figure. The public summary does not show the line-by-line reconciliation."
+  },
+  "disputed_plain_english": null
+}
