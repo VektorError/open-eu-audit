@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101024926",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 183473.28,
+    "sum_partner_allocations_eur": 183473.28,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-IF grant 101024926 (PeripheRIS — Enabling institutional change for innovation in European peripheries: from policy to implementation, coordinated by ACCADEMIA EUROPEA DI BOLZANO, scheduled 2022-09-01 to 2024-08-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€183,473.28) and the sum of net EU allocations across all 1 listed partner row(s) (€183,473.28, gap €0.00). However, official CORDIS records confirm the grant was terminated on 13 October 2023 without publishing the underlying reason. Crucially, €183,473.28 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 101024926 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European research fellowship studying enabling institutional change for innovation in European peripheries: from policy to implementation.",
+    "whats_the_issue": "The sole beneficiary matches the €183,473 EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101024926/en",
+      "title": "CORDIS Official Project Fact Sheet — PeripheRIS (101024926)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

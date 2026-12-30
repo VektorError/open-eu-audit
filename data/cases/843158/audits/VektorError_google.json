@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "843158",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 184590.72,
+    "sum_partner_allocations_eur": 184590.72,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-IF grant 843158 (COMEDM — Common mechanisms for decision-making and working memory in health and old age, coordinated by THE PROVOST, FELLOWS, FOUNDATION SCHOLARS & THE OTHER MEMBERS OF BOARD, OF THE COLLEGE OF THE HOLY & UNDIVIDED TRINITY OF QUEEN ELIZABETH NEAR DUBLIN, scheduled 2021-01-18 to 2023-01-17) reproduce an exact arithmetic match between the maximum EU grant ceiling (€184,590.72) and the sum of net EU allocations across all 1 listed partner row(s) (€184,590.72, gap €0.00). However, official CORDIS records confirm the grant was terminated on 31 August 2022 without publishing the underlying reason. Crucially, €184,590.72 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 843158 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A European research fellowship studying common mechanisms for decision-making and working memory in health and old age.",
+    "whats_the_issue": "The sole beneficiary matches the €184,591 EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/843158/en",
+      "title": "CORDIS Official Project Fact Sheet — COMEDM (843158)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
