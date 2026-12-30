@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "893369",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 264669.12,
+    "sum_partner_allocations_eur": 264669.12,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-IF grant 893369 (BrainwideNeuroCaSens — Calcium-sensitive functional Magnetic Resonance Imaging as a breakthrough technique to follow brain-wide intracellular calcium dynamics defining multi-scale neuronal activity, coordinated by TECHNISCHE UNIVERSITAET MUENCHEN, scheduled 2021-12-31 to 2024-12-30) reproduce an exact arithmetic match between the maximum EU grant ceiling (€264,669.12) and the sum of net EU allocations across all 2 listed partner row(s) (€264,669.12, gap €0.00). However, official CORDIS records confirm the grant was terminated on 30 December 2023 without publishing the underlying reason. Crucially, €264,669.12 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "CORDIS confirms termination status for grant 893369 but does not publish the formal legal termination notice, underlying cause, or final settled EU cash disbursement."
+  },
+  "plain_english": {
+    "what_is_this": "A 2-partner European research training network studying calcium-sensitive functional Magnetic Resonance Imaging as a breakthrough technique to follow brain-wide intracellular calcium dynamics defining multi-scale neuronal activity.",
+    "whats_the_issue": "All 2 partner budgets match the €264,669 EU ceiling to the cent, but official EU records show the grant was terminated early.",
+    "why_might_that_happen": "EU grants can end early after a partner exits, a research goal becomes unfeasible, or a company restructures, but public records do not publish the specific reason or final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/893369/en",
+      "title": "CORDIS Official Project Fact Sheet — BrainwideNeuroCaSens (893369)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
