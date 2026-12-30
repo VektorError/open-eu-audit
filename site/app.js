@@ -321,6 +321,43 @@
     return items;
   }
 
+  function describeActiveFilters() {
+    const FILTER_LABELS = {
+      orange: "Orange · Suspected Anomalies",
+      checked_by_ai: "Checked by AI",
+      unassigned_gaps: "Biggest unassigned gaps",
+      terminated: "Cancelled / terminated",
+      red: "Red · Agreed Anomalies",
+      yellow: "Yellow · Disputed",
+      green: "Green · Explained",
+      clean: "Clean 100% matched",
+      strong: "Strong Consensus (5+ / 3+)",
+    };
+    const parts = [];
+    if (activeFilter !== "all") parts.push(FILTER_LABELS[activeFilter] || activeFilter);
+    const topic = el("topic-select").value;
+    const country = el("country-select").value;
+    const q = el("search-input").value.trim();
+    if (topic) parts.push(`Topic: ${topic}`);
+    if (country) parts.push(`Country: ${countryName(country)}`);
+    if (selectedOrg) parts.push(`Org: ${selectedOrg}`);
+    if (q) parts.push(`Search: "${q}"`);
+    return parts;
+  }
+
+  function clearAllUserFilters() {
+    activeFilter = "all";
+    document.querySelectorAll(".pill").forEach((b) => b.classList.toggle("active", b.dataset.filter === "all"));
+    el("topic-select").value = "";
+    el("country-select").value = "";
+    el("search-input").value = "";
+    el("sort-select").value = "status";
+    selectedOrg = "";
+    selectedOrgId = "";
+    currentPage = 1;
+    renderTable();
+  }
+
   function renderVisualDashboard(items) {
     const scopeSummary =
       activeProgramme === "all"
@@ -393,13 +430,36 @@
     }
 
     const totalScopeGrants = scopeSummary?.total_cases || totalShownCount;
+    const scopeCheckedTotal = scopeSummary?.cases_with_audits || auditedCases;
+    const activeFilterParts = describeActiveFilters();
+    const isNarrowed = activeFilterParts.length > 0;
     const eyebrowEl = el("viz-eyebrow");
+    const scopeLabel = activeProgramme === "all" ? "All EU Funds (Everything)" : programmeLabel(activeProgramme);
     if (eyebrowEl) {
-      const scopeLabel = activeProgramme === "all" ? "All EU Funds (Everything)" : programmeLabel(activeProgramme);
-      eyebrowEl.textContent = `${scopeLabel} · Updates Live As You Filter`;
+      eyebrowEl.textContent = isNarrowed
+        ? `${scopeLabel} · Filtered View (${activeFilterParts.join(" · ")})`
+        : `${scopeLabel} · Full Programme Totals`;
     }
-    el("viz-headline").innerHTML = `${fmtMoney(totalCeiling)} <span class="muted-inline">promised across ${fmtInt(totalShownCount)} grant${totalShownCount === 1 ? "" : "s"}</span>`;
-    el("viz-scope-pill").textContent = `${fmtInt(totalShownCount)} of ${fmtInt(siteIndex.summary.total_cases)} total`;
+    el("viz-headline").innerHTML = `${fmtMoney(totalCeiling)} <span class="muted-inline">promised across ${fmtInt(totalShownCount)} ${isNarrowed ? "matching " : ""}grant${totalShownCount === 1 ? "" : "s"}</span>`;
+    el("viz-scope-pill").textContent = isNarrowed
+      ? `${fmtInt(totalShownCount)} of ${fmtInt(totalScopeGrants)} (filtered)`
+      : `All ${fmtInt(totalScopeGrants)} grants`;
+    el("viz-scope-pill").className = isNarrowed ? "badge badge-blue" : "badge badge-gray";
+
+    const filterBanner = el("active-filter-banner");
+    if (filterBanner) {
+      if (isNarrowed) {
+        filterBanner.classList.remove("hidden");
+        filterBanner.innerHTML = `
+          <span><strong>Filtered:</strong> ${escapeHtml(activeFilterParts.join(" · "))} (showing ${fmtInt(totalShownCount)} of ${fmtInt(totalScopeGrants)} grants)</span>
+          <button id="btn-reset-all-filters" class="link-btn" type="button">Show all ${fmtInt(totalScopeGrants)} grants ×</button>
+        `;
+        el("btn-reset-all-filters").addEventListener("click", clearAllUserFilters);
+      } else {
+        filterBanner.classList.add("hidden");
+        filterBanner.innerHTML = "";
+      }
+    }
 
     // Stacked bar proportions (give non-zero gap/terminated a tiny min 1.5% sliver so users never miss them)
     const denom = Math.max(totalCeiling, 1);
@@ -440,7 +500,9 @@
     const rawPct = totalShownCount ? (auditedCases / totalShownCount) * 100 : 0;
     const pctText = rawPct === 0 ? "0%" : rawPct < 0.1 ? `${rawPct.toFixed(2)}%` : `${rawPct.toFixed(1)}%`;
     const barWidthPct = auditedCases > 0 ? Math.max(0.6, rawPct) : 0;
-    el("progress-label").textContent = `Collective AI Audit Progress: ${fmtInt(auditedCases)} / ${fmtInt(totalShownCount)} grants checked (${pctText} · ${fmtInt(earlyOrStrong)} agreed)`;
+    el("progress-label").textContent = isNarrowed
+      ? `Filtered Progress: ${fmtInt(auditedCases)} / ${fmtInt(totalShownCount)} matching checked (${pctText}) · Overall: ${fmtInt(scopeCheckedTotal)} / ${fmtInt(totalScopeGrants)}`
+      : `Collective AI Audit Progress: ${fmtInt(auditedCases)} / ${fmtInt(totalShownCount)} grants checked (${pctText} · ${fmtInt(earlyOrStrong)} agreed)`;
     el("progress-fill").style.width = `${barWidthPct.toFixed(2)}%`;
 
     // Top Countries vs Top Organisations chart
