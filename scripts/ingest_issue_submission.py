@@ -19,14 +19,21 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
 from pathlib import Path
 from typing import Any
 
-ROOT_DIR = Path(__file__).resolve().parent.parent
+ROOT_DIR = (
+    Path(os.environ["OPEN_EU_AUDIT_ROOT"]).resolve()
+    if os.environ.get("OPEN_EU_AUDIT_ROOT")
+    else Path(__file__).resolve().parent.parent
+)
 CASES_DIR = ROOT_DIR / "data" / "cases"
-sys.path.insert(0, str(ROOT_DIR / "scripts"))
+SCRIPT_DIR = Path(__file__).resolve().parent
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
 
 from get_case import load_case  # noqa: E402
 from validate_scorecard import GRANT_ID_RE, validate_scorecard_file  # noqa: E402

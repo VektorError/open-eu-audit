@@ -33,7 +33,11 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-ROOT_DIR = Path(__file__).resolve().parent.parent
+ROOT_DIR = (
+    Path(os.environ["OPEN_EU_AUDIT_ROOT"]).resolve()
+    if os.environ.get("OPEN_EU_AUDIT_ROOT")
+    else Path(__file__).resolve().parent.parent
+)
 CASES_DIR = ROOT_DIR / "data" / "cases"
 SNAPSHOTS_DIR = ROOT_DIR / "data" / "snapshots"
 PLAIN_ENGLISH_CATALOG_PATH = ROOT_DIR / "data" / "plain_english_catalog.json"

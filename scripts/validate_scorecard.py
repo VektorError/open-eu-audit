@@ -30,11 +30,16 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-ROOT_DIR = Path(__file__).resolve().parent.parent
+ROOT_DIR = (
+    Path(os.environ["OPEN_EU_AUDIT_ROOT"]).resolve()
+    if os.environ.get("OPEN_EU_AUDIT_ROOT")
+    else Path(__file__).resolve().parent.parent
+)
 CASES_DIR = ROOT_DIR / "data" / "cases"
 SOURCE_HEALTH_LOG_PATH = ROOT_DIR / "data" / "source_health_log.json"
-if str(ROOT_DIR / "scripts") not in sys.path:
-    sys.path.insert(0, str(ROOT_DIR / "scripts"))
+SCRIPT_DIR = Path(__file__).resolve().parent
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
 from get_case import load_case  # noqa: E402
 DEFAULT_LINK_TIMEOUT_SECONDS = 90
 DEFAULT_LINK_RETRIES = 2

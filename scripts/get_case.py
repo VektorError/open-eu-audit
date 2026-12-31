@@ -5,11 +5,16 @@ from __future__ import annotations
 
 import gzip
 import json
+import os
 import sys
 from pathlib import Path
 from typing import Any
 
-ROOT_DIR = Path(__file__).resolve().parent.parent
+ROOT_DIR = (
+    Path(os.environ["OPEN_EU_AUDIT_ROOT"]).resolve()
+    if os.environ.get("OPEN_EU_AUDIT_ROOT")
+    else Path(__file__).resolve().parent.parent
+)
 CASE_SHARDS_DIR = ROOT_DIR / "site" / "data" / "case_shards"
 EXTRA_PROGRAMME_DIRS = ("H2020", "FP7", "FTS", "KOHESIO")
 _SHARD_CACHE: dict[Path, dict] = {}
