@@ -1,8 +1,54 @@
 {
-  "schema_version": "1.1",
+  "schema_version": "1.2",
   "updated_date": "2026-12-31",
   "web_url": "https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html",
-  "description": "Official EU open-data accounting rules enforced by open-eu-audit parsers and the Automatic Bouncer to eliminate false-positive anomalies across CORDIS (HORIZON, H2020, FP7), FTS (Direct Funds), and Kohesio (Regional Funds).",
+  "description": "Official EU open-data accounting rules (EU-R1..EU-R10) and full €2.018T EU budget scope reference enforced and advised by open-eu-audit across CORDIS (HORIZON, H2020, FP7), FTS (Direct Funds), and Kohesio (Regional Funds).",
+  "eu_budget_coverage": {
+    "total_package_eur": "~€2.018 trillion (MFF 2021–2027 ~€1.211T + NextGenerationEU ~€807B, current prices)",
+    "legal_framework": "EU Financial Regulation (EU, Euratom) 2024/2509 (entered into force Sept 2024; unified shared-management data system rolling out by 2028)",
+    "management_modes": [
+      {
+        "mode": "Shared Management (~68–74% of core MFF)",
+        "how_it_works": "Jointly run by EU Member State national/regional Managing Authorities and the European Commission.",
+        "examples": "Cohesion Policy (ERDF, CF, ESF+, JTF ~€370–390B) and Common Agricultural Policy (CAP ~€378B).",
+        "open_eu_audit_coverage": "Partial — Kohesio 2014–2020 projects ≥€5M (9,736 projects, €227.65B) are live; CAP (~€378B across 27 fragmented national portals with 2-year retention) and Kohesio <€5M / 2021–2027 are outside our 5 feeds."
+      },
+      {
+        "mode": "Direct Management (~23–37% incl. NextGenerationEU/RRF)",
+        "how_it_works": "Managed directly by European Commission departments and executive agencies (HaDEA, EISMEA, REA, ERCEA, CINEA) via grants, procurement, and prizes.",
+        "examples": "Horizon Europe (~€95.5B), Digital Europe, CEF, Erasmus+, LIFE, EU4Health, and RRF national plan disbursements (~€648–723B).",
+        "open_eu_audit_coverage": "Strong for Research & FTS — 100% of CORDIS (HORIZON, H2020, FP7) and FTS 2025 ≥€100k are live; RRF (~€648–723B) is paid to Member State treasuries with only 'Top 100 Final Recipients' lists published nationally (no unified EU CSV)."
+      },
+      {
+        "mode": "Indirect Management (~7–9%)",
+        "how_it_works": "Delegated to international partner organisations (EIB, UN bodies, World Bank), third-country governments, or national development banks (KfW, AFD).",
+        "examples": "Global Europe (NDICI), InvestEU guarantees, Humanitarian Aid, Ukraine Facility.",
+        "open_eu_audit_coverage": "Conduit-level only — FTS lists the intermediary ('EUROPEAN INVESTMENT BANK', 'UNITED NATIONS', 'REPUBLIC OF TURKIYE'), NOT downstream final sub-contractors."
+      }
+    ],
+    "known_blind_spots": [
+      {
+        "topic": "FTS 2025 ∩ Horizon Europe Overlap (€11.37B / 6,689 rows)",
+        "explanation": "FTS 2025 is an annual Commission ledger covering ALL direct-management programmes in 2025 — including 6,689 rows (€11.37B) of '1.0.11 - Horizon Europe' (plus some Joint Undertaking rows in DA/JU/EUI) that ALSO appear in the multi-year HORIZON CORDIS database. Our 'All EU Funds (Everything)' view explicitly discloses and deduplicates this €11.37B overlap."
+      },
+      {
+        "topic": "Kohesio Bulk Feed Lists Regional Managing Authorities, Not End Contractors",
+        "explanation": "In our Kohesio 2014–2020 (≥€5M) export, 0 of 9,843 rows contain an end-beneficiary company name; only the regional government Managing Authority is listed. We label these explicitly as 'Regional Managing Authority' so visitors do not mistake a ministry for the final private contractor."
+      },
+      {
+        "topic": "Cascade Funding / FSTP (Financial Support to Third Parties)",
+        "explanation": "In Horizon Europe and Digital Europe, consortium hubs often redistribute millions via open calls to dozens of SMEs/startups (€50k–€200k each). CORDIS organization.csv only shows the hub, never the downstream sub-grantees."
+      },
+      {
+        "topic": "Horizon Europe Lump Sum Grants",
+        "explanation": "Expanded under Financial Regulation 2024/2509, lump-sum grants pay fixed amounts upon Work Package completion rather than itemized cost audits — ceilings match partners cleanly, but input-level cost trails are not published."
+      },
+      {
+        "topic": "Statutory Thresholds & Privacy Redactions",
+        "explanation": "Under Financial Regulation Art. 38, FTS omits recipients under €15,000, natural-person scholarships/prizes, and security-sensitive contracts; our FTS tab also focuses on commitments ≥€100,000."
+      }
+    ]
+  },
   "rules": [
     {
       "id": "EU-R1",
@@ -107,6 +153,32 @@
       "recommended_category": "missing_or_incomplete_data",
       "bouncer_enforced": true,
       "web_anchor": "EU-R8"
+    },
+    {
+      "id": "EU-R9",
+      "programmes": ["H2020", "FP7", "HORIZON"],
+      "title": "H2020 Purged Former Hosts (ERC Portability), University Mergers (UTRO) & Sanctions Exits",
+      "official_eu_mechanism": "Unlike FP7 (which retains departed hosts with endOfParticipation=true), H2020 CORDIS bulk exports often completely delete departed or terminated beneficiaries from organization.csv while keeping the project's full original ecMaxContribution ceiling. Similarly, during university mergers (Universal Transfer of Rights & Obligations — UTRO), CORDIS can list the successor entity with ecContribution=€0 while preserving its exact totalCost.",
+      "real_example": "H2020 818085 (GMGalaxies, ERC Consolidator): PI Prof. Andrew Pontzen moved from UCL to Durham University; CORDIS deleted UCL (~€1.35M) leaving only Durham (€390k). H2020 643071 (ABWET): Tampere University Foundation (formed in 2019 merger) lists ec=€0 and totalCost=€1,076,581.44 — matching the grant's gap to the exact cent. H2020 871072 (EURIZON): Russian institutes removed after 2022 EU sanctions.",
+      "parser_behavior": "These grants STAY open for multi-AI verification (not auto-hidden), because CORDIS does not prove where the missing share went. Our parser adds an advisory EU-R9 investigation clue on H2020 ERC gaps and exact-cent UTRO merger matches.",
+      "agent_guidance": "When auditing H2020 ERC, MSCA, or consortium gaps, ALWAYS search public university/consortium pages for: (1) mid-project PI host transfers (ERC portability / UK-EU Brexit moves), (2) university mergers (UTRO where ec=€0 and totalCost matches the gap), or (3) partner withdrawals / sanctions removals. If you cite a live official source confirming the transfer/merger, classify as status='explained' + category='coordinator_change_or_insolvency' or 'other_documented_factor'.",
+      "recommended_status": "explained",
+      "recommended_category": "coordinator_change_or_insolvency",
+      "bouncer_enforced": false,
+      "web_anchor": "EU-R9"
+    },
+    {
+      "id": "EU-R10",
+      "programmes": ["FTS", "KOHESIO", "HORIZON", "H2020", "FP7"],
+      "title": "Cross-Portal Scope: FTS∩HORIZON Overlap, Kohesio Managing Authorities, Indirect Conduits & Cascade Funding",
+      "official_eu_mechanism": "EU open-data portals are NOT mutually exclusive and do not always list final end-recipients: (1) FTS 2025 is an annual ledger including €11.37B (6,689 rows) of 2025 Horizon Europe commitments also in CORDIS; (2) Kohesio 2014-2020 (≥€5M) bulk records list regional government Managing Authorities rather than private construction/service contractors (and 129 rows report eu_budget > total_eligible due to national upload quirks); (3) Indirect Management FTS rows list conduits (EIB, UN, World Bank); (4) Horizon Cascade Funding (FSTP) hubs redistribute funds to sub-grantees not listed in CORDIS.",
+      "real_example": "FTS 2025 lists 6,689 Horizon Europe commitments (€11.37B) overlapping with CORDIS HORIZON; Kohesio Q-records list regional ministries as Managing Authorities rather than final contractors; FTS 4500109615 lists the European Investment Bank as the conduit for Ukraine SME guarantees.",
+      "parser_behavior": "Our 'All EU Funds (Everything)' dashboard discloses and deduplicates the €11.37B FTS∩HORIZON overlap; Kohesio partner rows are explicitly typed as 'managing_authority' with EU-R10 context notes.",
+      "agent_guidance": "Never describe a Kohesio Managing Authority as a private contractor who kept the money, never treat an Indirect Management conduit (EIB/UN/World Bank) as the end spend without noting downstream distribution, and never double-count an FTS 2025 Horizon Europe row alongside its CORDIS record.",
+      "recommended_status": "explained",
+      "recommended_category": "other_documented_factor",
+      "bouncer_enforced": false,
+      "web_anchor": "EU-R10"
     }
   ]
 }

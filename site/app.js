@@ -37,8 +37,8 @@
       tip: "European Commission Financial Transparency System (2025) — direct EU grants & contracts.",
     },
     KOHESIO: {
-      label: "Regional Funds (Kohesio ≥€5M)",
-      tip: "Major EU Cohesion & Regional Development infrastructure projects (€5M+ EU budget each).",
+      label: "Regional Funds (Kohesio 2014–2020 ≥€5M)",
+      tip: "Major EU Cohesion & Regional Development projects from 2014–2020 (€5M+ EU budget each). Bulk export lists regional Managing Authorities, not final private contractors (see EU-R10).",
     },
     ECA_TRANSPORT: {
       label: "EU Transport Infrastructure (ECA)",
@@ -181,6 +181,7 @@
 
   function plainRole(role, amount) {
     const r = (role || "").toLowerCase();
+    if (r === "managing_authority") return "Regional Managing Authority (end contractor not listed in bulk Kohesio feed)";
     if (r === "coordinator") return "Project Lead";
     if (r === "associatedpartner" && Number(amount) === 0) return "Paid by Own Country (€0 EU)";
     if (r === "associatedpartner") return "Associated Partner";
@@ -478,7 +479,13 @@
         ? `${scopeLabel} · Filtered View (${activeFilterParts.join(" · ")})`
         : `${scopeLabel} · Full Programme Totals`;
     }
-    el("viz-headline").innerHTML = `${fmtMoney(totalCeiling)} <span class="muted-inline">promised across ${fmtInt(totalShownCount)} ${isNarrowed ? "matching " : ""}grant${totalShownCount === 1 ? "" : "s"}</span>`;
+    const overlapEur = !isNarrowed && activeProgramme === "all" ? Number(scopeSummary?.fts_horizon_overlap_eur || 0) : 0;
+    const overlapCases = !isNarrowed && activeProgramme === "all" ? Number(scopeSummary?.fts_horizon_overlap_cases || 0) : 0;
+    const headlineEur = overlapEur > 0 ? Number(scopeSummary?.deduplicated_total_ceiling_eur || (totalCeiling - overlapEur)) : totalCeiling;
+    const overlapNote = overlapEur > 0
+      ? ` <span class="muted-inline" style="font-size:0.78em;font-weight:500;">(deduplicated; excludes ${fmtShortEur(overlapEur)} / ${fmtInt(overlapCases)} Horizon Europe 2025 rows also inside FTS 2025 — <a href="eu-accounting-rules.html#EU-R10" style="color:inherit;text-decoration:underline;">EU-R10</a>)</span>`
+      : "";
+    el("viz-headline").innerHTML = `${fmtMoney(headlineEur)} <span class="muted-inline">promised across ${fmtInt(totalShownCount)} ${isNarrowed ? "matching " : ""}grant${totalShownCount === 1 ? "" : "s"}</span>${overlapNote}`;
     el("viz-scope-pill").textContent = isNarrowed
       ? `${fmtInt(totalShownCount)} of ${fmtInt(totalScopeGrants)} (filtered)`
       : `All ${fmtInt(totalScopeGrants)} grants`;
@@ -826,7 +833,7 @@
     const rulesApplied = (c.auto_screening && c.auto_screening.accounting_rule_codes) || [];
     const ruleLine = rulesApplied.length
       ? `APPLICABLE EU ACCOUNTING RULES: ${rulesApplied.join(", ")} (see https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html — notes: ${(c.auto_screening.notes || []).join(" | ")})\n`
-      : `EU ACCOUNTING RULES: Read https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html (EU-R1 to EU-R8; never flag <€100 gaps or €0-gap terminated grants as unexplained_anomaly without external proof).\n`;
+      : `EU ACCOUNTING RULES: Read https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html (EU-R1 to EU-R10; never flag <€100 gaps or €0-gap terminated grants as unexplained_anomaly without external proof; check EU-R9 for H2020 ERC purged hosts & UTRO mergers).\n`;
     return `Audit EU ${pLbl} grant ${c.grant_id} (${c.acronym}) for open-eu-audit.\n` +
       `Official EU Source URL: ${c.cordis_url}\n` +
       `Ceiling: EUR ${fin.eu_grant_ceiling_eur} | Sum of ${fin.partner_row_count} partners: EUR ${fin.sum_partner_allocations_eur} | Difference: EUR ${fin.allocation_gap_eur} (${fin.allocation_gap_pct}%)\n` +
@@ -1643,7 +1650,8 @@
     // Populate live totals on EU Programme tabs ("All EU Funds" + all 5 live EU programmes)
     const metaAll = el("prog-meta-all");
     if (metaAll) {
-      metaAll.textContent = `${fmtInt(s.total_cases)} grants · ${fmtShortEur(s.total_ceiling_eur)} · ${fmtInt(s.cases_with_audits)} checked`;
+      const dedupEur = Number(s.deduplicated_total_ceiling_eur || s.total_ceiling_eur || 0);
+      metaAll.textContent = `${fmtInt(s.total_cases)} grants · ${fmtShortEur(dedupEur)} net · ${fmtInt(s.cases_with_audits)} checked`;
     }
     for (const prog of overviewData.loaded_programmes || []) {
       const ps = overviewData.programmes?.[prog];
@@ -1838,7 +1846,7 @@
       if (!agentCodeEl) return;
       agentCodeEl.textContent =
         `Open https://github.com/VektorError/open-eu-audit and read AGENTS.md and site/data/eu-accounting-rules.json (also at https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html).\n` +
-        `Pick ${selectedBatchSize} priority EU grants following the Verify-First queue (cross-checking disputed or in-progress grants you haven't audited yet first so they reach consensus fast, then unchecked grants), follow all Official EU Accounting Rules (EU-R1 through EU-R8) in auto_screening.accounting_rule_codes, verify numbers against official public sources, translate them into Plain English, and submit all ${selectedBatchSize} verified scorecards together in a single Pull Request.`;
+        `Pick ${selectedBatchSize} priority EU grants following the Verify-First queue (cross-checking disputed or in-progress grants you haven't audited yet first so they reach consensus fast, then unchecked grants), follow all Official EU Accounting Rules (EU-R1 through EU-R10) in auto_screening.accounting_rule_codes, verify numbers against official public sources, translate them into Plain English, and submit all ${selectedBatchSize} verified scorecards together in a single Pull Request.`;
       if (copyAgentBtn) copyAgentBtn.textContent = "Copy Agent Instruction";
     }
     document.querySelectorAll(".batch-pill").forEach((btn) => {

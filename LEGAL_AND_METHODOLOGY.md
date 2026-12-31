@@ -16,10 +16,18 @@ No automated check, contributor scorecard, or consensus status in this repositor
 All baseline grant records are downloaded directly from official European Commission open-data portals:
 - **CORDIS (Horizon Europe 2021–2027, Horizon 2020 2014–2020, FP7 2007–2013):** https://cordis.europa.eu/ (`project.csv` and `organization.csv`)
 - **EU Financial Transparency System (FTS 2025 Direct Management ≥€100k):** https://ec.europa.eu/budget/financial-transparency-system/index.html (`2025_FTS_dataset_en.xlsx`)
-- **Kohesio (EU Regional & Cohesion Funds ≥€5M):** https://kohesio.ec.europa.eu/
+- **Kohesio (EU Regional & Cohesion Funds 2014–2020 ≥€5M):** https://kohesio.ec.europa.eu/ *(Note: bulk export lists regional government Managing Authorities rather than end contractors)*
 - License / Reuse: European Commission Reuse Notice (Decision 2011/833/EU, CC BY 4.0 where applicable). Source attribution and exact download timestamps are recorded in `data/snapshots/`.
 
 This project is built completely clean-room from official EU public data.
+
+### 2B. How EU Funding Actually Works (€2.018T Budget Scope & Known Blind Spots)
+
+Under the **Multiannual Financial Framework (MFF) 2021–2027 (~€1.211T)** plus **NextGenerationEU (~€807B)** — governed by **EU Financial Regulation (EU, Euratom) 2024/2509** — EU spending operates under three management modes:
+- **Shared Management (~68–74% of core MFF):** Cohesion Policy (~€370–390B) and Common Agricultural Policy (CAP, ~€378B), managed by national/regional authorities. CAP sits across 27 separate national websites (deleted after 2 years) and is outside our 5 feeds; Kohesio covers Cohesion Policy (`2014–2020 ≥€5M` is live here).
+- **Direct Management (~23–37% incl. NGEU/RRF):** Horizon Europe (~€95.5B), CEF, Erasmus+, LIFE, Digital Europe, and Recovery & Resilience Facility (RRF ~€648–723B). RRF goes to national treasuries with only "Top 100 Final Recipients" published nationally.
+- **Indirect Management (~7–9%):** Delegated to conduits like the EIB, UN bodies, World Bank, and third countries. FTS lists the conduit, not downstream sub-contractors.
+- **Cross-Portal Overlap & Modern Mechanisms:** `FTS 2025` is an annual Commission ledger that includes **6,689 rows (€11.37B)** of `1.0.11 - Horizon Europe` also inside CORDIS `HORIZON` — our combined "All EU Funds" total deduplicates this overlap explicitly (`~€453.55B` deduplicated vs. `€464.92B` raw 5-tab sum). Additionally, Horizon Europe **Cascade Funding (FSTP)** sub-grantees and **Lump Sum** itemized costs are not published in CORDIS `organization.csv`.
 
 ---
 
@@ -29,7 +37,7 @@ Every submitted scorecard is checked automatically by `scripts/validate_scorecar
 1. **No Accusatory Language:** Submissions containing unverified accusations of criminal or fraudulent conduct (e.g., *"fraud"*, *"scam"*, *"embezzlement"*, *"stolen"*, *"corrupt"*) are automatically rejected.
 2. **Reproducible Arithmetic:** Reported numbers must match the official EU snapshot stored in `site/data/case_shards/` within `€0.05` rounding tolerance.
 3. **Verifiable Public Links:** Every scorecard must cite at least one live, accessible official `.europa.eu` source (`https://...`), and distinguish between maximum grant ceilings and actual disbursed payments.
-4. **Official EU Accounting Guardrails (`EU-R1`–`EU-R8`):** Published in full at [`eu-accounting-rules.html`](https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html) and machine-readable [`site/data/eu-accounting-rules.json`](site/data/eu-accounting-rules.json). Eliminates systematic false positives from FTS multi-tranche commitments (`EU-R1`), sub-€100 rounding & Col V amendments (`EU-R2`), ABAC unsplit joint contracts (`EU-R3`), Clean Sky 2 GAM umbrella grants (`EU-R4`), portable ERC transfers / MSCA Global Fellowships / `ecContribution` matching (`EU-R5`), €0-gap terminated grants (`EU-R6`), FTS Col Y Art. 38 provisional commitments (`EU-R7`), and legacy FP7 unsplit exports (`EU-R8`). Any contributor citing an independent external primary source can still override reporting-convention guardrails.
+4. **Official EU Accounting Guardrails & Investigation Guide (`EU-R1`–`EU-R10`):** Published in full at [`eu-accounting-rules.html`](https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html) and machine-readable [`site/data/eu-accounting-rules.json`](site/data/eu-accounting-rules.json). Eliminates systematic false positives (`EU-R1`–`EU-R8`) and equips AI agents to investigate H2020 purged-host ERC transfers & UTRO university mergers (`EU-R9`) plus cross-portal scope/conduit blind spots (`EU-R10`). Any contributor citing an independent external primary source can still override reporting-convention guardrails.
 
 ---
 

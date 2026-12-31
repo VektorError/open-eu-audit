@@ -253,6 +253,28 @@ def build_cordis_programme(zip_path: Path, programme: str, snapshot_date: str) -
                 )
             elif ceiling > 0 and abs(gap) >= Decimal("100.00"):
                 auto_flags.append("allocation_gap")
+                scheme_upper = (row.get("fundingScheme") or "").upper()
+                if programme == "H2020" and ("ERC" in topics_code.upper() or "ERC" in scheme_upper) and gap >= Decimal("100.00"):
+                    rule_codes.append("EU-R9")
+                    info_notes.append(
+                        "EU-R9 (Investigation Clue): H2020 CORDIS deletes departed/transferred host universities from organization.csv while retaining original ecMaxContribution — search public records for portable ERC host transfers."
+                    )
+                else:
+                    zero_ec_tot = sum(
+                        (
+                            Decimal(str(p["total_cost_eur"]))
+                            for p in partners
+                            if p["net_ec_contribution_eur"] == 0.0
+                            and p["total_cost_eur"] > 0
+                            and p["role"].lower() != "associatedpartner"
+                        ),
+                        Decimal("0.00"),
+                    )
+                    if zero_ec_tot > 0 and abs(gap - zero_ec_tot) < Decimal("100.00"):
+                        rule_codes.append("EU-R9")
+                        info_notes.append(
+                            f"EU-R9 (Investigation Clue): A non-associated partner lists ecContribution=€0 with totalCost (€{float(zero_ec_tot):,.2f}) matching the exact gap — check for a university merger / Universal Transfer of Rights & Obligations (UTRO)."
+                        )
             elif ceiling > 0 and Decimal("0.00") < abs(gap) < Decimal("100.00"):
                 rule_codes.append("EU-R2")
                 info_notes.append(
@@ -669,12 +691,20 @@ def build_kohesio_programme(json_path: Path, snapshot_date: str) -> list[dict[st
                 "organisation_id": "",
                 "name": ma,
                 "country": country,
-                "role": "coordinator",
+                "role": "managing_authority",
                 "net_ec_contribution_eur": float(eu_budget),
                 "total_cost_eur": float(total_elig if total_elig > 0 else eu_budget),
             }
         ]
         status = "CLOSED" if (end_dt and end_dt < "2025-01-01") else "SIGNED"
+        koh_notes = [
+            f"Major EU Cohesion project ({r.get('programming_period') or '2014-2020'}, >= €5M EU budget, {fund_name})",
+            "EU-R10: Kohesio 2014-2020 bulk export lists the regional government Managing Authority, not the final private contractor/sub-beneficiary.",
+        ]
+        if total_elig > 0 and eu_budget > total_elig + Decimal("1.00"):
+            koh_notes.append(
+                f"EU-R10: National Kohesio upload reports project_eu_budget (€{float(eu_budget):,.2f}) above total_eligible_expenditure_amount (€{float(total_elig):,.2f}) — national reporting quirk."
+            )
 
         cases.append(
             {
@@ -705,7 +735,11 @@ def build_kohesio_programme(json_path: Path, snapshot_date: str) -> list[dict[st
                     "ended_participations": 0,
                     "zero_eu_associated_partners": 0,
                 },
-                "auto_screening": {"flags": [], "notes": [f"Major EU Cohesion project (>= €5M EU budget, {fund_name})"]},
+                "auto_screening": {
+                    "flags": [],
+                    "notes": koh_notes,
+                    "accounting_rule_codes": ["EU-R10"],
+                },
                 "partners": partners,
             }
         )

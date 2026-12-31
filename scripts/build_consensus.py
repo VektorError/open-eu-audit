@@ -756,9 +756,15 @@ def rebuild_all() -> dict[str, Any]:
 
     audit_shards: dict[str, dict[str, Any]] = {f"{i:02x}": {} for i in range(NUM_AUDIT_SHARDS)}
 
+    fts_horizon_overlap_cases = 0
+    fts_horizon_overlap_eur = 0.0
+
     for case_data in all_cases:
         gid = case_data["grant_id"]
         prog = case_data.get("programme") or "HORIZON"
+        if prog == "FTS" and "horizon europe" in (case_data.get("framework_programme") or "").lower():
+            fts_horizon_overlap_cases += 1
+            fts_horizon_overlap_eur += float(case_data["financials"]["eu_grant_ceiling_eur"])
         audits = audits_map.get(gid, [])
         replies = replies_map.get(gid, [])
         incidents = incidents_by_grant.get(gid, [])
@@ -929,6 +935,12 @@ def rebuild_all() -> dict[str, Any]:
         incidents_total,
         len(global_org_meta),
     )
+    if fts_horizon_overlap_cases > 0:
+        global_summary["fts_horizon_overlap_cases"] = fts_horizon_overlap_cases
+        global_summary["fts_horizon_overlap_eur"] = round(fts_horizon_overlap_eur, 2)
+        global_summary["deduplicated_total_ceiling_eur"] = round(
+            max(0.0, global_summary["total_ceiling_eur"] - fts_horizon_overlap_eur), 2
+        )
 
     programmes_summary: dict[str, Any] = {}
     loaded_programmes: list[str] = []
