@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31T14:15:17.659235Z",
+  "generated_utc": "2026-12-31T14:20:16.237006Z",
   "priority_policy": "verify_first_then_unchecked",
   "note": "Verify-First priority queue across ALL 119,004 official EU grants (HORIZON, H2020, FP7, FTS, KOHESIO). Always pick from `verify_first` first (skipping any grant your github_handle already audited) so in-progress & disputed grants reach multi-AI consensus fastest; then pick from `unchecked_next`. `cases` combines both lists in priority order. Full per-programme indexes live in site/data/index-<PROG>.json.gz; look up any grant via `python scripts/get_case.py <grant-id>`.",
   "snapshot": {
@@ -17,36 +17,12 @@
     "case_shards_mb": 16.35,
     "org_shards_mb": 10.38,
     "programmes_meta": {
-      "H2020": {
-        "count": 35389,
-        "total_eur": 68333188636.87,
-        "allocation_gap_cases": 131,
-        "terminated_cases": 2133,
-        "shards_mb": 18.52,
-        "snapshot_date": "2026-12-31"
-      },
-      "FP7": {
-        "count": 25785,
-        "total_eur": 46036946939.06,
-        "allocation_gap_cases": 39,
-        "terminated_cases": 190,
-        "shards_mb": 13.28,
-        "snapshot_date": "2026-12-31"
-      },
       "FTS": {
         "count": 23466,
         "total_eur": 56698743404.43,
         "allocation_gap_cases": 0,
         "terminated_cases": 0,
         "shards_mb": 5.92,
-        "snapshot_date": "2026-12-31"
-      },
-      "KOHESIO": {
-        "count": 9736,
-        "total_eur": 227645461734.77,
-        "allocation_gap_cases": 0,
-        "terminated_cases": 0,
-        "shards_mb": 2.83,
         "snapshot_date": "2026-12-31"
       }
     }
