@@ -608,9 +608,13 @@ class TestRound5EUAccountingRules(unittest.TestCase):
     def test_r5_eu_rules_json_and_web_page_exist(self) -> None:
         rules_json = json.loads((ROOT_DIR / "site" / "data" / "eu-accounting-rules.json").read_text(encoding="utf-8"))
         rule_ids = [r["id"] for r in rules_json["rules"]]
-        self.assertEqual(rule_ids, ["EU-R1", "EU-R2", "EU-R3", "EU-R4", "EU-R5", "EU-R6", "EU-R7", "EU-R8"])
+        self.assertEqual(rule_ids, [f"EU-R{i}" for i in range(1, 11)])
+        cov = rules_json.get("eu_budget_coverage") or {}
+        self.assertEqual(len(cov.get("management_modes", [])), 3)
+        self.assertGreaterEqual(len(cov.get("known_blind_spots", [])), 5)
         html = (ROOT_DIR / "site" / "eu-accounting-rules.html").read_text(encoding="utf-8")
         self.assertIn("data/eu-accounting-rules.json", html)
+        self.assertIn("eu-budget-scope", html)
 
     def test_r5_parser_reconciled_known_false_positives(self) -> None:
         # EU-R1: FTS multi-tranche CSL.1882 (IMEC NanoIC) -> exact €0.00 match across 3 Budget Refs
@@ -655,6 +659,28 @@ class TestRound5EUAccountingRules(unittest.TestCase):
         self.assertIsNotNone(leg)
         self.assertIn("EU-R8", leg["auto_screening"].get("accounting_rule_codes", []))
         self.assertNotIn("allocation_gap", leg["auto_screening"]["flags"])
+
+        # EU-R9: H2020 ERC purged-host (818085) & UTRO merger (643071) -> advisory EU-R9 clue, STAYS allocation_gap!
+        for gid in ("818085", "643071"):
+            c_r9 = load_case(gid)
+            self.assertIsNotNone(c_r9)
+            self.assertIn("EU-R9", c_r9["auto_screening"].get("accounting_rule_codes", []))
+            self.assertIn("allocation_gap", c_r9["auto_screening"]["flags"])
+
+        # EU-R10: Kohesio Managing Authority role + FTS-Horizon overlap deduplication in overview.json
+        koh = load_case("KOH-Q4430500")
+        self.assertIsNotNone(koh)
+        self.assertEqual(koh["partners"][0]["role"], "managing_authority")
+        self.assertIn("EU-R10", koh["auto_screening"].get("accounting_rule_codes", []))
+
+        ov = json.loads((ROOT_DIR / "site" / "data" / "overview.json").read_text(encoding="utf-8"))["summary"]
+        self.assertEqual(ov.get("fts_horizon_overlap_cases"), 6689)
+        self.assertGreater(ov.get("fts_horizon_overlap_eur", 0), 11_000_000_000)
+        self.assertAlmostEqual(
+            ov["total_ceiling_eur"] - ov["fts_horizon_overlap_eur"],
+            ov["deduplicated_total_ceiling_eur"],
+            delta=1.0,
+        )
 
     def test_r5_bouncer_blocks_eu_rule_violations_and_allows_external_override(self) -> None:
         # 1. EU-R2: sub-€100 gap CANNOT be unexplained_allocation_gap
