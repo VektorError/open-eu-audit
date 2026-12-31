@@ -437,9 +437,9 @@ class TestRound3DataIntegrityAndParsers(unittest.TestCase):
                 for pos in (idx_ceil, idx_sum, idx_gap, idx_pct):
                     self.assertTrue(math.isfinite(r[pos]), f"Non-finite number on {gid}")
                 self.assertAlmostEqual(r[idx_ceil] - r[idx_sum], r[idx_gap], delta=0.06, msg=f"Gap mismatch on {gid}")
-        self.assertEqual(total_rows, 118947)
+        self.assertEqual(total_rows, 119004)
         s = ov["summary"]
-        self.assertEqual(s["total_cases"], 118947)
+        self.assertEqual(s["total_cases"], 119004)
         self.assertGreater(s["total_ceiling_eur"], 400_000_000_000)
         self.assertIn("cases_with_audits", s)
         self.assertIn("top_countries", s)
@@ -449,7 +449,10 @@ class TestRound3DataIntegrityAndParsers(unittest.TestCase):
         q = json.loads((ROOT_DIR / "data" / "site-index.json").read_text(encoding="utf-8"))
         self.assertEqual(q.get("priority_policy"), "verify_first_then_unchecked")
         self.assertGreater(len(q.get("verify_first", [])), 0)
-        self.assertGreater(len(q.get("unchecked_next", [])), 0)
+        if s["cases_with_audits"] < s["total_cases"]:
+            self.assertGreater(len(q.get("unchecked_next", [])), 0)
+        else:
+            self.assertEqual(len(q.get("unchecked_next", [])), 0)
 
     def test_r3_org_profiles_integrity_and_horizon_totals(self) -> None:
         orgs_dir = ROOT_DIR / "site" / "data" / "orgs"
@@ -583,6 +586,125 @@ class TestRound4WorkflowsAndIntakeEdgeCases(unittest.TestCase):
         self.assertEqual(acc2, [])
         self.assertEqual(len(rej2), 1)
         self.assertTrue(any("duplicate" in e.lower() for e in rej2[0][1]))
+
+
+class TestRound5EUAccountingRules(unittest.TestCase):
+    """Verify v1.1 Official EU Accounting Rules (EU-R1 through EU-R8) in parsers and Automatic Bouncer."""
+
+    def setUp(self) -> None:
+        self.created_files: list[Path] = []
+
+    def tearDown(self) -> None:
+        for p in self.created_files:
+            p.unlink(missing_ok=True)
+
+    def _write_temp_card(self, gid: str, name: str, card: dict[str, Any]) -> Path:
+        p = CASES_DIR / gid / "audits" / name
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps(card, indent=2), encoding="utf-8")
+        self.created_files.append(p)
+        return p
+
+    def test_r5_eu_rules_json_and_web_page_exist(self) -> None:
+        rules_json = json.loads((ROOT_DIR / "site" / "data" / "eu-accounting-rules.json").read_text(encoding="utf-8"))
+        rule_ids = [r["id"] for r in rules_json["rules"]]
+        self.assertEqual(rule_ids, ["EU-R1", "EU-R2", "EU-R3", "EU-R4", "EU-R5", "EU-R6", "EU-R7", "EU-R8"])
+        html = (ROOT_DIR / "site" / "eu-accounting-rules.html").read_text(encoding="utf-8")
+        self.assertIn("data/eu-accounting-rules.json", html)
+
+    def test_r5_parser_reconciled_known_false_positives(self) -> None:
+        # EU-R1: FTS multi-tranche CSL.1882 (IMEC NanoIC) -> exact €0.00 match across 3 Budget Refs
+        csl = load_case("FTS2025-CSL_1882")
+        self.assertIsNotNone(csl)
+        self.assertLess(abs(csl["financials"]["allocation_gap_eur"]), 1.0)
+        self.assertIn("EU-R1", csl["auto_screening"].get("accounting_rule_codes", []))
+        self.assertNotIn("allocation_gap", csl["auto_screening"]["flags"])
+
+        # EU-R3: FTS unsplit joint contract EAS.568016 (Schuman Building lease) -> tagged EU-R3, NOT allocation_gap
+        eas = load_case("FTS2025-EAS_568016")
+        self.assertIsNotNone(eas)
+        self.assertIn("EU-R3", eas["auto_screening"].get("accounting_rule_codes", []))
+        self.assertNotIn("allocation_gap", eas["auto_screening"]["flags"])
+
+        # EU-R4: Clean Sky 2 GAM umbrella grant 807085 -> tagged EU-R4, NOT allocation_gap
+        cs2 = load_case("807085")
+        self.assertIsNotNone(cs2)
+        self.assertIn("EU-R4", cs2["auto_screening"].get("accounting_rule_codes", []))
+        self.assertNotIn("allocation_gap", cs2["auto_screening"]["flags"])
+
+        # EU-R5: Portable ERC transfer FP7 336679 -> former host excluded, exact match
+        erc = load_case("336679")
+        self.assertIsNotNone(erc)
+        self.assertLess(abs(erc["financials"]["allocation_gap_eur"]), 1.0)
+        self.assertIn("EU-R5", erc["auto_screening"].get("accounting_rule_codes", []))
+
+        # EU-R5: HORIZON MSCA Global Fellowship 101207180 -> associatedPartner blank ecContribution excluded
+        msca = load_case("101207180")
+        self.assertIsNotNone(msca)
+        self.assertLess(abs(msca["financials"]["allocation_gap_eur"]), 1.0)
+        self.assertIn("EU-R5", msca["auto_screening"].get("accounting_rule_codes", []))
+
+        # EU-R7: FTS provisional framework commitment EAS.570034 -> tagged EU-R7, NOT allocation_gap
+        prov = load_case("FTS2025-EAS_570034")
+        self.assertIsNotNone(prov)
+        self.assertIn("EU-R7", prov["auto_screening"].get("accounting_rule_codes", []))
+        self.assertNotIn("allocation_gap", prov["auto_screening"]["flags"])
+
+        # EU-R8: Legacy FP7 unsplit DG ENER project 249812 -> tagged EU-R8, NOT allocation_gap
+        leg = load_case("249812")
+        self.assertIsNotNone(leg)
+        self.assertIn("EU-R8", leg["auto_screening"].get("accounting_rule_codes", []))
+        self.assertNotIn("allocation_gap", leg["auto_screening"]["flags"])
+
+    def test_r5_bouncer_blocks_eu_rule_violations_and_allows_external_override(self) -> None:
+        # 1. EU-R2: sub-€100 gap CANNOT be unexplained_allocation_gap
+        c_r2 = build_valid_scorecard_for_grant(
+            "101183277", "qa-eur2", "openai", "gpt-4o",
+            "unexplained_anomaly", "unexplained_allocation_gap",
+            "A European pilot factory developing ultra-advanced computer chips under 2 nanometers.",
+            "Minor rounding difference observed on the grant spreadsheet.",
+            "Public records do not list cents-level rounding adjustments.",
+            "Testing EU-R2 guardrail on NanoIC (101183277): grant ceilings represent maximum commitments rather than cash disbursed.",
+        )
+        p_r2 = self._write_temp_card("101183277", "_r5_eur2_bad.json", c_r2)
+        errs_r2 = validate_scorecard_file(p_r2, skip_network=True)
+        self.assertTrue(any("EU-R2" in e for e in errs_r2), f"Expected EU-R2 rejection, got: {errs_r2}")
+
+        # 2. EU-R4: Clean Sky 2 GAM (807085) CANNOT be unexplained_allocation_gap without external proof
+        c_r4 = build_valid_scorecard_for_grant(
+            "807085", "qa-eur4", "anthropic", "claude-3-7-sonnet",
+            "unexplained_anomaly", "unexplained_allocation_gap",
+            "Large European aircraft engine research programme under Clean Sky 2.",
+            "Grant ceiling exceeds sum of listed CORDIS partner rows.",
+            "Public CORDIS CSV does not include every partner sub-allocation.",
+            "Testing EU-R4 guardrail on Clean Sky 2 GAM 807085: grant ceilings represent maximum commitments rather than actual disbursed payments.",
+        )
+        p_r4 = self._write_temp_card("807085", "_r5_eur4_bad.json", c_r4)
+        errs_r4 = validate_scorecard_file(p_r4, skip_network=True)
+        self.assertTrue(any("EU-R4" in e for e in errs_r4), f"Expected EU-R4 rejection, got: {errs_r4}")
+
+        # 2b. Adding independent official_external_record overrides EU-R4 cleanly!
+        c_r4["sources"].append({
+            "url": "https://www.eca.europa.eu/en/publications",
+            "title": "European Court of Auditors Report on Clean Sky 2",
+            "source_type": "official_eu",
+            "accessed_date": "2026-12-31",
+        })
+        p_r4.write_text(json.dumps(c_r4, indent=2), encoding="utf-8")
+        self.assertEqual(validate_scorecard_file(p_r4, skip_network=True), [])
+
+        # 3. EU-R6: Terminated grant with €0 math gap (101096329) CANNOT be unexplained_termination without external proof
+        c_r6 = build_valid_scorecard_for_grant(
+            "101096329", "qa-eur6", "google", "gemini-2.5-pro",
+            "unexplained_anomaly", "unexplained_termination",
+            "European clinical research project developing non-invasive breast imaging.",
+            "Project was terminated early with no math gap on the CORDIS sheet.",
+            "CORDIS does not publish a termination-reason column.",
+            "Testing EU-R6 guardrail on terminated €0-gap grant 101096329: grant ceilings represent maximum commitments rather than disbursed cash.",
+        )
+        p_r6 = self._write_temp_card("101096329", "_r5_eur6_bad.json", c_r6)
+        errs_r6 = validate_scorecard_file(p_r6, skip_network=True)
+        self.assertTrue(any("EU-R6" in e for e in errs_r6), f"Expected EU-R6 rejection, got: {errs_r6}")
 
 
 if __name__ == "__main__":

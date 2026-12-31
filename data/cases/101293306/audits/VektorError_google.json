@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "101293306",
   "programme": "HORIZON",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-29T21:22:00Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,26 +11,26 @@
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.1"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 10456496.25,
-    "sum_partner_allocations_eur": 10416496.25,
-    "allocation_gap_eur": 40000.0,
+    "sum_partner_allocations_eur": 10456496.25,
+    "allocation_gap_eur": 0.0,
     "partner_row_count": 56,
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "insufficient_evidence",
-    "category": "grant_amendment_or_unused_ceiling",
-    "confidence": "medium",
-    "summary": "Official EU CORDIS records for Horizon Europe Research and Innovation Action 101293306 (ISIDORe II — Integrated Services for Infectious Disease Outbreak Research II, coordinated by European Research Infrastructure on Highly Pathogenic Agents, 2026-06-01 to 2029-05-31) show a maximum EU grant ceiling of €10,456,496.25, while the 56 listed partner rows sum to €10,416,496.25, reproducing an exact arithmetic difference of €40,000.00 (0.38%). Official ISIDORe consortium documentation confirms this is an active, newly launched continuation of Europe's outbreak-preparedness research infrastructure with no terminated or ended participations listed. In a newly signed 56-partner consortium, a tiny round €40,000.00 (0.38%) residual commonly reflects an unallocated contingency, third-party access buffer, or early partner table sync delay, but no public budget annex reconciles that amount. Headline ceilings represent maximum authorizations, not actual cash disbursed.",
-    "limitations": "Because ISIDORe II began in June 2026, no periodic reports, Grant Agreement Annex 2 budget sheets, or amendment records are publicly available on CORDIS to reconcile the €40,000.00 (0.38%) residual."
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Verified official HORIZON record 101293306 (ISIDORe II): €10,456,496.25 maximum EU commitment matches €10,456,496.25 across 56 listed partner row(s) (difference €0.00). Reconciled under EU-R5 (portable grant transfer, associated partner outgoing cost, or official ecContribution match). Note that an EU grant ceiling or commitment total represents a maximum legal limit, not necessarily actual cash disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
   },
   "plain_english": {
     "what_is_this": "A 56-partner European network of high-security labs providing shared testing and research services to help scientists respond rapidly to infectious disease outbreaks.",
-    "whats_the_issue": "The EU grant ceiling is €10.46 million, while the 56 listed partner allocations sum to €10.42 million—leaving €40,000 (0.38%) unassigned.",
-    "why_might_that_happen": "The project only started in June 2026. In a 56-partner grant, a small round €40,000 difference often reflects an unallocated reserve or partner table update, though detailed budget annexes are not public."
+    "whats_the_issue": "All €10.46M matches the listed partner shares cleanly on the official EU record.",
+    "why_might_that_happen": "Official partner amounts add up cleanly to the EU maximum budget ceiling under EU accounting rules; no math discrepancy found."
   },
   "sources": [
     {

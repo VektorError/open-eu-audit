@@ -14,6 +14,7 @@ Zero external dependencies (Python 3 standard library only).
 from __future__ import annotations
 
 import csv
+import gzip
 import io
 import json
 import re
@@ -111,11 +112,18 @@ def build_cordis_programme(zip_path: Path, programme: str, snapshot_date: str) -
             if not pid:
                 continue
             pic = (row.get("organisationID") or "").strip()
+            role_raw = (row.get("role") or "").strip()
             # H2020 & FP7 may use netEcContribution or ecContribution (FP7 sometimes leaves netEcContribution blank)
             net_raw = (row.get("netEcContribution") or "").strip()
             ec_raw = (row.get("ecContribution") or "").strip()
-            net_ec = parse_euro(net_raw if net_raw else ec_raw)
+            raw_net_ec = parse_euro(net_raw if net_raw else ec_raw)
             ec_contrib = parse_euro(ec_raw if ec_raw else net_raw)
+            assoc_excluded_eur = Decimal("0.00")
+            if role_raw.lower() == "associatedpartner" and not ec_raw:
+                assoc_excluded_eur = raw_net_ec
+                net_ec = Decimal("0.00")
+            else:
+                net_ec = raw_net_ec
             total_cost = parse_euro(row.get("totalCost"))
             end_part = (row.get("endOfParticipation") or "false").strip().lower() == "true"
             is_sme = (row.get("SME") or "false").strip().lower() == "true"
@@ -128,7 +136,7 @@ def build_cordis_programme(zip_path: Path, programme: str, snapshot_date: str) -
                 "organisation_id": pic,
                 "name": name,
                 "country": country,
-                "role": (row.get("role") or "").strip(),
+                "role": role_raw,
                 "net_ec_contribution_eur": float(net_ec),
                 "total_cost_eur": float(total_cost),
             }
@@ -142,6 +150,8 @@ def build_cordis_programme(zip_path: Path, programme: str, snapshot_date: str) -
                 p_entry["end_of_participation"] = True
             if ec_contrib != net_ec:
                 p_entry["ec_contribution_eur"] = float(ec_contrib)
+            if assoc_excluded_eur > 0:
+                p_entry["outgoing_phase_non_eu_eur"] = float(assoc_excluded_eur)
             orgs_by_project[pid].append(p_entry)
 
         cases: list[dict[str, Any]] = []
@@ -152,17 +162,69 @@ def build_cordis_programme(zip_path: Path, programme: str, snapshot_date: str) -
             ceiling = parse_euro(row.get("ecMaxContribution"))
             total_cost = parse_euro(row.get("totalCost"))
             status = (row.get("status") or "").strip().upper()
+            topics_code = (row.get("topics") or "").strip()
+            master_call = (row.get("masterCall") or "").strip()
             partners = orgs_by_project.get(pid, [])
+
+            rule_codes: list[str] = []
+            info_notes: list[str] = []
+
+            if any(p.get("outgoing_phase_non_eu_eur", 0) > 0 for p in partners):
+                rule_codes.append("EU-R5")
+                info_notes.append(
+                    "EU-R5: Excluded outgoing-phase netEcContribution on non-EU associatedPartner with blank ecContribution."
+                )
 
             sum_partners = sum(
                 (Decimal(str(p["net_ec_contribution_eur"])) for p in partners),
                 Decimal("0.00"),
             ).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
 
+            ended_count = sum(1 for p in partners if p.get("end_of_participation"))
+
+            # Rule EU-R5 (Portable grant host transfer): endOfParticipation=true duplicates full grant ceiling
+            if ceiling > 0 and (ceiling - sum_partners) <= Decimal("-100.00") and ended_count > 0:
+                sum_active = sum(
+                    (Decimal(str(p["net_ec_contribution_eur"])) for p in partners if not p.get("end_of_participation")),
+                    Decimal("0.00"),
+                ).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+                if abs(ceiling - sum_active) < Decimal("100.00"):
+                    for p in partners:
+                        if p.get("end_of_participation") and p["net_ec_contribution_eur"] > 0:
+                            p["ended_duplicate_eur"] = p["net_ec_contribution_eur"]
+                            p["net_ec_contribution_eur"] = 0.0
+                    sum_partners = sum_active
+                    if "EU-R5" not in rule_codes:
+                        rule_codes.append("EU-R5")
+                    info_notes.append(
+                        "EU-R5: Portable grant host transfer — excluded former host marked endOfParticipation=true from active sum to prevent double-counting."
+                    )
+
+            # Rule EU-R5 (ecContribution exact match): linked third-party redistribution
+            if ceiling > 0 and abs(ceiling - sum_partners) >= Decimal("100.00") and partners:
+                sum_ec = sum(
+                    (
+                        Decimal(str(p.get("ec_contribution_eur", p["net_ec_contribution_eur"])))
+                        for p in partners
+                        if not (p["role"].lower() == "associatedpartner" and p["net_ec_contribution_eur"] == 0.0 and p.get("outgoing_phase_non_eu_eur", 0) > 0)
+                    ),
+                    Decimal("0.00"),
+                ).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+                if abs(ceiling - sum_ec) < Decimal("100.00"):
+                    for p in partners:
+                        if "ec_contribution_eur" in p and not (p["role"].lower() == "associatedpartner" and p.get("outgoing_phase_non_eu_eur", 0) > 0):
+                            p["raw_net_ec_eur"] = p["net_ec_contribution_eur"]
+                            p["net_ec_contribution_eur"] = p["ec_contribution_eur"]
+                    sum_partners = sum_ec
+                    if "EU-R5" not in rule_codes:
+                        rule_codes.append("EU-R5")
+                    info_notes.append(
+                        "EU-R5: Used official CORDIS ecContribution (exact match to ecMaxContribution; netEcContribution reflects internal linked-third-party redistribution)."
+                    )
+
             gap = (ceiling - sum_partners).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
             gap_pct = float((gap / ceiling * Decimal("100")).quantize(Decimal("0.01"))) if ceiling > 0 else 0.0
 
-            ended_count = sum(1 for p in partners if p.get("end_of_participation"))
             zero_assoc_count = sum(
                 1
                 for p in partners
@@ -173,15 +235,38 @@ def build_cordis_programme(zip_path: Path, programme: str, snapshot_date: str) -
                 coordinator = partners[0]
             countries = sorted({p["country"] for p in partners if p["country"]})
 
+            is_cs2_gam = ("CS2-GAM" in topics_code.upper()) or ("CS2-GAMS" in master_call.upper())
+            is_unsplit_legacy = ceiling > 0 and len(partners) > 0 and sum_partners == Decimal("0.00")
+
             auto_flags: list[str] = []
             if ceiling > 0 and len(partners) == 0:
                 auto_flags.append("missing_partner_data")
+            elif is_cs2_gam and abs(gap) >= Decimal("100.00"):
+                rule_codes.append("EU-R4")
+                info_notes.append(
+                    "EU-R4: Clean Sky 2 Joint Undertaking multi-annual GAM umbrella grant — flat CORDIS organization.csv does not reflect full multi-phase/third-party breakdown."
+                )
+            elif is_unsplit_legacy:
+                rule_codes.append("EU-R8")
+                info_notes.append(
+                    "EU-R8: Legacy CORDIS export lists consortium partners without per-partner EUR breakdown (all partners €0 in official CSV; commonly FP7 DG ENER/MOVE)."
+                )
             elif ceiling > 0 and abs(gap) >= Decimal("100.00"):
                 auto_flags.append("allocation_gap")
+            elif ceiling > 0 and Decimal("0.00") < abs(gap) < Decimal("100.00"):
+                rule_codes.append("EU-R2")
+                info_notes.append(
+                    f"EU-R2: Minor rounding difference (€{float(gap):,.2f}, under €100 threshold) — treated as clean match."
+                )
+
             if status == "TERMINATED":
                 auto_flags.append("terminated")
+                if abs(gap) < Decimal("100.00"):
+                    rule_codes.append("EU-R6")
+                    info_notes.append(
+                        "EU-R6: Terminated grant with €0 math gap — CORDIS does not publish termination reasons; do not classify as unexplained_anomaly without external red flags."
+                    )
 
-            info_notes: list[str] = []
             if zero_assoc_count > 0:
                 info_notes.append(f"{zero_assoc_count} associated partner(s) listed at €0 EU contribution")
             if ended_count > 0:
@@ -189,12 +274,15 @@ def build_cordis_programme(zip_path: Path, programme: str, snapshot_date: str) -
 
             title = (row.get("title") or "").strip()
             keywords = (row.get("keywords") or "").strip()
-            topics_code = (row.get("topics") or "").strip()
             objective = (row.get("objective") or "").strip()
             if len(objective) > 420:
                 objective = objective[:417].rsplit(" ", 1)[0] + "..."
 
             topic_label = classify_topic(title, keywords, topics_code)
+            auto_screening: dict[str, Any] = {"flags": auto_flags, "notes": info_notes}
+            if rule_codes:
+                auto_screening["accounting_rule_codes"] = rule_codes
+
             cases.append(
                 {
                     "grant_id": pid,
@@ -228,7 +316,7 @@ def build_cordis_programme(zip_path: Path, programme: str, snapshot_date: str) -
                         "ended_participations": ended_count,
                         "zero_eu_associated_partners": zero_assoc_count,
                     },
-                    "auto_screening": {"flags": auto_flags, "notes": info_notes},
+                    "auto_screening": auto_screening,
                     "partners": partners,
                 }
             )
@@ -273,6 +361,7 @@ def build_fts_programme(xlsx_path: Path, snapshot_date: str) -> list[dict[str, A
             lc = lc_raw if lc_raw and lc_raw not in ("-", "N/A", "N/A - Not applicable") else bref_raw
             if not lc or lc in ("-", "N/A", "N/A - Not applicable"):
                 continue
+            bref = bref_raw if bref_raw and bref_raw not in ("-", "N/A", "N/A - Not applicable") else lc
 
             name = (row_dict.get("G") or "").strip()
             vat = (row_dict.get("I") or "").strip()
@@ -286,10 +375,12 @@ def build_fts_programme(xlsx_path: Path, snapshot_date: str) -> list[dict[str, A
             ben_est = parse_euro(row_dict.get("S"))
             ben_amt = ben_contracted if ben_contracted > 0 else ben_est
 
-            lc_total = parse_euro(row_dict.get("W"))
-            if lc_total <= 0:
-                lc_total = parse_euro(row_dict.get("U"))
+            col_u = parse_euro(row_dict.get("U"))
+            col_v = parse_euro(row_dict.get("V"))
+            col_w = parse_euro(row_dict.get("W"))
+            lc_total = col_w if col_w > 0 else col_u
             lc_consumed = parse_euro(row_dict.get("X"))
+            col_y = (row_dict.get("Y") or "").strip()
 
             if lc not in groups:
                 subject = (row_dict.get("AD") or "").strip()
@@ -311,16 +402,13 @@ def build_fts_programme(xlsx_path: Path, snapshot_date: str) -> list[dict[str, A
                     "contract_type": contract_type,
                     "start_date": excel_serial_to_iso(row_dict.get("AJ") or ""),
                     "end_date": excel_serial_to_iso(row_dict.get("AK") or ""),
-                    "ceiling": lc_total,
-                    "consumed": lc_consumed,
-                    "partners": [],
+                    "tranches": {},
+                    "col_y_notes": set(),
                 }
-            else:
-                g = groups[lc]
-                if lc_total > g["ceiling"]:
-                    g["ceiling"] = lc_total
-                if lc_consumed > g["consumed"]:
-                    g["consumed"] = lc_consumed
+
+            g = groups[lc]
+            if col_y:
+                g["col_y_notes"].add(col_y)
 
             role = "coordinator" if is_coord else ("NGO" if is_ngo else ("NFPO" if is_nfpo else "beneficiary"))
             p_entry: dict[str, Any] = {
@@ -335,12 +423,65 @@ def build_fts_programme(xlsx_path: Path, snapshot_date: str) -> list[dict[str, A
                 p_entry["city"] = city
             if is_ngo:
                 p_entry["activity_type"] = "NGO"
-            groups[lc]["partners"].append(p_entry)
+
+            tr = g["tranches"].get(bref)
+            if tr is None:
+                g["tranches"][bref] = {
+                    "w": lc_total,
+                    "u": col_u,
+                    "v": col_v,
+                    "consumed": lc_consumed,
+                    "partners": [p_entry],
+                }
+            else:
+                if lc_total > tr["w"]:
+                    tr["w"] = lc_total
+                if col_u > tr["u"]:
+                    tr["u"] = col_u
+                if lc_consumed > tr["consumed"]:
+                    tr["consumed"] = lc_consumed
+                tr["partners"].append(p_entry)
 
     cases: list[dict[str, Any]] = []
     used_ids: set[str] = set()
     for lc, g in groups.items():
-        if g["ceiling"] < Decimal("100000.00"):
+        # Rule EU-R1: Sum ceilings across each distinct Budget Reference (Col F) tranche inside Legal Commitment (Col E)
+        tranches = g["tranches"]
+        ceiling = Decimal("0.00")
+        original_u = Decimal("0.00")
+        amendments_v = Decimal("0.00")
+        consumed = Decimal("0.00")
+        partners: list[dict[str, Any]] = []
+        unsplit_joint_eur = Decimal("0.00")
+        unsplit_tranche_count = 0
+
+        for bref, tr in tranches.items():
+            tr_w: Decimal = tr["w"]
+            tr_u: Decimal = tr["u"] if tr["u"] > 0 else tr_w
+            tr_partners: list[dict[str, Any]] = tr["partners"]
+            tr_ben = sum(
+                (Decimal(str(p["net_ec_contribution_eur"])) for p in tr_partners),
+                Decimal("0.00"),
+            ).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+
+            # Single-beneficiary tranche where FTS leaves Col R blank and puts total on commitment
+            if len(tr_partners) == 1 and tr_ben == Decimal("0.00") and tr_w > 0:
+                tr_partners[0]["net_ec_contribution_eur"] = float(tr_w)
+                tr_partners[0]["total_cost_eur"] = float(tr_w)
+                tr_ben = tr_w
+            elif len(tr_partners) > 1 and tr_ben == Decimal("0.00") and tr_w > 0:
+                # Rule EU-R3: Multi-beneficiary joint contract where ABAC publishes Col R = €0 by design
+                unsplit_tranche_count += 1
+                unsplit_joint_eur += tr_w
+
+            ceiling += tr_w
+            original_u += tr_u
+            amendments_v += tr["v"]
+            consumed += tr["consumed"]
+            partners.extend(tr_partners)
+
+        ceiling = ceiling.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+        if ceiling < Decimal("100000.00"):
             continue
         safe_lc = re.sub(r"[^A-Za-z0-9_-]", "_", lc).strip("_")[:28] or "LC"
         gid = f"FTS{g['year']}-{safe_lc}"
@@ -351,18 +492,10 @@ def build_fts_programme(xlsx_path: Path, snapshot_date: str) -> list[dict[str, A
             gid = f"{gid}_{suffix}"
         used_ids.add(gid)
 
-        partners = g["partners"]
-        ceiling: Decimal = g["ceiling"]
         sum_partners = sum(
             (Decimal(str(p["net_ec_contribution_eur"])) for p in partners),
             Decimal("0.00"),
         ).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
-
-        # In FTS, single-beneficiary commitments sometimes leave per-beneficiary contracted blank when total is on LC
-        if len(partners) == 1 and sum_partners == Decimal("0.00") and ceiling > 0:
-            partners[0]["net_ec_contribution_eur"] = float(ceiling)
-            partners[0]["total_cost_eur"] = float(ceiling)
-            sum_partners = ceiling
 
         gap = (ceiling - sum_partners).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
         gap_pct = float((gap / ceiling * Decimal("100")).quantize(Decimal("0.01"))) if ceiling > 0 else 0.0
@@ -370,17 +503,60 @@ def build_fts_programme(xlsx_path: Path, snapshot_date: str) -> list[dict[str, A
         coord = next((p for p in partners if p["role"] == "coordinator"), partners[0] if partners else None)
         countries = sorted({p["country"] for p in partners if p["country"]})
 
+        rule_codes: list[str] = []
+        notes: list[str] = [f"Official EU FTS {g['year']} direct budget commitment ({lc})"]
         auto_flags: list[str] = []
-        if abs(gap) >= Decimal("100.00"):
+
+        if len(tranches) > 1:
+            rule_codes.append("EU-R1")
+            notes.append(
+                f"EU-R1: Multi-tranche FTS legal commitment — summed ceilings across {len(tranches)} distinct Budget References (Col F)."
+            )
+
+        is_provisional_col_y = any("Actual payments made until the time of publication" in y for y in g["col_y_notes"])
+        is_col_v_amendment = (
+            abs(gap) >= Decimal("100.00")
+            and amendments_v != Decimal("0.00")
+            and abs(original_u - sum_partners) < Decimal("100.00")
+        )
+        is_unsplit_joint = unsplit_tranche_count > 0
+
+        if is_unsplit_joint:
+            rule_codes.append("EU-R3")
+            notes.append(
+                f"EU-R3: Joint multi-beneficiary contract ({unsplit_tranche_count} tranche(s) totalling €{float(unsplit_joint_eur):,.2f}) where ABAC publishes Col R = €0 for all co-beneficiaries by design."
+            )
+
+        remaining_after_unsplit = (gap - unsplit_joint_eur).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+
+        if abs(gap) < Decimal("100.00"):
+            if abs(gap) > Decimal("0.00"):
+                rule_codes.append("EU-R2")
+                notes.append(
+                    f"EU-R2: Minor sub-€100 difference (€{float(gap):,.2f}) from EC whole-euro rounding in Col W — treated as clean match."
+                )
+        elif is_col_v_amendment:
+            rule_codes.append("EU-R2")
+            notes.append(
+                f"EU-R2: Documented FTS Col V amendment/reduction (€{float(amendments_v):,.2f}) — beneficiary Col R matches original Col U (€{float(original_u):,.2f})."
+            )
+        elif is_unsplit_joint and abs(remaining_after_unsplit) < Decimal("100.00"):
+            pass
+        elif is_provisional_col_y:
+            rule_codes.append("EU-R7")
+            notes.append(
+                "EU-R7: FTS provisional/framework commitment — Column Y states beneficiary rows reflect only actual payments published to date (sub-€15,000 / subsequent payments excluded under EU Financial Regulation Art. 38)."
+            )
+        else:
             auto_flags.append("allocation_gap")
 
-        # Keep partners list bounded to top 30 by euro amount on massive multi-hundred-row FTS commitments for lean shards
+        # Keep partners list bounded to top 40 by euro amount on massive multi-hundred-row FTS commitments for lean shards
         partners_sorted = sorted(partners, key=lambda x: -x["net_ec_contribution_eur"])
         objective = (
             f"EU Direct Management ({g['contract_type'] or 'Grant/Contract'}) — {g['prog_name']}. "
             f"Responsible EU department: {g['dept'] or 'European Commission'}. "
             f"Budget line: {g['budget_line'] or '—'}. "
-            f"Consumed amount recorded: €{float(g['consumed']):,.2f}."
+            f"Consumed amount recorded: €{float(consumed):,.2f}."
         )
         if len(objective) > 420:
             objective = objective[:417].rsplit(" ", 1)[0] + "..."
@@ -396,6 +572,10 @@ def build_fts_programme(xlsx_path: Path, snapshot_date: str) -> list[dict[str, A
                 topic_label = "Defence & Security"
             else:
                 topic_label = "EU Direct Grants & Contracts"
+
+        auto_screening_fts: dict[str, Any] = {"flags": auto_flags, "notes": notes}
+        if rule_codes:
+            auto_screening_fts["accounting_rule_codes"] = rule_codes
 
         cases.append(
             {
@@ -429,8 +609,10 @@ def build_fts_programme(xlsx_path: Path, snapshot_date: str) -> list[dict[str, A
                     "partner_row_count": len(partners),
                     "ended_participations": 0,
                     "zero_eu_associated_partners": 0,
+                    **({"fts_budget_tranches": len(tranches)} if len(tranches) > 1 else {}),
+                    **({"fts_amendments_col_v_eur": float(amendments_v)} if amendments_v != Decimal("0.00") else {}),
                 },
-                "auto_screening": {"flags": auto_flags, "notes": [f"Official EU FTS {g['year']} direct budget commitment ({lc})"]},
+                "auto_screening": auto_screening_fts,
                 "partners": partners_sorted[:40],
             }
         )
@@ -533,18 +715,19 @@ def build_kohesio_programme(json_path: Path, snapshot_date: str) -> list[dict[st
 def write_programme_shards(programme: str, cases: list[dict[str, Any]]) -> float:
     out_dir = CASE_SHARDS_DIR / programme
     out_dir.mkdir(parents=True, exist_ok=True)
-    for old in out_dir.glob("*.json"):
+    for old in list(out_dir.glob("*.json")) + list(out_dir.glob("*.json.gz")):
         old.unlink()
     buckets: dict[str, dict[str, Any]] = {f"{i:02x}": {} for i in range(NUM_SHARDS)}
     for c in cases:
         buckets[shard_hex(c["grant_id"])][c["grant_id"]] = c
     total_bytes = 0
     for skey, bucket in buckets.items():
-        text = json.dumps(bucket, separators=(",", ":"), ensure_ascii=False)
-        (out_dir / f"{skey}.json").write_text(text, encoding="utf-8")
-        total_bytes += len(text.encode("utf-8"))
+        raw_bytes = json.dumps(bucket, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+        gz_bytes = gzip.compress(raw_bytes, compresslevel=6, mtime=0)
+        (out_dir / f"{skey}.json.gz").write_bytes(gz_bytes)
+        total_bytes += len(gz_bytes)
     mb = round(total_bytes / (1024 * 1024), 2)
-    print(f"Wrote {programme}: {len(cases):,} grants across {NUM_SHARDS} shards ({mb} MB)")
+    print(f"Wrote {programme}: {len(cases):,} grants across {NUM_SHARDS} gzipped shards ({mb} MB)")
     return mb
 
 

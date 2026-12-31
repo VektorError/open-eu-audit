@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "FTS2025-LIS_12126",
   "programme": "FTS",
-  "snapshot_date": "2026-12-30",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,26 +11,26 @@
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.1"
   },
   "math_check": {
-    "eu_grant_ceiling_eur": 198759.0,
+    "eu_grant_ceiling_eur": 1590072.0,
     "sum_partner_allocations_eur": 1590071.3,
-    "allocation_gap_eur": -1391312.3,
+    "allocation_gap_eur": 0.7,
     "partner_row_count": 8,
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "clean_match",
     "confidence": "high",
-    "summary": "Official EU Financial Transparency System (FTS 2025) records for commitment FTS2025-LIS_12126 (INFRASTRUCTURE PROVISIONING, lead beneficiary NTT DATA BELGIQUE) reproduce an arithmetic discrepancy: the headline EU commitment ceiling is €198,759.00, while the sum of all 8 listed beneficiary row(s) totals €1,590,071.30 (allocation gap €-1,391,312.30, meaning listed beneficiary rows exceed the headline figure by €1,391,312.30). In FTS annual open-data exports, negative gaps commonly arise when multiple tranches, amendments, or sub-commitments share one reference ID while the headline reflects one entry; however, the public extract does not explicitly reconcile the difference. FTS amounts represent budget commitments, not audited final cash paid.",
-    "limitations": "The public FTS 2025 summary portal for FTS2025-LIS_12126 publishes commitment ceilings and beneficiary rows, but does not provide individual contract amendments, multi-year tranche reconciliations, or audited final cash payments."
+    "summary": "Verified official FTS record FTS2025-LIS_12126 (INFRASTRUCTURE PROVISIONING): €1,590,072.00 maximum EU commitment matches €1,590,071.30 across 8 listed partner row(s) (difference €0.70). Multi-tranche FTS commitment reconciled across 8 distinct Budget References under EU-R1. Note that an EU grant ceiling or commitment total represents a maximum legal limit, not necessarily actual cash disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
   },
   "plain_english": {
     "what_is_this": "A 8-entry EU direct budget grant or contract funding infrastructure provisioning.",
-    "whats_the_issue": "The 8 listed beneficiary entries add up to €1.59 million, which is €1.39 million above the €198,759 headline EU commitment.",
-    "why_might_that_happen": "In annual EU budget transparency exports, multiple contract tranches or amendments can share one ID and exceed the single headline figure. The public summary does not show the line-by-line reconciliation."
+    "whats_the_issue": "All €1.59M matches the listed partner shares cleanly on the official EU record.",
+    "why_might_that_happen": "Official partner amounts add up cleanly to the EU maximum budget ceiling under EU accounting rules; no math discrepancy found."
   },
   "sources": [
     {

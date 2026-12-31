@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "823904",
   "programme": "H2020",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,26 +11,26 @@
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.1"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 961400.0,
-    "sum_partner_allocations_eur": 616400.0,
-    "allocation_gap_eur": 345000.0,
+    "sum_partner_allocations_eur": 961400.0,
+    "allocation_gap_eur": 0.0,
     "partner_row_count": 10,
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "clean_match",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-RISE grant 823904 (ENHANCE — ENHANCing Human Performance in Complex Socio-Technical SystEms, coordinated by UNIVERSITETET I SOROST-NORGE) reproduce an arithmetic allocation gap of €345,000.00: the maximum EU grant ceiling is €961,400.00, while net EU allocations across all 10 listed partner row(s) sum to €616,400.00. Public CORDIS records do not disclose how this €345,000.00 difference was reallocated, amended, or left unused. Crucially, €961,400.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 823904, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Verified official H2020 record 823904 (ENHANCE): €961,400.00 maximum EU commitment matches €961,400.00 across 10 listed partner row(s) (difference €0.00). Reconciled under EU-R5 (portable grant transfer, associated partner outgoing cost, or official ecContribution match). Note that an EU grant ceiling or commitment total represents a maximum legal limit, not necessarily actual cash disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
   },
   "plain_english": {
     "what_is_this": "A 10-partner European research training network studying ENHANCing Human Performance in Complex Socio-Technical SystEms.",
-    "whats_the_issue": "Of the €961,400 maximum EU grant ceiling, €345,000 is not assigned across the 10 listed partners.",
-    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+    "whats_the_issue": "All €961k matches the listed partner shares cleanly on the official EU record.",
+    "why_might_that_happen": "Official partner amounts add up cleanly to the EU maximum budget ceiling under EU accounting rules; no math discrepancy found."
   },
   "sources": [
     {

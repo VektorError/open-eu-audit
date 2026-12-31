@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "FTS2025-EEA_48925",
   "programme": "FTS",
-  "snapshot_date": "2026-12-30",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,7 +11,7 @@
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.1"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 166000.0,
@@ -21,16 +21,16 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "other_documented_factor",
     "confidence": "high",
-    "summary": "Official EU Financial Transparency System (FTS 2025) records for commitment FTS2025-EEA_48925 (TRAVEL AND ANCILLARY SERVICES FOR EXPERTS - COPERNCA - ENERGY COMMUNITY, lead beneficiary FIGAME.COM TAXIDIOTIKOS ORGANISMOSMONOPROSOPI ETAIREIA PERIORISMENISEUTHYNIS*FIGAME.COM TRAVEL ORGANISATION LTD) reproduce an unassigned arithmetic gap of €95,458.82: the headline EU commitment ceiling is €166,000.00, whereas the 1 listed beneficiary row(s) sum to €70,541.18. In FTS open-data extracts, a positive difference can reflect multi-year tranches, privacy-redacted natural-person shares, or unitemized commitment portions not broken down in the public summary. Importantly, FTS records reflect EU budget commitments, not final cash disbursed.",
-    "limitations": "The public FTS 2025 summary portal for FTS2025-EEA_48925 publishes commitment ceilings and beneficiary rows, but does not provide individual contract amendments, multi-year tranche reconciliations, or audited final cash payments."
+    "summary": "Official EU FTS record FTS2025-EEA_48925 (TRAVEL AND ANCILLARY SERVICES FOR) lists a €166,000.00 provisional/framework commitment with €70,541.18 shown across 1 published beneficiary row(s) (difference €95,458.82). Under Official EU Accounting Rule EU-R7, FTS Column Y explicitly states that beneficiary amounts reflect only actual payments made up to publication (sub-€15,000 payees and subsequent payments are excluded under EU Financial Regulation Art. 38). Commitment totals are maximum ceilings, not necessarily final disbursed cash.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
   },
   "plain_english": {
     "what_is_this": "An EU direct budget grant or contract funding travel and ancillary services for experts - copernca - energy community.",
-    "whats_the_issue": "Of the €166,000 headline EU commitment, €95,459 is not assigned across the 1 listed beneficiary row(s).",
-    "why_might_that_happen": "In EU budget transparency exports, portions of a commitment may be redacted for privacy, split across years, or not fully itemized by beneficiary. Commitments are not final cash paid."
+    "whats_the_issue": "Provisional EU framework commitment (€166k total) showing €71k in published payments to date.",
+    "why_might_that_happen": "Under EU Accounting Rule EU-R7, the Commission's official spreadsheet states only published payments to date appear; smaller payees under €15,000 and later payments are excluded by law."
   },
   "sources": [
     {

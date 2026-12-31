@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "999904",
   "programme": "FP7",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:38:45Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,7 +11,7 @@
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.1"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 109548840.0,
@@ -21,16 +21,16 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "clean_match",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) JTI-CS grant 999904 (SGO — JTI-Clean Sky 1-Systems For Green Operations-Integrated Technology Demonstrator, coordinated by THALES AVS FRANCE SAS) reproduce an arithmetic allocation gap of €-0.31: the maximum EU grant ceiling is €109,548,840.00, while net EU allocations across all 37 listed partner row(s) sum to €109,548,840.31. Public CORDIS records do not disclose how this difference was reallocated, amended, or reconciled. Crucially, €109,548,840.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 999904, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Verified official FP7 record 999904 (SGO): €109,548,840.00 maximum EU commitment matches €109,548,840.31 across 37 listed partner row(s) (difference €-0.31). Minor €-0.31 difference is within the €100 EU-R2 rounding tolerance. Note that an EU grant ceiling or commitment total represents a maximum legal limit, not necessarily actual cash disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
   },
   "plain_english": {
     "what_is_this": "A 37-partner European research project working on JTI-Clean Sky 1-Systems For Green Operations-Integrated Technology Demonstrator.",
-    "whats_the_issue": "The 37 listed partner budgets differ from the €109.55 million maximum EU grant ceiling by €0.",
-    "why_might_that_happen": "Public EU records do not publish signed grant amendments showing whether the difference was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+    "whats_the_issue": "All €109.55M matches the listed partner shares cleanly on the official EU record.",
+    "why_might_that_happen": "Official partner amounts add up cleanly to the EU maximum budget ceiling under EU accounting rules; no math discrepancy found."
   },
   "sources": [
     {

@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "218030",
   "programme": "FP7",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T11:49:45Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,7 +11,7 @@
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.1"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 766922.0,
@@ -21,16 +21,16 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "clean_match",
     "confidence": "high",
-    "summary": "Official Seventh Framework Programme (FP7) records for 218030 (Computational Modelling and Analysis of Automotive Vehicle Body Noise and Vibration, lead beneficiary THE UNIVERSITY OF SUSSEX) reproduce an arithmetic allocation gap of €1.00: the headline EU ceiling is €766,922.00, whereas all 2 listed beneficiary row(s) sum to €766,921.00. Public summary extracts do not provide the line-by-line reconciliation for this difference; headline ceilings represent maximum EU commitments, not confirmed final cash disbursed.",
-    "limitations": "The public Seventh Framework Programme (FP7) summary record for 218030 does not disclose signed amendments, multi-year tranche breakdowns, or final audited cash disbursements."
+    "summary": "Verified official FP7 record 218030 (COMVEBONOV): €766,922.00 maximum EU commitment matches €766,921.00 across 2 listed partner row(s) (difference €1.00). Minor €1.00 difference is within the €100 EU-R2 rounding tolerance. Note that an EU grant ceiling or commitment total represents a maximum legal limit, not necessarily actual cash disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
   },
   "plain_english": {
     "what_is_this": "A 2-partner European research training network studying computational Modelling and Analysis of Automotive Vehicle Body Noise and Vibration.",
-    "whats_the_issue": "Of the €766,922 headline EU ceiling, €1 is not assigned across the 2 listed beneficiary row(s).",
-    "why_might_that_happen": "Public EU summary records do not publish signed amendments, multi-year tranche splits, or privacy-redacted shares that could explain unassigned portions. Ceilings are not cash paid."
+    "whats_the_issue": "All €767k matches the listed partner shares cleanly on the official EU record.",
+    "why_might_that_happen": "Official partner amounts add up cleanly to the EU maximum budget ceiling under EU accounting rules; no math discrepancy found."
   },
   "sources": [
     {

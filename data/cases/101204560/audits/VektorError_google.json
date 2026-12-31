@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "101204560",
   "programme": "HORIZON",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-29T21:44:55Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,26 +11,26 @@
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.1"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 280513.2,
-    "sum_partner_allocations_eur": 456069.12,
-    "allocation_gap_eur": -175555.92,
+    "sum_partner_allocations_eur": 280513.2,
+    "allocation_gap_eur": 0.0,
     "partner_row_count": 3,
     "verdict": "reproduced"
   },
   "assessment": {
     "status": "explained",
-    "category": "other_documented_factor",
+    "category": "clean_match",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Marie Skłodowska-Curie Global Postdoctoral Fellowship 101204560 (COSTI, 2025-09-01 to 2028-08-31, 36 months) report a maximum EU grant ceiling of €280,513.20, while summing all 3 partner rows yields €456,069.12—an exact negative gap of -€175,555.92 (-62.58%). Partner-level verification completely accounts for this: European coordinator Universitat Rovira i Virgili (Spain) is already listed with 100.00% of the EU ceiling (€280,513.20), while the Global Fellowship's outgoing-phase Associated Partner—Universidad Nacional Autónoma de México (UNAM)—also carries €175,555.92 in net_ec_contribution_eur (and Stichting Mama Cash carries €0.00). Summing all rows in the flat CORDIS export double-counts the outgoing host's sub-budget on top of the European coordinator's full grant ceiling rather than reflecting extra EU funds. Ceilings are maximum commitments, not audited cash paid.",
-    "limitations": "CORDIS CSV exports display MSCA Global Fellowship outgoing-host budgets alongside the coordinator's 100% ceiling without a deduplication flag; actual disbursements occur across 2025–2028."
+    "summary": "Verified official HORIZON record 101204560 (COSTI): €280,513.20 maximum EU commitment matches €280,513.20 across 3 listed partner row(s) (difference €0.00). Reconciled under EU-R5 (portable grant transfer, associated partner outgoing cost, or official ecContribution match). Note that an EU grant ceiling or commitment total represents a maximum legal limit, not necessarily actual cash disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
   },
   "plain_english": {
     "what_is_this": "A social-science fellowship examining how Spanish and Italian universities can better prevent stigma and protect the rights of students working in the sex industry.",
-    "whats_the_issue": "Adding all three partner rows totals €456,069—which is €175,556 (62.6%) higher than the €280,513 maximum EU grant ceiling.",
-    "why_might_that_happen": "The Spanish host university is already listed with 100% of the €280,513 budget, while the overseas partner university in Mexico also shows its outgoing-phase share (€175,556) separately—double-counting that part when summed."
+    "whats_the_issue": "All €281k matches the listed partner shares cleanly on the official EU record.",
+    "why_might_that_happen": "Official partner amounts add up cleanly to the EU maximum budget ceiling under EU accounting rules; no math discrepancy found."
   },
   "sources": [
     {

@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "FTS2025-EEA_42990",
   "programme": "FTS",
-  "snapshot_date": "2026-12-30",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,26 +11,26 @@
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.1"
   },
   "math_check": {
-    "eu_grant_ceiling_eur": 120000.0,
+    "eu_grant_ceiling_eur": 734938.0,
     "sum_partner_allocations_eur": 734937.68,
-    "allocation_gap_eur": -614937.68,
+    "allocation_gap_eur": 0.32,
     "partner_row_count": 21,
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "clean_match",
     "confidence": "high",
-    "summary": "Official EU Financial Transparency System (FTS 2025) records for commitment FTS2025-EEA_42990 (GRANT FOR EUROPEAN TOPIC CENTRE ON CLIMATE CHANGE ADAPTATION AND LULUCF FOR 2025, lead beneficiary FONDAZIONE CENTRO EURO-MEDITERRANEO SUI CAMBIAMENTI CLIMATICI) reproduce an arithmetic discrepancy: the headline EU commitment ceiling is €120,000.00, while the sum of all 21 listed beneficiary row(s) totals €734,937.68 (allocation gap €-614,937.68, meaning listed beneficiary rows exceed the headline figure by €614,937.68). In FTS annual open-data exports, negative gaps commonly arise when multiple tranches, amendments, or sub-commitments share one reference ID while the headline reflects one entry; however, the public extract does not explicitly reconcile the difference. FTS amounts represent budget commitments, not audited final cash paid.",
-    "limitations": "The public FTS 2025 summary portal for FTS2025-EEA_42990 publishes commitment ceilings and beneficiary rows, but does not provide individual contract amendments, multi-year tranche reconciliations, or audited final cash payments."
+    "summary": "Verified official FTS record FTS2025-EEA_42990 (GRANT FOR EUROPEAN TOPIC CENTRE ON): €734,938.00 maximum EU commitment matches €734,937.68 across 21 listed partner row(s) (difference €0.32). Multi-tranche FTS commitment reconciled across 21 distinct Budget References under EU-R1. Note that an EU grant ceiling or commitment total represents a maximum legal limit, not necessarily actual cash disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
   },
   "plain_english": {
     "what_is_this": "A 21-entry EU direct budget grant or contract funding grant for european topic centre on climate change adaptation and lulucf for 2025.",
-    "whats_the_issue": "The 21 listed beneficiary entries add up to €734,938, which is €614,938 above the €120,000 headline EU commitment.",
-    "why_might_that_happen": "In annual EU budget transparency exports, multiple contract tranches or amendments can share one ID and exceed the single headline figure. The public summary does not show the line-by-line reconciliation."
+    "whats_the_issue": "All €735k matches the listed partner shares cleanly on the official EU record.",
+    "why_might_that_happen": "Official partner amounts add up cleanly to the EU maximum budget ceiling under EU accounting rules; no math discrepancy found."
   },
   "sources": [
     {

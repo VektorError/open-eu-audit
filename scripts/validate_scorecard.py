@@ -465,8 +465,55 @@ def validate_scorecard_file(
         official_gap = abs(case_data["financials"]["allocation_gap_eur"])
         if official_gap >= 100.0 or case_data.get("status") == "TERMINATED":
             errors.append(
-                f"Inconsistent category 'clean_match': official CORDIS record has an allocation gap of €{official_gap:,.2f} "
+                f"Inconsistent category 'clean_match': official EU record has an allocation gap of €{official_gap:,.2f} "
                 f"and status '{case_data.get('status')}'."
+            )
+
+    # 5a. Official EU Accounting Rules enforcement (EU-R2, EU-R3, EU-R4, EU-R6, EU-R7, EU-R8)
+    # See: https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html
+    auto_screening = case_data.get("auto_screening") if isinstance(case_data, dict) else {}
+    rule_codes = set((auto_screening or {}).get("accounting_rule_codes") or [])
+    auto_flags = set((auto_screening or {}).get("flags") or [])
+    official_gap_abs = abs(case_data["financials"]["allocation_gap_eur"])
+    canonical_eu_url = str(case_data.get("cordis_url") or "").strip()
+
+    # Check if contributor cited an independent authoritative source beyond the default EU page
+    has_external_evidence = False
+    raw_sources = data.get("sources")
+    if isinstance(raw_sources, list):
+        for s in raw_sources:
+            if isinstance(s, dict):
+                su = str(s.get("url") or "").strip()
+                st = s.get("source_type")
+                if st in ("official_eu", "official_external_record") and su and su != canonical_eu_url:
+                    has_external_evidence = True
+                    break
+
+    if category == "unexplained_allocation_gap" and verdict == "reproduced":
+        if official_gap_abs < 100.0:
+            errors.append(
+                f"EU Accounting Rule EU-R2 violation: allocation gap is €{official_gap_abs:,.2f} (< €100 rounding tolerance). "
+                "Do not classify sub-€100 rounding differences as 'unexplained_allocation_gap' (use 'explained' / 'clean_match'). "
+                "See https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html#EU-R2"
+            )
+        elif "allocation_gap" not in auto_flags and not has_external_evidence:
+            doc_rules = sorted(rule_codes & {"EU-R2", "EU-R3", "EU-R4", "EU-R7", "EU-R8"})
+            if doc_rules:
+                primary_rule = doc_rules[0]
+                errors.append(
+                    f"EU Accounting Rule {primary_rule} violation: this grant's difference is a documented EU open-data reporting convention "
+                    f"({', '.join(doc_rules)}), not an unexplained gap. Classify as 'explained' ('other_documented_factor' / 'grant_amendment_or_unused_ceiling') "
+                    "or 'insufficient_evidence' ('missing_or_incomplete_data'), OR cite an independent external primary source proving an actual irregularity. "
+                    f"See https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html#{primary_rule}"
+                )
+
+    if category == "unexplained_termination" and verdict == "reproduced":
+        if case_data.get("status") == "TERMINATED" and official_gap_abs < 100.0 and not has_external_evidence:
+            errors.append(
+                "EU Accounting Rule EU-R6 violation: terminated grant has €0 math gap and CORDIS publishes no termination-reason field. "
+                "Do not classify as 'unexplained_termination' without citing an external primary source documenting an irregularity "
+                "(use 'insufficient_evidence' / 'missing_or_incomplete_data', or 'explained' / 'terminated_with_public_reason' if a public reason was found). "
+                "See https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html#EU-R6"
             )
 
     if not isinstance(summary, str) or not (80 <= len(summary.strip()) <= 3500):

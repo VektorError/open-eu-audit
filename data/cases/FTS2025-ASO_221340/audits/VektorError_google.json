@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "FTS2025-ASO_221340",
   "programme": "FTS",
-  "snapshot_date": "2026-12-30",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,26 +11,26 @@
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.1"
   },
   "math_check": {
-    "eu_grant_ceiling_eur": 1511926.0,
+    "eu_grant_ceiling_eur": 1512100.0,
     "sum_partner_allocations_eur": 1610728.01,
-    "allocation_gap_eur": -98802.01,
+    "allocation_gap_eur": -98628.01,
     "partner_row_count": 2,
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "grant_amendment_or_unused_ceiling",
     "confidence": "high",
-    "summary": "Official EU Financial Transparency System (FTS 2025) records for commitment FTS2025-ASO_221340 (INTERIM SUPPORT - OPERATIONS - 01/02/2025 - 31/12/2025 -ITALY, lead beneficiary ADECCO ITALIA SPA) reproduce an arithmetic discrepancy: the headline EU commitment ceiling is €1,511,926.00, while the sum of all 2 listed beneficiary row(s) totals €1,610,728.01 (allocation gap €-98,802.01, meaning listed beneficiary rows exceed the headline figure by €98,802.01). In FTS annual open-data exports, negative gaps commonly arise when multiple tranches, amendments, or sub-commitments share one reference ID while the headline reflects one entry; however, the public extract does not explicitly reconcile the difference. FTS amounts represent budget commitments, not audited final cash paid.",
-    "limitations": "The public FTS 2025 summary portal for FTS2025-ASO_221340 publishes commitment ceilings and beneficiary rows, but does not provide individual contract amendments, multi-year tranche reconciliations, or audited final cash payments."
+    "summary": "Official EU FTS record FTS2025-ASO_221340 (INTERIM SUPPORT - OPERATIONS -) lists a €1,512,100.00 revised total commitment (Col W) after a documented Col V amendment of €-98,628.00, while original beneficiary rows (Col R) sum to €1,610,728.01 across 2 row(s) (difference €-98,628.01). Under Official EU Accounting Rule EU-R2, the beneficiary sum matches the original contracted amount (Col U) and the difference reflects the recorded Col V budget adjustment rather than an unexplained gap. Commitment ceilings are maximum legal obligations, not cash already disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
   },
   "plain_english": {
     "what_is_this": "A 2-entry EU direct budget grant or contract funding interim support - operations - 01/02/2025 - 31/12/2025 -italy.",
-    "whats_the_issue": "The 2 listed beneficiary entries add up to €1.61 million, which is €98,802 above the €1.51 million headline EU commitment.",
-    "why_might_that_happen": "In annual EU budget transparency exports, multiple contract tranches or amendments can share one ID and exceed the single headline figure. The public summary does not show the line-by-line reconciliation."
+    "whats_the_issue": "EU direct commitment (€1.51M after a recorded budget adjustment); original beneficiary rows total €1.61M.",
+    "why_might_that_happen": "Under EU Accounting Rule EU-R2, the difference matches a documented budget amendment recorded in Column V of the same official EU spreadsheet."
   },
   "sources": [
     {

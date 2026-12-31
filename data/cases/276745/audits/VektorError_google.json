@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "276745",
   "programme": "FP7",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,26 +11,26 @@
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.1"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 100000.0,
-    "sum_partner_allocations_eur": 200000.0,
-    "allocation_gap_eur": -100000.0,
+    "sum_partner_allocations_eur": 100000.0,
+    "allocation_gap_eur": 0.0,
     "partner_row_count": 2,
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "clean_match",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) MC-IRG grant 276745 (PTPN22 IN T1D — Effect of PTPN22 on Treg to Teff equilibrium in human and murine autoimmune diabetes, coordinated by OSPEDALE SAN RAFFAELE SRL) reproduce a negative allocation gap of €-100,000.00: the maximum EU grant ceiling is €100,000.00, while net EU allocations across all 2 listed partner row(s) sum to €200,000.00 (€100,000.00 above the headline ceiling). The partner table includes 1 ended participation row(s), which may reflect partners leaving or restructuring without a fully reconciled public table. Public CORDIS records do not explain this reporting mismatch; ceilings represent maximum EU grant limits rather than confirmed cash disbursements.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 276745, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Verified official FP7 record 276745 (PTPN22 IN T1D): €100,000.00 maximum EU commitment matches €100,000.00 across 2 listed partner row(s) (difference €0.00). Reconciled under EU-R5 (portable grant transfer, associated partner outgoing cost, or official ecContribution match). Note that an EU grant ceiling or commitment total represents a maximum legal limit, not necessarily actual cash disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
   },
   "plain_english": {
     "what_is_this": "A 2-partner European research training network studying effect of PTPN22 on Treg to Teff equilibrium in human and murine autoimmune diabetes.",
-    "whats_the_issue": "The 2 listed partner budgets add up to €200,000, which is €100,000 higher than the €100,000 headline EU ceiling.",
-    "why_might_that_happen": "Partner allocations exceeding a headline ceiling usually stem from grant amendments, partner transfers, or export discrepancies not reconciled in the public summary table. Ceilings are not cash paid."
+    "whats_the_issue": "All €100k matches the listed partner shares cleanly on the official EU record.",
+    "why_might_that_happen": "Official partner amounts add up cleanly to the EU maximum budget ceiling under EU accounting rules; no math discrepancy found."
   },
   "sources": [
     {

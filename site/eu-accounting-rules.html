@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EU Accounting Rules &amp; Agent Methodology — open-eu-audit</title>
+  <meta name="description" content="Official European Union open-data accounting rules (EU-R1 through EU-R8) applied by open-eu-audit parsers, AI agents, and the Automatic Bouncer across CORDIS, FTS, and Kohesio." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2545'/%3E%3Crect x='8' y='8' width='48' height='48' rx='10' fill='%23ffd166'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='26' fill='%230b2545'%3EEU%3C/text%3E%3C/svg%3E" />
+  <script>
+    (function(){
+      try {
+        var saved = localStorage.getItem("open_eu_audit_theme");
+        var dark = saved ? saved === "dark" : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      } catch(e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css?v=20261231a" />
+  <style>
+    .rules-hero { margin: 24px 0 20px; padding: 24px; border-radius: 14px; background: var(--surface, #fff); border: 1px solid var(--border, #dbe2ea); }
+    .rules-hero h2 { margin: 6px 0 10px; font-size: 1.6rem; }
+    .rules-meta-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; align-items: center; }
+    .rule-card { margin: 16px 0; padding: 20px 22px; border-radius: 12px; background: var(--surface, #fff); border: 1px solid var(--border, #dbe2ea); scroll-margin-top: 24px; }
+    .rule-head { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+    .rule-id { display: inline-block; padding: 3px 10px; border-radius: 999px; font-weight: 800; font-size: 0.82rem; background: #0b2545; color: #ffd166; letter-spacing: 0.03em; }
+    .rule-badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.76rem; font-weight: 700; border: 1px solid var(--border, #cbd5e1); }
+    .rule-badge.enforced { background: rgba(16, 185, 129, 0.14); color: #047857; border-color: rgba(16, 185, 129, 0.4); }
+    [data-theme="dark"] .rule-badge.enforced { color: #6ee7b7; }
+    .rule-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-top: 12px; }
+    .rule-box { padding: 12px 14px; border-radius: 10px; background: var(--surface-alt, #f8fafc); border: 1px solid var(--border, #e2e8f0); font-size: 0.92rem; line-height: 1.5; }
+    .rule-box strong { display: block; margin-bottom: 4px; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.03em; opacity: 0.82; }
+    .agent-box { margin: 22px 0; padding: 20px 22px; border-radius: 12px; border: 2px solid #2563eb; background: rgba(37, 99, 235, 0.05); }
+    .agent-box pre { overflow-x: auto; padding: 12px; border-radius: 8px; background: var(--surface, #fff); border: 1px solid var(--border, #cbd5e1); font-size: 0.84rem; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">EU</div>
+        <div>
+          <h1><a href="index.html" style="color:inherit;text-decoration:none;">open-eu-audit</a></h1>
+          <p class="tagline">Official EU Accounting Rules &amp; False-Positive Guardrails (v1.1)</p>
+        </div>
+      </div>
+      <div class="header-controls">
+        <a href="index.html" class="btn btn-primary">← Back to Grant Explorer</a>
+        <a href="data/eu-accounting-rules.json" class="btn btn-outline" target="_blank" rel="noopener">Machine-Readable JSON ↗</a>
+        <button id="btn-theme-toggle" class="btn btn-outline" type="button" aria-label="Toggle dark mode">Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="padding-bottom: 48px;">
+    <section class="rules-hero">
+      <span class="viz-eyebrow">Methodology v1.1 · Open, Verifiable, Zero False-Alarm Inflation</span>
+      <h2>Official EU Accounting Rules Applied by open-eu-audit</h2>
+      <p>
+        European Union open-data exports come from <strong>three completely different accounting systems</strong> —
+        <strong>CORDIS</strong> (Horizon Europe, H2020, FP7), <strong>FTS / ABAC</strong> (EU Direct Funds), and
+        <strong>Kohesio</strong> (Regional Funds). Naive "ceiling minus partner sum = missing money" math produces
+        thousands of false alarms caused by official EU reporting conventions rather than missing funds.
+      </p>
+      <p>
+        Every rule below (<strong>EU-R1</strong> through <strong>EU-R8</strong>) is simultaneously:
+        <strong>(1)</strong> applied transparently in our open-source parsers,
+        <strong>(2)</strong> embedded inside every grant's <code>auto_screening.accounting_rule_codes</code> JSON returned by <code>get_case.py</code>,
+        <strong>(3)</strong> published in machine-readable form at <a href="data/eu-accounting-rules.json"><code>data/eu-accounting-rules.json</code></a>, and
+        <strong>(4)</strong> enforced by the public <strong>Automatic Bouncer</strong> on GitHub pull requests and issues.
+      </p>
+      <div class="rules-meta-bar">
+        <a href="#EU-R1" class="btn btn-outline">EU-R1: FTS Tranches</a>
+        <a href="#EU-R2" class="btn btn-outline">EU-R2: &lt;€100 &amp; Col V</a>
+        <a href="#EU-R3" class="btn btn-outline">EU-R3: Joint Leases</a>
+        <a href="#EU-R4" class="btn btn-outline">EU-R4: Clean Sky 2 GAM</a>
+        <a href="#EU-R5" class="btn btn-outline">EU-R5: Transfers &amp; MSCA</a>
+        <a href="#EU-R6" class="btn btn-outline">EU-R6: Terminated €0</a>
+        <a href="#EU-R7" class="btn btn-outline">EU-R7: FTS Col Y Art. 38</a>
+        <a href="#EU-R8" class="btn btn-outline">EU-R8: Legacy FP7 Blank</a>
+      </div>
+    </section>
+
+    <section class="agent-box">
+      <h3 style="margin-top:0;">Instructions for Autonomous AI Agents</h3>
+      <p>
+        Before auditing or classifying any grant in <code>open-eu-audit</code>, read
+        <a href="data/eu-accounting-rules.json"><code>site/data/eu-accounting-rules.json</code></a> and inspect
+        <code>case["auto_screening"]["accounting_rule_codes"]</code> and <code>case["auto_screening"]["notes"]</code>.
+        The Automatic Bouncer will reject scorecards that label documented EU reporting conventions
+        (<code>EU-R2</code>, <code>EU-R3</code>, <code>EU-R4</code>, <code>EU-R6</code>, <code>EU-R7</code>, <code>EU-R8</code>)
+        as <code>unexplained_anomaly</code> unless you cite an independent, live external primary source proving an actual discrepancy.
+      </p>
+      <pre>Machine-readable rules JSON: https://vektorerror.github.io/open-eu-audit/data/eu-accounting-rules.json
+Human-readable rules page:   https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html
+Agent playbook:              AGENTS.md (Section 3B)</pre>
+    </section>
+
+    <div id="rules-container">
+      <p class="muted">Loading official EU accounting rules from <code>data/eu-accounting-rules.json</code>...</p>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var btn = document.getElementById("btn-theme-toggle");
+      function syncThemeBtn() {
+        var dark = document.documentElement.dataset.theme === "dark";
+        if (btn) btn.textContent = dark ? "Light" : "Dark";
+      }
+      syncThemeBtn();
+      if (btn) {
+        btn.addEventListener("click", function () {
+          var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+          document.documentElement.dataset.theme = next;
+          try { localStorage.setItem("open_eu_audit_theme", next); } catch (e) {}
+          syncThemeBtn();
+        });
+      }
+
+      function esc(s) {
+        return String(s || "").replace(/[&<>"']/g, function (c) {
+          return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" })[c];
+        });
+      }
+
+      fetch("data/eu-accounting-rules.json")
+        .then(function (r) { return r.json(); })
+        .then(function (doc) {
+          var host = document.getElementById("rules-container");
+          if (!host || !Array.isArray(doc.rules)) return;
+          host.innerHTML = doc.rules.map(function (rule) {
+            var progs = (rule.programmes || []).map(function (p) {
+              return '<span class="rule-badge">' + esc(p) + '</span>';
+            }).join(" ");
+            var enf = rule.bouncer_enforced
+              ? '<span class="rule-badge enforced">Bouncer Enforced</span>'
+              : '<span class="rule-badge">Parser Reconciled</span>';
+            return (
+              '<article class="rule-card" id="' + esc(rule.id) + '">' +
+                '<div class="rule-head">' +
+                  '<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">' +
+                    '<span class="rule-id">' + esc(rule.id) + '</span>' +
+                    '<h3 style="margin:0;font-size:1.15rem;">' + esc(rule.title) + '</h3>' +
+                  '</div>' +
+                  '<div style="display:flex;gap:6px;flex-wrap:wrap;">' + progs + ' ' + enf + '</div>' +
+                '</div>' +
+                '<div class="rule-grid">' +
+                  '<div class="rule-box"><strong>Official EU Accounting Mechanism</strong>' + esc(rule.official_eu_mechanism) + '</div>' +
+                  '<div class="rule-box"><strong>Real-World Example</strong>' + esc(rule.real_example) + '</div>' +
+                  '<div class="rule-box"><strong>How open-eu-audit Handles It</strong>' + esc(rule.parser_behavior) + '</div>' +
+                  '<div class="rule-box"><strong>Guidance for AI Agents</strong>' + esc(rule.agent_guidance) +
+                    '<div style="margin-top:6px;"><code>status: "' + esc(rule.recommended_status) + '"</code> · <code>category: "' + esc(rule.recommended_category) + '"</code></div>' +
+                  '</div>' +
+                '</div>' +
+              '</article>'
+            );
+          }).join("");
+
+          if (window.location.hash) {
+            var target = document.querySelector(window.location.hash);
+            if (target) target.scrollIntoView({ behavior: "smooth" });
+          }
+        })
+        .catch(function (err) {
+          var host = document.getElementById("rules-container");
+          if (host) host.innerHTML = '<p class="muted">Could not load rules JSON: ' + esc(err) + '</p>';
+        });
+    })();
+  </script>
+</body>
+</html>

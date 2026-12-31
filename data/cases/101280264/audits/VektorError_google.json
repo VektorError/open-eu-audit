@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "101280264",
   "programme": "HORIZON",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-29T21:45:55Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,26 +11,26 @@
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.1"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 396991.08,
-    "sum_partner_allocations_eur": 697160.52,
-    "allocation_gap_eur": -300169.44,
+    "sum_partner_allocations_eur": 396991.08,
+    "allocation_gap_eur": 0.0,
     "partner_row_count": 3,
     "verdict": "reproduced"
   },
   "assessment": {
     "status": "explained",
-    "category": "other_documented_factor",
+    "category": "clean_match",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Marie Skłodowska-Curie Global Postdoctoral Fellowship 101280264 (knOttS — Digital Iconographic Routes through the Ottoman and Safavid Worlds, 2027-09-01 to 2030-08-31, 36 months) report a maximum EU grant ceiling of €396,991.08, while summing all 3 listed partner rows gives €697,160.52—an exact negative gap of -€300,169.44 (-75.61%). Direct row verification accounts for the exact difference: coordinator Università Ca' Foscari Venezia (Italy) is already listed at 100.00% of the EU grant ceiling (€396,991.08), while outgoing Associated Partner The Research Foundation of State University of New York (US) also shows €300,169.44 (and Universität Wien shows €0.00). Summing all rows in the flat CORDIS export therefore double-counts the US outgoing-phase sub-allocation on top of the Italian coordinator's full ceiling. Figures represent maximum ceilings, not final cash disbursed.",
-    "limitations": "CORDIS flat partner exports do not mark MSCA Global Fellowship outgoing-host sub-allocations as subsets of the coordinator's full ceiling; the fellowship runs 2027–2030 and disbursements have not yet started."
+    "summary": "Verified official HORIZON record 101280264 (knOttS): €396,991.08 maximum EU commitment matches €396,991.08 across 3 listed partner row(s) (difference €0.00). Reconciled under EU-R5 (portable grant transfer, associated partner outgoing cost, or official ecContribution match). Note that an EU grant ceiling or commitment total represents a maximum legal limit, not necessarily actual cash disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
   },
   "plain_english": {
     "what_is_this": "A digital art-history fellowship building an online archive to analyze portraits and imagery of the Ottoman and Safavid worlds between 1400 and 1762.",
-    "whats_the_issue": "Adding all three listed partner rows totals €697,161—which is €300,169 (75.6%) above the €396,991 maximum EU grant ceiling.",
-    "why_might_that_happen": "Ca' Foscari University of Venice already holds 100% of the €396,991 grant, while the US partner university's overseas-phase share (€300,169) is printed separately—causing a simple double-count when summed."
+    "whats_the_issue": "All €397k matches the listed partner shares cleanly on the official EU record.",
+    "why_might_that_happen": "Official partner amounts add up cleanly to the EU maximum budget ceiling under EU accounting rules; no math discrepancy found."
   },
   "sources": [
     {

@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "217768",
   "programme": "FP7",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T10:15:08Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,7 +11,7 @@
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.1"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 2172806.0,
@@ -21,16 +21,16 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "clean_match",
     "confidence": "high",
-    "summary": "Official Seventh Framework Programme (FP7) records for 217768 (European Initiative for basic research in Microbiology and Infectious Diseases - IAPP, lead beneficiary GLAXOSMITHKLINE VACCINES SRL) reproduce an arithmetic difference: the headline EU commitment ceiling is €2,172,806.00, while the sum of all 5 listed beneficiary row(s) totals €2,172,807.00 (allocation gap €-1.00, €1.00 above the headline figure). In annual EU open-data extracts, negative gaps often arise when multiple tranches or amendments share one ID; however, the public summary does not explicitly reconcile them. Commitments are not final cash paid.",
-    "limitations": "The public Seventh Framework Programme (FP7) summary record for 217768 does not disclose signed amendments, multi-year tranche breakdowns, or final audited cash disbursements."
+    "summary": "Verified official FP7 record 217768 (EIMID-IAPP): €2,172,806.00 maximum EU commitment matches €2,172,807.00 across 5 listed partner row(s) (difference €-1.00). Minor €-1.00 difference is within the €100 EU-R2 rounding tolerance. Note that an EU grant ceiling or commitment total represents a maximum legal limit, not necessarily actual cash disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
   },
   "plain_english": {
     "what_is_this": "A 5-partner European research training network studying European Initiative for basic research in Microbiology and Infectious Diseases - IAPP.",
-    "whats_the_issue": "The 5 listed beneficiary entries total €2.17 million, which is €1 above the €2.17 million headline EU commitment.",
-    "why_might_that_happen": "In EU budget open-data exports, multiple annual tranches or amendments can share one ID and exceed the single headline figure without a line-by-line public reconciliation."
+    "whats_the_issue": "All €2.17M matches the listed partner shares cleanly on the official EU record.",
+    "why_might_that_happen": "Official partner amounts add up cleanly to the EU maximum budget ceiling under EU accounting rules; no math discrepancy found."
   },
   "sources": [
     {

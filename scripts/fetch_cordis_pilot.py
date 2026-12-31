@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import gzip
 import hashlib
 import io
 import json
@@ -150,8 +151,20 @@ def build_cases_from_zip(zip_path: Path, snapshot_date: str) -> tuple[list[dict[
             if not pid:
                 continue
             pic = (row.get("organisationID") or "").strip()
-            net_ec = parse_euro(row.get("netEcContribution"))
-            ec_contrib = parse_euro(row.get("ecContribution"))
+            role_raw = (row.get("role") or "").strip()
+            net_raw = (row.get("netEcContribution") or "").strip()
+            ec_raw = (row.get("ecContribution") or "").strip()
+            raw_net_ec = parse_euro(net_raw if net_raw else ec_raw)
+            ec_contrib = parse_euro(ec_raw if ec_raw else net_raw)
+            # Rule EU-R5: Non-EU associatedPartners in Horizon Europe (e.g. MSCA Global Fellowships)
+            # receive €0 direct EU funding under the MGA; blank ecContribution with populated
+            # netEcContribution reflects outgoing-phase host costs already inside coordinator ceiling.
+            assoc_excluded_eur = Decimal("0.00")
+            if role_raw.lower() == "associatedpartner" and not ec_raw:
+                assoc_excluded_eur = raw_net_ec
+                net_ec = Decimal("0.00")
+            else:
+                net_ec = raw_net_ec
             total_cost = parse_euro(row.get("totalCost"))
             end_part = (row.get("endOfParticipation") or "false").strip().lower() == "true"
             is_sme = (row.get("SME") or "false").strip().lower() == "true"
@@ -198,7 +211,7 @@ def build_cases_from_zip(zip_path: Path, snapshot_date: str) -> tuple[list[dict[
                 "organisation_id": pic,
                 "name": name,
                 "country": country,
-                "role": (row.get("role") or "").strip(),
+                "role": role_raw,
                 "net_ec_contribution_eur": float(net_ec),
                 "total_cost_eur": float(total_cost),
             }
@@ -212,6 +225,8 @@ def build_cases_from_zip(zip_path: Path, snapshot_date: str) -> tuple[list[dict[
                 p_entry["end_of_participation"] = True
             if ec_contrib != net_ec:
                 p_entry["ec_contribution_eur"] = float(ec_contrib)
+            if assoc_excluded_eur > 0:
+                p_entry["outgoing_phase_non_eu_eur"] = float(assoc_excluded_eur)
             orgs_by_project[pid].append(p_entry)
 
         cases: list[dict[str, Any]] = []
@@ -223,17 +238,69 @@ def build_cases_from_zip(zip_path: Path, snapshot_date: str) -> tuple[list[dict[
             ceiling = parse_euro(row.get("ecMaxContribution"))
             total_cost = parse_euro(row.get("totalCost"))
             status = (row.get("status") or "").strip().upper()
+            topics_code = (row.get("topics") or "").strip()
+            master_call = (row.get("masterCall") or "").strip()
             partners = orgs_by_project.get(pid, [])
+
+            rule_codes: list[str] = []
+            info_notes: list[str] = []
+
+            if any(p.get("outgoing_phase_non_eu_eur", 0) > 0 for p in partners):
+                rule_codes.append("EU-R5")
+                info_notes.append(
+                    "EU-R5: Excluded outgoing-phase netEcContribution on non-EU associatedPartner with blank ecContribution (covered by EU coordinator ceiling)."
+                )
 
             sum_partners = sum(
                 (Decimal(str(p["net_ec_contribution_eur"])) for p in partners),
                 Decimal("0.00"),
             ).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
 
+            ended_count = sum(1 for p in partners if p.get("end_of_participation"))
+
+            # Rule EU-R5 (Portable grant host transfer): if endOfParticipation=true duplicates full grant ceiling
+            if ceiling > 0 and (ceiling - sum_partners) <= Decimal("-100.00") and ended_count > 0:
+                sum_active = sum(
+                    (Decimal(str(p["net_ec_contribution_eur"])) for p in partners if not p.get("end_of_participation")),
+                    Decimal("0.00"),
+                ).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+                if abs(ceiling - sum_active) < Decimal("100.00"):
+                    for p in partners:
+                        if p.get("end_of_participation") and p["net_ec_contribution_eur"] > 0:
+                            p["ended_duplicate_eur"] = p["net_ec_contribution_eur"]
+                            p["net_ec_contribution_eur"] = 0.0
+                    sum_partners = sum_active
+                    if "EU-R5" not in rule_codes:
+                        rule_codes.append("EU-R5")
+                    info_notes.append(
+                        "EU-R5: Portable grant host transfer — excluded former host marked endOfParticipation=true from active sum to prevent double-counting."
+                    )
+
+            # Rule EU-R5 (ecContribution exact match): linked third-party redistribution
+            if ceiling > 0 and abs(ceiling - sum_partners) >= Decimal("100.00") and partners:
+                sum_ec = sum(
+                    (
+                        Decimal(str(p.get("ec_contribution_eur", p["net_ec_contribution_eur"])))
+                        for p in partners
+                        if not (p["role"].lower() == "associatedpartner" and p["net_ec_contribution_eur"] == 0.0 and p.get("outgoing_phase_non_eu_eur", 0) > 0)
+                    ),
+                    Decimal("0.00"),
+                ).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+                if abs(ceiling - sum_ec) < Decimal("100.00"):
+                    for p in partners:
+                        if "ec_contribution_eur" in p and not (p["role"].lower() == "associatedpartner" and p.get("outgoing_phase_non_eu_eur", 0) > 0):
+                            p["raw_net_ec_eur"] = p["net_ec_contribution_eur"]
+                            p["net_ec_contribution_eur"] = p["ec_contribution_eur"]
+                    sum_partners = sum_ec
+                    if "EU-R5" not in rule_codes:
+                        rule_codes.append("EU-R5")
+                    info_notes.append(
+                        "EU-R5: Used official CORDIS ecContribution (exact match to ecMaxContribution; netEcContribution reflects internal linked-third-party redistribution)."
+                    )
+
             gap = (ceiling - sum_partners).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
             gap_pct = float((gap / ceiling * Decimal("100")).quantize(Decimal("0.01"))) if ceiling > 0 else 0.0
 
-            ended_count = sum(1 for p in partners if p.get("end_of_participation"))
             zero_assoc_count = sum(
                 1
                 for p in partners
@@ -242,15 +309,38 @@ def build_cases_from_zip(zip_path: Path, snapshot_date: str) -> tuple[list[dict[
             coordinator = next((p for p in partners if p["role"].lower() == "coordinator"), None)
             countries = sorted({p["country"] for p in partners if p["country"]})
 
+            is_cs2_gam = ("CS2-GAM" in topics_code.upper()) or ("CS2-GAMS" in master_call.upper())
+            is_unsplit_legacy = ceiling > 0 and len(partners) > 0 and sum_partners == Decimal("0.00")
+
             auto_flags: list[str] = []
             if ceiling > 0 and len(partners) == 0:
                 auto_flags.append("missing_partner_data")
+            elif is_cs2_gam and abs(gap) >= Decimal("100.00"):
+                rule_codes.append("EU-R4")
+                info_notes.append(
+                    "EU-R4: Clean Sky 2 Joint Undertaking multi-annual GAM umbrella grant — flat CORDIS organization.csv does not reflect full multi-phase/third-party breakdown."
+                )
+            elif is_unsplit_legacy:
+                rule_codes.append("EU-R8")
+                info_notes.append(
+                    "EU-R8: Official CORDIS export lists consortium partners without per-partner EUR amounts (all partners €0)."
+                )
             elif ceiling > 0 and abs(gap) >= Decimal("100.00"):
                 auto_flags.append("allocation_gap")
+            elif ceiling > 0 and Decimal("0.00") < abs(gap) < Decimal("100.00"):
+                rule_codes.append("EU-R2")
+                info_notes.append(
+                    f"EU-R2: Minor rounding difference (€{float(gap):,.2f}, under €100 threshold) — treated as clean match."
+                )
+
             if status == "TERMINATED":
                 auto_flags.append("terminated")
+                if abs(gap) < Decimal("100.00"):
+                    rule_codes.append("EU-R6")
+                    info_notes.append(
+                        "EU-R6: Terminated grant with €0 math gap — CORDIS does not publish termination reasons; do not classify as unexplained_anomaly without external red flags."
+                    )
 
-            info_notes: list[str] = []
             if zero_assoc_count > 0:
                 info_notes.append(f"{zero_assoc_count} associated partner(s) listed at €0 EU contribution (typically nationally funded)")
             if ended_count > 0:
@@ -258,12 +348,18 @@ def build_cases_from_zip(zip_path: Path, snapshot_date: str) -> tuple[list[dict[
 
             title = (row.get("title") or "").strip()
             keywords = (row.get("keywords") or "").strip()
-            topics_code = (row.get("topics") or "").strip()
             objective = (row.get("objective") or "").strip()
             if len(objective) > 650:
                 objective = objective[:647].rsplit(" ", 1)[0] + "..."
 
             topic_label = classify_topic(title, keywords, topics_code, catalog.get(pid))
+
+            auto_screening: dict[str, Any] = {
+                "flags": auto_flags,
+                "notes": info_notes,
+            }
+            if rule_codes:
+                auto_screening["accounting_rule_codes"] = rule_codes
 
             cases.append(
                 {
@@ -298,10 +394,7 @@ def build_cases_from_zip(zip_path: Path, snapshot_date: str) -> tuple[list[dict[
                         "ended_participations": ended_count,
                         "zero_eu_associated_partners": zero_assoc_count,
                     },
-                    "auto_screening": {
-                        "flags": auto_flags,
-                        "notes": info_notes,
-                    },
+                    "auto_screening": auto_screening,
                     "partners": partners,
                 }
             )
@@ -455,10 +548,10 @@ def write_sharded_catalog(
     CASE_SHARDS_DIR.mkdir(parents=True, exist_ok=True)
     ORG_SHARDS_DIR.mkdir(parents=True, exist_ok=True)
 
-    # Clear old shard files (e.g., 16-shard single-hex files 0.json..f.json)
-    for old in ORG_SHARDS_DIR.glob("*.json"):
+    # Clear old shard files (both plain .json and stale .json.gz)
+    for old in list(ORG_SHARDS_DIR.glob("*.json")) + list(ORG_SHARDS_DIR.glob("*.json.gz")):
         old.unlink()
-    for old in CASE_SHARDS_DIR.glob("*.json"):
+    for old in list(CASE_SHARDS_DIR.glob("*.json")) + list(CASE_SHARDS_DIR.glob("*.json.gz")):
         old.unlink()
 
     # Remove stale legacy monolithic files if present
@@ -469,17 +562,18 @@ def write_sharded_catalog(
         for f in old_site_cases.glob("*.json"):
             f.unlink()
 
-    # Write 64 case shards (site/data/case_shards/00.json .. 3f.json)
+    # Write 64 gzipped case shards (site/data/case_shards/00.json.gz .. 3f.json.gz)
     case_shards: dict[str, dict[str, Any]] = {f"{i:02x}": {} for i in range(NUM_SHARDS)}
     for c in cases:
         case_shards[shard_hex(c["grant_id"])][c["grant_id"]] = c
     total_case_bytes = 0
     for skey, bucket in case_shards.items():
-        text = json.dumps(bucket, separators=(",", ":"), ensure_ascii=False)
-        (CASE_SHARDS_DIR / f"{skey}.json").write_text(text, encoding="utf-8")
-        total_case_bytes += len(text.encode("utf-8"))
+        raw_bytes = json.dumps(bucket, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+        gz_bytes = gzip.compress(raw_bytes, compresslevel=6, mtime=0)
+        (CASE_SHARDS_DIR / f"{skey}.json.gz").write_bytes(gz_bytes)
+        total_case_bytes += len(gz_bytes)
 
-    # Write 64 org shards (site/data/orgs/00.json .. 3f.json)
+    # Write 64 gzipped org shards (site/data/orgs/00.json.gz .. 3f.json.gz)
     org_shards: dict[str, dict[str, Any]] = {f"{i:02x}": {} for i in range(NUM_SHARDS)}
     for pic, prof in org_profiles.items():
         org_shards[shard_hex(pic)][pic] = prof
@@ -490,9 +584,10 @@ def write_sharded_catalog(
             "total_horizon_grants_analyzed": len(cases),
             "organisations": bucket,
         }
-        text = json.dumps(payload, separators=(",", ":"), ensure_ascii=False)
-        (ORG_SHARDS_DIR / f"{skey}.json").write_text(text, encoding="utf-8")
-        total_org_bytes += len(text.encode("utf-8"))
+        raw_bytes = json.dumps(payload, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+        gz_bytes = gzip.compress(raw_bytes, compresslevel=6, mtime=0)
+        (ORG_SHARDS_DIR / f"{skey}.json.gz").write_bytes(gz_bytes)
+        total_org_bytes += len(gz_bytes)
 
     # Clean up empty unaudited legacy data/cases/<id>/ folders while keeping any folder with audits/ or replies/
     if CASES_DIR.exists():

@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "FTS2025-EAS_574792",
   "programme": "FTS",
-  "snapshot_date": "2026-12-30",
-  "submitted_at": "2026-12-30T10:15:08Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,7 +11,7 @@
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.1"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 1599657.0,
@@ -21,16 +21,16 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "clean_match",
     "confidence": "high",
-    "summary": "Official EU Financial Transparency System (FTS 2025) records for FTS2025-EAS_574792 (MONITORING AND ANALYSING FOREIGN INFORMATION MANIPULATION AND INTERFERENCE, lead beneficiary ICF NEXT S.A.) reproduce an arithmetic difference: the headline EU commitment ceiling is €1,599,657.00, while the sum of all 2 listed beneficiary row(s) totals €1,599,657.45 (allocation gap €-0.45, €0.45 above the headline figure). In annual EU open-data extracts, negative gaps often arise when multiple tranches or amendments share one ID; however, the public summary does not explicitly reconcile them. Commitments are not final cash paid.",
-    "limitations": "The public EU Financial Transparency System (FTS 2025) summary record for FTS2025-EAS_574792 does not disclose signed amendments, multi-year tranche breakdowns, or final audited cash disbursements."
+    "summary": "Verified official FTS record FTS2025-EAS_574792 (MONITORING AND ANALYSING FOREIGN): €1,599,657.00 maximum EU commitment matches €1,599,657.45 across 2 listed partner row(s) (difference €-0.45). Minor €-0.45 difference is within the €100 EU-R2 rounding tolerance. Note that an EU grant ceiling or commitment total represents a maximum legal limit, not necessarily actual cash disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
   },
   "plain_english": {
     "what_is_this": "A 2-entry EU direct budget grant or contract funding monitoring and analysing foreign information manipulation and interference.",
-    "whats_the_issue": "The 2 listed beneficiary entries total €1.60 million, which is €0 above the €1.60 million headline EU commitment.",
-    "why_might_that_happen": "In EU budget open-data exports, multiple annual tranches or amendments can share one ID and exceed the single headline figure without a line-by-line public reconciliation."
+    "whats_the_issue": "All €1.60M matches the listed partner shares cleanly on the official EU record.",
+    "why_might_that_happen": "Official partner amounts add up cleanly to the EU maximum budget ceiling under EU accounting rules; no math discrepancy found."
   },
   "sources": [
     {

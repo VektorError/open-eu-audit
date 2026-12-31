@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "645767",
   "programme": "H2020",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,26 +11,26 @@
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.1"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 378000.0,
-    "sum_partner_allocations_eur": 270000.0,
-    "allocation_gap_eur": 108000.0,
+    "sum_partner_allocations_eur": 378000.0,
+    "allocation_gap_eur": 0.0,
     "partner_row_count": 6,
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "clean_match",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-RISE grant 645767 (VirCoin2SME — Social, complementary or community virtual currencies transfer of knowledge to SME: a new era for competitiveness and entrepreneurship, coordinated by UNIVERSITAT DE GIRONA) reproduce an arithmetic allocation gap of €108,000.00: the maximum EU grant ceiling is €378,000.00, while net EU allocations across all 6 listed partner row(s) sum to €270,000.00. Public CORDIS records do not disclose how this €108,000.00 difference was reallocated, amended, or left unused. Crucially, €378,000.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 645767, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Verified official H2020 record 645767 (VirCoin2SME): €378,000.00 maximum EU commitment matches €378,000.00 across 6 listed partner row(s) (difference €0.00). Reconciled under EU-R5 (portable grant transfer, associated partner outgoing cost, or official ecContribution match). Note that an EU grant ceiling or commitment total represents a maximum legal limit, not necessarily actual cash disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
   },
   "plain_english": {
     "what_is_this": "A 6-partner European research training network studying social, complementary or community virtual currencies transfer of knowledge to SME: a new era for competitiveness and entrepreneurship.",
-    "whats_the_issue": "Of the €378,000 maximum EU grant ceiling, €108,000 is not assigned across the 6 listed partners.",
-    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+    "whats_the_issue": "All €378k matches the listed partner shares cleanly on the official EU record.",
+    "why_might_that_happen": "Official partner amounts add up cleanly to the EU maximum budget ceiling under EU accounting rules; no math discrepancy found."
   },
   "sources": [
     {

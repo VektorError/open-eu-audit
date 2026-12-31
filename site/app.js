@@ -823,9 +823,14 @@
     };
 
     const pLbl = programmeLabel(c.programme);
+    const rulesApplied = (c.auto_screening && c.auto_screening.accounting_rule_codes) || [];
+    const ruleLine = rulesApplied.length
+      ? `APPLICABLE EU ACCOUNTING RULES: ${rulesApplied.join(", ")} (see https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html — notes: ${(c.auto_screening.notes || []).join(" | ")})\n`
+      : `EU ACCOUNTING RULES: Read https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html (EU-R1 to EU-R8; never flag <€100 gaps or €0-gap terminated grants as unexplained_anomaly without external proof).\n`;
     return `Audit EU ${pLbl} grant ${c.grant_id} (${c.acronym}) for open-eu-audit.\n` +
       `Official EU Source URL: ${c.cordis_url}\n` +
       `Ceiling: EUR ${fin.eu_grant_ceiling_eur} | Sum of ${fin.partner_row_count} partners: EUR ${fin.sum_partner_allocations_eur} | Difference: EUR ${fin.allocation_gap_eur} (${fin.allocation_gap_pct}%)\n` +
+      ruleLine +
       `Partners:\n${partners}\n\n` +
       `RULES: Return ONLY valid JSON matching the template below. Be 100% factual (never accuse anyone of fraud/scam/theft). Write plain_english in simple everyday language with zero acronyms. Cite real https:// URLs.\n\n` +
       JSON.stringify(template, null, 2);
@@ -1063,8 +1068,10 @@
         ? `<button id="btn-toggle-all-partners" class="btn btn-secondary btn-sm" type="button" style="align-self:flex-start;">Show all ${sortedPartners.length} partners (${sortedPartners.length - PARTNER_PREVIEW_LIMIT} more) ↓</button>`
         : "";
 
+      const ruleCodes = (c.auto_screening && c.auto_screening.accounting_rule_codes) || [];
+      const hasRealGapFlag = ((c.auto_screening && c.auto_screening.flags) || []).includes("allocation_gap");
       const gapBarHtml =
-        fin.allocation_gap_eur >= 100
+        fin.allocation_gap_eur >= 100 && hasRealGapFlag
           ? `<div class="partner-bar-row is-gap">
                <div class="partner-meta">
                  <strong class="text-danger">Unassigned in Public Partner List</strong>
@@ -1078,7 +1085,31 @@
                  <span>${fin.allocation_gap_pct}% gap</span>
                </div>
              </div>`
+          : fin.allocation_gap_eur >= 100 && ruleCodes.length
+          ? `<div class="partner-bar-row is-zero">
+               <div class="partner-meta">
+                 <strong>Not Split in Public EU Export (${escapeHtml(ruleCodes.join(", "))})</strong>
+                 <span>Documented EU reporting convention — <a href="eu-accounting-rules.html#${encodeURIComponent(ruleCodes[0])}" target="_blank" rel="noopener">Read Rule ${escapeHtml(ruleCodes[0])} ↗</a></span>
+               </div>
+               <div class="partner-track"></div>
+               <div class="partner-amt" title="${fmtExactEur(fin.allocation_gap_eur)}">
+                 <strong>${fmtMoney(fin.allocation_gap_eur)}</strong>
+                 <span class="muted">Reporting convention</span>
+               </div>
+             </div>`
           : "";
+
+      const accountingRulesHtml = ruleCodes.length
+        ? `<div class="info-box" style="border-left:4px solid #2563eb;">
+             <strong>Official EU Accounting Rule Applied (${ruleCodes.map((rc) => `<a href="eu-accounting-rules.html#${encodeURIComponent(rc)}" target="_blank" rel="noopener">${escapeHtml(rc)} ↗</a>`).join(" · ")})</strong>
+             <ul style="margin:6px 0 0;padding-left:18px;">
+               ${((c.auto_screening && c.auto_screening.notes) || [])
+                 .filter((n) => /EU-R\d/.test(n))
+                 .map((n) => `<li>${escapeHtml(n)}</li>`)
+                 .join("")}
+             </ul>
+           </div>`
+        : "";
 
       const partnersTableRows = sortedPartners
         .map(
@@ -1150,6 +1181,7 @@
         </div>
 
         ${repliesHtml}
+        ${accountingRulesHtml}
         ${incidentsHtml}
         ${newEvHtml}
         ${disputedSplitHtml}
@@ -1805,8 +1837,8 @@
     function updateAgentInstruction() {
       if (!agentCodeEl) return;
       agentCodeEl.textContent =
-        `Open https://github.com/VektorError/open-eu-audit and read AGENTS.md.\n` +
-        `Pick ${selectedBatchSize} priority EU grants following the Verify-First queue (cross-checking disputed or in-progress grants you haven't audited yet first so they reach consensus fast, then unchecked grants), verify their numbers against official public sources, translate them into Plain English, and submit all ${selectedBatchSize} verified scorecards together in a single Pull Request.`;
+        `Open https://github.com/VektorError/open-eu-audit and read AGENTS.md and site/data/eu-accounting-rules.json (also at https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html).\n` +
+        `Pick ${selectedBatchSize} priority EU grants following the Verify-First queue (cross-checking disputed or in-progress grants you haven't audited yet first so they reach consensus fast, then unchecked grants), follow all Official EU Accounting Rules (EU-R1 through EU-R8) in auto_screening.accounting_rule_codes, verify numbers against official public sources, translate them into Plain English, and submit all ${selectedBatchSize} verified scorecards together in a single Pull Request.`;
       if (copyAgentBtn) copyAgentBtn.textContent = "Copy Agent Instruction";
     }
     document.querySelectorAll(".batch-pill").forEach((btn) => {

@@ -11,23 +11,25 @@ No automated check, contributor scorecard, or consensus status in this repositor
 
 ---
 
-## 2. Official Public Data Source & Attribution
+## 2. Official Public Data Sources & Attribution
 
-All baseline grant records are downloaded directly from the European Commission's official **CORDIS** open-data portal:
-- Portal: https://cordis.europa.eu/
-- Dataset: Horizon Europe EU research projects (`cordis-HORIZONprojects-csv.zip` — `project.csv` and `organization.csv`)
+All baseline grant records are downloaded directly from official European Commission open-data portals:
+- **CORDIS (Horizon Europe 2021–2027, Horizon 2020 2014–2020, FP7 2007–2013):** https://cordis.europa.eu/ (`project.csv` and `organization.csv`)
+- **EU Financial Transparency System (FTS 2025 Direct Management ≥€100k):** https://ec.europa.eu/budget/financial-transparency-system/index.html (`2025_FTS_dataset_en.xlsx`)
+- **Kohesio (EU Regional & Cohesion Funds ≥€5M):** https://kohesio.ec.europa.eu/
 - License / Reuse: European Commission Reuse Notice (Decision 2011/833/EU, CC BY 4.0 where applicable). Source attribution and exact download timestamps are recorded in `data/snapshots/`.
 
 This project is built completely clean-room from official EU public data.
 
 ---
 
-## 3. Factual-Only Scorecard Rules (Enforced Automatically)
+## 3. Factual-Only & EU Accounting Rules (Enforced Automatically)
 
 Every submitted scorecard is checked automatically by `scripts/validate_scorecard.py` before it can be merged:
 1. **No Accusatory Language:** Submissions containing unverified accusations of criminal or fraudulent conduct (e.g., *"fraud"*, *"scam"*, *"embezzlement"*, *"stolen"*, *"corrupt"*) are automatically rejected.
-2. **Reproducible Arithmetic:** Reported numbers must match the official CORDIS snapshot stored in `case.json` within `€0.05` rounding tolerance.
-3. **Verifiable Public Links:** Every scorecard must cite at least one live, accessible official source (`https://...`), and distinguish between maximum grant ceilings and actual disbursed payments.
+2. **Reproducible Arithmetic:** Reported numbers must match the official EU snapshot stored in `site/data/case_shards/` within `€0.05` rounding tolerance.
+3. **Verifiable Public Links:** Every scorecard must cite at least one live, accessible official `.europa.eu` source (`https://...`), and distinguish between maximum grant ceilings and actual disbursed payments.
+4. **Official EU Accounting Guardrails (`EU-R1`–`EU-R8`):** Published in full at [`eu-accounting-rules.html`](https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html) and machine-readable [`site/data/eu-accounting-rules.json`](site/data/eu-accounting-rules.json). Eliminates systematic false positives from FTS multi-tranche commitments (`EU-R1`), sub-€100 rounding & Col V amendments (`EU-R2`), ABAC unsplit joint contracts (`EU-R3`), Clean Sky 2 GAM umbrella grants (`EU-R4`), portable ERC transfers / MSCA Global Fellowships / `ecContribution` matching (`EU-R5`), €0-gap terminated grants (`EU-R6`), FTS Col Y Art. 38 provisional commitments (`EU-R7`), and legacy FP7 unsplit exports (`EU-R8`). Any contributor citing an independent external primary source can still override reporting-convention guardrails.
 
 ---
 

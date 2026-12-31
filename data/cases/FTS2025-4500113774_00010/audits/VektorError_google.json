@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "FTS2025-4500113774_00010",
   "programme": "FTS",
-  "snapshot_date": "2026-12-30",
-  "submitted_at": "2026-12-30T00:38:45Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,7 +11,7 @@
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.1"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 7839230.0,
@@ -21,16 +21,16 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "clean_match",
     "confidence": "high",
-    "summary": "Official EU Financial Transparency System (FTS 2025) records for commitment FTS2025-4500113774_00010 (HADEA SC 2024 P1 13 – SPECIFIC CONTRACT UNDER THE FRAMEWORK CONTRACT NO HADEA/2022/CPN/0009, lead beneficiary LABORATORIOS HIPRA SA) reproduce an unassigned arithmetic gap of €0.21: the headline EU commitment ceiling is €7,839,230.00, whereas the 1 listed beneficiary row(s) sum to €7,839,229.79. In FTS open-data extracts, a positive difference can reflect multi-year tranches, privacy-redacted natural-person shares, or unitemized commitment portions not broken down in the public summary. Importantly, FTS records reflect EU budget commitments, not final cash disbursed.",
-    "limitations": "The public FTS 2025 summary portal for FTS2025-4500113774_00010 publishes commitment ceilings and beneficiary rows, but does not provide individual contract amendments, multi-year tranche reconciliations, or audited final cash payments."
+    "summary": "Verified official FTS record FTS2025-4500113774_00010 (HADEA SC 2024 P1 13 – SPECIFIC): €7,839,230.00 maximum EU commitment matches €7,839,229.79 across 1 listed partner row(s) (difference €0.21). Minor €0.21 difference is within the €100 EU-R2 rounding tolerance. Note that an EU grant ceiling or commitment total represents a maximum legal limit, not necessarily actual cash disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
   },
   "plain_english": {
     "what_is_this": "An EU direct budget grant or contract funding hadea sc 2024 p1 13 – specific contract under the framework contract no hadea/2022/cpn/0009.",
-    "whats_the_issue": "Of the €7.84 million headline EU commitment, €0 is not assigned across the 1 listed beneficiary row(s).",
-    "why_might_that_happen": "In EU budget transparency exports, portions of a commitment may be redacted for privacy, split across years, or not fully itemized by beneficiary. Commitments are not final cash paid."
+    "whats_the_issue": "All €7.84M matches the listed partner shares cleanly on the official EU record.",
+    "why_might_that_happen": "Official partner amounts add up cleanly to the EU maximum budget ceiling under EU accounting rules; no math discrepancy found."
   },
   "sources": [
     {

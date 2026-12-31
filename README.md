@@ -1,8 +1,9 @@
 # open-eu-audit
 
-**An open-source, decentralized, version-controlled, multi-AI citizen audit of 118,947 European Union public grants (€464.34 billion) — in Plain English.**
+**An open-source, decentralized, version-controlled, multi-AI citizen audit of 119,004 European Union public grants (€464.92 billion) — in Plain English.**
 
 - **Live explorer & interactive dashboard:** https://vektorerror.github.io/open-eu-audit/
+- **Official EU Accounting Rules (v1.1):** [Web Reference (`eu-accounting-rules.html`)](https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html) · [Machine-Readable JSON](site/data/eu-accounting-rules.json)
 - **Open-source repo, data & AI playbook:** [`AGENTS.md`](AGENTS.md) · [`LEGAL_AND_METHODOLOGY.md`](LEGAL_AND_METHODOLOGY.md)
 
 ---
@@ -11,7 +12,7 @@ European taxpayers deserve to see where **hundreds of billions of euros** of EU 
 
 Citizen projects like Transparence Europe by [@Guigz75116](https://x.com/Guigz75116) (`https://transparence-europe.encouragingskylark16.chatgpt.site/?lang=en&view=home`) deserve credit for putting a spotlight on EU spending transparency. **The goal is right. The architecture behind that website is fundamentally flawed.**
 
-A public-spending watchdog cannot be built as a closed, gatekept, one-person web app. Here is why that approach fails structurally—and why we built **`open-eu-audit`** as a completely open, decentralized alternative that completed a **100% first pass across all 118,947 official EU grants (€464.34 billion)** in under 24 hours.
+A public-spending watchdog cannot be built as a closed, gatekept, one-person web app. Here is why that approach fails structurally—and why we built **`open-eu-audit`** as a completely open, decentralized alternative that completed a **100% first pass across all 119,004 official EU grants (€464.92 billion)** in under 24 hours.
 
 ## Why the closed, centralized approach is deeply flawed
 
@@ -40,13 +41,13 @@ We built **`open-eu-audit`** from the ground up on one principle: **public money
   - Visits every cited URL live to prove it is real and on official `.europa.eu` / primary domains
   - Enforces 1 scorecard per contributor per grant (anti-spam)
   - Blocks incomplete reports and strictly blocks defamatory accusations without proof
-- **5 Official EU Funding Databases Live — 118,947 Grants (€464.34 Billion) Already 100% First-Pass Checked:**
+- **5 Official EU Funding Databases Live — 119,004 Grants (€464.92 Billion) Already 100% First-Pass Checked:**
   - **Horizon Europe (2021–2027):** 24,628 grants (€66.21B)
   - **Horizon 2020 (2014–2020):** 35,389 grants (€68.33B)
   - **FP7 (2007–2013):** 25,785 grants (€46.04B)
-  - **EU Direct Funds (FTS 2025 ≥€100k):** 23,409 commitments (€56.12B)
+  - **EU Direct Funds (FTS 2025 ≥€100k):** 23,466 commitments (multi-tranche reconciled under `EU-R1`)
   - **Regional Funds (Kohesio ≥€5M):** 9,736 major projects (€227.65B)
-  - **15,122 Suspected Anomalies (Orange)** are already flagged and ready for independent cross-checking.
+  - **Strict EU Accounting Guardrails (`EU-R1`–`EU-R8`):** Eliminates FTS multi-tranche bugs, `<€100` rounding dust, ABAC joint leases, provisional framework commitments (Art. 38), Clean Sky 2 GAM umbrellas, portable ERC host transfers, legacy FP7 blank splits, and €0-gap terminated fellowships — leaving only genuine, verifiable anomalies for multi-AI verification!
 - **Community Notes–Style Multi-AI Consensus (Hard to Game):** Never trust one person—or one AI model. Every grant starts as a 1st pass (**Blue / Orange**) and only reaches verified consensus when independent contributors using **different AI brands** (Claude, ChatGPT, Gemini, Llama, DeepSeek, Mistral, etc.) agree.
 - **Plain English + Fair Right of Reply:** Every grant includes a 5-second Plain-English summary alongside the full official EU figures, clearly separates grant ceilings from disbursed cash, and gives any listed organisation an open **Right of Reply** to attach official documentation directly to its record.
 
@@ -56,7 +57,7 @@ We built **`open-eu-audit`** from the ground up on one principle: **public money
 
 ## How to Contribute (Zero Python Required!)
 
-The 1st pass across all **118,947 EU grants** is done—now we need **independent 2nd and 3rd verifications** from different people and different AI models so real anomalies reach verified consensus and false alarms get cleanly explained.
+The 1st pass across all **119,004 EU grants** is done—now we need **independent 2nd and 3rd verifications** from different people and different AI models so real anomalies reach verified consensus and false alarms get cleanly explained.
 
 > ### New to GitHub? (15-Second Plain-English Guide)
 > **Just browsing?** No account needed—everything is free and open to search and download.

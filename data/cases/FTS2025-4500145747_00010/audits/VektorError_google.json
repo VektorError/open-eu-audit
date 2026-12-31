@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "FTS2025-4500145747_00010",
   "programme": "FTS",
-  "snapshot_date": "2026-12-30",
-  "submitted_at": "2026-12-30T11:49:45Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,7 +11,7 @@
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.1"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 1064006.0,
@@ -21,16 +21,16 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "clean_match",
     "confidence": "high",
-    "summary": "Official EU Financial Transparency System (FTS 2025) records for FTS2025-4500145747_00010 (THE PAN-EUROPEAN DISTRIBUTION OF SENTIMENTAL VALUE BY JOACHIM TRIER., lead beneficiary MK2 FILMS) reproduce an arithmetic difference: the headline EU commitment ceiling is €1,064,006.00, while the sum of all 1 listed beneficiary row(s) totals €1,064,006.18 (allocation gap €-0.18, €0.18 above the headline figure). In annual EU open-data extracts, negative gaps often arise when multiple tranches or amendments share one ID; however, the public summary does not explicitly reconcile them. Commitments are not final cash paid.",
-    "limitations": "The public EU Financial Transparency System (FTS 2025) summary record for FTS2025-4500145747_00010 does not disclose signed amendments, multi-year tranche breakdowns, or final audited cash disbursements."
+    "summary": "Verified official FTS record FTS2025-4500145747_00010 (SV): €1,064,006.00 maximum EU commitment matches €1,064,006.18 across 1 listed partner row(s) (difference €-0.18). Minor €-0.18 difference is within the €100 EU-R2 rounding tolerance. Note that an EU grant ceiling or commitment total represents a maximum legal limit, not necessarily actual cash disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
   },
   "plain_english": {
     "what_is_this": "An EU direct budget grant or contract funding the pan-european distribution of sentimental value by joachim trier.",
-    "whats_the_issue": "The 1 listed beneficiary entries total €1.06 million, which is €0 above the €1.06 million headline EU commitment.",
-    "why_might_that_happen": "In EU budget open-data exports, multiple annual tranches or amendments can share one ID and exceed the single headline figure without a line-by-line public reconciliation."
+    "whats_the_issue": "All €1.06M matches the listed partner shares cleanly on the official EU record.",
+    "why_might_that_happen": "Official partner amounts add up cleanly to the EU maximum budget ceiling under EU accounting rules; no math discrepancy found."
   },
   "sources": [
     {

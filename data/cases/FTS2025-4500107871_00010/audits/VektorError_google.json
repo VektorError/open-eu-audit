@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "FTS2025-4500107871_00010",
   "programme": "FTS",
-  "snapshot_date": "2026-12-30",
-  "submitted_at": "2026-12-30T13:00:49Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,7 +11,7 @@
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.1"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 114641.0,
@@ -21,16 +21,16 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "clean_match",
     "confidence": "high",
-    "summary": "Official EU Financial Transparency System (FTS 2025) records for FTS2025-4500107871_00010 (CS 24435 CC DI/7952, lead beneficiary NTT DATA BELGIQUE) reproduce an arithmetic difference: the headline EU commitment ceiling is €114,641.00, while the sum of all 1 listed beneficiary row(s) totals €114,641.13 (allocation gap €-0.13, €0.13 above the headline figure). In annual EU open-data extracts, negative gaps often arise when multiple tranches or amendments share one ID; however, the public summary does not explicitly reconcile them. Commitments are not final cash paid.",
-    "limitations": "The public EU Financial Transparency System (FTS 2025) summary record for FTS2025-4500107871_00010 does not disclose signed amendments, multi-year tranche breakdowns, or final audited cash disbursements."
+    "summary": "Verified official FTS record FTS2025-4500107871_00010 (CS 24435 CC DI/7952): €114,641.00 maximum EU commitment matches €114,641.13 across 1 listed partner row(s) (difference €-0.13). Minor €-0.13 difference is within the €100 EU-R2 rounding tolerance. Note that an EU grant ceiling or commitment total represents a maximum legal limit, not necessarily actual cash disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
   },
   "plain_english": {
     "what_is_this": "An EU direct budget grant or contract funding CS 24435 CC DI/7952.",
-    "whats_the_issue": "The 1 listed beneficiary entries total €114,641, which is €0 above the €114,641 headline EU commitment.",
-    "why_might_that_happen": "In EU budget open-data exports, multiple annual tranches or amendments can share one ID and exceed the single headline figure without a line-by-line public reconciliation."
+    "whats_the_issue": "All €115k matches the listed partner shares cleanly on the official EU record.",
+    "why_might_that_happen": "Official partner amounts add up cleanly to the EU maximum budget ceiling under EU accounting rules; no math discrepancy found."
   },
   "sources": [
     {

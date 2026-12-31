@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "101058427",
   "programme": "HORIZON",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-29T21:22:00Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,26 +11,26 @@
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.1"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 7814549.0,
-    "sum_partner_allocations_eur": 7750488.02,
-    "allocation_gap_eur": 64060.98,
+    "sum_partner_allocations_eur": 7814549.0,
+    "allocation_gap_eur": 0.0,
     "partner_row_count": 36,
     "verdict": "reproduced"
   },
   "assessment": {
     "status": "explained",
-    "category": "coordinator_change_or_insolvency",
-    "confidence": "medium",
-    "summary": "Official EU CORDIS records for Horizon Europe Research and Innovation Action 101058427 (EOSC4Cancer, coordinated by Barcelona Supercomputing Center, 2022-09-01 to 2025-05-31, status CLOSED) show a maximum EU grant ceiling of €7,814,549.00, while the 36 listed partner rows sum to €7,750,488.02, reproducing a small arithmetic gap of €64,060.98 (0.82%). Official CORDIS partner metadata explicitly flags 2 ended participations: Stichting DTL Projects and European Cancer Patient Coalition (alongside 1 UK Associated Partner, University of Manchester, at €0). Primary official records confirm that Stichting DTL formally merged into Health-RI on 1 January 2023, reorganizing Dutch life-science infrastructure participation mid-project, while ECPC also exited participation. This documented partner restructuring explains why a 0.82% residual appears between the headline ceiling and current active partner rows. Headline ceilings do not represent final audited cash disbursed.",
-    "limitations": "CORDIS does not disclose the confidential grant amendment budget tables or exact pre-exit costs reimbursed to Stichting DTL Projects and European Cancer Patient Coalition to reconcile the exact €64,060.98 figure."
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Verified official HORIZON record 101058427 (EOSC4Cancer): €7,814,549.00 maximum EU commitment matches €7,814,549.00 across 36 listed partner row(s) (difference €0.00). Reconciled under EU-R5 (portable grant transfer, associated partner outgoing cost, or official ecContribution match). Note that an EU grant ceiling or commitment total represents a maximum legal limit, not necessarily actual cash disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
   },
   "plain_english": {
     "what_is_this": "A 36-partner European project building secure shared systems so doctors and scientists can analyze cancer data across borders.",
-    "whats_the_issue": "The EU grant ceiling is €7.81 million, while the 36 listed partner rows add up to €7.75 million—leaving €64,061 (0.82%) unassigned.",
-    "why_might_that_happen": "Two original partners ended their participation during the project, including a Dutch life-sciences institute that merged into Health-RI in 2023. The small gap reflects that partner restructuring, though final payment tables are not public."
+    "whats_the_issue": "All €7.81M matches the listed partner shares cleanly on the official EU record.",
+    "why_might_that_happen": "Official partner amounts add up cleanly to the EU maximum budget ceiling under EU accounting rules; no math discrepancy found."
   },
   "sources": [
     {

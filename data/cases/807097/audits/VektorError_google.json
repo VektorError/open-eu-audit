@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "807097",
   "programme": "H2020",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,7 +11,7 @@
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.1"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 184973049.81,
@@ -21,16 +21,16 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "other_documented_factor",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 807097 (LPA GAM 2018 — Large Passenger Aircraft, coordinated by AIRBUS SAS) reproduce an arithmetic allocation gap of €65,686,551.76: the maximum EU grant ceiling is €184,973,049.81, while net EU allocations across all 70 listed partner row(s) sum to €119,286,498.05. The partner table includes 3 ended participation row(s), which may reflect partners leaving or restructuring without a fully reconciled public table. Public CORDIS records do not disclose how this €65,686,551.76 difference was reallocated, amended, or left unused. Crucially, €184,973,049.81 is a maximum EU grant ceiling, not confirmed cash disbursed.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 807097, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Official CORDIS data for H2020 grant 807097 (LPA GAM 2018) lists a €184,973,049.81 maximum EU grant ceiling and €119,286,498.05 across 70 partner rows (difference €65,686,551.76). Under Official EU Accounting Rule EU-R4, Clean Sky 2 Joint Undertaking multi-annual Grant Agreements for Members (CS2-GAM) bundle biennial phases, Core Partners, and Linked Third Parties whose full split is omitted from CORDIS's flat organization.csv. A grant ceiling is a maximum legal commitment, not cash already disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
   },
   "plain_english": {
     "what_is_this": "A 70-partner European research project working on large Passenger Aircraft.",
-    "whats_the_issue": "Of the €184.97 million maximum EU grant ceiling, €65.69 million is not assigned across the 70 listed partners.",
-    "why_might_that_happen": "The partner list shows 3 partner(s) ended participation, and public EU records do not publish the amendment showing whether the unassigned ceiling was cut, reallocated, or never spent."
+    "whats_the_issue": "Clean Sky 2 multi-annual umbrella grant (€184.97M ceiling); flat EU CSV shows €119.29M across listed rows.",
+    "why_might_that_happen": "Under EU Accounting Rule EU-R4, Clean Sky 2 Joint Undertaking umbrella grants span multiple phases and linked third parties not broken out in the flat CORDIS partner table."
   },
   "sources": [
     {
