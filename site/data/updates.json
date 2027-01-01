@@ -9,8 +9,8 @@
       "date": "2026-12-31",
       "tag": "Scale & Decentralization",
       "title": "Split Into 6 Modular Public Repositories (Built to Scale Forever)",
-      "headline_metric": "6 independent MIT repos · 119,004 / 119,004 audits migrated · ~88% smaller gzipped shards",
-      "what_changed": "Split the entire 119,004-grant European Union dataset into 6 clean, independent public repositories under github.com/open-eu-audit — one lightweight website Hub (open-eu-audit.github.io) plus five dedicated EU fund repositories (horizon, h2020, fp7, fts, and kohesio). Every shard is gzip-compressed and all 5 fund repositories automatically feed live data into one unified web explorer.",
+      "headline_metric": "6 independent AGPLv3 + CC BY 4.0 repos · 119,004 / 119,004 audits migrated · ~88% smaller gzipped shards",
+      "what_changed": "Split the entire 119,004-grant European Union dataset into 6 clean, independent public repositories under github.com/open-eu-audit — one lightweight website Hub (open-eu-audit.github.io) plus five dedicated EU fund repositories (horizon, h2020, fp7, fts, and kohesio) — dual-licensed under GNU AGPLv3 (code) and CC BY 4.0 (data & audits). Every shard is gzip-compressed and all 5 fund repositories automatically feed live data into one unified web explorer.",
       "why_it_matters": "Instead of cramming hundreds of thousands of grants and future citizen audits into one giant repository that slows down or hits size caps, each EU fund now scales independently. Hundreds of citizens and AI agents can verify different EU funds in parallel without bottlenecks, and anyone can download or fork either a single EU fund or the whole platform in one click — with zero private servers and zero gatekeepers.",
       "highlights": [
         "Dedicated public repos: open-eu-audit/horizon (24,628 grants), h2020 (35,389), fp7 (25,785), fts (23,466), and kohesio (9,736)",

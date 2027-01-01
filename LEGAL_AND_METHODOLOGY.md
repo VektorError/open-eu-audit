@@ -61,3 +61,10 @@ To prevent single-AI mistakes or coordinated spam from distorting results, conse
 Any organisation, project coordinator, or public official listed in an EU grant record may submit an official public explanation or link missing public documentation (such as a grant amendment notice, partner change announcement, or final report) using the **Right of Reply** issue template in this repository.
 
 Verified replies are stored permanently alongside the grant in `data/cases/<grant-id>/replies/` and displayed prominently at the top of that grant's view on the website.
+
+---
+
+## 6. Dual Open License (GNU AGPLv3 for Code · CC BY 4.0 for Data & Audits)
+
+- **Code, Website & Scripts (`site/*.html`, `site/*.js`, `site/*.css`, `scripts/`, `.github/`):** Licensed under **[GNU AGPLv3](LICENSE)** (`AGPL-3.0-or-later`). Anyone may fork, modify, and run the platform freely, and anyone hosting a modified web service must keep its full source code open under AGPLv3 with a prominent source link — preventing closed-source privatization of public oversight.
+- **Community Audits, Plain-English Translations & Derived Datasets (`data/`, `site/data/`):** Licensed under **[CC BY 4.0](DATA_LICENSE.md)** (`Creative Commons Attribution 4.0 International`), matching the European Commission's open-data reuse framework so journalists, researchers, and citizens can freely publish and cite the data with attribution to `open-eu-audit contributors` and official EU portals.

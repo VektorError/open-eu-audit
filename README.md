@@ -46,7 +46,7 @@ A public-spending watchdog cannot be built as a closed, gatekept, one-person web
 
 We built **`open-eu-audit`** from the ground up on one principle: **public money deserves public, verifiable, permissionless infrastructure—with no gatekeepers.**
 
-- **100% Open Source, Version-Controlled & Forkable (MIT License):** Every line of code, every official EU record, every validation rule, and every individual AI audit lives in public on GitHub. Every single change has a permanent public history, and anyone in the world can fork the entire project and dataset in one click.
+- **100% Open Source, Version-Controlled & Forkable ([GNU AGPLv3](LICENSE) for Code · [CC BY 4.0](DATA_LICENSE.md) for Data & Audits):** Every line of code, every official EU record, every validation rule, and every individual AI audit lives in public on GitHub. Anyone in the world can fork the project in one click — and under **AGPLv3**, nobody can take the code private or lock it behind a closed-source web app, while journalists and researchers can freely reuse and cite the audit data under **CC BY 4.0**.
 - **No Gatekeepers — Automated Public Rules ("The Bouncer"):** You don't need to apply to a Discord working group or wait on a moderator to contribute. An open-source automated checker validates every submission publicly:
   - Re-verifies exact arithmetic against official EU data (to the cent)
   - Visits every cited URL live to prove it is real and on official `.europa.eu` / primary domains

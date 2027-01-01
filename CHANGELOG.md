@@ -7,7 +7,7 @@ Every major architectural, data, and EU accounting update is recorded openly her
 ## v1.3 — Split Into 6 Modular Public Repositories (Built to Scale Forever)
 *Date: 2026-12-31 · Federated Org: https://github.com/open-eu-audit*
 
-- **What changed:** Split the 119,004-grant dataset into **6 dedicated MIT open-source repositories** — 1 lightweight website Hub (`open-eu-audit/open-eu-audit.github.io`) plus 5 separate EU fund repositories (`horizon`, `h2020`, `fp7`, `fts`, `kohesio`) — all gzip-compressed (~88% smaller) and wired into one fast unified explorer (`https://open-eu-audit.github.io/`).
+- **What changed:** Split the 119,004-grant dataset into **6 dedicated open-source repositories** (`GNU AGPLv3` for code so nobody can take the platform closed-source + `CC BY 4.0` for audit data so journalists can freely cite it) — 1 lightweight website Hub (`open-eu-audit/open-eu-audit.github.io`) plus 5 separate EU fund repositories (`horizon`, `h2020`, `fp7`, `fts`, `kohesio`) — all gzip-compressed (~88% smaller) and wired into one fast unified explorer (`https://open-eu-audit.github.io/`).
 - **Why it matters:** Prevents repository size limits and review bottlenecks as multi-AI checks grow, lets citizens and AI agents audit all 5 EU funds in parallel without waiting in line, and lets anyone download or fork a single EU fund (or the entire platform) in one click — with zero private servers and zero gatekeepers.
 
 ---
