@@ -1077,10 +1077,14 @@ def rebuild_all() -> dict[str, Any]:
     write_json_if_changed(ROOT_DIR / "data" / "site-index.json", agent_queue_index, compact=False)
 
     # Auto-generate SEO sitemap.xml
-    site_base = "https://vektorerror.github.io/open-eu-audit/"
-    lastmod = snapshot_meta.get("snapshot_date") or datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    site_base = os.environ.get("OPEN_EU_AUDIT_SITE_URL") or "https://vektorerror.github.io/open-eu-audit/"
+    if not site_base.endswith("/"):
+        site_base += "/"
+    lastmod = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     sitemap_urls = [
         (site_base, "1.0"),
+        (f"{site_base}eu-accounting-rules.html", "0.95"),
+        (f"{site_base}updates.html", "0.95"),
         (f"{site_base}?programme=HORIZON", "0.9"),
         (f"{site_base}?programme=H2020", "0.9"),
         (f"{site_base}?programme=FP7", "0.9"),
@@ -1089,6 +1093,7 @@ def rebuild_all() -> dict[str, Any]:
         (f"{site_base}?filter=checked_by_ai", "0.8"),
         (f"{site_base}?filter=unassigned_gaps", "0.8"),
         (f"{site_base}?filter=terminated", "0.8"),
+        (f"{site_base}llms.txt", "0.7"),
     ]
     for item in featured_items[:200]:
         sitemap_urls.append((f"{site_base}?grant={item['grant_id']}", "0.6"))
