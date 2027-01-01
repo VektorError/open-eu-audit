@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "KOH-Q85988",
   "programme": "KOHESIO",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T01:15:00Z",
+  "snapshot_date": "2027-01-01",
+  "submitted_at": "2027-01-01T20:35:00Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,11 +11,11 @@
   "ai": {
     "brand": "google",
     "model": "gemini-3-pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.5"
   },
   "math_check": {
-    "eu_grant_ceiling_eur": 2855202638.62,
-    "sum_partner_allocations_eur": 2855202638.62,
+    "eu_grant_ceiling_eur": 685248600.0,
+    "sum_partner_allocations_eur": 685248600.0,
     "allocation_gap_eur": 0.0,
     "partner_row_count": 1,
     "verdict": "reproduced"
@@ -24,13 +24,13 @@
     "status": "explained",
     "category": "clean_match",
     "confidence": "high",
-    "summary": "Official EU Kohesio record for KOH-Q85988 (Warsaw–Otwock–Deblin–Lublin Railway Line No. 7 modernisation, Stage I, Poland, 2015-11-20 to 2023-03-31, Cohesion Fund) reproduces cleanly with zero arithmetic gap: the EUR 2,855,202,638.62 EU contribution ceiling equals 100% of the single listed managing-ministry beneficiary allocation (out of EUR 3,359,061,927.79 total project cost, ~85% EU co-financing). Published Kohesio ceilings represent maximum EU funding commitments rather than final audited cash disbursements.",
+    "summary": "Verified official EU Kohesio regional funding record for KOH-Q85988 (Works on the railway no. 7 Warszawa Wschodnia Osobowa – Dorohusk on the Warsaw – Otwock – Dęblin – Lublin section, stage): official EUR (Q226) EU budget is EUR 685,248,600.00 matching the listed Managing Authority allocation with EUR 0.00 arithmetic gap. Note (EU-R10): the European Commission's cohesiondata.ec.europa.eu bulk export mistakenly reported Polish Złoty (PLN 2,855,202,638.62) labeled as EUR on this project; open-eu-audit corrected it to the exact official EUR (Q226) amount from the Commission's linkedopendata.eu Knowledge Graph. Grant ceilings represent maximum authorized EU support, not final disbursed cash.",
     "limitations": "Kohesio publishes programme-level maximum EU commitments and managing-authority beneficiary totals rather than contractor-level invoices or final net cash disbursements."
   },
   "plain_english": {
     "what_is_this": "Upgrading Poland's main railway line between Warsaw, Otwock, Deblin, and Lublin with modernized tracks and engineering plans.",
-    "whats_the_issue": "No math gap: the EUR 2.86 billion EU funding ceiling matches the single Polish regional-development ministry allocation in full.",
-    "why_might_that_happen": "All listed public numbers align cleanly; EU regional funds report one managing ministry as beneficiary rather than individual rail contractors."
+    "whats_the_issue": "The €685.25M EU regional budget matches cleanly with zero gap after correcting an upstream EU Polish Złoty currency export error.",
+    "why_might_that_happen": "The EU bulk spreadsheet mistakenly exported Polish Złoty labeled as Euros for this project; we pulled the exact official Euro figure from the EU Knowledge Graph."
   },
   "sources": [
     {

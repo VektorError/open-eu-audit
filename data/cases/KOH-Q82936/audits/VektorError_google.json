@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "KOH-Q82936",
   "programme": "KOHESIO",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T01:15:00Z",
+  "snapshot_date": "2027-01-01",
+  "submitted_at": "2027-01-01T20:35:00Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,11 +11,11 @@
   "ai": {
     "brand": "google",
     "model": "gemini-3-pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.5"
   },
   "math_check": {
-    "eu_grant_ceiling_eur": 2486114159.0,
-    "sum_partner_allocations_eur": 2486114159.0,
+    "eu_grant_ceiling_eur": 675867400.0,
+    "sum_partner_allocations_eur": 675867400.0,
     "allocation_gap_eur": 0.0,
     "partner_row_count": 1,
     "verdict": "reproduced"
@@ -24,13 +24,13 @@
     "status": "explained",
     "category": "clean_match",
     "confidence": "high",
-    "summary": "Official EU Kohesio record for KOH-Q82936 (Creation and recapitalisation of the Guarantee Fund to support innovative enterprises, Poland, 2016-04-01 to 2023-12-31, European Regional Development Fund) reproduces with zero arithmetic discrepancy: the EUR 2,486,114,159.00 EU grant ceiling matches the sole listed Polish managing-ministry allocation of EUR 2,486,114,159.00 out of EUR 2,939,218,623.00 total cost (~84.6% EU co-financing). Kohesio figures represent maximum committed EU ceilings rather than final disbursed or repaid guarantee cash flows.",
+    "summary": "Verified official EU Kohesio regional funding record for KOH-Q82936 (Creation and recapitalisation of the Guarantee Fund to support innovative enterprises): official EUR (Q226) EU budget is EUR 675,867,400.00 matching the listed Managing Authority allocation with EUR 0.00 arithmetic gap. Note (EU-R10): the European Commission's cohesiondata.ec.europa.eu bulk export mistakenly reported Polish Złoty (PLN 2,486,114,159.00) labeled as EUR on this project; open-eu-audit corrected it to the exact official EUR (Q226) amount from the Commission's linkedopendata.eu Knowledge Graph. Grant ceilings represent maximum authorized EU support, not final disbursed cash.",
     "limitations": "Kohesio does not publish sub-recipient loan-guarantee lists, individual lending-bank claims, or final net disbursements after guarantee repayments."
   },
   "plain_english": {
     "what_is_this": "A Polish public loan-guarantee fund helping banks lend money to innovative small and medium businesses for research and new products.",
-    "whats_the_issue": "No math gap: the EUR 2.49 billion EU funding ceiling matches the single Polish ministry beneficiary allocation with zero unassigned difference.",
-    "why_might_that_happen": "All listed figures align cleanly; regional guarantee funds record one national managing authority rather than every borrowing business."
+    "whats_the_issue": "The €675.87M EU regional budget matches cleanly with zero gap after correcting an upstream EU Polish Złoty currency export error.",
+    "why_might_that_happen": "The EU bulk spreadsheet mistakenly exported Polish Złoty labeled as Euros for this project; we pulled the exact official Euro figure from the EU Knowledge Graph."
   },
   "sources": [
     {
