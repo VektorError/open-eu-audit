@@ -132,7 +132,8 @@
           }).join("");
 
           if (window.location.hash) {
-            var target = document.querySelector(window.location.hash);
+            var targetId = decodeURIComponent(window.location.hash.slice(1));
+            var target = document.getElementById(targetId);
             if (target) target.scrollIntoView({ behavior: "smooth" });
           }
         })
