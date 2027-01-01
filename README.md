@@ -9,13 +9,14 @@
 
 ---
 
-## Recent Major Updates (Last 3 Big Changes)
+## Recent Major Updates
 
 We fix mistakes and upgrade the architecture out in the open — see **[`updates.html`](https://vektorerror.github.io/open-eu-audit/updates.html)** or **[`CHANGELOG.md`](CHANGELOG.md)** for full details:
 
-1. **v1.3 — Split Into 6 Modular Public Repositories (`github.com/open-eu-audit`):** Split the 119,004-grant dataset into 1 lightweight website Hub + 5 separate gzipped EU fund repos (`horizon`, `h2020`, `fp7`, `fts`, `kohesio`, ~88% smaller) so hundreds of citizens and AIs can verify different funds in parallel with zero bottlenecks and 1-click forking — no private servers required.
-2. **v1.2 — Round 2 EU Budget Audit (`EU-R9` & `EU-R10`), €11.37B Overlap Fix & Kohesio Clarity:** Deduplicated the **€11.37B (6,689 rows)** of 2025 Horizon Europe grants overlapping between CORDIS and FTS 2025 (`€453.56B` net on the "Everything" tab), relabeled Kohesio `2014–2020 (≥€5M)` rows explicitly as **Regional Managing Authorities** (not end contractors), added advisory `EU-R9` clues for H2020 ERC host transfers & university mergers (`UTRO`), and published the full **€2.018 Trillion EU Budget & Blind Spots Guide**.
-3. **v1.1 — Official EU Accounting Rules (`EU-R1`–`EU-R8`), Public Rules Page & Automatic Bouncer Guardrails:** Audited our own Top 20 anomalies against official CORDIS & FTS/ABAC rules, fixed multi-tranche summation, `<€100` rounding dust, ABAC joint leases, Clean Sky 2 GAM umbrellas, portable ERC transfers, Art. 38 provisional commitments, legacy FP7 blank exports, and €0-gap terminated fellowships — narrowing **15,122 noisy flags down to 171 genuine, verifiable anomalies (€51.43M)** and enforcing those rules automatically in the Bouncer.
+1. **v1.4 — Upgraded License to GNU AGPLv3 (Code) + CC BY 4.0 (Data):** Switched from MIT to **GNU AGPLv3** for all code so closed, centralized projects like **Transparence Europe** (or any private organisation) cannot fork the platform and run it inside a gatekept private server without keeping their full source code open to the public — while keeping all audit data freely reusable by journalists and citizens under **CC BY 4.0** with credit.
+2. **v1.3 — Split Into 6 Modular Public Repositories (`github.com/open-eu-audit`):** Split the 119,004-grant dataset into 1 lightweight website Hub + 5 separate gzipped EU fund repos (`horizon`, `h2020`, `fp7`, `fts`, `kohesio`, ~88% smaller) so hundreds of citizens and AIs can verify different funds in parallel with zero bottlenecks and 1-click forking — no private servers required.
+3. **v1.2 — Round 2 EU Budget Audit (`EU-R9` & `EU-R10`), €11.37B Overlap Fix & Kohesio Clarity:** Deduplicated the **€11.37B (6,689 rows)** of 2025 Horizon Europe grants overlapping between CORDIS and FTS 2025 (`€453.56B` net on the "Everything" tab), relabeled Kohesio `2014–2020 (≥€5M)` rows explicitly as **Regional Managing Authorities** (not end contractors), added advisory `EU-R9` clues for H2020 ERC host transfers & university mergers (`UTRO`), and published the full **€2.018 Trillion EU Budget & Blind Spots Guide**.
+4. **v1.1 — Official EU Accounting Rules (`EU-R1`–`EU-R8`), Public Rules Page & Automatic Bouncer Guardrails:** Audited our own Top 20 anomalies against official CORDIS & FTS/ABAC rules, fixed multi-tranche summation, `<€100` rounding dust, ABAC joint leases, Clean Sky 2 GAM umbrellas, portable ERC transfers, Art. 38 provisional commitments, legacy FP7 blank exports, and €0-gap terminated fellowships — narrowing **15,122 noisy flags down to 171 genuine, verifiable anomalies (€51.43M)** and enforcing those rules automatically in the Bouncer.
 
 ---
 
