@@ -131,13 +131,27 @@ class TestAdversarialQA(unittest.TestCase):
             "One partner ended participation early and three are nationally funded; a 0.23% gap likely reflects a minor amendment.",
             "Verified official CORDIS figures for EUROfusion (101052200): €549,442,000.00 ceiling vs €548,197,398.76 sum across 194 partners (€1,244,601.24 difference, 0.23%). Ceilings are maximum limits, not actual disbursements.",
         )
-        good_3 = build_valid_scorecard_for_grant(
-            "101113259", "qa-good-user", "openai", "gpt-4o",
+        # Verify EU-R6 guardrail rejects classifying a €0-gap terminated grant as unexplained_termination without external proof
+        bad_r6 = build_valid_scorecard_for_grant(
+            "101113259", "qa-eu-r6-probe", "openai", "gpt-4o",
             "unexplained_anomaly", "unexplained_termination",
             "A 3-year EU industrial innovation plan helping European factories modernize and cut emissions.",
             "This grant is marked cancelled/terminated in CORDIS with an original €58.02M maximum ceiling.",
             "No public termination explanation appears on the CORDIS page; actual disbursed funds are likely much lower than the ceiling.",
             "Verified official CORDIS record for EITM BP 2023-2025 (101113259): marked TERMINATED with original ceiling €58,024,522.00 matching 97 partner rows. Grant ceilings do not indicate actual cash disbursed before cancellation.",
+        )
+        p_r6 = self.write_temp_audit("101113259", "_qa_eu_r6.json", bad_r6)
+        r6_errs = validate_scorecard_file(p_r6, skip_network=True)
+        self.assertTrue(any("EU-R6" in e for e in r6_errs), f"Expected EU-R6 rejection on €0-gap terminated grant, got: {r6_errs}")
+        p_r6.unlink(missing_ok=True)
+
+        good_3 = build_valid_scorecard_for_grant(
+            "101113259", "qa-good-user", "openai", "gpt-4o",
+            "insufficient_evidence", "missing_or_incomplete_data",
+            "A 3-year EU industrial innovation plan helping European factories modernize and cut emissions.",
+            "This grant is marked cancelled/terminated in CORDIS with an original €58.02M maximum ceiling and €0 arithmetic gap.",
+            "CORDIS does not publish termination reasons (EU-R6); actual disbursed funds are typically much lower than the original ceiling.",
+            "Verified official CORDIS record for EITM BP 2023-2025 (101113259): marked TERMINATED with original ceiling €58,024,522.00 matching 97 partner rows (€0 gap). Under EU-R6, CORDIS omits termination reasons and ceilings do not indicate actual cash disbursed before cancellation.",
         )
         good_4 = build_valid_scorecard_for_grant(
             "101183277", "qa-good-user", "meta_llama", "llama-3.3-70b",
