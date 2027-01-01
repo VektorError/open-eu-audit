@@ -4,11 +4,11 @@ Every major architectural, data, and EU accounting update is recorded openly her
 
 ---
 
-## v1.4 — Upgraded to GNU AGPLv3 (Code) + CC BY 4.0 (Data & Audits)
+## v1.4 — Why We Had to Upgrade to GNU AGPLv3 (Code) + CC BY 4.0 (Data & Audits)
 *Date: 2027-01-01 · Commit: [`7ace529563`](https://github.com/VektorError/open-eu-audit/commit/7ace529563)*
 
 - **What changed:** Switched from the permissive MIT License to a dual open license across all 7 GitHub repositories — **[GNU AGPLv3](LICENSE)** for all website code, parsers, and Automatic Bouncer scripts, plus **[CC BY 4.0](DATA_LICENSE.md)** for community AI audits and derived datasets.
-- **Why it matters:** Under MIT, an organisation or closed project like **Transparence Europe** could legally fork our code, put it on a gatekept private server, rebrand it, and keep their modified code closed-source. Under **GNU AGPLv3**, anyone who forks and runs this platform as a website (even on private servers) is legally required to keep their full source code open and link visitors to it — while journalists and citizens can still freely reuse and quote all audit data under **CC BY 4.0** with attribution.
+- **Why it matters:** We were forced to replace MIT specifically to stop closed, gatekept organisations like **Transparence Europe** from taking an open-source public transparency initiative and running it behind closed doors on a private server. Under MIT, anyone could fork our platform, hide it on private infrastructure, and keep their changes closed-source. Under **GNU AGPLv3**, anyone who forks and runs this platform as a website (even on private servers) is legally required to keep their full source code open and link visitors to it — while journalists and citizens can still freely reuse and quote all audit data under **CC BY 4.0** with attribution.
 
 ---
 

@@ -8,10 +8,10 @@
       "version": "v1.4",
       "date": "2027-01-01",
       "tag": "Open-Source Protection",
-      "title": "Upgraded License to GNU AGPLv3 (Code) + CC BY 4.0 (Data & Audits)",
-      "headline_metric": "Code: GNU AGPLv3 (blocks closed-source web forks) · Data: CC BY 4.0 (free reuse with credit)",
+      "title": "Why We Had to Upgrade the License to GNU AGPLv3 (Code) + CC BY 4.0 (Data & Audits)",
+      "headline_metric": "Code: GNU AGPLv3 (stops closed-door private forks) · Data: CC BY 4.0 (free reuse with credit)",
       "what_changed": "Transitioned open-eu-audit from the permissive MIT License to a dual open license across all repositories: GNU AGPLv3 (LICENSE) for all website code, parsers, and Automatic Bouncer scripts, plus Creative Commons Attribution 4.0 (DATA_LICENSE.md) for community AI scorecards and derived datasets.",
-      "why_it_matters": "Under the old MIT License, an organisation or closed project like Transparence Europe could legally copy our entire platform, move it onto a gatekept private server, slap a new logo on it, and never publish a single line of their modified code. Under GNU AGPLv3, anyone who forks and runs this code as a website — even on private servers — is legally required to keep their full source code open and show visitors a prominent link to download it. Meanwhile, journalists, researchers, and citizens can freely cite and reuse all audit data under CC BY 4.0 with attribution.",
+      "why_it_matters": "We were forced to move away from MIT specifically to stop closed, gatekept organisations like Transparence Europe from taking an open-source public transparency initiative and running it behind closed doors on a private server. Under MIT, anyone could legally fork our entire platform, hide it on private infrastructure, rebrand it, and never publish their modified code. Under GNU AGPLv3, anyone who forks and runs this code as a website — even on private servers — is legally required to keep their full source code open and show visitors a prominent link to download it. Meanwhile, journalists, researchers, and citizens can freely cite and reuse all audit data under CC BY 4.0 with attribution.",
       "highlights": [
         "Blocks closed-source privatization: any public or network fork must remain open source under AGPLv3 with a visible source link",
         "Zero friction for journalists and citizens: all audit data and Plain-English summaries stay freely reusable under CC BY 4.0 (matching the European Commission's open-data framework)",
