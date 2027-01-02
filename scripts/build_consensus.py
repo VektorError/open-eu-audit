@@ -680,11 +680,12 @@ def summarize_bucket(
             countries_set.add(ct)
         topics_set.add(it["topic"])
 
-    top_countries = [
+    all_countries = [
         {"code": code, "name": country_name(code), "total_eur": round(eur, 2), "grant_count": country_grants[code]}
-        for code, eur in sorted(country_totals.items(), key=lambda kv: -kv[1])[:20]
+        for code, eur in sorted(country_totals.items(), key=lambda kv: -kv[1])
     ]
-    top_orgs = [
+    top_countries = all_countries[:20]
+    all_top_orgs = [
         {
             "organisation_id": oid,
             "name": org_meta[oid][0],
@@ -692,8 +693,9 @@ def summarize_bucket(
             "total_eur": round(eur, 2),
             "grant_count": org_grants[oid],
         }
-        for oid, eur in sorted(org_totals.items(), key=lambda kv: -kv[1])[:25]
+        for oid, eur in sorted(org_totals.items(), key=lambda kv: -kv[1])[:100]
     ]
+    top_orgs = all_top_orgs[:25]
     return {
         "total_cases": stats["total_cases"],
         "total_audits": stats["total_audits"],
@@ -724,7 +726,9 @@ def summarize_bucket(
         "topics": sorted(topics_set),
         "ai_brands_active": sorted(ai_brands),
         "top_countries": top_countries,
+        "all_countries": all_countries,
         "top_orgs": top_orgs,
+        "all_top_orgs": all_top_orgs,
         "source_health_incidents_total": incidents_total,
     }
 
@@ -1077,7 +1081,7 @@ def rebuild_all() -> dict[str, Any]:
     write_json_if_changed(ROOT_DIR / "data" / "site-index.json", agent_queue_index, compact=False)
 
     # Auto-generate SEO sitemap.xml
-    site_base = os.environ.get("OPEN_EU_AUDIT_SITE_URL") or "https://vektorerror.github.io/open-eu-audit/"
+    site_base = os.environ.get("OPEN_EU_AUDIT_SITE_URL") or "https://open-eu-audit.github.io/"
     if not site_base.endswith("/"):
         site_base += "/"
     lastmod = datetime.now(timezone.utc).strftime("%Y-%m-%d")

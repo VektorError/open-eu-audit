@@ -410,7 +410,7 @@ class TestRound2ConsensusAndGameTheory(unittest.TestCase):
 
 
 class TestRound3DataIntegrityAndParsers(unittest.TestCase):
-    def test_r3_all_118947_grants_data_integrity(self) -> None:
+    def test_r3_all_118110_grants_data_integrity(self) -> None:
         ov = json.loads((ROOT_DIR / "site" / "data" / "overview.json").read_text(encoding="utf-8"))
         self.assertEqual(ov.get("format"), "overview_v2")
         self.assertEqual(set(ov["loaded_programmes"]), {"HORIZON", "H2020", "FP7", "FTS", "KOHESIO"})
@@ -437,9 +437,9 @@ class TestRound3DataIntegrityAndParsers(unittest.TestCase):
                 for pos in (idx_ceil, idx_sum, idx_gap, idx_pct):
                     self.assertTrue(math.isfinite(r[pos]), f"Non-finite number on {gid}")
                 self.assertAlmostEqual(r[idx_ceil] - r[idx_sum], r[idx_gap], delta=0.06, msg=f"Gap mismatch on {gid}")
-        self.assertEqual(total_rows, 119004)
+        self.assertEqual(total_rows, 118110)
         s = ov["summary"]
-        self.assertEqual(s["total_cases"], 119004)
+        self.assertEqual(s["total_cases"], 118110)
         self.assertGreater(s["total_ceiling_eur"], 400_000_000_000)
         self.assertIn("cases_with_audits", s)
         self.assertIn("top_countries", s)
@@ -731,6 +731,47 @@ class TestRound5EUAccountingRules(unittest.TestCase):
         p_r6 = self._write_temp_card("101096329", "_r5_eur6_bad.json", c_r6)
         errs_r6 = validate_scorecard_file(p_r6, skip_network=True)
         self.assertTrue(any("EU-R6" in e for e in errs_r6), f"Expected EU-R6 rejection, got: {errs_r6}")
+
+    def test_r5_no_stale_counts_and_federated_country_parity(self) -> None:
+        """Prevent stale pre-v1.5 counts from drifting into live HTML/docs and verify federated country/org parity."""
+        ov = json.loads((ROOT_DIR / "site" / "data" / "overview.json").read_text(encoding="utf-8"))
+        # 1. Federated parity: summing per-programme all_countries & all_top_orgs must match exact global totals (<€1)
+        c_agg: dict[str, float] = {}
+        o_agg: dict[str, float] = {}
+        for prog, ps in ov.get("programmes", {}).items():
+            for tc in ps.get("all_countries") or ps.get("top_countries") or []:
+                c_agg[tc["code"]] = c_agg.get(tc["code"], 0.0) + float(tc["total_eur"])
+            for to in ps.get("all_top_orgs") or ps.get("top_orgs") or []:
+                k = to.get("organisation_id") or to["name"]
+                o_agg[k] = o_agg.get(k, 0.0) + float(to["total_eur"])
+        for tc in ov["summary"]["top_countries"]:
+            self.assertAlmostEqual(
+                c_agg.get(tc["code"], 0.0),
+                float(tc["total_eur"]),
+                delta=1.0,
+                msg=f"Federated country merge drift on {tc['code']}: merged={c_agg.get(tc['code'])} vs exact={tc['total_eur']}",
+            )
+        for to in ov["summary"]["top_orgs"]:
+            k = to.get("organisation_id") or to["name"]
+            self.assertAlmostEqual(
+                o_agg.get(k, 0.0),
+                float(to["total_eur"]),
+                delta=1.0,
+                msg=f"Federated org merge drift on {to['name']}: merged={o_agg.get(k)} vs exact={to['total_eur']}",
+            )
+
+        # 2. Zero stale pre-v1.5 counts in live non-changelog site/doc files
+        stale_tokens = ("119,004", "118,947", "464.92", "453.56", "9,843")
+        for rel in (
+            "site/index.html",
+            "site/eu-accounting-rules.html",
+            "site/data/eu-accounting-rules.json",
+            "site/llms.txt",
+            "AGENTS.md",
+        ):
+            txt = (ROOT_DIR / rel).read_text(encoding="utf-8")
+            for tok in stale_tokens:
+                self.assertNotIn(tok, txt, f"Stale token '{tok}' found in {rel}")
 
 
 if __name__ == "__main__":

@@ -71,7 +71,7 @@ We built **`open-eu-audit`** from the ground up on one principle: **public money
 
 ## How to Contribute (Zero Python Required!)
 
-The 1st pass across all **119,004 EU grants** is done—now we need **independent 2nd and 3rd verifications** from different people and different AI models so real anomalies reach verified consensus and false alarms get cleanly explained.
+The 1st pass across all **118,110 EU grants** is done—now we need **independent 2nd and 3rd verifications** from different people and different AI models so real anomalies reach verified consensus and false alarms get cleanly explained.
 
 > ### New to GitHub? (15-Second Plain-English Guide)
 > **Just browsing?** No account needed—everything is free and open to search and download.
@@ -82,10 +82,10 @@ The 1st pass across all **119,004 EU grants** is done—now we need **independen
 
 ### Option 1: Unleash Any AI Agent (Recommended)
 Give your AI agent this repository URL and tell it:
-> *"Open https://github.com/VektorError/open-eu-audit and read `AGENTS.md`. Pick 20–100 grants in Verify-First order (starting with Yellow Disputed, Orange Suspected Anomalies, and Blue In-Progress grants I haven't checked yet), verify their numbers against official public sources, translate them into Plain English, and submit the verified scorecards via Pull Request or GitHub Issue."*
+> *"Open https://github.com/open-eu-audit/open-eu-audit.github.io and read `AGENTS.md`. Pick 20–100 grants in Verify-First order (starting with Yellow Disputed, Orange Suspected Anomalies, and Blue In-Progress grants I haven't checked yet), verify their numbers against official public sources, translate them into Plain English, and submit the verified scorecards via Pull Request or GitHub Issue."*
 
 ### Option 2: Regular ChatGPT / Claude / Gemini Web Users (1-Click Browser Submit)
-1. Click any grant on the [live website](https://vektorerror.github.io/open-eu-audit/) and hit **Copy AI Prompt**.
+1. Click any grant on the [live website](https://open-eu-audit.github.io/) and hit **Copy AI Prompt**.
 2. Paste into ChatGPT, Claude, or Gemini web chat.
 3. Click **Unleash Your AI** on the website, paste the AI's JSON reply (1 grant or a batch of up to 25!) into **Check in Browser**, and hit **Submit to GitHub (1 Click)**.
 4. Click GitHub's green **Submit** button—GitHub's **Automatic Bouncer** checks the links, saves the scorecard(s), and updates the website automatically!

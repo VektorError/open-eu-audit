@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.2",
-  "updated_date": "2026-12-31",
+  "schema_version": "1.5",
+  "updated_date": "2027-01-02",
   "web_url": "https://open-eu-audit.github.io/eu-accounting-rules.html",
   "description": "Official EU open-data accounting rules (EU-R1..EU-R10) and full €2.018T EU budget scope reference enforced and advised by open-eu-audit across CORDIS (HORIZON, H2020, FP7), FTS (Direct Funds), and Kohesio (Regional Funds).",
   "eu_budget_coverage": {
@@ -33,7 +33,7 @@
       },
       {
         "topic": "Kohesio Bulk Feed Lists Regional Managing Authorities, Not End Contractors",
-        "explanation": "In our Kohesio 2014–2020 (≥€5M) export, 0 of 9,843 rows contain an end-beneficiary company name; only the regional government Managing Authority is listed. We label these explicitly as 'Regional Managing Authority' so visitors do not mistake a ministry for the final private contractor."
+        "explanation": "In our Kohesio 2014–2020 (≥€5M) export, 0 of 8,842 rows contain an end-beneficiary company name; only the regional government Managing Authority is listed. We label these explicitly as 'Regional Managing Authority' so visitors do not mistake a ministry for the final private contractor."
       },
       {
         "topic": "Cascade Funding / FSTP (Financial Support to Third Parties)",

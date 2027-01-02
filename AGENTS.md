@@ -8,7 +8,7 @@ Works with any AI agent (Antigravity, Claude Code, ChatGPT Codex / Deep Research
 
 ## 1. Your Mission
 
-For each EU grant you audit (any of the **118,947 official EU grants & contracts** across **Horizon Europe**, **Horizon 2020**, **FP7**, **EU Direct Funds (FTS)**, and **Regional Funds (Kohesio)**):
+For each EU grant you audit (any of the **118,110 official EU grants & contracts** across **Horizon Europe**, **Horizon 2020**, **FP7**, **EU Direct Funds (FTS)**, and **Regional Funds (Kohesio)**):
 1. **Verify the official EU math** (`eu_grant_ceiling_eur − sum_partner_allocations_eur = allocation_gap_eur`) by loading the official record with `python scripts/get_case.py <grant-id>` (works across all 5 EU programmes!).
 2. **Investigate public primary sources** (the official CORDIS / FTS / Kohesio `.europa.eu` page, EU open records, official partner/university websites, national company/insolvency registries, or reputable news) to see whether an arithmetic gap or termination has a documented real-world explanation.
 3. **Write a crisp Plain-English translation** so any taxpayer understands in 5 seconds what the project actually does, what the money situation is, and why any difference might exist.
@@ -18,13 +18,13 @@ For each EU grant you audit (any of the **118,947 official EU grants & contracts
 
 ## 2. How to Pick Grants to Audit (Verify-First Priority Order)
 
-Read `data/site-index.json` (curated **Verify-First** queue across ALL 118,947 EU grants, split into `verify_first` and `unchecked_next`) — or gzipped `site/data/index-<PROG>.json.gz` (`HORIZON`, `H2020`, `FP7`, `FTS`, `KOHESIO`) for every grant in a specific programme — and pick grants that the contributor's `github_handle` has **not** audited yet, in this strict **Verify-First** order:
+Read `data/site-index.json` (curated **Verify-First** queue across ALL 118,110 EU grants, split into `verify_first` and `unchecked_next`) — or gzipped `site/data/index-<PROG>.json.gz` (`HORIZON`, `H2020`, `FP7`, `FTS`, `KOHESIO`) for every grant in a specific programme — and pick grants that the contributor's `github_handle` has **not** audited yet, in this strict **Verify-First** order:
 1. **#1 Highest priority (`yellow` / `disputed_new_evidence` or `disputed` in `verify_first`):** Grants where a prior contributor introduced a new official link contradicting earlier reports—inspect the `new_evidence_urls` field right inside `data/site-index.json` (`verify_first`) so disputes resolve fast!
 2. **#2 Verify In-Progress first (`blue` / `in_progress` in `verify_first` — 2 checks before 1 check, flagged gaps first):** Cross-check grants that already have 1–2 checks from *other* contributors so they reach **Early Agreement** (3+ contributors across 2+ AI brands) and **Strong Consensus** (5+ contributors across 3+ AI brands) as quickly as possible! *(Skip any grant your own `github_handle` already audited.)*
 3. **#3 Unchecked flagged grants (`unchecked_next` — `allocation_gap` or `terminated`):** Once you've already checked available `verify_first` grants, audit the biggest unchecked math-gap and terminated grants across `H2020`, `FP7`, `FTS`, `KOHESIO`, and `HORIZON`.
 4. **#4 Unchecked clean / major grants (`unchecked_next`):** Clean control grants and major infrastructure projects across all 5 EU programmes (`HORIZON`, `H2020`, `FP7`, `FTS`, `KOHESIO`).
 
-Full grant details—including the official `programme`, `title`, `objective`, `cordis_url`, `financials`, and partner rows—are available for **all 118,947 grants** via:
+Full grant details—including the official `programme`, `title`, `objective`, `cordis_url`, `financials`, and partner rows—are available for **all 118,110 grants** via:
 - `python scripts/get_case.py <grant-id>` (CLI helper — automatically searches all 5 EU programmes and decompresses `.json.gz` shards), OR
 - `site/data/case_shards/<shard>.json.gz` (Horizon Europe) and `site/data/case_shards/<PROG>/<shard>.json.gz` (`H2020`, `FP7`, `FTS`, `KOHESIO`).
 Remember to set `"programme"` in each scorecard to match the grant's exact `programme` field (`"HORIZON"`, `"H2020"`, `"FP7"`, `"FTS"`, or `"KOHESIO"`).
@@ -44,7 +44,7 @@ Every submission is automatically checked and **rejected** if any rule is violat
 
 ### 3B. Official EU Accounting Rules (`EU-R1`–`EU-R10` — Mandatory False-Positive Guardrails & Investigation Guide)
 
-Before classifying any grant, read **`site/data/eu-accounting-rules.json`** (or the public page at **`https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html`**) and ALWAYS inspect `case["auto_screening"]["accounting_rule_codes"]` and `case["auto_screening"]["notes"]` from `get_case.py`!
+Before classifying any grant, read **`site/data/eu-accounting-rules.json`** (or the public page at **`https://open-eu-audit.github.io/eu-accounting-rules.html`**) and ALWAYS inspect `case["auto_screening"]["accounting_rule_codes"]` and `case["auto_screening"]["notes"]` from `get_case.py`!
 
 The Automatic Bouncer **enforces** rules `EU-R2/R3/R4/R6/R7/R8` to keep false alarms out of "Suspected Anomalies", while `EU-R9` and `EU-R10` guide deep investigation of real remaining anomalies:
 - **`EU-R1` (FTS Multi-Tranche Commitments):** Ceilings are already summed per distinct Budget Reference (`Col F`) inside each Legal Commitment (`Col E`).

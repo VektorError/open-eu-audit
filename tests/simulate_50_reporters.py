@@ -75,8 +75,8 @@ def simulate_one_reporter(reporter_id: int) -> dict[str, Any]:
                 errors.append(f"{asset}: HTTP {code} (len={len(body)})")
             if asset == "/data/overview.json":
                 ov_data = decode_json_bytes(body)
-                if ov_data.get("summary", {}).get("total_cases") != 118947:
-                    errors.append(f"Expected 118,947 total grants in overview.json, got {ov_data.get('summary', {}).get('total_cases')}")
+                if ov_data.get("summary", {}).get("total_cases") != 118110:
+                    errors.append(f"Expected 118,110 total grants in overview.json, got {ov_data.get('summary', {}).get('total_cases')}")
             if asset.startswith("/data/index-"):
                 index_data = decode_json_bytes(body)
 

@@ -1242,7 +1242,7 @@
         </div>
 
         <details class="jargon-details" ${readingMode === "jargon" ? "open" : ""}>
-          <summary>Official EU Receipt &amp; Technical Jargon (CORDIS ${escapeHtml(c.snapshot_date)})</summary>
+          <summary>Official EU Receipt &amp; Technical Jargon (${escapeHtml(c.programme === "KOHESIO" ? "Kohesio" : c.programme === "FTS" ? "EU FTS" : "CORDIS")} ${escapeHtml(c.snapshot_date)})</summary>
           <div class="jargon-grid">
             <div><strong>Grant ID:</strong> ${escapeHtml(c.grant_id)}</div>
             <div><strong>EU Programme / Scheme:</strong> ${escapeHtml(progLabel)} (${escapeHtml(c.framework_programme)} / ${escapeHtml(c.funding_scheme || "—")})</div>
@@ -1254,10 +1254,10 @@
             <div><strong>Status:</strong> ${escapeHtml(c.status)}</div>
           </div>
           <p class="muted" style="margin-top:10px;"><strong>Full Official Title:</strong> ${escapeHtml(c.title)}</p>
-          ${c.objective ? `<p class="muted"><strong>Official CORDIS Abstract:</strong> ${escapeHtml(c.objective)}</p>` : ""}
+          ${c.objective ? `<p class="muted"><strong>Official ${escapeHtml(c.programme === "KOHESIO" ? "Kohesio Summary" : c.programme === "FTS" ? "FTS Description" : "CORDIS Abstract")}:</strong> ${escapeHtml(c.objective)}</p>` : ""}
           <table class="partner-table">
             <thead><tr><th>Organisation (PIC)</th><th>Country</th><th>role</th><th>endOfParticipation</th><th class="num">netEcContribution</th></tr></thead>
-            <tbody>${partnersTableRows || `<tr><td colspan="5" class="muted">No rows in organization.csv</td></tr>`}</tbody>
+            <tbody>${partnersTableRows || `<tr><td colspan="5" class="muted">No partner rows in official EU export</td></tr>`}</tbody>
           </table>
         </details>
       `;
@@ -1659,7 +1659,10 @@
     const aboutSnap = el("about-snapshot-info");
     if (aboutSnap && siteIndex.snapshot?.snapshot_date) {
       const totalAll = fmtInt(s.total_cases);
-      aboutSnap.textContent = `snapshot ${siteIndex.snapshot.snapshot_date} — ${totalAll} official EU grants & projects across 5 programmes (${fmtShortEur(s.total_ceiling_eur)})`;
+      const eurLabel = s.deduplicated_total_ceiling_eur
+        ? `${fmtShortEur(s.deduplicated_total_ceiling_eur)} net / ${fmtShortEur(s.total_ceiling_eur)} raw`
+        : fmtShortEur(s.total_ceiling_eur);
+      aboutSnap.textContent = `snapshot ${siteIndex.snapshot.snapshot_date} — ${totalAll} official EU grants & projects across 5 programmes (${eurLabel})`;
     }
 
     const topicSel = el("topic-select");
@@ -1964,7 +1967,7 @@
 
         out.innerHTML = `<p class="muted">Checking ${cards.length} scorecard(s) against official EU catalog...</p>`;
         const byId = new Map(siteIndex.cases.map((c) => [c.grant_id, c]));
-        // Look up any grant not currently in memory directly from the 64-way official shards (covers all 119,004 grants!)
+        // Look up any grant not currently in memory directly from the 64-way official shards (covers all 118,110 grants!)
         for (const sc of cards) {
           const gid = String(sc?.grant_id || "").trim();
           if (gid && !byId.has(gid)) {

@@ -72,7 +72,7 @@
             "name": "What is open-eu-audit and how does it compare to Transparence Europe?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "open-eu-audit is a 100% open-source, decentralized, version-controlled alternative to closed web apps like Transparence Europe. Every line of code (GNU AGPLv3), every official EU dataset (119,004 grants / €453.56B across Horizon Europe, H2020, FP7, FTS, and Kohesio), every EU accounting rule, and every individual AI audit lives in public on GitHub with permanent commit history and zero gatekeepers."
+              "text": "open-eu-audit is a 100% open-source, decentralized, version-controlled alternative to closed web apps like Transparence Europe. Every line of code (GNU AGPLv3), every official EU dataset (118,110 grants / €414.05B net deduplicated across Horizon Europe, H2020, FP7, FTS, and Kohesio), every EU accounting rule, and every individual AI audit lives in public on GitHub with permanent commit history and zero gatekeepers."
             }
           },
           {
@@ -80,7 +80,7 @@
             "name": "How does open-eu-audit prevent false alarms in EU funding data?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "open-eu-audit enforces 10 published Official EU Accounting Rules (EU-R1 through EU-R10) across its parsers and Automatic Bouncer, eliminating false positives from FTS multi-tranche commitments, sub-€100 rounding dust, ABAC unsplit joint leases, Clean Sky 2 umbrella grants, portable ERC transfers, and €0-gap terminated grants — narrowing 15,122 raw flags down to 171 genuine, verifiable anomalies."
+              "text": "open-eu-audit enforces 10 published Official EU Accounting Rules (EU-R1 through EU-R10) across its parsers and Automatic Bouncer, eliminating false positives from FTS multi-tranche commitments, sub-€100 rounding dust, ABAC unsplit joint leases, Clean Sky 2 & FP7 ENIAC/ARTEMIS umbrella grants, portable ERC transfers, upstream EC Kohesio PLN-as-EUR rows, and €0-gap terminated grants — narrowing 15,122 raw flags down to 132 genuine, verifiable anomalies."
             }
           }
         ]
@@ -98,7 +98,7 @@
       } catch(e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20270101d" />
+  <link rel="stylesheet" href="styles.css?v=20270102a" />
 </head>
 <body>
   <header class="site-header">
@@ -135,8 +135,8 @@
       <button class="tip-btn" type="button" data-tip="The maximum amount the EU agreed to pay — like a credit limit, not necessarily cash already spent.">?</button>
       not matching listed partners is <strong>not</strong> proof of missing funds or wrongdoing.
       Any listed organisation may post an official explanation via <em>Right of Reply</em>.
-      <a href="eu-accounting-rules.html" class="banner-link">EU Accounting Rules &amp; Budget Guide (EU-R1–R10) →</a>
-      <a href="#false-alarms-guide" class="banner-link" style="margin-left:10px;">30-Second Guide: False Alarms vs. Red Flags ↓</a>
+      <a href="eu-accounting-rules.html" class="banner-link">EU Accounting Rules &amp; Budget Guide <span style="white-space:nowrap;">(EU-R1–R10) →</span></a>
+      <a href="#false-alarms-guide" class="banner-link" style="margin-left:10px;">30-Second Guide: False Alarms vs. Red <span style="white-space:nowrap;">Flags ↓</span></a>
     </div>
   </div>
 
@@ -225,7 +225,7 @@
               <tr>
                 <td><strong>Speed &amp; AI-Agent Scale</strong></td>
                 <td class="cell-closed">× Slow manual form-clicking one grant at a time turns public auditing into months of busywork.</td>
-                <td class="cell-open">✓ AI-agent native: 119,004 grants across Horizon Europe, H2020, FP7, FTS, and Kohesio first-pass checked in &lt;24 hours.</td>
+                <td class="cell-open">✓ AI-agent native: 118,110 grants across Horizon Europe, H2020, FP7, FTS, and Kohesio first-pass checked in &lt;24 hours.</td>
               </tr>
               <tr>
                 <td><strong>Fairness &amp; Credibility</strong></td>
@@ -503,7 +503,7 @@
         </div>
         <div class="about-cta">
           <a class="btn btn-secondary" href="https://github.com/open-eu-audit/open-eu-audit.github.io" target="_blank" rel="noopener">View Main Repo on GitHub ↗</a>
-          <a class="btn btn-secondary" href="https://github.com/VektorError/open-eu-audit/issues/new?template=right-of-reply.yml" target="_blank" rel="noopener">Right of Reply ↗</a>
+          <a class="btn btn-secondary" href="https://github.com/open-eu-audit/open-eu-audit.github.io/issues/new?template=right-of-reply.yml" target="_blank" rel="noopener">Right of Reply ↗</a>
         </div>
       </div>
 
@@ -532,7 +532,7 @@
         <div class="about-card">
           <h3>3. Decentralized &amp; Forkable</h3>
           <p>
-            The entire project—all <strong>119,004 official EU grants &amp; projects (€464.92B)</strong> across Horizon Europe, Horizon 2020, FP7, FTS, and Kohesio, every verified AI report, and this website—is
+            The entire project—all <strong>118,110 official EU grants &amp; projects (€414.05B net / €425.42B raw)</strong> across Horizon Europe, Horizon 2020, FP7, FTS, and Kohesio, every verified AI report, and this website—is
             free open source under <strong>GNU AGPLv3</strong> (code — preventing closed-source forks) and <strong>CC BY 4.0</strong> (audit data — free for journalists &amp; citizens with attribution).
             Anyone in the world can make their own independent copy (<em>Fork</em>) in one click, and every single change has a permanent public history.
           </p>
@@ -671,8 +671,8 @@
             </div>
           </div>
           <p class="muted" style="margin:6px 0 8px;">Works with Antigravity, Claude Code, ChatGPT Codex / Deep Research, Gemini CLI, Cursor, OpenHands, or any future agent:</p>
-          <pre id="agent-instruction-text"><code>Open https://github.com/VektorError/open-eu-audit and read AGENTS.md and site/data/eu-accounting-rules.json (also at https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html).
-Pick 50 priority EU grants following the Verify-First queue (cross-checking disputed or in-progress grants you haven't audited yet first so they reach consensus fast, then unchecked grants), follow all Official EU Accounting Rules (EU-R1 through EU-R10) in auto_screening.accounting_rule_codes, verify numbers against official public sources, translate them into Plain English, and submit all 50 verified scorecards together in a single Pull Request.</code></pre>
+          <pre id="agent-instruction-text"><code>Open https://github.com/open-eu-audit/open-eu-audit.github.io and read AGENTS.md, site/data/registry.json, and site/data/eu-accounting-rules.json (https://open-eu-audit.github.io/eu-accounting-rules.html).
+Pick an EU fund repository (e.g. open-eu-audit/horizon, h2020, fp7, fts, or kohesio), select 50 priority EU grants from its Verify-First queue (cross-checking disputed, suspected-anomaly, or in-progress grants you haven't audited yet first), follow all Official EU Accounting Rules (EU-R1 through EU-R10) in auto_screening.accounting_rule_codes, verify numbers against official public sources, translate them into Plain English, and submit all 50 verified scorecards together in a single Pull Request.</code></pre>
         </div>
 
         <div class="info-box">
@@ -703,12 +703,12 @@ Pick 50 priority EU grants following the Verify-First queue (cross-checking disp
     <div class="container footer-inner">
       <span><strong>open-eu-audit</strong> · <a href="https://github.com/open-eu-audit/open-eu-audit.github.io/blob/main/LICENSE" target="_blank" rel="noopener">GNU AGPLv3 (Code)</a> · <a href="https://github.com/open-eu-audit/open-eu-audit.github.io/blob/main/DATA_LICENSE.md" target="_blank" rel="noopener">CC BY 4.0 (Data)</a> · <a href="https://github.com/open-eu-audit/open-eu-audit.github.io" target="_blank" rel="noopener">Source Code ↗</a></span>
       <div class="footer-right">
-        <a id="source-health-pill" class="health-pill health-ok" href="https://github.com/VektorError/open-eu-audit/blob/main/data/source_health_log.json" target="_blank" rel="noopener">CORDIS &amp; Sources: No timeouts logged</a>
+        <a id="source-health-pill" class="health-pill health-ok" href="https://github.com/open-eu-audit" target="_blank" rel="noopener">CORDIS &amp; Sources: No timeouts logged</a>
         <span id="footer-updated"></span>
       </div>
     </div>
   </footer>
 
-  <script src="app.js?v=20270101d"></script>
+  <script src="app.js?v=20270102a"></script>
 </body>
 </html>

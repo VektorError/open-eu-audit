@@ -294,7 +294,7 @@ class TestOpenEuAudit(unittest.TestCase):
         # Clean up test file before rebuilding spotless site index
         accepted[0].unlink(missing_ok=True)
         idx = rebuild_all()
-        self.assertEqual(idx["summary"]["total_cases"], 119004)
+        self.assertEqual(idx["summary"]["total_cases"], 118110)
         self.assertEqual(set(idx["loaded_programmes"]), {"HORIZON", "H2020", "FP7", "FTS", "KOHESIO"})
         self.assertTrue((ROOT_DIR / "site" / "data" / "overview.json").exists())
         self.assertTrue((ROOT_DIR / "site" / "data" / "audit_shards" / "11.json.gz").exists())
