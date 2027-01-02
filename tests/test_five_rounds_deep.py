@@ -768,6 +768,7 @@ class TestRound5EUAccountingRules(unittest.TestCase):
             "site/data/eu-accounting-rules.json",
             "site/llms.txt",
             "AGENTS.md",
+            "LEGAL_AND_METHODOLOGY.md",
         ):
             txt = (ROOT_DIR / rel).read_text(encoding="utf-8")
             for tok in stale_tokens:

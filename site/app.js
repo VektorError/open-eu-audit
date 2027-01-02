@@ -685,6 +685,13 @@
       });
       return;
     }
+    if (activeProgramme !== "all" && !programmePackCache.has(activeProgramme)) {
+      el("grants-tbody").innerHTML = `<tr><td colspan="6" class="empty-state">Loading ${escapeHtml(programmeLabel(activeProgramme))} grants...</td></tr>`;
+      ensureProgrammeLoaded(activeProgramme).then(() => renderTable()).catch((err) => {
+        el("grants-tbody").innerHTML = `<tr><td colspan="6" class="empty-state">Could not load programme data: ${escapeHtml(err.message)}</td></tr>`;
+      });
+      return;
+    }
 
     const items = getFilteredCases();
     renderVisualDashboard(items);
@@ -1201,7 +1208,7 @@
           <a class="btn btn-secondary" href="${safeHref(c.cordis_url)}" target="_blank" rel="noopener">${officialBtnLabel}</a>
           <button id="btn-copy-prompt" class="btn btn-primary" type="button">Copy AI Prompt</button>
           <button id="btn-copy-link" class="btn btn-secondary" type="button">Copy Share Link</button>
-          <a class="btn btn-secondary" href="https://github.com/VektorError/open-eu-audit/issues/new?template=right-of-reply.yml&title=${encodeURIComponent(`[Right of Reply] Grant ID: ${c.grant_id} (${c.acronym})`)}" target="_blank" rel="noopener">Submit Official Right of Reply ↗</a>
+          <a class="btn btn-secondary" href="https://github.com/open-eu-audit/open-eu-audit.github.io/issues/new?template=right-of-reply.yml&title=${encodeURIComponent(`[Right of Reply] Grant ID: ${c.grant_id} (${c.acronym})`)}" target="_blank" rel="noopener">Submit Official Right of Reply ↗</a>
         </div>
 
         ${repliesHtml}
@@ -1326,8 +1333,11 @@
       const store = await loadOrgProfile(orgId);
       const org = store.organisations?.[orgId];
       if (!org) {
-        el("org-modal-title").textContent = `Organisation #${orgId}`;
-        el("org-modal-body").innerHTML = `<p class="muted">This organisation appears in earlier EU programmes (such as Horizon 2020 or FP7) and does not have a Horizon Europe (2021–2027) organisation profile yet. You can still inspect its grants directly from the dashboard or on CORDIS.</p>`;
+        const isNumericPic = /^\d{6,12}$/.test(String(orgId || "").trim());
+        el("org-modal-title").textContent = isNumericPic ? `Organisation #${orgId}` : "Organisation Not Found";
+        el("org-modal-body").innerHTML = isNumericPic
+          ? `<p class="muted">EU PIC #${escapeHtml(orgId)} was not found in the Horizon Europe (2021–2027) organisation profile directory. It may belong exclusively to an earlier EU programme (such as Horizon 2020 or FP7) or not exist in CORDIS.</p>`
+          : `<p class="muted">Organisation ID <code>${escapeHtml(orgId)}</code> was not found in the official EU organisation directory (official EU PICs are 9-digit numeric identifiers).</p>`;
         return;
       }
 
@@ -1539,22 +1549,37 @@
 
   function exportFilteredCsv() {
     const items = getFilteredCases();
+    if (!items.length) {
+      const btn = el("btn-export-csv");
+      if (btn) {
+        const prev = btn.textContent;
+        btn.textContent = "No rows to export";
+        setTimeout(() => { btn.textContent = prev; }, 1800);
+      }
+      return;
+    }
     const headers = [
       "grant_id", "programme", "programme_label", "acronym", "traffic_light", "consensus_label",
       "eu_grant_ceiling_eur", "sum_partner_allocations_eur", "allocation_gap_eur", "allocation_gap_pct",
       "coordinator_name", "coordinator_country", "status", "total_audits", "unique_ai_brands",
       "plain_english_summary", "cordis_url",
     ];
-    const esc = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+    const esc = (v) => {
+      const s = String(v ?? "");
+      const safe = /^[=+\-@\t\r]/.test(s) ? `'${s}` : s;
+      return `"${safe.replace(/"/g, '""')}"`;
+    };
     const rows = [
       headers.join(","),
       ...items.map((c) => headers.map((h) => esc(h === "programme_label" ? programmeLabel(c.programme) : c[h])).join(",")),
     ];
     const blob = new Blob([rows.join("\n")], { type: "text/csv;charset=utf-8;" });
+    const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
+    a.href = url;
     a.download = `open-eu-audit-${activeFilter}.csv`;
     a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 
   function initTooltips() {
@@ -1840,6 +1865,7 @@
     el("topic-select").addEventListener("change", () => { currentPage = 1; renderTable(); });
     el("country-select").addEventListener("change", () => { currentPage = 1; renderTable(); });
     el("sort-select").addEventListener("change", () => { currentPage = 1; renderTable(); });
+    el("btn-export-csv").disabled = false;
     el("btn-export-csv").addEventListener("click", exportFilteredCsv);
 
     el("grants-tbody").addEventListener("click", (e) => {
@@ -1898,8 +1924,8 @@
     function updateAgentInstruction() {
       if (!agentCodeEl) return;
       agentCodeEl.textContent =
-        `Open https://github.com/VektorError/open-eu-audit and read AGENTS.md and site/data/eu-accounting-rules.json (also at https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html).\n` +
-        `Pick ${selectedBatchSize} priority EU grants following the Verify-First queue (cross-checking disputed or in-progress grants you haven't audited yet first so they reach consensus fast, then unchecked grants), follow all Official EU Accounting Rules (EU-R1 through EU-R10) in auto_screening.accounting_rule_codes, verify numbers against official public sources, translate them into Plain English, and submit all ${selectedBatchSize} verified scorecards together in a single Pull Request.`;
+        `Open https://github.com/open-eu-audit/open-eu-audit.github.io and read AGENTS.md, site/data/registry.json, and site/data/eu-accounting-rules.json (https://open-eu-audit.github.io/eu-accounting-rules.html).\n` +
+        `Pick an EU fund repository (e.g. open-eu-audit/horizon, h2020, fp7, fts, or kohesio), select ${selectedBatchSize} priority EU grants from its Verify-First queue (cross-checking disputed, suspected-anomaly, or in-progress grants you haven't audited yet first), follow all Official EU Accounting Rules (EU-R1 through EU-R10) in auto_screening.accounting_rule_codes, verify numbers against official public sources, translate them into Plain English, and submit all ${selectedBatchSize} verified scorecards together in a single Pull Request.`;
       if (copyAgentBtn) copyAgentBtn.textContent = "Copy Agent Instruction";
     }
     document.querySelectorAll(".batch-pill").forEach((btn) => {
