@@ -170,7 +170,9 @@ def build_cases_from_zip(zip_path: Path, snapshot_date: str) -> tuple[list[dict[
             is_sme = (row.get("SME") or "false").strip().lower() == "true"
             act_type = (row.get("activityType") or "").strip().upper()
             name = (row.get("name") or "").strip()
-            country = (row.get("country") or "").strip().upper()
+            raw_country = (row.get("country") or "").strip().upper()
+            country_parts = [c.strip() for c in raw_country.replace("|", ";").split(";") if len(c.strip()) == 2 and c.strip().isalpha()]
+            country = country_parts[0] if country_parts else (raw_country if len(raw_country) == 2 and raw_country.isalpha() else "")
             city = (row.get("city") or "").strip()
 
             if pic:

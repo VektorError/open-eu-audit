@@ -478,12 +478,15 @@ class TestRound3DataIntegrityAndParsers(unittest.TestCase):
         self.assertTrue(fr["frequent_partners"])
         self.assertTrue(fr["top_horizon_grants"])
 
-        # Verify every single profile has finite math and valid share % (0..100)
+        # Verify every single profile has finite math, valid share % (0..100), and clean 2-letter country code
         for pic, o in orgs.items():
             ht = o["horizon_totals"]
             self.assertTrue(0.0 <= ht["eu_funding_share_pct"] <= 100.0, f"Bad share pct on {pic}")
             self.assertTrue(math.isfinite(ht["total_eu_promised_eur"]), f"Non-finite EU total on {pic}")
             self.assertGreaterEqual(ht["total_grants"], 1)
+            cc = str(o.get("country") or "")
+            if cc:
+                self.assertRegex(cc, r"^[A-Z]{2}$", f"Malformed org profile country on PIC {pic}: {cc!r}")
 
     def test_r3_parse_euro_all_european_formats(self) -> None:
         self.assertEqual(parse_euro("1546605,50"), Decimal("1546605.50"))

@@ -216,7 +216,7 @@ def build_cordis_programme(zip_path: Path, programme: str, snapshot_date: str) -
             is_sme = (row.get("SME") or "false").strip().lower() == "true"
             act_type = (row.get("activityType") or "").strip().upper()
             name = (row.get("name") or "").strip()
-            country = (row.get("country") or "").strip().upper()
+            country = to_country_code(row.get("country") or "")
             city = (row.get("city") or "").strip()
 
             p_entry: dict[str, Any] = {
