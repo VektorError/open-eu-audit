@@ -856,8 +856,8 @@
     const pLbl = programmeLabel(c.programme);
     const rulesApplied = (c.auto_screening && c.auto_screening.accounting_rule_codes) || [];
     const ruleLine = rulesApplied.length
-      ? `APPLICABLE EU ACCOUNTING RULES: ${rulesApplied.join(", ")} (see https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html — notes: ${(c.auto_screening.notes || []).join(" | ")})\n`
-      : `EU ACCOUNTING RULES: Read https://vektorerror.github.io/open-eu-audit/eu-accounting-rules.html (EU-R1 to EU-R10; never flag <€100 gaps or €0-gap terminated grants as unexplained_anomaly without external proof; check EU-R9 for H2020 ERC purged hosts & UTRO mergers).\n`;
+      ? `APPLICABLE EU ACCOUNTING RULES: ${rulesApplied.join(", ")} (see https://open-eu-audit.github.io/eu-accounting-rules.html — notes: ${(c.auto_screening.notes || []).join(" | ")})\n`
+      : `EU ACCOUNTING RULES: Read https://open-eu-audit.github.io/eu-accounting-rules.html (EU-R1 to EU-R10; never flag <€100 gaps or €0-gap terminated grants as unexplained_anomaly without external proof; check EU-R9 for H2020 ERC purged hosts & UTRO mergers).\n`;
     return `Audit EU ${pLbl} grant ${c.grant_id} (${c.acronym}) for open-eu-audit.\n` +
       `Official EU Source URL: ${c.cordis_url}\n` +
       `Ceiling: EUR ${fin.eu_grant_ceiling_eur} | Sum of ${fin.partner_row_count} partners: EUR ${fin.sum_partner_allocations_eur} | Difference: EUR ${fin.allocation_gap_eur} (${fin.allocation_gap_pct}%)\n` +

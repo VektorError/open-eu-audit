@@ -162,9 +162,13 @@
               setTimeout(function () {
                 target.scrollIntoView({ behavior: "auto", block: "start" });
               }, 80);
+              setTimeout(function () {
+                target.scrollIntoView({ behavior: "auto", block: "start" });
+              }, 260);
             });
           }
           scrollToHash();
+          window.addEventListener("load", scrollToHash);
           window.addEventListener("hashchange", scrollToHash);
         })
         .catch(function (err) {

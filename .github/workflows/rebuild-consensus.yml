@@ -43,6 +43,8 @@ jobs:
           python-version: "3.11"
 
       - name: Recompute tiered Community Notes consensus & Plain-English site data
+        env:
+          OPEN_EU_AUDIT_SITE_URL: https://vektorerror.github.io/open-eu-audit/
         run: python3 scripts/build_consensus.py
 
       - name: Commit updated consensus & site data if changed (with push retry on rapid PR merges)

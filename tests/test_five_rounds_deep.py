@@ -774,6 +774,12 @@ class TestRound5EUAccountingRules(unittest.TestCase):
             for tok in stale_tokens:
                 self.assertNotIn(tok, txt, f"Stale token '{tok}' found in {rel}")
 
+        # 3. Every country code in overview.json must be a clean 2-letter ISO/EU code (zero ';', '|', or fake s[:2] codes)
+        bad_fake_codes = {"CE", "EQ", "FA", "HA", "HO", "IV", "JA", "KA", "KO", "KU", "LE", "MI", "PO", "SW", "UR", "ZI"}
+        for cc in ov["summary"].get("countries", []):
+            self.assertRegex(cc, r"^[A-Z]{2}$", f"Malformed country code in overview.json: {cc!r}")
+            self.assertNotIn(cc, bad_fake_codes, f"Unmapped fallback country code in overview.json: {cc!r}")
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

@@ -21,6 +21,7 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 import zipfile
+import unicodedata
 from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
 from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
@@ -35,46 +36,132 @@ CASE_SHARDS_DIR = ROOT_DIR / "site" / "data" / "case_shards"
 sys.path.insert(0, str(ROOT_DIR / "scripts"))
 from fetch_cordis_pilot import NUM_SHARDS, classify_topic, parse_euro, shard_hex  # noqa: E402
 
+# Complete ISO-3166-1 alpha-2 (plus official EU CORDIS codes EL, UK, XK, EU) country name lookup.
+# Never falls back to raw[:2].upper() (which previously mapped Benin->BE, Chile->CH, Netherlands|...->NE, etc.).
 COUNTRY_NAME_TO_CODE = {
+    # EU-27 + EEA + UK + EU institutional
     "austria": "AT", "belgium": "BE", "bulgaria": "BG", "croatia": "HR", "cyprus": "CY",
     "czechia": "CZ", "czech republic": "CZ", "denmark": "DK", "estonia": "EE", "finland": "FI",
-    "france": "FR", "germany": "DE", "greece": "EL", "hungary": "HU", "ireland": "IE",
-    "italy": "IT", "latvia": "LV", "lithuania": "LT", "luxembourg": "LU", "malta": "MT",
-    "netherlands": "NL", "the netherlands": "NL", "poland": "PL", "portugal": "PT",
-    "romania": "RO", "slovakia": "SK", "slovenia": "SI", "spain": "ES", "sweden": "SE",
-    "united kingdom": "UK", "switzerland": "CH", "norway": "NO", "iceland": "IS",
-    "israel": "IL", "turkey": "TR", "türkiye": "TR", "turkiye": "TR", "ukraine": "UA",
-    "serbia": "RS", "united states": "US", "canada": "CA", "australia": "AU", "japan": "JP",
-    "china": "CN", "india": "IN", "brazil": "BR", "south africa": "ZA", "mexico": "MX",
-    "morocco": "MA", "tunisia": "TN", "egypt": "EG", "kenya": "KE", "nigeria": "NG",
-    "ethiopia": "ET", "albania": "AL", "bosnia and herzegovina": "BA", "montenegro": "ME",
-    "north macedonia": "MK", "moldova": "MD", "georgia": "GE", "armenia": "AM",
-    "lebanon": "LB", "jordan": "JO", "colombia": "CO", "peru": "PE", "argentina": "AR",
-    "south korea": "KR", "korea, republic of": "KR", "republic of korea": "KR",
-    "new zealand": "NZ", "singapore": "SG", "indonesia": "ID", "vietnam": "VN", "viet nam": "VN",
-    "pakistan": "PK", "bangladesh": "BD", "afghanistan": "AF", "syria": "SY", "yemen": "YE",
-    "democratic republic of the congo": "CD", "senegal": "SN", "ghana": "GH", "uganda": "UG",
-    "tanzania": "TZ", "cameroon": "CM", "mali": "ML", "niger": "NE", "chad": "TD",
-    "sudan": "SD", "south sudan": "SS", "somalia": "SO", "iraq": "IQ", "palestine": "PS",
-    "kosovo": "XK", "belarus": "BY", "russian federation": "RU", "russia": "RU",
+    "france": "FR", "germany": "DE", "greece": "EL", "hellenic republic": "EL", "hungary": "HU",
+    "ireland": "IE", "italy": "IT", "latvia": "LV", "lithuania": "LT", "luxembourg": "LU",
+    "malta": "MT", "netherlands": "NL", "the netherlands": "NL", "poland": "PL", "portugal": "PT",
+    "romania": "RO", "slovakia": "SK", "slovak republic": "SK", "slovenia": "SI", "spain": "ES",
+    "sweden": "SE", "united kingdom": "UK", "great britain": "UK", "switzerland": "CH",
+    "norway": "NO", "iceland": "IS", "liechtenstein": "LI", "faroe islands": "FO",
+    "faeroe islands": "FO", "greenland": "GL", "gibraltar": "GI", "andorra": "AD",
+    "monaco": "MC", "san marino": "SM", "vatican": "VA", "holy see": "VA",
     "interreg": "EU", "european union": "EU",
+    # Non-EU Europe & Enlargement / Neighbourhood (incl. FTS 2025 truncated strings 'Republ' & 'Republic o')
+    "albania": "AL", "armenia": "AM", "azerbaijan": "AZ", "belarus": "BY",
+    "bosnia and herzegovina": "BA", "bosnia-herzegovina": "BA", "georgia": "GE",
+    "israel": "IL", "kosovo": "XK", "kosovo under unscr 124499": "XK", "kosovo (under unscr 1244/99)": "XK",
+    "macedonia": "MK", "north macedonia": "MK", "former yugoslav republic of macedonia": "MK",
+    "moldova": "MD", "republic of moldova": "MD", "montenegro": "ME", "republic o": "ME",
+    "republic of montenegro": "ME", "russia": "RU", "russian federation": "RU",
+    "serbia": "RS", "republ": "RS", "republic of serbia": "RS",
+    "turkey": "TR", "turkiye": "TR", "türkiye": "TR", "ukraine": "UA",
+    # Americas
+    "united states": "US", "united states of america": "US", "usa": "US",
+    "canada": "CA", "mexico": "MX", "argentina": "AR", "bahamas": "BS", "bahamas the": "BS",
+    "bahamasthe": "BS", "barbados": "BB", "belize": "BZ", "bermuda": "BM", "bolivia": "BO",
+    "bonaire sint eustatius and saba": "BQ", "brazil": "BR", "british virgin islands": "VG",
+    "cayman islands": "KY", "chile": "CL", "colombia": "CO", "costa rica": "CR", "cuba": "CU",
+    "curacao": "CW", "dominica": "DM", "dominican republic": "DO", "ecuador": "EC",
+    "el salvador": "SV", "falkland islands": "FK", "french guiana": "GF", "grenada": "GD",
+    "guadeloupe": "GP", "guatemala": "GT", "guyana": "GY", "haiti": "HT", "honduras": "HN",
+    "jamaica": "JM", "martinique": "MQ", "montserrat": "MS", "nicaragua": "NI", "panama": "PA",
+    "paraguay": "PY", "peru": "PE", "puerto rico": "PR", "saint kitts and nevis": "KN",
+    "saint lucia": "LC", "st lucia": "LC", "saint vincent and the grenadines": "VC",
+    "sint maarten dutch part": "SX", "sint maarten": "SX", "suriname": "SR",
+    "trinidad and tobago": "TT", "turks and caicos islands": "TC", "uruguay": "UY",
+    "venezuela": "VE", "aruba": "AW", "antigua and barbuda": "AG",
+    # Africa
+    "algeria": "DZ", "angola": "AO", "benin": "BJ", "botswana": "BW", "burkina faso": "BF",
+    "burundi": "BI", "cabo verde": "CV", "cape verde": "CV", "cameroon": "CM",
+    "central african republic": "CF", "chad": "TD", "comoros": "KM", "congo": "CG",
+    "republic of the congo": "CG", "democratic republic of the congo": "CD",
+    "congo democratic republic of": "CD", "congo (democratic republic of)": "CD",
+    "cote divoire": "CI", "cote d ivoire": "CI", "ivory coast": "CI", "djibouti": "DJ", "egypt": "EG",
+    "equatorial guinea": "GQ", "eritrea": "ER", "eswatini": "SZ", "swaziland": "SZ",
+    "ethiopia": "ET", "gabon": "GA", "gambia": "GM", "gambia the": "GM", "ghana": "GH",
+    "guinea": "GN", "guinea bissau": "GW", "guinea-bissau": "GW", "kenya": "KE", "lesotho": "LS",
+    "liberia": "LR", "libya": "LY", "madagascar": "MG", "malawi": "MW", "mali": "ML",
+    "mauritania": "MR", "mauritius": "MU", "mayotte": "YT", "morocco": "MA", "mozambique": "MZ",
+    "namibia": "NA", "niger": "NE", "nigeria": "NG", "reunion": "RE", "rwanda": "RW",
+    "sao tome and principe": "ST", "senegal": "SN", "seychelles": "SC", "sierra leone": "SL",
+    "somalia": "SO", "south africa": "ZA", "south sudan": "SS", "sudan": "SD",
+    "tanzania": "TZ", "togo": "TG", "tunisia": "TN", "uganda": "UG", "zambia": "ZM",
+    "zimbabwe": "ZW",
+    # Asia & Middle East
+    "afghanistan": "AF", "bahrain": "BH", "bangladesh": "BD", "bhutan": "BT", "brunei": "BN",
+    "burma": "MM", "myanmar": "MM", "cambodia": "KH", "china": "CN", "east timor": "TL",
+    "timor leste": "TL", "timor-leste": "TL", "hong kong": "HK", "india": "IN", "indonesia": "ID",
+    "iran": "IR", "iraq": "IQ", "japan": "JP", "jordan": "JO", "kazakhstan": "KZ",
+    "kuwait": "KW", "kyrgyzstan": "KG", "laos": "LA", "lao peoples democratic republic": "LA",
+    "lebanon": "LB", "macao": "MO", "macau": "MO", "malaysia": "MY", "maldives": "MV",
+    "mongolia": "MN", "nepal": "NP", "north korea": "KP", "oman": "OM", "pakistan": "PK",
+    "palestine": "PS", "occupied palestinian territory": "PS", "philippines": "PH", "qatar": "QA",
+    "saudi arabia": "SA", "singapore": "SG", "south korea": "KR", "korea republic of": "KR",
+    "republic of korea": "KR", "sri lanka": "LK", "syria": "SY", "taiwan": "TW",
+    "tajikistan": "TJ", "thailand": "TH", "turkmenistan": "TM", "united arab emirates": "AE",
+    "uzbekistan": "UZ", "vietnam": "VN", "viet nam": "VN", "yemen": "YE",
+    # Oceania
+    "australia": "AU", "cook islands": "CK", "fiji": "FJ", "french polynesia": "PF",
+    "kiribati": "KI", "marshall islands": "MH", "micronesia": "FM", "nauru": "NR",
+    "new caledonia": "NC", "new zealand": "NZ", "niue": "NU", "palau": "PW",
+    "papua new guinea": "PG", "samoa": "WS", "solomon islands": "SB", "tonga": "TO",
+    "tuvalu": "TV", "vanuatu": "VU", "wallis and futuna": "WF", "wallis and futuna islands": "WF",
 }
 
+VALID_ISO_AND_EU_CODES = set(COUNTRY_NAME_TO_CODE.values()) | {"GB", "GR", "AN", "EA", "TA", "UN"}
 
-def to_country_code(raw: str) -> str:
-    s = (raw or "").strip()
+
+def _single_country_code(token: str) -> str:
+    s = (token or "").strip()
     if not s:
         return ""
     if len(s) == 2 and s.isalpha():
-        return s.upper()
-    low = s.lower()
-    if low in COUNTRY_NAME_TO_CODE:
-        return COUNTRY_NAME_TO_CODE[low]
-    # Handle "Belgium*" or "France (FR)" style strings
-    cleaned = re.sub(r"[^a-z\s]", "", low).strip()
+        code = s.upper()
+        if code == "GR":
+            return "EL"
+        if code == "GB":
+            return "UK"
+        return code if code in VALID_ISO_AND_EU_CODES else ""
+    # Fold accents (e.g. Curaçao -> curacao, Côte d'Ivoire -> cote divoire, Türkiye -> turkiye)
+    ascii_low = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode("ascii").lower().strip()
+    if ascii_low in COUNTRY_NAME_TO_CODE:
+        return COUNTRY_NAME_TO_CODE[ascii_low]
+    # Remove punctuation while preserving words (e.g. "St. Lucia" -> "st lucia", "Gambia (the)" -> "gambia the")
+    cleaned = re.sub(r"[^a-z0-9\s]", " ", ascii_low)
+    cleaned = re.sub(r"\s+", " ", cleaned).strip()
     if cleaned in COUNTRY_NAME_TO_CODE:
         return COUNTRY_NAME_TO_CODE[cleaned]
-    return s[:2].upper() if len(s) >= 2 else ""
+    # Also try stripping trailing parentheticals or "the" (e.g. "Kosovo (under UNSCR 1244/99)" -> "kosovo")
+    no_paren = re.sub(r"\([^)]*\)", " ", ascii_low)
+    no_paren = re.sub(r"[^a-z\s]", " ", no_paren)
+    no_paren = re.sub(r"\s+", " ", no_paren).strip()
+    if no_paren in COUNTRY_NAME_TO_CODE:
+        return COUNTRY_NAME_TO_CODE[no_paren]
+    return ""
+
+
+def parse_country_codes(raw: str) -> list[str]:
+    """Split multi-country strings ('Poland|Slovakia', 'DE;HU') and resolve every token strictly via ISO/EU table."""
+    if not raw:
+        return []
+    out: list[str] = []
+    seen: set[str] = set()
+    for part in re.split(r"[|;]", str(raw)):
+        code = _single_country_code(part)
+        if code and code not in seen:
+            seen.add(code)
+            out.append(code)
+    return out
+
+
+def to_country_code(raw: str) -> str:
+    codes = parse_country_codes(raw)
+    return codes[0] if codes else ""
 
 
 def excel_serial_to_iso(val: str) -> str:
@@ -707,7 +794,8 @@ def build_kohesio_programme(json_path: Path, snapshot_date: str) -> list[dict[st
 
         title = (r.get("operation_name_english") or r.get("operation_name_programme_language") or gid).strip()
         summary = (r.get("operation_summary_english") or r.get("operation_summary_programme_language") or "").strip()
-        country = to_country_code(r.get("country") or "")
+        country_codes = parse_country_codes(r.get("country") or "")
+        country = country_codes[0] if country_codes else ""
         ma = (r.get("managingauthority") or r.get("programme_name") or f"Regional Authority ({r.get('country') or 'EU'})").strip()
         fund = (r.get("fund_code") or "ERDF").strip()
         fund_name = (r.get("fund_name") or fund).strip()
@@ -768,7 +856,7 @@ def build_kohesio_programme(json_path: Path, snapshot_date: str) -> list[dict[st
                 "cordis_url": f"https://kohesio.ec.europa.eu/en/projects/{qid}",
                 "snapshot_date": snapshot_date,
                 "coordinator": {"name": ma, "country": country, "organisation_id": ""},
-                "countries": [country] if country else [],
+                "countries": sorted(set(country_codes)),
                 "financials": {
                     "eu_grant_ceiling_eur": float(eu_budget),
                     "total_cost_eur": float(total_elig if total_elig > 0 else eu_budget),
