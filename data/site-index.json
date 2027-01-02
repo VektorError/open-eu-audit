@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-02T20:40:34.432357Z",
+  "generated_utc": "2027-01-02T21:23:57.236965Z",
   "priority_policy": "verify_first_then_unchecked",
   "note": "Verify-First priority queue across ALL 118,110 official EU grants (HORIZON, H2020, FP7, FTS, KOHESIO). Always pick from `verify_first` first (skipping any grant your github_handle already audited) so in-progress & disputed grants reach multi-AI consensus fastest; then pick from `unchecked_next`. `cases` combines both lists in priority order. Full per-programme indexes live in site/data/index-<PROG>.json.gz; look up any grant via `python scripts/get_case.py <grant-id>`.",
   "snapshot": {
@@ -75,7 +75,6 @@
       "AI",
       "AL",
       "AM",
-      "AN",
       "AO",
       "AR",
       "AT",
@@ -96,13 +95,11 @@
       "BQ",
       "BR",
       "BT",
-      "BU",
       "BW",
       "BY",
       "BZ",
       "CA",
       "CD",
-      "CE",
       "CF",
       "CG",
       "CH",
@@ -118,23 +115,20 @@
       "CY",
       "CZ",
       "DE",
-      "DE;HU",
       "DJ",
       "DK",
       "DO",
       "DZ",
-      "EA",
       "EC",
       "EE",
       "EG",
       "EL",
-      "EQ",
       "ER",
       "ES",
       "ET",
-      "FA",
       "FI",
       "FJ",
+      "FM",
       "FO",
       "FR",
       "GA",
@@ -147,15 +141,12 @@
       "GM",
       "GN",
       "GQ",
-      "GR",
       "GT",
       "GU",
       "GW",
       "GY",
-      "HA",
       "HK",
       "HN",
-      "HO",
       "HR",
       "HT",
       "HU",
@@ -168,26 +159,20 @@
       "IR",
       "IS",
       "IT",
-      "IV",
-      "JA",
       "JE",
       "JM",
       "JO",
       "JP",
-      "KA",
       "KE",
       "KG",
       "KH",
       "KM",
-      "KO",
       "KR",
-      "KU",
       "KW",
-      "KY",
       "KZ",
       "LA",
       "LB",
-      "LE",
+      "LC",
       "LI",
       "LK",
       "LR",
@@ -202,7 +187,6 @@
       "ME",
       "MG",
       "MH",
-      "MI",
       "MK",
       "ML",
       "MM",
@@ -235,13 +219,11 @@
       "PH",
       "PK",
       "PL",
-      "PO",
       "PR",
       "PS",
       "PT",
       "PY",
       "QA",
-      "RE",
       "RO",
       "RS",
       "RU",
@@ -262,11 +244,9 @@
       "SS",
       "ST",
       "SV",
-      "SW",
       "SX",
       "SY",
       "SZ",
-      "TA",
       "TD",
       "TG",
       "TH",
@@ -274,7 +254,6 @@
       "TL",
       "TM",
       "TN",
-      "TO",
       "TR",
       "TT",
       "TW",
@@ -283,8 +262,6 @@
       "UG",
       "UK",
       "UM",
-      "UN",
-      "UR",
       "US",
       "UY",
       "UZ",
@@ -298,7 +275,6 @@
       "XK",
       "YE",
       "ZA",
-      "ZI",
       "ZM",
       "ZW"
     ],
@@ -325,14 +301,14 @@
       {
         "code": "PL",
         "name": "Poland",
-        "total_eur": 49089524029.36,
-        "grant_count": 8589
+        "total_eur": 49292146046.1,
+        "grant_count": 8617
       },
       {
         "code": "ES",
         "name": "Spain",
-        "total_eur": 46355217047.42,
-        "grant_count": 26648
+        "total_eur": 46346027537.17,
+        "grant_count": 26647
       },
       {
         "code": "IT",
@@ -343,13 +319,13 @@
       {
         "code": "DE",
         "name": "Germany",
-        "total_eur": 34083436089.98,
-        "grant_count": 30624
+        "total_eur": 34095186356.23,
+        "grant_count": 30626
       },
       {
         "code": "FR",
         "name": "France",
-        "total_eur": 31233454592.35,
+        "total_eur": 31231115970.26,
         "grant_count": 25298
       },
       {
@@ -367,14 +343,14 @@
       {
         "code": "BE",
         "name": "Belgium",
-        "total_eur": 17760410588.77,
-        "grant_count": 20243
+        "total_eur": 17746566001.59,
+        "grant_count": 20220
       },
       {
         "code": "NL",
         "name": "Netherlands",
-        "total_eur": 16751535992.37,
-        "grant_count": 18603
+        "total_eur": 16969507180.52,
+        "grant_count": 18633
       },
       {
         "code": "CZ",
@@ -385,8 +361,8 @@
       {
         "code": "PT",
         "name": "Portugal",
-        "total_eur": 12673936401.37,
-        "grant_count": 8385
+        "total_eur": 12735736260.82,
+        "grant_count": 8389
       },
       {
         "code": "HU",
@@ -403,20 +379,20 @@
       {
         "code": "SK",
         "name": "Slovakia",
-        "total_eur": 7953290175.79,
-        "grant_count": 2026
+        "total_eur": 7959035961.59,
+        "grant_count": 2027
       },
       {
         "code": "SE",
         "name": "Sweden",
-        "total_eur": 7630486566.76,
-        "grant_count": 10334
+        "total_eur": 7661060871.35,
+        "grant_count": 10333
       },
       {
         "code": "CH",
         "name": "Switzerland",
-        "total_eur": 7234472071.23,
-        "grant_count": 10374
+        "total_eur": 7232994942.93,
+        "grant_count": 10369
       },
       {
         "code": "BG",
@@ -427,13 +403,13 @@
       {
         "code": "AT",
         "name": "Austria",
-        "total_eur": 6139323815.21,
-        "grant_count": 9495
+        "total_eur": 6195613952.39,
+        "grant_count": 9503
       },
       {
         "code": "EL",
         "name": "Greece",
-        "total_eur": 6055474821.78,
+        "total_eur": 6098699049.45,
         "grant_count": 9806
       },
       {
@@ -447,14 +423,14 @@
       {
         "code": "PL",
         "name": "Poland",
-        "total_eur": 49089524029.36,
-        "grant_count": 8589
+        "total_eur": 49292146046.1,
+        "grant_count": 8617
       },
       {
         "code": "ES",
         "name": "Spain",
-        "total_eur": 46355217047.42,
-        "grant_count": 26648
+        "total_eur": 46346027537.17,
+        "grant_count": 26647
       },
       {
         "code": "IT",
@@ -465,13 +441,13 @@
       {
         "code": "DE",
         "name": "Germany",
-        "total_eur": 34083436089.98,
-        "grant_count": 30624
+        "total_eur": 34095186356.23,
+        "grant_count": 30626
       },
       {
         "code": "FR",
         "name": "France",
-        "total_eur": 31233454592.35,
+        "total_eur": 31231115970.26,
         "grant_count": 25298
       },
       {
@@ -489,14 +465,14 @@
       {
         "code": "BE",
         "name": "Belgium",
-        "total_eur": 17760410588.77,
-        "grant_count": 20243
+        "total_eur": 17746566001.59,
+        "grant_count": 20220
       },
       {
         "code": "NL",
         "name": "Netherlands",
-        "total_eur": 16751535992.37,
-        "grant_count": 18603
+        "total_eur": 16969507180.52,
+        "grant_count": 18633
       },
       {
         "code": "CZ",
@@ -507,8 +483,8 @@
       {
         "code": "PT",
         "name": "Portugal",
-        "total_eur": 12673936401.37,
-        "grant_count": 8385
+        "total_eur": 12735736260.82,
+        "grant_count": 8389
       },
       {
         "code": "HU",
@@ -525,20 +501,20 @@
       {
         "code": "SK",
         "name": "Slovakia",
-        "total_eur": 7953290175.79,
-        "grant_count": 2026
+        "total_eur": 7959035961.59,
+        "grant_count": 2027
       },
       {
         "code": "SE",
         "name": "Sweden",
-        "total_eur": 7630486566.76,
-        "grant_count": 10334
+        "total_eur": 7661060871.35,
+        "grant_count": 10333
       },
       {
         "code": "CH",
         "name": "Switzerland",
-        "total_eur": 7234472071.23,
-        "grant_count": 10374
+        "total_eur": 7232994942.93,
+        "grant_count": 10369
       },
       {
         "code": "BG",
@@ -549,13 +525,13 @@
       {
         "code": "AT",
         "name": "Austria",
-        "total_eur": 6139323815.21,
-        "grant_count": 9495
+        "total_eur": 6195613952.39,
+        "grant_count": 9503
       },
       {
         "code": "EL",
         "name": "Greece",
-        "total_eur": 6055474821.78,
+        "total_eur": 6098699049.45,
         "grant_count": 9806
       },
       {
@@ -567,8 +543,8 @@
       {
         "code": "FI",
         "name": "Finland",
-        "total_eur": 5076685156.59,
-        "grant_count": 7027
+        "total_eur": 5074280306.57,
+        "grant_count": 7021
       },
       {
         "code": "NO",
@@ -579,14 +555,14 @@
       {
         "code": "LT",
         "name": "Lithuania",
-        "total_eur": 4451488781.52,
-        "grant_count": 2073
+        "total_eur": 4460354367.21,
+        "grant_count": 2074
       },
       {
         "code": "IE",
         "name": "Ireland",
-        "total_eur": 4311245942.4,
-        "grant_count": 6368
+        "total_eur": 4318317618.52,
+        "grant_count": 6369
       },
       {
         "code": "LU",
@@ -609,8 +585,8 @@
       {
         "code": "EE",
         "name": "Estonia",
-        "total_eur": 3139108062.68,
-        "grant_count": 2458
+        "total_eur": 3148297572.93,
+        "grant_count": 2459
       },
       {
         "code": "LV",
@@ -621,8 +597,8 @@
       {
         "code": "TR",
         "name": "Türkiye",
-        "total_eur": 1777882798.56,
-        "grant_count": 3034
+        "total_eur": 1777676271.57,
+        "grant_count": 3032
       },
       {
         "code": "US",
@@ -633,8 +609,8 @@
       {
         "code": "SI",
         "name": "Slovenia",
-        "total_eur": 1324867368.41,
-        "grant_count": 3277
+        "total_eur": 1317521612.1,
+        "grant_count": 3253
       },
       {
         "code": "CY",
@@ -651,8 +627,8 @@
       {
         "code": "RS",
         "name": "Serbia",
-        "total_eur": 381836151.07,
-        "grant_count": 1170
+        "total_eur": 485533930.75,
+        "grant_count": 1426
       },
       {
         "code": "IS",
@@ -669,26 +645,14 @@
       {
         "code": "ZA",
         "name": "ZA",
-        "total_eur": 270205685.33,
-        "grant_count": 773
-      },
-      {
-        "code": "PO",
-        "name": "PO",
-        "total_eur": 264421876.19,
-        "grant_count": 32
-      },
-      {
-        "code": "NE",
-        "name": "NE",
-        "total_eur": 250046315.31,
-        "grant_count": 69
+        "total_eur": 263293747.09,
+        "grant_count": 751
       },
       {
         "code": "CA",
         "name": "Canada",
-        "total_eur": 234556527.45,
-        "grant_count": 1094
+        "total_eur": 228688584.26,
+        "grant_count": 1078
       },
       {
         "code": "KE",
@@ -709,34 +673,10 @@
         "grant_count": 113
       },
       {
-        "code": "RE",
-        "name": "RE",
-        "total_eur": 131364196.25,
-        "grant_count": 325
-      },
-      {
-        "code": "MA",
-        "name": "MA",
-        "total_eur": 111131455.13,
-        "grant_count": 437
-      },
-      {
-        "code": "LI",
-        "name": "LI",
-        "total_eur": 109503304.03,
-        "grant_count": 42
-      },
-      {
-        "code": "AU",
-        "name": "AU",
-        "total_eur": 105340711.51,
-        "grant_count": 755
-      },
-      {
-        "code": "GR",
-        "name": "Greece",
-        "total_eur": 104748288.22,
-        "grant_count": 7
+        "code": "MK",
+        "name": "MK",
+        "total_eur": 110579917.58,
+        "grant_count": 389
       },
       {
         "code": "UG",
@@ -781,22 +721,22 @@
         "grant_count": 147
       },
       {
+        "code": "GL",
+        "name": "GL",
+        "total_eur": 69438152.53,
+        "grant_count": 43
+      },
+      {
         "code": "BR",
         "name": "BR",
-        "total_eur": 66956604.28,
-        "grant_count": 549
+        "total_eur": 66837743.39,
+        "grant_count": 548
       },
       {
         "code": "BA",
         "name": "BA",
-        "total_eur": 66621134.44,
-        "grant_count": 341
-      },
-      {
-        "code": "AL",
-        "name": "AL",
-        "total_eur": 60533105.6,
-        "grant_count": 268
+        "total_eur": 59624370.6,
+        "grant_count": 339
       },
       {
         "code": "ML",
@@ -805,16 +745,40 @@
         "grant_count": 49
       },
       {
+        "code": "AL",
+        "name": "AL",
+        "total_eur": 58285843.41,
+        "grant_count": 254
+      },
+      {
+        "code": "LR",
+        "name": "LR",
+        "total_eur": 58167899.44,
+        "grant_count": 16
+      },
+      {
+        "code": "ME",
+        "name": "ME",
+        "total_eur": 56415918.37,
+        "grant_count": 217
+      },
+      {
+        "code": "CD",
+        "name": "CD",
+        "total_eur": 55749874.01,
+        "grant_count": 89
+      },
+      {
         "code": "SN",
         "name": "SN",
         "total_eur": 52195841.52,
         "grant_count": 192
       },
       {
-        "code": "CO",
-        "name": "CO",
-        "total_eur": 51542487.74,
-        "grant_count": 305
+        "code": "BF",
+        "name": "BF",
+        "total_eur": 51236938.7,
+        "grant_count": 94
       },
       {
         "code": "NG",
@@ -823,10 +787,10 @@
         "grant_count": 173
       },
       {
-        "code": "MK",
-        "name": "MK",
-        "total_eur": 50746312.51,
-        "grant_count": 286
+        "code": "AU",
+        "name": "AU",
+        "total_eur": 49050574.33,
+        "grant_count": 747
       },
       {
         "code": "IN",
@@ -841,34 +805,16 @@
         "grant_count": 301
       },
       {
+        "code": "MZ",
+        "name": "MZ",
+        "total_eur": 47890778.51,
+        "grant_count": 125
+      },
+      {
         "code": "CN",
         "name": "CN",
         "total_eur": 44962502.24,
         "grant_count": 701
-      },
-      {
-        "code": "GE",
-        "name": "GE",
-        "total_eur": 42156286.14,
-        "grant_count": 232
-      },
-      {
-        "code": "CD",
-        "name": "CD",
-        "total_eur": 41590443.38,
-        "grant_count": 76
-      },
-      {
-        "code": "AR",
-        "name": "AR",
-        "total_eur": 39478459.2,
-        "grant_count": 420
-      },
-      {
-        "code": "BF",
-        "name": "BF",
-        "total_eur": 38197237.7,
-        "grant_count": 79
       },
       {
         "code": "EG",
@@ -883,16 +829,40 @@
         "grant_count": 99
       },
       {
-        "code": "MZ",
-        "name": "MZ",
-        "total_eur": 32954731.25,
-        "grant_count": 87
+        "code": "MA",
+        "name": "MA",
+        "total_eur": 32242630.98,
+        "grant_count": 279
       },
       {
-        "code": "SW",
-        "name": "SW",
-        "total_eur": 32090145.97,
-        "grant_count": 6
+        "code": "GE",
+        "name": "GE",
+        "total_eur": 32060770.14,
+        "grant_count": 230
+      },
+      {
+        "code": "CO",
+        "name": "CO",
+        "total_eur": 30364323.35,
+        "grant_count": 264
+      },
+      {
+        "code": "BJ",
+        "name": "BJ",
+        "total_eur": 30259185.77,
+        "grant_count": 70
+      },
+      {
+        "code": "SL",
+        "name": "SL",
+        "total_eur": 30059995.32,
+        "grant_count": 37
+      },
+      {
+        "code": "AR",
+        "name": "AR",
+        "total_eur": 29971258.9,
+        "grant_count": 415
       },
       {
         "code": "CM",
@@ -901,22 +871,16 @@
         "grant_count": 110
       },
       {
-        "code": "ME",
-        "name": "ME",
-        "total_eur": 29327093.13,
-        "grant_count": 119
+        "code": "LY",
+        "name": "LY",
+        "total_eur": 29071526.51,
+        "grant_count": 10
       },
       {
-        "code": "EQ",
-        "name": "EQ",
+        "code": "GQ",
+        "name": "GQ",
         "total_eur": 28473462.16,
-        "grant_count": 1
-      },
-      {
-        "code": "SL",
-        "name": "SL",
-        "total_eur": 28460024.81,
-        "grant_count": 14
+        "grant_count": 2
       },
       {
         "code": "BD",
@@ -933,14 +897,32 @@
       {
         "code": "CL",
         "name": "CL",
-        "total_eur": 24658321.12,
-        "grant_count": 249
+        "total_eur": 26135449.42,
+        "grant_count": 254
+      },
+      {
+        "code": "ZM",
+        "name": "ZM",
+        "total_eur": 25691447.83,
+        "grant_count": 85
+      },
+      {
+        "code": "NC",
+        "name": "NC",
+        "total_eur": 25684778.28,
+        "grant_count": 22
       },
       {
         "code": "GA",
         "name": "GA",
-        "total_eur": 24644592.68,
-        "grant_count": 41
+        "total_eur": 24165303.6,
+        "grant_count": 38
+      },
+      {
+        "code": "CI",
+        "name": "CI",
+        "total_eur": 22479787.48,
+        "grant_count": 66
       },
       {
         "code": "LB",
@@ -955,22 +937,22 @@
         "grant_count": 74
       },
       {
-        "code": "BU",
-        "name": "BU",
-        "total_eur": 20080034.04,
-        "grant_count": 23
+        "code": "MW",
+        "name": "MW",
+        "total_eur": 18743182.11,
+        "grant_count": 67
       },
       {
-        "code": "ZM",
-        "name": "ZM",
-        "total_eur": 18779509.59,
-        "grant_count": 58
+        "code": "HT",
+        "name": "HT",
+        "total_eur": 18387635.53,
+        "grant_count": 8
       },
       {
-        "code": "HA",
-        "name": "HA",
-        "total_eur": 18107606.53,
-        "grant_count": 5
+        "code": "FO",
+        "name": "FO",
+        "total_eur": 18057308.81,
+        "grant_count": 81
       },
       {
         "code": "TH",
@@ -991,22 +973,10 @@
         "grant_count": 481
       },
       {
-        "code": "MO",
-        "name": "MO",
-        "total_eur": 17239820.93,
-        "grant_count": 48
-      },
-      {
-        "code": "BJ",
-        "name": "BJ",
-        "total_eur": 16414598.59,
-        "grant_count": 44
-      },
-      {
-        "code": "FO",
-        "name": "FO",
-        "total_eur": 15388904.1,
-        "grant_count": 71
+        "code": "ZW",
+        "name": "ZW",
+        "total_eur": 15174837.79,
+        "grant_count": 41
       },
       {
         "code": "NA",
@@ -1015,10 +985,10 @@
         "grant_count": 52
       },
       {
-        "code": "CI",
-        "name": "CI",
-        "total_eur": 14322068.53,
-        "grant_count": 42
+        "code": "LI",
+        "name": "LI",
+        "total_eur": 14387904.14,
+        "grant_count": 28
       },
       {
         "code": "PH",
@@ -1033,16 +1003,28 @@
         "grant_count": 123
       },
       {
-        "code": "MW",
-        "name": "MW",
-        "total_eur": 13068003.54,
-        "grant_count": 47
-      },
-      {
         "code": "PK",
         "name": "PK",
         "total_eur": 13013646.28,
         "grant_count": 51
+      },
+      {
+        "code": "CG",
+        "name": "CG",
+        "total_eur": 12604899.65,
+        "grant_count": 23
+      },
+      {
+        "code": "XK",
+        "name": "XK",
+        "total_eur": 12091713.75,
+        "grant_count": 104
+      },
+      {
+        "code": "UY",
+        "name": "UY",
+        "total_eur": 11643705.23,
+        "grant_count": 81
       },
       {
         "code": "IQ",
@@ -1051,10 +1033,22 @@
         "grant_count": 18
       },
       {
-        "code": "CG",
-        "name": "CG",
-        "total_eur": 10805452.08,
-        "grant_count": 17
+        "code": "CR",
+        "name": "CR",
+        "total_eur": 11146884.67,
+        "grant_count": 74
+      },
+      {
+        "code": "MG",
+        "name": "MG",
+        "total_eur": 11067500.25,
+        "grant_count": 47
+      },
+      {
+        "code": "AW",
+        "name": "AW",
+        "total_eur": 10360341.06,
+        "grant_count": 9
       },
       {
         "code": "EC",
@@ -1069,52 +1063,46 @@
         "grant_count": 95
       },
       {
-        "code": "BO",
-        "name": "BO",
-        "total_eur": 8657814.37,
-        "grant_count": 64
+        "code": "CV",
+        "name": "CV",
+        "total_eur": 8966126.87,
+        "grant_count": 52
       },
       {
-        "code": "IR",
-        "name": "IR",
-        "total_eur": 8628930.65,
-        "grant_count": 27
+        "code": "MR",
+        "name": "MR",
+        "total_eur": 8697643.06,
+        "grant_count": 13
       },
       {
-        "code": "MG",
-        "name": "MG",
-        "total_eur": 8481088.02,
-        "grant_count": 29
+        "code": "KZ",
+        "name": "KZ",
+        "total_eur": 8423124.37,
+        "grant_count": 84
       },
       {
-        "code": "UY",
-        "name": "UY",
-        "total_eur": 8373179.94,
-        "grant_count": 77
+        "code": "DZ",
+        "name": "DZ",
+        "total_eur": 8054511.44,
+        "grant_count": 81
       },
       {
-        "code": "GL",
-        "name": "GL",
-        "total_eur": 8291196.68,
-        "grant_count": 38
+        "code": "MY",
+        "name": "MY",
+        "total_eur": 8027155.1,
+        "grant_count": 111
       },
       {
-        "code": "ZW",
-        "name": "ZW",
-        "total_eur": 8263791.1,
-        "grant_count": 18
+        "code": "BB",
+        "name": "BB",
+        "total_eur": 7174491.64,
+        "grant_count": 4
       },
       {
-        "code": "PA",
-        "name": "PA",
-        "total_eur": 8104624.49,
-        "grant_count": 27
-      },
-      {
-        "code": "CR",
-        "name": "CR",
-        "total_eur": 6932997.47,
-        "grant_count": 64
+        "code": "BW",
+        "name": "BW",
+        "total_eur": 7097075.31,
+        "grant_count": 43
       },
       {
         "code": "BY",
@@ -1123,52 +1111,52 @@
         "grant_count": 98
       },
       {
-        "code": "ZI",
-        "name": "ZI",
-        "total_eur": 6911046.69,
-        "grant_count": 23
-      },
-      {
         "code": "SG",
         "name": "SG",
         "total_eur": 6749512.48,
         "grant_count": 103
       },
       {
-        "code": "IV",
-        "name": "IV",
-        "total_eur": 6702410.63,
+        "code": "NP",
+        "name": "NP",
+        "total_eur": 6607383.44,
+        "grant_count": 29
+      },
+      {
+        "code": "KG",
+        "name": "KG",
+        "total_eur": 6574440.79,
+        "grant_count": 39
+      },
+      {
+        "code": "LS",
+        "name": "LS",
+        "total_eur": 6227672.34,
         "grant_count": 11
-      },
-      {
-        "code": "MY",
-        "name": "MY",
-        "total_eur": 6701866.86,
-        "grant_count": 106
-      },
-      {
-        "code": "KO",
-        "name": "KO",
-        "total_eur": 6068651.66,
-        "grant_count": 58
-      },
-      {
-        "code": "XK",
-        "name": "XK",
-        "total_eur": 6023062.09,
-        "grant_count": 46
-      },
-      {
-        "code": "DZ",
-        "name": "DZ",
-        "total_eur": 5807249.25,
-        "grant_count": 67
       },
       {
         "code": "LK",
         "name": "LK",
-        "total_eur": 5274621.92,
-        "grant_count": 27
+        "total_eur": 6170358.93,
+        "grant_count": 29
+      },
+      {
+        "code": "MM",
+        "name": "MM",
+        "total_eur": 6044347.96,
+        "grant_count": 5
+      },
+      {
+        "code": "NE",
+        "name": "NE",
+        "total_eur": 5749779.96,
+        "grant_count": 22
+      },
+      {
+        "code": "VU",
+        "name": "VU",
+        "total_eur": 5197672.5,
+        "grant_count": 4
       },
       {
         "code": "GI",
@@ -1177,58 +1165,40 @@
         "grant_count": 14
       },
       {
-        "code": "VA",
-        "name": "VA",
-        "total_eur": 5000000.0,
-        "grant_count": 4
-      },
-      {
-        "code": "KZ",
-        "name": "KZ",
-        "total_eur": 4999056.48,
-        "grant_count": 67
-      },
-      {
         "code": "MH",
         "name": "MH",
         "total_eur": 4956290.63,
         "grant_count": 5
       },
       {
-        "code": "KY",
-        "name": "KY",
-        "total_eur": 4933165.03,
-        "grant_count": 8
+        "code": "JM",
+        "name": "JM",
+        "total_eur": 4615415.1,
+        "grant_count": 20
       },
       {
-        "code": "LE",
-        "name": "LE",
-        "total_eur": 4313223.09,
+        "code": "TL",
+        "name": "TL",
+        "total_eur": 4152871.75,
         "grant_count": 4
       },
       {
-        "code": "BW",
-        "name": "BW",
-        "total_eur": 4091804.68,
-        "grant_count": 24
+        "code": "PY",
+        "name": "PY",
+        "total_eur": 4088409.84,
+        "grant_count": 14
       },
       {
-        "code": "JM",
-        "name": "JM",
-        "total_eur": 3864012.06,
-        "grant_count": 18
+        "code": "KH",
+        "name": "KH",
+        "total_eur": 4078789.69,
+        "grant_count": 21
       },
       {
-        "code": "NP",
-        "name": "NP",
-        "total_eur": 3747531.75,
-        "grant_count": 17
-      },
-      {
-        "code": "CV",
-        "name": "CV",
-        "total_eur": 3707970.89,
-        "grant_count": 38
+        "code": "HK",
+        "name": "HK",
+        "total_eur": 3644932.58,
+        "grant_count": 57
       },
       {
         "code": "UZ",
@@ -1237,16 +1207,16 @@
         "grant_count": 46
       },
       {
-        "code": "KH",
-        "name": "KH",
-        "total_eur": 3469002.48,
-        "grant_count": 19
+        "code": "BO",
+        "name": "BO",
+        "total_eur": 3510592.04,
+        "grant_count": 38
       },
       {
-        "code": "KA",
-        "name": "KA",
-        "total_eur": 3424067.89,
-        "grant_count": 17
+        "code": "TG",
+        "name": "TG",
+        "total_eur": 3502657.1,
+        "grant_count": 16
       },
       {
         "code": "SS",
@@ -1255,16 +1225,10 @@
         "grant_count": 11
       },
       {
-        "code": "UR",
-        "name": "UR",
-        "total_eur": 3270525.29,
-        "grant_count": 4
-      },
-      {
-        "code": "SA",
-        "name": "SA",
-        "total_eur": 3217349.31,
-        "grant_count": 37
+        "code": "FJ",
+        "name": "FJ",
+        "total_eur": 3232532.74,
+        "grant_count": 14
       },
       {
         "code": "AZ",
@@ -1273,34 +1237,76 @@
         "grant_count": 62
       },
       {
+        "code": "SZ",
+        "name": "SZ",
+        "total_eur": 3156268.18,
+        "grant_count": 14
+      },
+      {
+        "code": "GW",
+        "name": "GW",
+        "total_eur": 3078513.13,
+        "grant_count": 7
+      },
+      {
+        "code": "GN",
+        "name": "GN",
+        "total_eur": 3072725.67,
+        "grant_count": 10
+      },
+      {
         "code": "TD",
         "name": "TD",
         "total_eur": 3066019.22,
         "grant_count": 4
       },
       {
-        "code": "EA",
-        "name": "EA",
-        "total_eur": 2993465.87,
-        "grant_count": 3
+        "code": "BI",
+        "name": "BI",
+        "total_eur": 2998265.94,
+        "grant_count": 20
       },
       {
-        "code": "GW",
-        "name": "GW",
-        "total_eur": 2916636.17,
-        "grant_count": 6
+        "code": "MU",
+        "name": "MU",
+        "total_eur": 2969826.23,
+        "grant_count": 28
       },
       {
-        "code": "FA",
-        "name": "FA",
-        "total_eur": 2668404.71,
-        "grant_count": 10
+        "code": "PF",
+        "name": "PF",
+        "total_eur": 2778555.98,
+        "grant_count": 13
       },
       {
-        "code": "GN",
-        "name": "GN",
-        "total_eur": 2320058.75,
-        "grant_count": 8
+        "code": "PG",
+        "name": "PG",
+        "total_eur": 2669622.75,
+        "grant_count": 13
+      },
+      {
+        "code": "TW",
+        "name": "TW",
+        "total_eur": 2439706.05,
+        "grant_count": 126
+      },
+      {
+        "code": "BQ",
+        "name": "BQ",
+        "total_eur": 2428257.95,
+        "grant_count": 11
+      },
+      {
+        "code": "GT",
+        "name": "GT",
+        "total_eur": 2358793.41,
+        "grant_count": 18
+      },
+      {
+        "code": "PA",
+        "name": "PA",
+        "total_eur": 2338341.65,
+        "grant_count": 16
       },
       {
         "code": "NI",
@@ -1309,52 +1315,28 @@
         "grant_count": 8
       },
       {
-        "code": "HK",
-        "name": "HK",
-        "total_eur": 2289720.99,
-        "grant_count": 55
-      },
-      {
         "code": "SD",
         "name": "SD",
         "total_eur": 2268389.92,
         "grant_count": 13
       },
       {
-        "code": "NC",
-        "name": "NC",
-        "total_eur": 2219282.77,
-        "grant_count": 17
-      },
-      {
-        "code": "MU",
-        "name": "MU",
-        "total_eur": 2182604.5,
-        "grant_count": 23
-      },
-      {
-        "code": "GU",
-        "name": "GU",
-        "total_eur": 2153848.15,
+        "code": "MN",
+        "name": "MN",
+        "total_eur": 2234512.67,
         "grant_count": 13
       },
       {
-        "code": "BI",
-        "name": "BI",
-        "total_eur": 1919600.86,
-        "grant_count": 13
+        "code": "AE",
+        "name": "AE",
+        "total_eur": 2144031.78,
+        "grant_count": 28
       },
       {
-        "code": "TG",
-        "name": "TG",
-        "total_eur": 1919059.5,
-        "grant_count": 12
-      },
-      {
-        "code": "LS",
-        "name": "LS",
-        "total_eur": 1914449.25,
-        "grant_count": 7
+        "code": "WS",
+        "name": "WS",
+        "total_eur": 2142720.0,
+        "grant_count": 3
       },
       {
         "code": "DJ",
@@ -1372,7 +1354,7 @@
         "code": "SO",
         "name": "SO",
         "total_eur": 1793143.59,
-        "grant_count": 10
+        "grant_count": 9
       },
       {
         "code": "CU",
@@ -1381,52 +1363,16 @@
         "grant_count": 45
       },
       {
-        "code": "TW",
-        "name": "TW",
-        "total_eur": 1760930.8,
-        "grant_count": 124
+        "code": "TJ",
+        "name": "TJ",
+        "total_eur": 1668361.06,
+        "grant_count": 21
       },
       {
-        "code": "SZ",
-        "name": "SZ",
-        "total_eur": 1750170.5,
-        "grant_count": 9
-      },
-      {
-        "code": "GT",
-        "name": "GT",
-        "total_eur": 1695149.38,
-        "grant_count": 12
-      },
-      {
-        "code": "TA",
-        "name": "TA",
-        "total_eur": 1688929.31,
-        "grant_count": 6
-      },
-      {
-        "code": "HO",
-        "name": "HO",
-        "total_eur": 1682906.08,
-        "grant_count": 4
-      },
-      {
-        "code": "DE;HU",
-        "name": "DE;HU",
-        "total_eur": 1654750.25,
-        "grant_count": 2
-      },
-      {
-        "code": "KG",
-        "name": "KG",
-        "total_eur": 1641275.76,
-        "grant_count": 31
-      },
-      {
-        "code": "TO",
-        "name": "TO",
-        "total_eur": 1583597.6,
-        "grant_count": 4
+        "code": "IR",
+        "name": "IR",
+        "total_eur": 1557254.53,
+        "grant_count": 26
       },
       {
         "code": "SY",
@@ -1435,22 +1381,16 @@
         "grant_count": 13
       },
       {
-        "code": "SR",
-        "name": "SR",
-        "total_eur": 1388247.01,
-        "grant_count": 5
-      },
-      {
         "code": "DO",
         "name": "DO",
         "total_eur": 1335712.15,
         "grant_count": 16
       },
       {
-        "code": "UN",
-        "name": "UN",
-        "total_eur": 1273811.89,
-        "grant_count": 7
+        "code": "GM",
+        "name": "GM",
+        "total_eur": 1279989.08,
+        "grant_count": 6
       },
       {
         "code": "AI",
@@ -1459,10 +1399,10 @@
         "grant_count": 6
       },
       {
-        "code": "TL",
-        "name": "TL",
-        "total_eur": 1159405.88,
-        "grant_count": 1
+        "code": "GY",
+        "name": "GY",
+        "total_eur": 1151187.15,
+        "grant_count": 5
       },
       {
         "code": "LA",
@@ -1471,58 +1411,46 @@
         "grant_count": 13
       },
       {
-        "code": "MI",
-        "name": "MI",
+        "code": "MV",
+        "name": "MV",
+        "total_eur": 1006010.64,
+        "grant_count": 10
+      },
+      {
+        "code": "SA",
+        "name": "SA",
+        "total_eur": 937615.03,
+        "grant_count": 31
+      },
+      {
+        "code": "FM",
+        "name": "FM",
         "total_eur": 887331.02,
         "grant_count": 2
       },
       {
-        "code": "AE",
-        "name": "AE",
-        "total_eur": 870219.89,
-        "grant_count": 21
+        "code": "KW",
+        "name": "KW",
+        "total_eur": 829574.89,
+        "grant_count": 5
       },
       {
-        "code": "AW",
-        "name": "AW",
-        "total_eur": 853140.76,
-        "grant_count": 4
-      },
-      {
-        "code": "FJ",
-        "name": "FJ",
-        "total_eur": 827682.72,
-        "grant_count": 8
-      },
-      {
-        "code": "GM",
-        "name": "GM",
-        "total_eur": 800700.0,
-        "grant_count": 3
-      },
-      {
-        "code": "JA",
-        "name": "JA",
-        "total_eur": 751403.04,
-        "grant_count": 2
-      },
-      {
-        "code": "MV",
-        "name": "MV",
-        "total_eur": 740981.64,
+        "code": "BT",
+        "name": "BT",
+        "total_eur": 778649.72,
         "grant_count": 7
       },
       {
-        "code": "LR",
-        "name": "LR",
-        "total_eur": 738499.25,
+        "code": "HN",
+        "name": "HN",
+        "total_eur": 711923.49,
         "grant_count": 7
       },
       {
-        "code": "PG",
-        "name": "PG",
-        "total_eur": 727156.0,
-        "grant_count": 9
+        "code": "AO",
+        "name": "AO",
+        "total_eur": 690807.58,
+        "grant_count": 12
       },
       {
         "code": "AF",
@@ -1531,33 +1459,33 @@
         "grant_count": 5
       },
       {
-        "code": "TJ",
-        "name": "TJ",
-        "total_eur": 658207.0,
-        "grant_count": 17
-      },
-      {
-        "code": "BH",
-        "name": "BH",
-        "total_eur": 644268.69,
-        "grant_count": 7
-      },
-      {
         "code": "MC",
         "name": "MC",
         "total_eur": 631876.85,
         "grant_count": 11
       },
       {
-        "code": "KU",
-        "name": "KU",
-        "total_eur": 623065.0,
-        "grant_count": 1
+        "code": "SC",
+        "name": "SC",
+        "total_eur": 571921.67,
+        "grant_count": 6
       },
       {
-        "code": "GY",
-        "name": "GY",
-        "total_eur": 575526.91,
+        "code": "CF",
+        "name": "CF",
+        "total_eur": 510009.96,
+        "grant_count": 12
+      },
+      {
+        "code": "SV",
+        "name": "SV",
+        "total_eur": 493989.73,
+        "grant_count": 4
+      },
+      {
+        "code": "SR",
+        "name": "SR",
+        "total_eur": 492510.0,
         "grant_count": 3
       },
       {
@@ -1565,18 +1493,6 @@
         "name": "CW",
         "total_eur": 470008.0,
         "grant_count": 3
-      },
-      {
-        "code": "AN",
-        "name": "AN",
-        "total_eur": 465356.13,
-        "grant_count": 5
-      },
-      {
-        "code": "SC",
-        "name": "SC",
-        "total_eur": 462177.97,
-        "grant_count": 4
       },
       {
         "code": "OM",
@@ -1589,24 +1505,6 @@
         "name": "ER",
         "total_eur": 446734.8,
         "grant_count": 1
-      },
-      {
-        "code": "PF",
-        "name": "PF",
-        "total_eur": 439933.89,
-        "grant_count": 11
-      },
-      {
-        "code": "HN",
-        "name": "HN",
-        "total_eur": 384229.0,
-        "grant_count": 5
-      },
-      {
-        "code": "CF",
-        "name": "CF",
-        "total_eur": 376547.0,
-        "grant_count": 6
       },
       {
         "code": "YE",
@@ -1627,76 +1525,28 @@
         "grant_count": 1
       },
       {
-        "code": "BQ",
-        "name": "BQ",
-        "total_eur": 286306.25,
-        "grant_count": 4
-      },
-      {
-        "code": "MR",
-        "name": "MR",
-        "total_eur": 281553.75,
-        "grant_count": 5
-      },
-      {
-        "code": "HT",
-        "name": "HT",
-        "total_eur": 280029.0,
+        "code": "VG",
+        "name": "VG",
+        "total_eur": 304625.13,
         "grant_count": 3
       },
       {
-        "code": "PY",
-        "name": "PY",
-        "total_eur": 264593.75,
-        "grant_count": 7
+        "code": "TT",
+        "name": "TT",
+        "total_eur": 296425.51,
+        "grant_count": 4
       },
       {
-        "code": "LY",
-        "name": "LY",
-        "total_eur": 251112.5,
-        "grant_count": 6
-      },
-      {
-        "code": "AO",
-        "name": "AO",
-        "total_eur": 240975.0,
-        "grant_count": 8
+        "code": "ST",
+        "name": "ST",
+        "total_eur": 239734.28,
+        "grant_count": 10
       },
       {
         "code": "QA",
         "name": "QA",
         "total_eur": 224699.89,
         "grant_count": 6
-      },
-      {
-        "code": "BT",
-        "name": "BT",
-        "total_eur": 224163.75,
-        "grant_count": 4
-      },
-      {
-        "code": "KW",
-        "name": "KW",
-        "total_eur": 206509.89,
-        "grant_count": 4
-      },
-      {
-        "code": "VU",
-        "name": "VU",
-        "total_eur": 197672.5,
-        "grant_count": 3
-      },
-      {
-        "code": "VG",
-        "name": "VG",
-        "total_eur": 185764.24,
-        "grant_count": 2
-      },
-      {
-        "code": "BB",
-        "name": "BB",
-        "total_eur": 177727.8,
-        "grant_count": 2
       },
       {
         "code": "TM",
@@ -1708,49 +1558,31 @@
         "code": "SB",
         "name": "SB",
         "total_eur": 140850.0,
-        "grant_count": 2
-      },
-      {
-        "code": "ST",
-        "name": "ST",
-        "total_eur": 134691.57,
-        "grant_count": 7
-      },
-      {
-        "code": "CE",
-        "name": "CE",
-        "total_eur": 133462.96,
-        "grant_count": 6
-      },
-      {
-        "code": "SV",
-        "name": "SV",
-        "total_eur": 116885.03,
-        "grant_count": 2
-      },
-      {
-        "code": "WS",
-        "name": "WS",
-        "total_eur": 102720.0,
-        "grant_count": 1
-      },
-      {
-        "code": "TT",
-        "name": "TT",
-        "total_eur": 89898.52,
-        "grant_count": 2
-      },
-      {
-        "code": "MM",
-        "name": "MM",
-        "total_eur": 82680.0,
         "grant_count": 3
       },
       {
-        "code": "MN",
-        "name": "MN",
-        "total_eur": 42500.0,
-        "grant_count": 7
+        "code": "LC",
+        "name": "LC",
+        "total_eur": 134691.57,
+        "grant_count": 1
+      },
+      {
+        "code": "KM",
+        "name": "KM",
+        "total_eur": 127682.0,
+        "grant_count": 3
+      },
+      {
+        "code": "MO",
+        "name": "MO",
+        "total_eur": 111761.0,
+        "grant_count": 4
+      },
+      {
+        "code": "BH",
+        "name": "BH",
+        "total_eur": 89782.72,
+        "grant_count": 4
       },
       {
         "code": "BN",
@@ -1765,15 +1597,15 @@
         "grant_count": 1
       },
       {
+        "code": "AD",
+        "name": "AD",
+        "total_eur": 15523.55,
+        "grant_count": 2
+      },
+      {
         "code": "GF",
         "name": "GF",
         "total_eur": 11111.95,
-        "grant_count": 1
-      },
-      {
-        "code": "GQ",
-        "name": "GQ",
-        "total_eur": 0.0,
         "grant_count": 1
       },
       {
@@ -1783,10 +1615,22 @@
         "grant_count": 1
       },
       {
+        "code": "VA",
+        "name": "VA",
+        "total_eur": 0.0,
+        "grant_count": 3
+      },
+      {
         "code": "PR",
         "name": "PR",
         "total_eur": 0.0,
         "grant_count": 1
+      },
+      {
+        "code": "GU",
+        "name": "GU",
+        "total_eur": 0.0,
+        "grant_count": 2
       },
       {
         "code": "IM",
@@ -1795,20 +1639,8 @@
         "grant_count": 1
       },
       {
-        "code": "KM",
-        "name": "KM",
-        "total_eur": 0.0,
-        "grant_count": 1
-      },
-      {
         "code": "MP",
         "name": "MP",
-        "total_eur": 0.0,
-        "grant_count": 1
-      },
-      {
-        "code": "AD",
-        "name": "AD",
         "total_eur": 0.0,
         "grant_count": 1
       },
