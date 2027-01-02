@@ -196,7 +196,7 @@ def check_url_live(
     Returns (ok, status_or_error, attempts_made).
     """
     headers = {
-        "User-Agent": "open-eu-audit-bouncer/1.0 (+https://github.com/VektorError/open-eu-audit)",
+        "User-Agent": "open-eu-audit-bouncer/1.0 (+https://github.com/open-eu-audit/open-eu-audit.github.io)",
         "Accept": "text/html,application/json,*/*;q=0.8",
         "Accept-Encoding": "gzip",
         "Connection": "close",

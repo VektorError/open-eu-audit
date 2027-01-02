@@ -26,6 +26,7 @@
   --gray-border: #cbd5e1;
   --slate-bar: #64748b;
   --radius: 12px;
+  --shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
 }
 
 * { box-sizing: border-box; }
@@ -1270,6 +1271,7 @@ html[data-theme="dark"] {
   --gray: #cbd5e1;
   --gray-bg: #1b283d;
   --gray-border: #334155;
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.32);
   color-scheme: dark;
 }
 
