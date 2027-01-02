@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T20:38:49.079162Z",
+  "generated_utc": "2027-01-02T20:40:34.432357Z",
   "priority_policy": "verify_first_then_unchecked",
   "note": "Verify-First priority queue across ALL 118,110 official EU grants (HORIZON, H2020, FP7, FTS, KOHESIO). Always pick from `verify_first` first (skipping any grant your github_handle already audited) so in-progress & disputed grants reach multi-AI consensus fastest; then pick from `unchecked_next`. `cases` combines both lists in priority order. Full per-programme indexes live in site/data/index-<PROG>.json.gz; look up any grant via `python scripts/get_case.py <grant-id>`.",
   "snapshot": {
@@ -443,6 +443,1400 @@
         "grant_count": 8581
       }
     ],
+    "all_countries": [
+      {
+        "code": "PL",
+        "name": "Poland",
+        "total_eur": 49089524029.36,
+        "grant_count": 8589
+      },
+      {
+        "code": "ES",
+        "name": "Spain",
+        "total_eur": 46355217047.42,
+        "grant_count": 26648
+      },
+      {
+        "code": "IT",
+        "name": "Italy",
+        "total_eur": 36026543607.59,
+        "grant_count": 24920
+      },
+      {
+        "code": "DE",
+        "name": "Germany",
+        "total_eur": 34083436089.98,
+        "grant_count": 30624
+      },
+      {
+        "code": "FR",
+        "name": "France",
+        "total_eur": 31233454592.35,
+        "grant_count": 25298
+      },
+      {
+        "code": "RO",
+        "name": "Romania",
+        "total_eur": 30072290314.66,
+        "grant_count": 4483
+      },
+      {
+        "code": "UK",
+        "name": "United Kingdom",
+        "total_eur": 18583457571.03,
+        "grant_count": 27505
+      },
+      {
+        "code": "BE",
+        "name": "Belgium",
+        "total_eur": 17760410588.77,
+        "grant_count": 20243
+      },
+      {
+        "code": "NL",
+        "name": "Netherlands",
+        "total_eur": 16751535992.37,
+        "grant_count": 18603
+      },
+      {
+        "code": "CZ",
+        "name": "Czechia",
+        "total_eur": 15069812379.4,
+        "grant_count": 5384
+      },
+      {
+        "code": "PT",
+        "name": "Portugal",
+        "total_eur": 12673936401.37,
+        "grant_count": 8385
+      },
+      {
+        "code": "HU",
+        "name": "Hungary",
+        "total_eur": 12348563479.56,
+        "grant_count": 3986
+      },
+      {
+        "code": "HR",
+        "name": "Croatia",
+        "total_eur": 8192020486.35,
+        "grant_count": 2204
+      },
+      {
+        "code": "SK",
+        "name": "Slovakia",
+        "total_eur": 7953290175.79,
+        "grant_count": 2026
+      },
+      {
+        "code": "SE",
+        "name": "Sweden",
+        "total_eur": 7630486566.76,
+        "grant_count": 10334
+      },
+      {
+        "code": "CH",
+        "name": "Switzerland",
+        "total_eur": 7234472071.23,
+        "grant_count": 10374
+      },
+      {
+        "code": "BG",
+        "name": "Bulgaria",
+        "total_eur": 6759064334.7,
+        "grant_count": 2535
+      },
+      {
+        "code": "AT",
+        "name": "Austria",
+        "total_eur": 6139323815.21,
+        "grant_count": 9495
+      },
+      {
+        "code": "EL",
+        "name": "Greece",
+        "total_eur": 6055474821.78,
+        "grant_count": 9806
+      },
+      {
+        "code": "DK",
+        "name": "Denmark",
+        "total_eur": 6011347994.06,
+        "grant_count": 8581
+      },
+      {
+        "code": "FI",
+        "name": "Finland",
+        "total_eur": 5076685156.59,
+        "grant_count": 7027
+      },
+      {
+        "code": "NO",
+        "name": "Norway",
+        "total_eur": 5049757051.09,
+        "grant_count": 6195
+      },
+      {
+        "code": "LT",
+        "name": "Lithuania",
+        "total_eur": 4451488781.52,
+        "grant_count": 2073
+      },
+      {
+        "code": "IE",
+        "name": "Ireland",
+        "total_eur": 4311245942.4,
+        "grant_count": 6368
+      },
+      {
+        "code": "LU",
+        "name": "Luxembourg",
+        "total_eur": 3599895528.09,
+        "grant_count": 3375
+      },
+      {
+        "code": "UA",
+        "name": "Ukraine",
+        "total_eur": 3334665693.22,
+        "grant_count": 1028
+      },
+      {
+        "code": "IL",
+        "name": "Israel",
+        "total_eur": 3302392224.81,
+        "grant_count": 4430
+      },
+      {
+        "code": "EE",
+        "name": "Estonia",
+        "total_eur": 3139108062.68,
+        "grant_count": 2458
+      },
+      {
+        "code": "LV",
+        "name": "Latvia",
+        "total_eur": 2965352843.26,
+        "grant_count": 1559
+      },
+      {
+        "code": "TR",
+        "name": "Türkiye",
+        "total_eur": 1777882798.56,
+        "grant_count": 3034
+      },
+      {
+        "code": "US",
+        "name": "United States",
+        "total_eur": 1756319143.65,
+        "grant_count": 3821
+      },
+      {
+        "code": "SI",
+        "name": "Slovenia",
+        "total_eur": 1324867368.41,
+        "grant_count": 3277
+      },
+      {
+        "code": "CY",
+        "name": "Cyprus",
+        "total_eur": 1040595177.86,
+        "grant_count": 2526
+      },
+      {
+        "code": "MT",
+        "name": "Malta",
+        "total_eur": 749835880.43,
+        "grant_count": 840
+      },
+      {
+        "code": "RS",
+        "name": "Serbia",
+        "total_eur": 381836151.07,
+        "grant_count": 1170
+      },
+      {
+        "code": "IS",
+        "name": "Iceland",
+        "total_eur": 377403226.12,
+        "grant_count": 767
+      },
+      {
+        "code": "PS",
+        "name": "PS",
+        "total_eur": 275264079.49,
+        "grant_count": 62
+      },
+      {
+        "code": "ZA",
+        "name": "ZA",
+        "total_eur": 270205685.33,
+        "grant_count": 773
+      },
+      {
+        "code": "PO",
+        "name": "PO",
+        "total_eur": 264421876.19,
+        "grant_count": 32
+      },
+      {
+        "code": "NE",
+        "name": "NE",
+        "total_eur": 250046315.31,
+        "grant_count": 69
+      },
+      {
+        "code": "CA",
+        "name": "Canada",
+        "total_eur": 234556527.45,
+        "grant_count": 1094
+      },
+      {
+        "code": "KE",
+        "name": "KE",
+        "total_eur": 211865014.14,
+        "grant_count": 405
+      },
+      {
+        "code": "MD",
+        "name": "MD",
+        "total_eur": 162041820.8,
+        "grant_count": 304
+      },
+      {
+        "code": "JO",
+        "name": "JO",
+        "total_eur": 143473638.35,
+        "grant_count": 113
+      },
+      {
+        "code": "RE",
+        "name": "RE",
+        "total_eur": 131364196.25,
+        "grant_count": 325
+      },
+      {
+        "code": "MA",
+        "name": "MA",
+        "total_eur": 111131455.13,
+        "grant_count": 437
+      },
+      {
+        "code": "LI",
+        "name": "LI",
+        "total_eur": 109503304.03,
+        "grant_count": 42
+      },
+      {
+        "code": "AU",
+        "name": "AU",
+        "total_eur": 105340711.51,
+        "grant_count": 755
+      },
+      {
+        "code": "GR",
+        "name": "Greece",
+        "total_eur": 104748288.22,
+        "grant_count": 7
+      },
+      {
+        "code": "UG",
+        "name": "UG",
+        "total_eur": 99153086.83,
+        "grant_count": 234
+      },
+      {
+        "code": "GH",
+        "name": "GH",
+        "total_eur": 81552555.17,
+        "grant_count": 246
+      },
+      {
+        "code": "RU",
+        "name": "RU",
+        "total_eur": 75752085.0,
+        "grant_count": 483
+      },
+      {
+        "code": "TZ",
+        "name": "TZ",
+        "total_eur": 74404596.52,
+        "grant_count": 186
+      },
+      {
+        "code": "ET",
+        "name": "ET",
+        "total_eur": 72209978.19,
+        "grant_count": 183
+      },
+      {
+        "code": "KR",
+        "name": "KR",
+        "total_eur": 70312606.18,
+        "grant_count": 273
+      },
+      {
+        "code": "AM",
+        "name": "AM",
+        "total_eur": 69894849.23,
+        "grant_count": 147
+      },
+      {
+        "code": "BR",
+        "name": "BR",
+        "total_eur": 66956604.28,
+        "grant_count": 549
+      },
+      {
+        "code": "BA",
+        "name": "BA",
+        "total_eur": 66621134.44,
+        "grant_count": 341
+      },
+      {
+        "code": "AL",
+        "name": "AL",
+        "total_eur": 60533105.6,
+        "grant_count": 268
+      },
+      {
+        "code": "ML",
+        "name": "ML",
+        "total_eur": 58664063.11,
+        "grant_count": 49
+      },
+      {
+        "code": "SN",
+        "name": "SN",
+        "total_eur": 52195841.52,
+        "grant_count": 192
+      },
+      {
+        "code": "CO",
+        "name": "CO",
+        "total_eur": 51542487.74,
+        "grant_count": 305
+      },
+      {
+        "code": "NG",
+        "name": "NG",
+        "total_eur": 50853024.11,
+        "grant_count": 173
+      },
+      {
+        "code": "MK",
+        "name": "MK",
+        "total_eur": 50746312.51,
+        "grant_count": 286
+      },
+      {
+        "code": "IN",
+        "name": "IN",
+        "total_eur": 47998348.23,
+        "grant_count": 365
+      },
+      {
+        "code": "TN",
+        "name": "TN",
+        "total_eur": 47979743.5,
+        "grant_count": 301
+      },
+      {
+        "code": "CN",
+        "name": "CN",
+        "total_eur": 44962502.24,
+        "grant_count": 701
+      },
+      {
+        "code": "GE",
+        "name": "GE",
+        "total_eur": 42156286.14,
+        "grant_count": 232
+      },
+      {
+        "code": "CD",
+        "name": "CD",
+        "total_eur": 41590443.38,
+        "grant_count": 76
+      },
+      {
+        "code": "AR",
+        "name": "AR",
+        "total_eur": 39478459.2,
+        "grant_count": 420
+      },
+      {
+        "code": "BF",
+        "name": "BF",
+        "total_eur": 38197237.7,
+        "grant_count": 79
+      },
+      {
+        "code": "EG",
+        "name": "EG",
+        "total_eur": 38047515.89,
+        "grant_count": 257
+      },
+      {
+        "code": "ID",
+        "name": "ID",
+        "total_eur": 36661729.51,
+        "grant_count": 99
+      },
+      {
+        "code": "MZ",
+        "name": "MZ",
+        "total_eur": 32954731.25,
+        "grant_count": 87
+      },
+      {
+        "code": "SW",
+        "name": "SW",
+        "total_eur": 32090145.97,
+        "grant_count": 6
+      },
+      {
+        "code": "CM",
+        "name": "CM",
+        "total_eur": 29417065.6,
+        "grant_count": 110
+      },
+      {
+        "code": "ME",
+        "name": "ME",
+        "total_eur": 29327093.13,
+        "grant_count": 119
+      },
+      {
+        "code": "EQ",
+        "name": "EQ",
+        "total_eur": 28473462.16,
+        "grant_count": 1
+      },
+      {
+        "code": "SL",
+        "name": "SL",
+        "total_eur": 28460024.81,
+        "grant_count": 14
+      },
+      {
+        "code": "BD",
+        "name": "BD",
+        "total_eur": 27388177.93,
+        "grant_count": 39
+      },
+      {
+        "code": "NZ",
+        "name": "NZ",
+        "total_eur": 26276315.42,
+        "grant_count": 206
+      },
+      {
+        "code": "CL",
+        "name": "CL",
+        "total_eur": 24658321.12,
+        "grant_count": 249
+      },
+      {
+        "code": "GA",
+        "name": "GA",
+        "total_eur": 24644592.68,
+        "grant_count": 41
+      },
+      {
+        "code": "LB",
+        "name": "LB",
+        "total_eur": 22454044.39,
+        "grant_count": 127
+      },
+      {
+        "code": "RW",
+        "name": "RW",
+        "total_eur": 22378284.12,
+        "grant_count": 74
+      },
+      {
+        "code": "BU",
+        "name": "BU",
+        "total_eur": 20080034.04,
+        "grant_count": 23
+      },
+      {
+        "code": "ZM",
+        "name": "ZM",
+        "total_eur": 18779509.59,
+        "grant_count": 58
+      },
+      {
+        "code": "HA",
+        "name": "HA",
+        "total_eur": 18107606.53,
+        "grant_count": 5
+      },
+      {
+        "code": "TH",
+        "name": "TH",
+        "total_eur": 18021969.59,
+        "grant_count": 152
+      },
+      {
+        "code": "MX",
+        "name": "MX",
+        "total_eur": 17660931.4,
+        "grant_count": 226
+      },
+      {
+        "code": "JP",
+        "name": "JP",
+        "total_eur": 17441075.15,
+        "grant_count": 481
+      },
+      {
+        "code": "MO",
+        "name": "MO",
+        "total_eur": 17239820.93,
+        "grant_count": 48
+      },
+      {
+        "code": "BJ",
+        "name": "BJ",
+        "total_eur": 16414598.59,
+        "grant_count": 44
+      },
+      {
+        "code": "FO",
+        "name": "FO",
+        "total_eur": 15388904.1,
+        "grant_count": 71
+      },
+      {
+        "code": "NA",
+        "name": "NA",
+        "total_eur": 15030481.97,
+        "grant_count": 52
+      },
+      {
+        "code": "CI",
+        "name": "CI",
+        "total_eur": 14322068.53,
+        "grant_count": 42
+      },
+      {
+        "code": "PH",
+        "name": "PH",
+        "total_eur": 13423604.92,
+        "grant_count": 64
+      },
+      {
+        "code": "VN",
+        "name": "VN",
+        "total_eur": 13392722.28,
+        "grant_count": 123
+      },
+      {
+        "code": "MW",
+        "name": "MW",
+        "total_eur": 13068003.54,
+        "grant_count": 47
+      },
+      {
+        "code": "PK",
+        "name": "PK",
+        "total_eur": 13013646.28,
+        "grant_count": 51
+      },
+      {
+        "code": "IQ",
+        "name": "IQ",
+        "total_eur": 11317122.81,
+        "grant_count": 18
+      },
+      {
+        "code": "CG",
+        "name": "CG",
+        "total_eur": 10805452.08,
+        "grant_count": 17
+      },
+      {
+        "code": "EC",
+        "name": "EC",
+        "total_eur": 10225069.82,
+        "grant_count": 81
+      },
+      {
+        "code": "PE",
+        "name": "PE",
+        "total_eur": 9640361.83,
+        "grant_count": 95
+      },
+      {
+        "code": "BO",
+        "name": "BO",
+        "total_eur": 8657814.37,
+        "grant_count": 64
+      },
+      {
+        "code": "IR",
+        "name": "IR",
+        "total_eur": 8628930.65,
+        "grant_count": 27
+      },
+      {
+        "code": "MG",
+        "name": "MG",
+        "total_eur": 8481088.02,
+        "grant_count": 29
+      },
+      {
+        "code": "UY",
+        "name": "UY",
+        "total_eur": 8373179.94,
+        "grant_count": 77
+      },
+      {
+        "code": "GL",
+        "name": "GL",
+        "total_eur": 8291196.68,
+        "grant_count": 38
+      },
+      {
+        "code": "ZW",
+        "name": "ZW",
+        "total_eur": 8263791.1,
+        "grant_count": 18
+      },
+      {
+        "code": "PA",
+        "name": "PA",
+        "total_eur": 8104624.49,
+        "grant_count": 27
+      },
+      {
+        "code": "CR",
+        "name": "CR",
+        "total_eur": 6932997.47,
+        "grant_count": 64
+      },
+      {
+        "code": "BY",
+        "name": "BY",
+        "total_eur": 6925972.47,
+        "grant_count": 98
+      },
+      {
+        "code": "ZI",
+        "name": "ZI",
+        "total_eur": 6911046.69,
+        "grant_count": 23
+      },
+      {
+        "code": "SG",
+        "name": "SG",
+        "total_eur": 6749512.48,
+        "grant_count": 103
+      },
+      {
+        "code": "IV",
+        "name": "IV",
+        "total_eur": 6702410.63,
+        "grant_count": 11
+      },
+      {
+        "code": "MY",
+        "name": "MY",
+        "total_eur": 6701866.86,
+        "grant_count": 106
+      },
+      {
+        "code": "KO",
+        "name": "KO",
+        "total_eur": 6068651.66,
+        "grant_count": 58
+      },
+      {
+        "code": "XK",
+        "name": "XK",
+        "total_eur": 6023062.09,
+        "grant_count": 46
+      },
+      {
+        "code": "DZ",
+        "name": "DZ",
+        "total_eur": 5807249.25,
+        "grant_count": 67
+      },
+      {
+        "code": "LK",
+        "name": "LK",
+        "total_eur": 5274621.92,
+        "grant_count": 27
+      },
+      {
+        "code": "GI",
+        "name": "GI",
+        "total_eur": 5042410.38,
+        "grant_count": 14
+      },
+      {
+        "code": "VA",
+        "name": "VA",
+        "total_eur": 5000000.0,
+        "grant_count": 4
+      },
+      {
+        "code": "KZ",
+        "name": "KZ",
+        "total_eur": 4999056.48,
+        "grant_count": 67
+      },
+      {
+        "code": "MH",
+        "name": "MH",
+        "total_eur": 4956290.63,
+        "grant_count": 5
+      },
+      {
+        "code": "KY",
+        "name": "KY",
+        "total_eur": 4933165.03,
+        "grant_count": 8
+      },
+      {
+        "code": "LE",
+        "name": "LE",
+        "total_eur": 4313223.09,
+        "grant_count": 4
+      },
+      {
+        "code": "BW",
+        "name": "BW",
+        "total_eur": 4091804.68,
+        "grant_count": 24
+      },
+      {
+        "code": "JM",
+        "name": "JM",
+        "total_eur": 3864012.06,
+        "grant_count": 18
+      },
+      {
+        "code": "NP",
+        "name": "NP",
+        "total_eur": 3747531.75,
+        "grant_count": 17
+      },
+      {
+        "code": "CV",
+        "name": "CV",
+        "total_eur": 3707970.89,
+        "grant_count": 38
+      },
+      {
+        "code": "UZ",
+        "name": "UZ",
+        "total_eur": 3619046.66,
+        "grant_count": 46
+      },
+      {
+        "code": "KH",
+        "name": "KH",
+        "total_eur": 3469002.48,
+        "grant_count": 19
+      },
+      {
+        "code": "KA",
+        "name": "KA",
+        "total_eur": 3424067.89,
+        "grant_count": 17
+      },
+      {
+        "code": "SS",
+        "name": "SS",
+        "total_eur": 3283726.27,
+        "grant_count": 11
+      },
+      {
+        "code": "UR",
+        "name": "UR",
+        "total_eur": 3270525.29,
+        "grant_count": 4
+      },
+      {
+        "code": "SA",
+        "name": "SA",
+        "total_eur": 3217349.31,
+        "grant_count": 37
+      },
+      {
+        "code": "AZ",
+        "name": "AZ",
+        "total_eur": 3182431.28,
+        "grant_count": 62
+      },
+      {
+        "code": "TD",
+        "name": "TD",
+        "total_eur": 3066019.22,
+        "grant_count": 4
+      },
+      {
+        "code": "EA",
+        "name": "EA",
+        "total_eur": 2993465.87,
+        "grant_count": 3
+      },
+      {
+        "code": "GW",
+        "name": "GW",
+        "total_eur": 2916636.17,
+        "grant_count": 6
+      },
+      {
+        "code": "FA",
+        "name": "FA",
+        "total_eur": 2668404.71,
+        "grant_count": 10
+      },
+      {
+        "code": "GN",
+        "name": "GN",
+        "total_eur": 2320058.75,
+        "grant_count": 8
+      },
+      {
+        "code": "NI",
+        "name": "NI",
+        "total_eur": 2313700.34,
+        "grant_count": 8
+      },
+      {
+        "code": "HK",
+        "name": "HK",
+        "total_eur": 2289720.99,
+        "grant_count": 55
+      },
+      {
+        "code": "SD",
+        "name": "SD",
+        "total_eur": 2268389.92,
+        "grant_count": 13
+      },
+      {
+        "code": "NC",
+        "name": "NC",
+        "total_eur": 2219282.77,
+        "grant_count": 17
+      },
+      {
+        "code": "MU",
+        "name": "MU",
+        "total_eur": 2182604.5,
+        "grant_count": 23
+      },
+      {
+        "code": "GU",
+        "name": "GU",
+        "total_eur": 2153848.15,
+        "grant_count": 13
+      },
+      {
+        "code": "BI",
+        "name": "BI",
+        "total_eur": 1919600.86,
+        "grant_count": 13
+      },
+      {
+        "code": "TG",
+        "name": "TG",
+        "total_eur": 1919059.5,
+        "grant_count": 12
+      },
+      {
+        "code": "LS",
+        "name": "LS",
+        "total_eur": 1914449.25,
+        "grant_count": 7
+      },
+      {
+        "code": "DJ",
+        "name": "DJ",
+        "total_eur": 1887742.63,
+        "grant_count": 8
+      },
+      {
+        "code": "VE",
+        "name": "VE",
+        "total_eur": 1867461.02,
+        "grant_count": 18
+      },
+      {
+        "code": "SO",
+        "name": "SO",
+        "total_eur": 1793143.59,
+        "grant_count": 10
+      },
+      {
+        "code": "CU",
+        "name": "CU",
+        "total_eur": 1787916.07,
+        "grant_count": 45
+      },
+      {
+        "code": "TW",
+        "name": "TW",
+        "total_eur": 1760930.8,
+        "grant_count": 124
+      },
+      {
+        "code": "SZ",
+        "name": "SZ",
+        "total_eur": 1750170.5,
+        "grant_count": 9
+      },
+      {
+        "code": "GT",
+        "name": "GT",
+        "total_eur": 1695149.38,
+        "grant_count": 12
+      },
+      {
+        "code": "TA",
+        "name": "TA",
+        "total_eur": 1688929.31,
+        "grant_count": 6
+      },
+      {
+        "code": "HO",
+        "name": "HO",
+        "total_eur": 1682906.08,
+        "grant_count": 4
+      },
+      {
+        "code": "DE;HU",
+        "name": "DE;HU",
+        "total_eur": 1654750.25,
+        "grant_count": 2
+      },
+      {
+        "code": "KG",
+        "name": "KG",
+        "total_eur": 1641275.76,
+        "grant_count": 31
+      },
+      {
+        "code": "TO",
+        "name": "TO",
+        "total_eur": 1583597.6,
+        "grant_count": 4
+      },
+      {
+        "code": "SY",
+        "name": "SY",
+        "total_eur": 1432582.21,
+        "grant_count": 13
+      },
+      {
+        "code": "SR",
+        "name": "SR",
+        "total_eur": 1388247.01,
+        "grant_count": 5
+      },
+      {
+        "code": "DO",
+        "name": "DO",
+        "total_eur": 1335712.15,
+        "grant_count": 16
+      },
+      {
+        "code": "UN",
+        "name": "UN",
+        "total_eur": 1273811.89,
+        "grant_count": 7
+      },
+      {
+        "code": "AI",
+        "name": "AI",
+        "total_eur": 1253137.26,
+        "grant_count": 6
+      },
+      {
+        "code": "TL",
+        "name": "TL",
+        "total_eur": 1159405.88,
+        "grant_count": 1
+      },
+      {
+        "code": "LA",
+        "name": "LA",
+        "total_eur": 1150405.07,
+        "grant_count": 13
+      },
+      {
+        "code": "MI",
+        "name": "MI",
+        "total_eur": 887331.02,
+        "grant_count": 2
+      },
+      {
+        "code": "AE",
+        "name": "AE",
+        "total_eur": 870219.89,
+        "grant_count": 21
+      },
+      {
+        "code": "AW",
+        "name": "AW",
+        "total_eur": 853140.76,
+        "grant_count": 4
+      },
+      {
+        "code": "FJ",
+        "name": "FJ",
+        "total_eur": 827682.72,
+        "grant_count": 8
+      },
+      {
+        "code": "GM",
+        "name": "GM",
+        "total_eur": 800700.0,
+        "grant_count": 3
+      },
+      {
+        "code": "JA",
+        "name": "JA",
+        "total_eur": 751403.04,
+        "grant_count": 2
+      },
+      {
+        "code": "MV",
+        "name": "MV",
+        "total_eur": 740981.64,
+        "grant_count": 7
+      },
+      {
+        "code": "LR",
+        "name": "LR",
+        "total_eur": 738499.25,
+        "grant_count": 7
+      },
+      {
+        "code": "PG",
+        "name": "PG",
+        "total_eur": 727156.0,
+        "grant_count": 9
+      },
+      {
+        "code": "AF",
+        "name": "AF",
+        "total_eur": 662558.02,
+        "grant_count": 5
+      },
+      {
+        "code": "TJ",
+        "name": "TJ",
+        "total_eur": 658207.0,
+        "grant_count": 17
+      },
+      {
+        "code": "BH",
+        "name": "BH",
+        "total_eur": 644268.69,
+        "grant_count": 7
+      },
+      {
+        "code": "MC",
+        "name": "MC",
+        "total_eur": 631876.85,
+        "grant_count": 11
+      },
+      {
+        "code": "KU",
+        "name": "KU",
+        "total_eur": 623065.0,
+        "grant_count": 1
+      },
+      {
+        "code": "GY",
+        "name": "GY",
+        "total_eur": 575526.91,
+        "grant_count": 3
+      },
+      {
+        "code": "CW",
+        "name": "CW",
+        "total_eur": 470008.0,
+        "grant_count": 3
+      },
+      {
+        "code": "AN",
+        "name": "AN",
+        "total_eur": 465356.13,
+        "grant_count": 5
+      },
+      {
+        "code": "SC",
+        "name": "SC",
+        "total_eur": 462177.97,
+        "grant_count": 4
+      },
+      {
+        "code": "OM",
+        "name": "OM",
+        "total_eur": 448822.34,
+        "grant_count": 5
+      },
+      {
+        "code": "ER",
+        "name": "ER",
+        "total_eur": 446734.8,
+        "grant_count": 1
+      },
+      {
+        "code": "PF",
+        "name": "PF",
+        "total_eur": 439933.89,
+        "grant_count": 11
+      },
+      {
+        "code": "HN",
+        "name": "HN",
+        "total_eur": 384229.0,
+        "grant_count": 5
+      },
+      {
+        "code": "CF",
+        "name": "CF",
+        "total_eur": 376547.0,
+        "grant_count": 6
+      },
+      {
+        "code": "YE",
+        "name": "YE",
+        "total_eur": 335542.31,
+        "grant_count": 5
+      },
+      {
+        "code": "BZ",
+        "name": "BZ",
+        "total_eur": 318312.5,
+        "grant_count": 2
+      },
+      {
+        "code": "SX",
+        "name": "SX",
+        "total_eur": 306875.0,
+        "grant_count": 1
+      },
+      {
+        "code": "BQ",
+        "name": "BQ",
+        "total_eur": 286306.25,
+        "grant_count": 4
+      },
+      {
+        "code": "MR",
+        "name": "MR",
+        "total_eur": 281553.75,
+        "grant_count": 5
+      },
+      {
+        "code": "HT",
+        "name": "HT",
+        "total_eur": 280029.0,
+        "grant_count": 3
+      },
+      {
+        "code": "PY",
+        "name": "PY",
+        "total_eur": 264593.75,
+        "grant_count": 7
+      },
+      {
+        "code": "LY",
+        "name": "LY",
+        "total_eur": 251112.5,
+        "grant_count": 6
+      },
+      {
+        "code": "AO",
+        "name": "AO",
+        "total_eur": 240975.0,
+        "grant_count": 8
+      },
+      {
+        "code": "QA",
+        "name": "QA",
+        "total_eur": 224699.89,
+        "grant_count": 6
+      },
+      {
+        "code": "BT",
+        "name": "BT",
+        "total_eur": 224163.75,
+        "grant_count": 4
+      },
+      {
+        "code": "KW",
+        "name": "KW",
+        "total_eur": 206509.89,
+        "grant_count": 4
+      },
+      {
+        "code": "VU",
+        "name": "VU",
+        "total_eur": 197672.5,
+        "grant_count": 3
+      },
+      {
+        "code": "VG",
+        "name": "VG",
+        "total_eur": 185764.24,
+        "grant_count": 2
+      },
+      {
+        "code": "BB",
+        "name": "BB",
+        "total_eur": 177727.8,
+        "grant_count": 2
+      },
+      {
+        "code": "TM",
+        "name": "TM",
+        "total_eur": 162346.7,
+        "grant_count": 11
+      },
+      {
+        "code": "SB",
+        "name": "SB",
+        "total_eur": 140850.0,
+        "grant_count": 2
+      },
+      {
+        "code": "ST",
+        "name": "ST",
+        "total_eur": 134691.57,
+        "grant_count": 7
+      },
+      {
+        "code": "CE",
+        "name": "CE",
+        "total_eur": 133462.96,
+        "grant_count": 6
+      },
+      {
+        "code": "SV",
+        "name": "SV",
+        "total_eur": 116885.03,
+        "grant_count": 2
+      },
+      {
+        "code": "WS",
+        "name": "WS",
+        "total_eur": 102720.0,
+        "grant_count": 1
+      },
+      {
+        "code": "TT",
+        "name": "TT",
+        "total_eur": 89898.52,
+        "grant_count": 2
+      },
+      {
+        "code": "MM",
+        "name": "MM",
+        "total_eur": 82680.0,
+        "grant_count": 3
+      },
+      {
+        "code": "MN",
+        "name": "MN",
+        "total_eur": 42500.0,
+        "grant_count": 7
+      },
+      {
+        "code": "BN",
+        "name": "BN",
+        "total_eur": 31000.0,
+        "grant_count": 1
+      },
+      {
+        "code": "GD",
+        "name": "GD",
+        "total_eur": 28132.5,
+        "grant_count": 1
+      },
+      {
+        "code": "GF",
+        "name": "GF",
+        "total_eur": 11111.95,
+        "grant_count": 1
+      },
+      {
+        "code": "GQ",
+        "name": "GQ",
+        "total_eur": 0.0,
+        "grant_count": 1
+      },
+      {
+        "code": "NU",
+        "name": "NU",
+        "total_eur": 0.0,
+        "grant_count": 1
+      },
+      {
+        "code": "PR",
+        "name": "PR",
+        "total_eur": 0.0,
+        "grant_count": 1
+      },
+      {
+        "code": "IM",
+        "name": "IM",
+        "total_eur": 0.0,
+        "grant_count": 1
+      },
+      {
+        "code": "KM",
+        "name": "KM",
+        "total_eur": 0.0,
+        "grant_count": 1
+      },
+      {
+        "code": "MP",
+        "name": "MP",
+        "total_eur": 0.0,
+        "grant_count": 1
+      },
+      {
+        "code": "AD",
+        "name": "AD",
+        "total_eur": 0.0,
+        "grant_count": 1
+      },
+      {
+        "code": "WF",
+        "name": "WF",
+        "total_eur": 0.0,
+        "grant_count": 1
+      },
+      {
+        "code": "JE",
+        "name": "JE",
+        "total_eur": 0.0,
+        "grant_count": 1
+      },
+      {
+        "code": "UM",
+        "name": "UM",
+        "total_eur": 0.0,
+        "grant_count": 1
+      },
+      {
+        "code": "SM",
+        "name": "SM",
+        "total_eur": 0.0,
+        "grant_count": 1
+      }
+    ],
     "top_orgs": [
       {
         "organisation_id": "Ministerstwo obsługujące ministra właściwego ds. rozwoju regionalnego",
@@ -618,6 +2012,708 @@
         "country": "IT",
         "total_eur": 1858591914.0,
         "grant_count": 127
+      }
+    ],
+    "all_top_orgs": [
+      {
+        "organisation_id": "Ministerstwo obsługujące ministra właściwego ds. rozwoju regionalnego",
+        "name": "Ministerstwo obsługujące ministra właściwego ds. rozwoju regionalnego",
+        "country": "PL",
+        "total_eur": 30240516145.07,
+        "grant_count": 940
+      },
+      {
+        "organisation_id": "Ministerul Dezvoltarii Regionale, Administratiei Publice si Fondurilor Europene",
+        "name": "Ministerul Dezvoltarii Regionale, Administratiei Publice si Fondurilor Europene",
+        "country": "RO",
+        "total_eur": 20550559916.5,
+        "grant_count": 420
+      },
+      {
+        "organisation_id": "Ministarstvo regionalnoga razvoja i fondova Europske unije",
+        "name": "Ministarstvo regionalnoga razvoja i fondova Europske unije",
+        "country": "HR",
+        "total_eur": 6496283378.84,
+        "grant_count": 248
+      },
+      {
+        "organisation_id": "Subdirección General de Gestión del FEDER, de  la Dirección General de Fondos Europeos del Ministerio de Hacienda.",
+        "name": "Subdirección General de Gestión del FEDER, de  la Dirección General de Fondos Europeos del Ministerio de Hacienda.",
+        "country": "ES",
+        "total_eur": 5502919257.0,
+        "grant_count": 273
+      },
+      {
+        "organisation_id": "Ministerstvo dopravy - Odbor fondů EU",
+        "name": "Ministerstvo dopravy - Odbor fondů EU",
+        "country": "CZ",
+        "total_eur": 5225117267.09,
+        "grant_count": 187
+      },
+      {
+        "organisation_id": "Ministerul Dezvoltării Regionale, Administrației Publice si Fondurilor Europene",
+        "name": "Ministerul Dezvoltării Regionale, Administrației Publice si Fondurilor Europene",
+        "country": "RO",
+        "total_eur": 4639948718.0,
+        "grant_count": 340
+      },
+      {
+        "organisation_id": "NFM Közlekedési Operatív Programokért Felelős Helyettes Államtitkárság",
+        "name": "NFM Közlekedési Operatív Programokért Felelős Helyettes Államtitkárság",
+        "country": "HU",
+        "total_eur": 4549405249.54,
+        "grant_count": 92
+      },
+      {
+        "organisation_id": "Finansų ministerija",
+        "name": "Finansų ministerija",
+        "country": "LT",
+        "total_eur": 3628008139.64,
+        "grant_count": 208
+      },
+      {
+        "organisation_id": "Ministerstvo dopravy a výstavby SR",
+        "name": "Ministerstvo dopravy a výstavby SR",
+        "country": "SK",
+        "total_eur": 3610084858.64,
+        "grant_count": 103
+      },
+      {
+        "organisation_id": "Subdirección General Adjunta de Gestión de la Unidad Administradora del Fondo Social Europeo (UAFSE) dentro de la Secretaría de Estado de Empleo.",
+        "name": "Subdirección General Adjunta de Gestión de la Unidad Administradora del Fondo Social Europeo (UAFSE) dentro de la Secretaría de Estado de Empleo.",
+        "country": "ES",
+        "total_eur": 3441250962.34,
+        "grant_count": 161
+      },
+      {
+        "organisation_id": "Nemzetgazdasági Minisztérium Gazdaságfejlesztési Programokért Felelős Helyettes Államtitkárság",
+        "name": "Nemzetgazdasági Minisztérium Gazdaságfejlesztési Programokért Felelős Helyettes Államtitkárság",
+        "country": "HU",
+        "total_eur": 3371865499.06,
+        "grant_count": 69
+      },
+      {
+        "organisation_id": "Subdirección General de Gestión del FEDER de la Dirección General de Fondos Comunitarios. Ministerio de Hacienda y Función Pública",
+        "name": "Subdirección General de Gestión del FEDER de la Dirección General de Fondos Comunitarios. Ministerio de Hacienda y Función Pública",
+        "country": "ES",
+        "total_eur": 3345945276.5,
+        "grant_count": 187
+      },
+      {
+        "organisation_id": "999997930",
+        "name": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS",
+        "country": "FR",
+        "total_eur": 3065040544.69,
+        "grant_count": 5020
+      },
+      {
+        "organisation_id": "UKRAINA",
+        "name": "UKRAINA",
+        "country": "UA",
+        "total_eur": 3034959334.67,
+        "grant_count": 15
+      },
+      {
+        "organisation_id": "Autoridade de Gestão do Programa Operacional Competitividade e Internacionalização (estrutura de missão de acordo com o disposto no DL 137/2014, de 12 de setembro)",
+        "name": "Autoridade de Gestão do Programa Operacional Competitividade e Internacionalização (estrutura de missão de acordo com o disposto no DL 137/2014, de 12 de setembro)",
+        "country": "PT",
+        "total_eur": 2828134358.62,
+        "grant_count": 190
+      },
+      {
+        "organisation_id": "Ministero dello Sviluppo Economico – Direzione Generale per gli incentivi alle imprese – Divisione IV",
+        "name": "Ministero dello Sviluppo Economico – Direzione Generale per gli incentivi alle imprese – Divisione IV",
+        "country": "IT",
+        "total_eur": 2814721918.8,
+        "grant_count": 34
+      },
+      {
+        "organisation_id": "Ministerul Fondurilor Europene",
+        "name": "Ministerul Fondurilor Europene",
+        "country": "RO",
+        "total_eur": 2310799353.6,
+        "grant_count": 55
+      },
+      {
+        "organisation_id": "FM",
+        "name": "FM",
+        "country": "LV",
+        "total_eur": 2271571320.72,
+        "grant_count": 166
+      },
+      {
+        "organisation_id": "Subdirección General de Gestión del FEDER de la Dirección General de Fondos Europeos. Ministerio de Hacienda",
+        "name": "Subdirección General de Gestión del FEDER de la Dirección General de Fondos Europeos. Ministerio de Hacienda",
+        "country": "ES",
+        "total_eur": 2204055833.0,
+        "grant_count": 135
+      },
+      {
+        "organisation_id": "ministerstwo obsługujące ministra właściwego ds. rozwoju regionalnego, Departament Rozwoju Cyfrowego",
+        "name": "ministerstwo obsługujące ministra właściwego ds. rozwoju regionalnego, Departament Rozwoju Cyfrowego",
+        "country": "PL",
+        "total_eur": 2149101678.53,
+        "grant_count": 138
+      },
+      {
+        "organisation_id": "Riigi Tugiteenuste Keskus, toetuste arendamise osakond",
+        "name": "Riigi Tugiteenuste Keskus, toetuste arendamise osakond",
+        "country": "EE",
+        "total_eur": 2058986104.79,
+        "grant_count": 134
+      },
+      {
+        "organisation_id": "Sergio Negro",
+        "name": "Sergio Negro",
+        "country": "IT",
+        "total_eur": 1983585557.67,
+        "grant_count": 98
+      },
+      {
+        "organisation_id": "Subdirección General Adjunta de Gestión de la Unidad Administradora del Fondo Social Europeo (UAFSE)  del Ministerio de Trabajo, Migraciones y Seguridad Social.",
+        "name": "Subdirección General Adjunta de Gestión de la Unidad Administradora del Fondo Social Europeo (UAFSE)  del Ministerio de Trabajo, Migraciones y Seguridad Social.",
+        "country": "ES",
+        "total_eur": 1926840251.62,
+        "grant_count": 102
+      },
+      {
+        "organisation_id": "Subdirección General de Gestión del FEDER de la Dirección General de Fondos Europeos. Ministerio de Hacienda.",
+        "name": "Subdirección General de Gestión del FEDER de la Dirección General de Fondos Europeos. Ministerio de Hacienda.",
+        "country": "ES",
+        "total_eur": 1902378997.0,
+        "grant_count": 93
+      },
+      {
+        "organisation_id": "Pasquale Orlando",
+        "name": "Pasquale Orlando",
+        "country": "IT",
+        "total_eur": 1858591914.0,
+        "grant_count": 127
+      },
+      {
+        "organisation_id": "Řídící orgán",
+        "name": "Řídící orgán",
+        "country": "CZ",
+        "total_eur": 1842439483.36,
+        "grant_count": 204
+      },
+      {
+        "organisation_id": "999984059",
+        "name": "FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWANDTEN FORSCHUNG EV",
+        "country": "DE",
+        "total_eur": 1839475920.65,
+        "grant_count": 3122
+      },
+      {
+        "organisation_id": "Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky / sekcia fondov EÚ",
+        "name": "Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky / sekcia fondov EÚ",
+        "country": "SK",
+        "total_eur": 1770514038.59,
+        "grant_count": 63
+      },
+      {
+        "organisation_id": "999992401",
+        "name": "COMMISSARIAT A L ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES",
+        "country": "FR",
+        "total_eur": 1747623693.77,
+        "grant_count": 2051
+      },
+      {
+        "organisation_id": "999990267",
+        "name": "MAX-PLANCK-GESELLSCHAFT ZUR FORDERUNG DER WISSENSCHAFTEN EV",
+        "country": "DE",
+        "total_eur": 1703879793.46,
+        "grant_count": 1912
+      },
+      {
+        "organisation_id": "Dipartimento della Programmazione",
+        "name": "Dipartimento della Programmazione",
+        "country": "IT",
+        "total_eur": 1648852131.3,
+        "grant_count": 38
+      },
+      {
+        "organisation_id": "Nemzeti Fejlesztési Minisztérium, Környezetvédelmi és Energiahatékonysági Programokért Felelős Helyettes Államtitkárság",
+        "name": "Nemzeti Fejlesztési Minisztérium, Környezetvédelmi és Energiahatékonysági Programokért Felelős Helyettes Államtitkárság",
+        "country": "HU",
+        "total_eur": 1608100049.22,
+        "grant_count": 123
+      },
+      {
+        "organisation_id": "Дирекция „Координация на програми и проекти”, Министерство на транспорта, информационните технологии и съобщенията",
+        "name": "Дирекция „Координация на програми и проекти”, Министерство на транспорта, информационните технологии и съобщенията",
+        "country": "BG",
+        "total_eur": 1517085808.07,
+        "grant_count": 18
+      },
+      {
+        "organisation_id": "Subdirección General Adjunta de Gestión de la Unidad Administradora del Fondo Social Europeo (UAFSE). Ministerio de Trabajo, Migraciones y Seguridad Social.",
+        "name": "Subdirección General Adjunta de Gestión de la Unidad Administradora del Fondo Social Europeo (UAFSE). Ministerio de Trabajo, Migraciones y Seguridad Social.",
+        "country": "ES",
+        "total_eur": 1507770919.94,
+        "grant_count": 71
+      },
+      {
+        "organisation_id": "EUROPEAN INVESTMENT BANK",
+        "name": "EUROPEAN INVESTMENT BANK",
+        "country": "LU",
+        "total_eur": 1483260393.14,
+        "grant_count": 61
+      },
+      {
+        "organisation_id": "Ministerstvo práce a sociálních věcí ČR / sekce evropských fondů a mezinárodní spolupráce",
+        "name": "Ministerstvo práce a sociálních věcí ČR / sekce evropských fondů a mezinárodní spolupráce",
+        "country": "CZ",
+        "total_eur": 1456012978.67,
+        "grant_count": 62
+      },
+      {
+        "organisation_id": "MŠMT/odbor Řídicího orgánu OP VVV",
+        "name": "MŠMT/odbor Řídicího orgánu OP VVV",
+        "country": "CZ",
+        "total_eur": 1452258121.07,
+        "grant_count": 128
+      },
+      {
+        "organisation_id": "Autoridade de Gestão do Programa Operacional Inclusão Social e Emprego",
+        "name": "Autoridade de Gestão do Programa Operacional Inclusão Social e Emprego",
+        "country": "PT",
+        "total_eur": 1426663264.7,
+        "grant_count": 74
+      },
+      {
+        "organisation_id": "Ministerstwo obsługujące ministra właściwego ds. rozwoju regionalnego / Departament Programów Ponadregionalnych",
+        "name": "Ministerstwo obsługujące ministra właściwego ds. rozwoju regionalnego / Departament Programów Ponadregionalnych",
+        "country": "PL",
+        "total_eur": 1397945256.42,
+        "grant_count": 53
+      },
+      {
+        "organisation_id": "Главна дирекция „Оперативна програма „Околна среда“ в Министерство на околната среда и водите",
+        "name": "Главна дирекция „Оперативна програма „Околна среда“ в Министерство на околната среда и водите",
+        "country": "BG",
+        "total_eur": 1384699064.36,
+        "grant_count": 68
+      },
+      {
+        "organisation_id": "Ministero delle Infrastrutture e dei Trasporti – Direzione Generale per lo Sviluppo del territorio,  Sistemi informativi e statistici Territorio la programmazione ed i Progetti Internazionali– Div II Programmi europei e nazionali per le reti e la mobilità",
+        "name": "Ministero delle Infrastrutture e dei Trasporti – Direzione Generale per lo Sviluppo del territorio,  Sistemi informativi e statistici Territorio la programmazione ed i Progetti Internazionali– Div II Programmi europei e nazionali per le reti e la mobilità",
+        "country": "IT",
+        "total_eur": 1346159026.9,
+        "grant_count": 51
+      },
+      {
+        "organisation_id": "Subdirección General Adjunta de Gestión de la Unidad Administradora del Fondo Social Europeo (UAFSE)",
+        "name": "Subdirección General Adjunta de Gestión de la Unidad Administradora del Fondo Social Europeo (UAFSE)",
+        "country": "ES",
+        "total_eur": 1319109094.1,
+        "grant_count": 38
+      },
+      {
+        "organisation_id": "EUROPEAN UNION AGENCY FOR THE SPACE PROG RAMME",
+        "name": "EUROPEAN UNION AGENCY FOR THE SPACE PROG RAMME",
+        "country": "CZ",
+        "total_eur": 1318363785.11,
+        "grant_count": 13
+      },
+      {
+        "organisation_id": "Zarząd Województwa Śląskiego, Urząd Marszałkowski Województwa Śląskiego",
+        "name": "Zarząd Województwa Śląskiego, Urząd Marszałkowski Województwa Śląskiego",
+        "country": "PL",
+        "total_eur": 1314224210.04,
+        "grant_count": 85
+      },
+      {
+        "organisation_id": "Autoridade de Gestão do Programa Operacional Capital Humano",
+        "name": "Autoridade de Gestão do Programa Operacional Capital Humano",
+        "country": "PT",
+        "total_eur": 1306508036.2,
+        "grant_count": 81
+      },
+      {
+        "organisation_id": "Zarząd Województwa obsługiwany przez Urząd Marszałkowski",
+        "name": "Zarząd Województwa obsługiwany przez Urząd Marszałkowski",
+        "country": "PL",
+        "total_eur": 1274003598.69,
+        "grant_count": 85
+      },
+      {
+        "organisation_id": "999984350",
+        "name": "THE CHANCELLOR, MASTERS AND SCHOLARS OF THE UNIVERSITY OF OXFORD",
+        "country": "UK",
+        "total_eur": 1208361620.03,
+        "grant_count": 1869
+      },
+      {
+        "organisation_id": "Ministerstvo životného prostredia SR/ Sekcia environmentálnych programov a projektov",
+        "name": "Ministerstvo životného prostredia SR/ Sekcia environmentálnych programov a projektov",
+        "country": "SK",
+        "total_eur": 1201081881.53,
+        "grant_count": 100
+      },
+      {
+        "organisation_id": "999981149",
+        "name": "INTERUNIVERSITAIR MICRO-ELECTRONICA CENTRUM",
+        "country": "BE",
+        "total_eur": 1183124557.68,
+        "grant_count": 671
+      },
+      {
+        "organisation_id": "Agenzia Nazionale per le Politiche Attive del Lavoro - Divisione III Autorità di Gestione PON FSE",
+        "name": "Agenzia Nazionale per le Politiche Attive del Lavoro - Divisione III Autorità di Gestione PON FSE",
+        "country": "IT",
+        "total_eur": 1180475814.57,
+        "grant_count": 10
+      },
+      {
+        "organisation_id": "Zarząd Województwa Małopolskiego obsługiwany przez Urząd Marszałkowski Woj. Małopolskiego – Departament Zarządzania Programami Operacyjnymi,",
+        "name": "Zarząd Województwa Małopolskiego obsługiwany przez Urząd Marszałkowski Woj. Małopolskiego – Departament Zarządzania Programami Operacyjnymi,",
+        "country": "PL",
+        "total_eur": 1177157852.83,
+        "grant_count": 81
+      },
+      {
+        "organisation_id": "Estrutura com a natureza jurídica de estrutura de missão, criada pelo Decreto-Lei n.º 137/ 2014 de 12 de setembro",
+        "name": "Estrutura com a natureza jurídica de estrutura de missão, criada pelo Decreto-Lei n.º 137/ 2014 de 12 de setembro",
+        "country": "PT",
+        "total_eur": 1122118666.7,
+        "grant_count": 72
+      },
+      {
+        "organisation_id": "999977172",
+        "name": "THE CHANCELLOR MASTERS AND SCHOLARS OF THE UNIVERSITY OF CAMBRIDGE",
+        "country": "UK",
+        "total_eur": 1107277901.35,
+        "grant_count": 1856
+      },
+      {
+        "organisation_id": "999991722",
+        "name": "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS",
+        "country": "ES",
+        "total_eur": 1062851212.75,
+        "grant_count": 2540
+      },
+      {
+        "organisation_id": "999991334",
+        "name": "KATHOLIEKE UNIVERSITEIT LEUVEN",
+        "country": "BE",
+        "total_eur": 1057525767.76,
+        "grant_count": 1922
+      },
+      {
+        "organisation_id": "Subdirección General de Gestión del FEDER de la Dirección General de Fondos Comunitarios. Ministerio de Hacienda y Administraciones Publicas.",
+        "name": "Subdirección General de Gestión del FEDER de la Dirección General de Fondos Comunitarios. Ministerio de Hacienda y Administraciones Publicas.",
+        "country": "ES",
+        "total_eur": 1026666586.0,
+        "grant_count": 35
+      },
+      {
+        "organisation_id": "Ministry of Labour and Pension System",
+        "name": "Ministry of Labour and Pension System",
+        "country": "HR",
+        "total_eur": 1013667692.07,
+        "grant_count": 49
+      },
+      {
+        "organisation_id": "EUROPEAN SPACE AGENCY LE EUROPEENNE",
+        "name": "EUROPEAN SPACE AGENCY LE EUROPEENNE",
+        "country": "FR",
+        "total_eur": 923386769.92,
+        "grant_count": 20
+      },
+      {
+        "organisation_id": "999991043",
+        "name": "KOBENHAVNS UNIVERSITET",
+        "country": "DK",
+        "total_eur": 921254649.77,
+        "grant_count": 1692
+      },
+      {
+        "organisation_id": "Zarząd Województwa Wielkopolskiego obsługiwany przez Urząd Marszałkowski, Departamenty: Polityki Regionalnej, Wdrażania Programu Regionalnego, Wdrażania Europejskiego Funduszu Społecznego, Biuro Certyfikacji i Windykacji",
+        "name": "Zarząd Województwa Wielkopolskiego obsługiwany przez Urząd Marszałkowski, Departamenty: Polityki Regionalnej, Wdrażania Programu Regionalnego, Wdrażania Europejskiego Funduszu Społecznego, Biuro Certyfikacji i Windykacji",
+        "country": "PL",
+        "total_eur": 908042276.95,
+        "grant_count": 54
+      },
+      {
+        "organisation_id": "Zarząd Województwa Pomorskiego/departamenty właściwe wskazane w Regulaminie Organizacyjnym UMWP",
+        "name": "Zarząd Województwa Pomorskiego/departamenty właściwe wskazane w Regulaminie Organizacyjnym UMWP",
+        "country": "PL",
+        "total_eur": 899483975.51,
+        "grant_count": 69
+      },
+      {
+        "organisation_id": "999977366",
+        "name": "TECHNISCHE UNIVERSITEIT DELFT",
+        "country": "NL",
+        "total_eur": 895988263.23,
+        "grant_count": 1532
+      },
+      {
+        "organisation_id": "999979015",
+        "name": "EIDGENOESSISCHE TECHNISCHE HOCHSCHULE ZUERICH",
+        "country": "CH",
+        "total_eur": 886918430.77,
+        "grant_count": 1547
+      },
+      {
+        "organisation_id": "CHIPS JOINT UNDERTAKING",
+        "name": "CHIPS JOINT UNDERTAKING",
+        "country": "BE",
+        "total_eur": 862916491.01,
+        "grant_count": 10
+      },
+      {
+        "organisation_id": "999981731",
+        "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+        "country": "DE",
+        "total_eur": 859055030.38,
+        "grant_count": 1263
+      },
+      {
+        "organisation_id": "Autorità di Gestione POR Calabria FESR-FSE 2014-2020 Dipartimento Programmazione Comunitaria",
+        "name": "Autorità di Gestione POR Calabria FESR-FSE 2014-2020 Dipartimento Programmazione Comunitaria",
+        "country": "IT",
+        "total_eur": 854040353.38,
+        "grant_count": 45
+      },
+      {
+        "organisation_id": "999997833",
+        "name": "INSTITUT NATIONAL DE LA SANTE ET DE LA RECHERCHE MEDICALE",
+        "country": "FR",
+        "total_eur": 831925537.18,
+        "grant_count": 1169
+      },
+      {
+        "organisation_id": "Zarząd Województwa Mazowieckiego",
+        "name": "Zarząd Województwa Mazowieckiego",
+        "country": "PL",
+        "total_eur": 822335427.91,
+        "grant_count": 56
+      },
+      {
+        "organisation_id": "Zarząd Województwa Łódzkiego, obsługiwany przez: Departament Polityki Regionalnej, Departament ds. Regionalnego Programu Operacyjnego, Departament Finansów, Departament Europejskiego Funduszu Społecznego, Departament Promocji",
+        "name": "Zarząd Województwa Łódzkiego, obsługiwany przez: Departament Polityki Regionalnej, Departament ds. Regionalnego Programu Operacyjnego, Departament Finansów, Departament Europejskiego Funduszu Społecznego, Departament Promocji",
+        "country": "PL",
+        "total_eur": 809273112.81,
+        "grant_count": 66
+      },
+      {
+        "organisation_id": "Ministerstvo životního prostředí",
+        "name": "Ministerstvo životního prostředí",
+        "country": "CZ",
+        "total_eur": 808608004.21,
+        "grant_count": 77
+      },
+      {
+        "organisation_id": "999990655",
+        "name": "DANMARKS TEKNISKE UNIVERSITET",
+        "country": "DK",
+        "total_eur": 802121077.86,
+        "grant_count": 1414
+      },
+      {
+        "organisation_id": "Zarząd Województwa obsługiwany przez Urząd Marszałkowski, Departament Rozwoju Regionalnego",
+        "name": "Zarząd Województwa obsługiwany przez Urząd Marszałkowski, Departament Rozwoju Regionalnego",
+        "country": "PL",
+        "total_eur": 800258446.51,
+        "grant_count": 52
+      },
+      {
+        "organisation_id": "Subdirección General de Gestión del FEDER de la Dirección General de Fondos Comunitarios del Ministerio de Hacienda y Administraciones Públicas.",
+        "name": "Subdirección General de Gestión del FEDER de la Dirección General de Fondos Comunitarios del Ministerio de Hacienda y Administraciones Públicas.",
+        "country": "ES",
+        "total_eur": 800036606.0,
+        "grant_count": 6
+      },
+      {
+        "organisation_id": "Ministère du travail, de l'emploi, de la formation professionnelle dialogue social / Délégation générale à l'emploi et à la formation professionnelle DGEFP / Sous-Direction du FSE",
+        "name": "Ministère du travail, de l'emploi, de la formation professionnelle dialogue social / Délégation générale à l'emploi et à la formation professionnelle DGEFP / Sous-Direction du FSE",
+        "country": "FR",
+        "total_eur": 796035357.87,
+        "grant_count": 56
+      },
+      {
+        "organisation_id": "DE113891176",
+        "name": "DEUTSCHE GESELLSCHAFT FUR INTERNATIONALE ZUSAMMENARBEIT (GIZ) GMBH",
+        "country": "DE",
+        "total_eur": 784568458.67,
+        "grant_count": 130
+      },
+      {
+        "organisation_id": "999973971",
+        "name": "ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE",
+        "country": "CH",
+        "total_eur": 782590809.24,
+        "grant_count": 1264
+      },
+      {
+        "organisation_id": "999979500",
+        "name": "CONSIGLIO NAZIONALE DELLE RICERCHE",
+        "country": "IT",
+        "total_eur": 777966957.1,
+        "grant_count": 2096
+      },
+      {
+        "organisation_id": "Sächsisches Staatsministerium für Wirtschaft, Arbeit und Verkehr, Referat 28",
+        "name": "Sächsisches Staatsministerium für Wirtschaft, Arbeit und Verkehr, Referat 28",
+        "country": "DE",
+        "total_eur": 773159735.51,
+        "grant_count": 52
+      },
+      {
+        "organisation_id": "Министерство на труда и социалната политика, Главна дирекция „Европейски фондове международни програми и проекти” (ГД „ЕФМПП”)",
+        "name": "Министерство на труда и социалната политика, Главна дирекция „Европейски фондове международни програми и проекти” (ГД „ЕФМПП”)",
+        "country": "BG",
+        "total_eur": 756689425.81,
+        "grant_count": 22
+      },
+      {
+        "organisation_id": "999993468",
+        "name": "IMPERIAL COLLEGE OF SCIENCE TECHNOLOGY AND MEDICINE",
+        "country": "UK",
+        "total_eur": 751870144.39,
+        "grant_count": 1585
+      },
+      {
+        "organisation_id": "Главна дирекция „Стратегическо планиране и програми за регионално развитие” в Министерство на регионалното развитие и благоустройството",
+        "name": "Главна дирекция „Стратегическо планиране и програми за регионално развитие” в Министерство на регионалното развитие и благоустройството",
+        "country": "BG",
+        "total_eur": 739045792.03,
+        "grant_count": 55
+      },
+      {
+        "organisation_id": "Emberi Erőforrások Minisztériuma, EU fejlesztési és stratégiai helyettes államtitkár",
+        "name": "Emberi Erőforrások Minisztériuma, EU fejlesztési és stratégiai helyettes államtitkár",
+        "country": "HU",
+        "total_eur": 707396886.46,
+        "grant_count": 37
+      },
+      {
+        "organisation_id": "INTERNATIONAL ORGANIZATION FOR MIGR ATION",
+        "name": "INTERNATIONAL ORGANIZATION FOR MIGR ATION",
+        "country": "CH",
+        "total_eur": 706938676.33,
+        "grant_count": 107
+      },
+      {
+        "organisation_id": "Zarząd Województwa Podkarpackiego obsługiwany przez Urząd Marszałkowski Województwa Podkarpackiego w Rzeszowie, Departamenty odpowiedzialne za: zarządzanie, wdrażanie osi priorytetowych I-VI, obsługę finansową, kontrolę oraz wspomagające wdrażanie",
+        "name": "Zarząd Województwa Podkarpackiego obsługiwany przez Urząd Marszałkowski Województwa Podkarpackiego w Rzeszowie, Departamenty odpowiedzialne za: zarządzanie, wdrażanie osi priorytetowych I-VI, obsługę finansową, kontrolę oraz wspomagające wdrażanie",
+        "country": "PL",
+        "total_eur": 704211535.52,
+        "grant_count": 55
+      },
+      {
+        "organisation_id": "Subdirección General Adjunta de Gestión de la Unidad Administradora del Fondo Social Europeo (UAFSE), del Ministerio de Trabajo, Migraciones y Seguridad Social.",
+        "name": "Subdirección General Adjunta de Gestión de la Unidad Administradora del Fondo Social Europeo (UAFSE), del Ministerio de Trabajo, Migraciones y Seguridad Social.",
+        "country": "ES",
+        "total_eur": 689533860.2,
+        "grant_count": 30
+      },
+      {
+        "organisation_id": "Conseil Régional de La Réunion",
+        "name": "Conseil Régional de La Réunion",
+        "country": "FR",
+        "total_eur": 687735002.31,
+        "grant_count": 58
+      },
+      {
+        "organisation_id": "Agenzia per la Coesione Territoriale – Ufficio 5 di staff - Autorità di gestione dei programmi operativi nazionali relativi al rafforzamento della capacità amministrativa e alla assistenza tecnica",
+        "name": "Agenzia per la Coesione Territoriale – Ufficio 5 di staff - Autorità di gestione dei programmi operativi nazionali relativi al rafforzamento della capacità amministrativa e alla assistenza tecnica",
+        "country": "IT",
+        "total_eur": 676807835.64,
+        "grant_count": 36
+      },
+      {
+        "organisation_id": "Zarząd Województwa Dolnośląskiego obsługiwany przez Urząd Marszałkowski",
+        "name": "Zarząd Województwa Dolnośląskiego obsługiwany przez Urząd Marszałkowski",
+        "country": "PL",
+        "total_eur": 663095039.69,
+        "grant_count": 53
+      },
+      {
+        "organisation_id": "Ministero dell’Istruzione, dell’Università e della Ricerca Direzione Generale per il Coordinamento e lo Sviluppo della Ricerca Ufficio IV",
+        "name": "Ministero dell’Istruzione, dell’Università e della Ricerca Direzione Generale per il Coordinamento e lo Sviluppo della Ricerca Ufficio IV",
+        "country": "IT",
+        "total_eur": 661571658.29,
+        "grant_count": 29
+      },
+      {
+        "organisation_id": "999977463",
+        "name": "TECHNISCHE UNIVERSITAET MUENCHEN",
+        "country": "DE",
+        "total_eur": 659202217.5,
+        "grant_count": 1036
+      },
+      {
+        "organisation_id": "Agenzia per la Coesione Territoriale dell'Ufficio 4 di staff \"Autorità di Gestione dei Programmi Operativi nazionali relativi alle Città Metropolitane\" del Direttore Generale dell'Agenzia per la Coesione Territoriale",
+        "name": "Agenzia per la Coesione Territoriale dell'Ufficio 4 di staff \"Autorità di Gestione dei Programmi Operativi nazionali relativi alle Città Metropolitane\" del Direttore Generale dell'Agenzia per la Coesione Territoriale",
+        "country": "IT",
+        "total_eur": 658647504.77,
+        "grant_count": 56
+      },
+      {
+        "organisation_id": "999975620",
+        "name": "UNIVERSITY COLLEGE LONDON",
+        "country": "UK",
+        "total_eur": 650086799.22,
+        "grant_count": 1095
+      },
+      {
+        "organisation_id": "999986096",
+        "name": "UNIVERSITEIT GENT",
+        "country": "BE",
+        "total_eur": 640159888.98,
+        "grant_count": 1085
+      },
+      {
+        "organisation_id": "999997736",
+        "name": "AARHUS UNIVERSITET",
+        "country": "DK",
+        "total_eur": 627188335.68,
+        "grant_count": 1175
+      },
+      {
+        "organisation_id": "Subdirección General de Gestión del FEDER de la Dirección General de Fondos Europeos. Ministerio de Hacienda y Función Pública.",
+        "name": "Subdirección General de Gestión del FEDER de la Dirección General de Fondos Europeos. Ministerio de Hacienda y Función Pública.",
+        "country": "ES",
+        "total_eur": 613101426.06,
+        "grant_count": 50
+      },
+      {
+        "organisation_id": "999985805",
+        "name": "UNIVERSITEIT UTRECHT",
+        "country": "NL",
+        "total_eur": 608200300.99,
+        "grant_count": 928
+      },
+      {
+        "organisation_id": "ESF Managing Authority, ESF Policy and Operations Unit, Department of Education and Skills",
+        "name": "ESF Managing Authority, ESF Policy and Operations Unit, Department of Education and Skills",
+        "country": "IE",
+        "total_eur": 604050382.61,
+        "grant_count": 19
+      },
+      {
+        "organisation_id": "Estrutura de missão criada pelo Decreto-Lei  n.º 137/2014 que funciona junto da CCDR Norte",
+        "name": "Estrutura de missão criada pelo Decreto-Lei  n.º 137/2014 que funciona junto da CCDR Norte",
+        "country": "PT",
+        "total_eur": 601148216.99,
+        "grant_count": 38
+      },
+      {
+        "organisation_id": "UNITED NATIONS HIGH COMMISSIONER FO R REFUGEES",
+        "name": "UNITED NATIONS HIGH COMMISSIONER FO R REFUGEES",
+        "country": "CH",
+        "total_eur": 589247010.28,
+        "grant_count": 79
+      },
+      {
+        "organisation_id": "999974941",
+        "name": "THE UNIVERSITY OF EDINBURGH",
+        "country": "UK",
+        "total_eur": 578036166.68,
+        "grant_count": 1027
       }
     ],
     "source_health_incidents_total": 0,
