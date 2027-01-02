@@ -1,6 +1,17 @@
 # Changelog — `open-eu-audit`
 
-Every major architectural, data, and EU accounting update is recorded openly here and rendered live on the website at **[`updates.html`](https://vektorerror.github.io/open-eu-audit/updates.html)** (and **[`open-eu-audit.github.io/updates.html`](https://open-eu-audit.github.io/updates.html)**).
+Every major architectural, data, and EU accounting update is recorded openly here and rendered live on the website at **[`open-eu-audit.github.io/updates.html`](https://open-eu-audit.github.io/updates.html)** (mirror: **[`vektorerror.github.io/open-eu-audit/updates.html`](https://vektorerror.github.io/open-eu-audit/updates.html)**).
+
+---
+
+## v1.5 — Caught & Fixed a €39.5B Currency Bug in the EU's Own Kohesio Data + FP7 ENIAC JU & Top 26 H2020 Audits
+*Date: 2027-01-01 · Hub Commit: [`3a38749`](https://github.com/open-eu-audit/open-eu-audit.github.io/commit/3a38749) · Kohesio: [`a71ee537`](https://github.com/open-eu-audit/kohesio/commit/a71ee537) · FP7: [`dde112fdc`](https://github.com/open-eu-audit/fp7/commit/dde112fdc)*
+
+- **What changed:**
+  - **Upstream European Commission Poland PLN-as-EUR Fix:** Discovered that `cohesiondata.ec.europa.eu`'s bulk Kohesio export mistakenly stamped `"EUR"` onto **1,287 Polish projects** whose amounts were actually in **Polish Złoty (PLN — ~4.17× larger than EUR)** (e.g., Warsaw–Dorohusk Railway `Q85988` exported as `€2.86B` instead of `€685.25M`), inflating Poland from **€45.52B** to **€85.02B** and pulling **894** smaller Polish projects (`€1.2M–€4.99M`) past the €5M cutoff. Replaced all Polish figures with exact official `EUR` (`Q226`) values from the Commission's own `linkedopendata.eu` Knowledge Graph (`2,900/2,900` verified, zero guessed exchange rates), confirming all other non-Eurozone countries (Romania, Czechia, Hungary, Croatia, Bulgaria, Sweden, Denmark) were already true Euros.
+  - **Expanded `EU-R4` to FP7 ENIAC & ARTEMIS Joint Undertakings:** Reconciled 13 FP7 `JTI-CP-ENIAC` / `JTI-CP-ARTEMIS` tripartite co-funding grants (`€9.23M`).
+  - **Deep-Verified 26 Top H2020 Anomalies (`€18.89M`):** Verified live primary sources for `EURIZON #871072` (€4.35M Russian partner suspension), `BCLLatlas #810287` (€3.15M CNAG/CRG spin-off), `ABWET #643071` (€1.08M Tampere University merger), and 23 ERC host transfers — narrowing total Orange anomalies from **171 → 132** across **118,110** official EU grants (**€414.05B** net deduplicated / **€425.42B** gross).
+- **Why it matters:** Even official EU bulk spreadsheets contain multi-billion-euro upstream mistakes that closed black-box sites republish blindly. Open-source verification lets anyone catch, trace, and permanently fix them in public.
 
 ---
 
