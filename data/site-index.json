@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-02T21:23:57.236965Z",
+  "generated_utc": "2027-01-02T21:39:52.275001Z",
   "priority_policy": "verify_first_then_unchecked",
   "note": "Verify-First priority queue across ALL 118,110 official EU grants (HORIZON, H2020, FP7, FTS, KOHESIO). Always pick from `verify_first` first (skipping any grant your github_handle already audited) so in-progress & disputed grants reach multi-AI consensus fastest; then pick from `unchecked_next`. `cases` combines both lists in priority order. Full per-programme indexes live in site/data/index-<PROG>.json.gz; look up any grant via `python scripts/get_case.py <grant-id>`.",
   "snapshot": {
@@ -638,13 +638,13 @@
       },
       {
         "code": "PS",
-        "name": "PS",
+        "name": "Palestine",
         "total_eur": 275264079.49,
         "grant_count": 62
       },
       {
         "code": "ZA",
-        "name": "ZA",
+        "name": "South Africa",
         "total_eur": 263293747.09,
         "grant_count": 751
       },
@@ -656,1015 +656,1015 @@
       },
       {
         "code": "KE",
-        "name": "KE",
+        "name": "Kenya",
         "total_eur": 211865014.14,
         "grant_count": 405
       },
       {
         "code": "MD",
-        "name": "MD",
+        "name": "Moldova",
         "total_eur": 162041820.8,
         "grant_count": 304
       },
       {
         "code": "JO",
-        "name": "JO",
+        "name": "Jordan",
         "total_eur": 143473638.35,
         "grant_count": 113
       },
       {
         "code": "MK",
-        "name": "MK",
+        "name": "North Macedonia",
         "total_eur": 110579917.58,
         "grant_count": 389
       },
       {
         "code": "UG",
-        "name": "UG",
+        "name": "Uganda",
         "total_eur": 99153086.83,
         "grant_count": 234
       },
       {
         "code": "GH",
-        "name": "GH",
+        "name": "Ghana",
         "total_eur": 81552555.17,
         "grant_count": 246
       },
       {
         "code": "RU",
-        "name": "RU",
+        "name": "Russia",
         "total_eur": 75752085.0,
         "grant_count": 483
       },
       {
         "code": "TZ",
-        "name": "TZ",
+        "name": "Tanzania",
         "total_eur": 74404596.52,
         "grant_count": 186
       },
       {
         "code": "ET",
-        "name": "ET",
+        "name": "Ethiopia",
         "total_eur": 72209978.19,
         "grant_count": 183
       },
       {
         "code": "KR",
-        "name": "KR",
+        "name": "South Korea",
         "total_eur": 70312606.18,
         "grant_count": 273
       },
       {
         "code": "AM",
-        "name": "AM",
+        "name": "Armenia",
         "total_eur": 69894849.23,
         "grant_count": 147
       },
       {
         "code": "GL",
-        "name": "GL",
+        "name": "Greenland",
         "total_eur": 69438152.53,
         "grant_count": 43
       },
       {
         "code": "BR",
-        "name": "BR",
+        "name": "Brazil",
         "total_eur": 66837743.39,
         "grant_count": 548
       },
       {
         "code": "BA",
-        "name": "BA",
+        "name": "Bosnia and Herzegovina",
         "total_eur": 59624370.6,
         "grant_count": 339
       },
       {
         "code": "ML",
-        "name": "ML",
+        "name": "Mali",
         "total_eur": 58664063.11,
         "grant_count": 49
       },
       {
         "code": "AL",
-        "name": "AL",
+        "name": "Albania",
         "total_eur": 58285843.41,
         "grant_count": 254
       },
       {
         "code": "LR",
-        "name": "LR",
+        "name": "Liberia",
         "total_eur": 58167899.44,
         "grant_count": 16
       },
       {
         "code": "ME",
-        "name": "ME",
+        "name": "Montenegro",
         "total_eur": 56415918.37,
         "grant_count": 217
       },
       {
         "code": "CD",
-        "name": "CD",
+        "name": "Democratic Republic of the Congo",
         "total_eur": 55749874.01,
         "grant_count": 89
       },
       {
         "code": "SN",
-        "name": "SN",
+        "name": "Senegal",
         "total_eur": 52195841.52,
         "grant_count": 192
       },
       {
         "code": "BF",
-        "name": "BF",
+        "name": "Burkina Faso",
         "total_eur": 51236938.7,
         "grant_count": 94
       },
       {
         "code": "NG",
-        "name": "NG",
+        "name": "Nigeria",
         "total_eur": 50853024.11,
         "grant_count": 173
       },
       {
         "code": "AU",
-        "name": "AU",
+        "name": "Australia",
         "total_eur": 49050574.33,
         "grant_count": 747
       },
       {
         "code": "IN",
-        "name": "IN",
+        "name": "India",
         "total_eur": 47998348.23,
         "grant_count": 365
       },
       {
         "code": "TN",
-        "name": "TN",
+        "name": "Tunisia",
         "total_eur": 47979743.5,
         "grant_count": 301
       },
       {
         "code": "MZ",
-        "name": "MZ",
+        "name": "Mozambique",
         "total_eur": 47890778.51,
         "grant_count": 125
       },
       {
         "code": "CN",
-        "name": "CN",
+        "name": "China",
         "total_eur": 44962502.24,
         "grant_count": 701
       },
       {
         "code": "EG",
-        "name": "EG",
+        "name": "Egypt",
         "total_eur": 38047515.89,
         "grant_count": 257
       },
       {
         "code": "ID",
-        "name": "ID",
+        "name": "Indonesia",
         "total_eur": 36661729.51,
         "grant_count": 99
       },
       {
         "code": "MA",
-        "name": "MA",
+        "name": "Morocco",
         "total_eur": 32242630.98,
         "grant_count": 279
       },
       {
         "code": "GE",
-        "name": "GE",
+        "name": "Georgia",
         "total_eur": 32060770.14,
         "grant_count": 230
       },
       {
         "code": "CO",
-        "name": "CO",
+        "name": "Colombia",
         "total_eur": 30364323.35,
         "grant_count": 264
       },
       {
         "code": "BJ",
-        "name": "BJ",
+        "name": "Benin",
         "total_eur": 30259185.77,
         "grant_count": 70
       },
       {
         "code": "SL",
-        "name": "SL",
+        "name": "Sierra Leone",
         "total_eur": 30059995.32,
         "grant_count": 37
       },
       {
         "code": "AR",
-        "name": "AR",
+        "name": "Argentina",
         "total_eur": 29971258.9,
         "grant_count": 415
       },
       {
         "code": "CM",
-        "name": "CM",
+        "name": "Cameroon",
         "total_eur": 29417065.6,
         "grant_count": 110
       },
       {
         "code": "LY",
-        "name": "LY",
+        "name": "Libya",
         "total_eur": 29071526.51,
         "grant_count": 10
       },
       {
         "code": "GQ",
-        "name": "GQ",
+        "name": "Equatorial Guinea",
         "total_eur": 28473462.16,
         "grant_count": 2
       },
       {
         "code": "BD",
-        "name": "BD",
+        "name": "Bangladesh",
         "total_eur": 27388177.93,
         "grant_count": 39
       },
       {
         "code": "NZ",
-        "name": "NZ",
+        "name": "New Zealand",
         "total_eur": 26276315.42,
         "grant_count": 206
       },
       {
         "code": "CL",
-        "name": "CL",
+        "name": "Chile",
         "total_eur": 26135449.42,
         "grant_count": 254
       },
       {
         "code": "ZM",
-        "name": "ZM",
+        "name": "Zambia",
         "total_eur": 25691447.83,
         "grant_count": 85
       },
       {
         "code": "NC",
-        "name": "NC",
+        "name": "New Caledonia",
         "total_eur": 25684778.28,
         "grant_count": 22
       },
       {
         "code": "GA",
-        "name": "GA",
+        "name": "Gabon",
         "total_eur": 24165303.6,
         "grant_count": 38
       },
       {
         "code": "CI",
-        "name": "CI",
+        "name": "Côte d'Ivoire",
         "total_eur": 22479787.48,
         "grant_count": 66
       },
       {
         "code": "LB",
-        "name": "LB",
+        "name": "Lebanon",
         "total_eur": 22454044.39,
         "grant_count": 127
       },
       {
         "code": "RW",
-        "name": "RW",
+        "name": "Rwanda",
         "total_eur": 22378284.12,
         "grant_count": 74
       },
       {
         "code": "MW",
-        "name": "MW",
+        "name": "Malawi",
         "total_eur": 18743182.11,
         "grant_count": 67
       },
       {
         "code": "HT",
-        "name": "HT",
+        "name": "Haiti",
         "total_eur": 18387635.53,
         "grant_count": 8
       },
       {
         "code": "FO",
-        "name": "FO",
+        "name": "Faroe Islands",
         "total_eur": 18057308.81,
         "grant_count": 81
       },
       {
         "code": "TH",
-        "name": "TH",
+        "name": "Thailand",
         "total_eur": 18021969.59,
         "grant_count": 152
       },
       {
         "code": "MX",
-        "name": "MX",
+        "name": "Mexico",
         "total_eur": 17660931.4,
         "grant_count": 226
       },
       {
         "code": "JP",
-        "name": "JP",
+        "name": "Japan",
         "total_eur": 17441075.15,
         "grant_count": 481
       },
       {
         "code": "ZW",
-        "name": "ZW",
+        "name": "Zimbabwe",
         "total_eur": 15174837.79,
         "grant_count": 41
       },
       {
         "code": "NA",
-        "name": "NA",
+        "name": "Namibia",
         "total_eur": 15030481.97,
         "grant_count": 52
       },
       {
         "code": "LI",
-        "name": "LI",
+        "name": "Liechtenstein",
         "total_eur": 14387904.14,
         "grant_count": 28
       },
       {
         "code": "PH",
-        "name": "PH",
+        "name": "Philippines",
         "total_eur": 13423604.92,
         "grant_count": 64
       },
       {
         "code": "VN",
-        "name": "VN",
+        "name": "Vietnam",
         "total_eur": 13392722.28,
         "grant_count": 123
       },
       {
         "code": "PK",
-        "name": "PK",
+        "name": "Pakistan",
         "total_eur": 13013646.28,
         "grant_count": 51
       },
       {
         "code": "CG",
-        "name": "CG",
+        "name": "Republic of the Congo",
         "total_eur": 12604899.65,
         "grant_count": 23
       },
       {
         "code": "XK",
-        "name": "XK",
+        "name": "Kosovo",
         "total_eur": 12091713.75,
         "grant_count": 104
       },
       {
         "code": "UY",
-        "name": "UY",
+        "name": "Uruguay",
         "total_eur": 11643705.23,
         "grant_count": 81
       },
       {
         "code": "IQ",
-        "name": "IQ",
+        "name": "Iraq",
         "total_eur": 11317122.81,
         "grant_count": 18
       },
       {
         "code": "CR",
-        "name": "CR",
+        "name": "Costa Rica",
         "total_eur": 11146884.67,
         "grant_count": 74
       },
       {
         "code": "MG",
-        "name": "MG",
+        "name": "Madagascar",
         "total_eur": 11067500.25,
         "grant_count": 47
       },
       {
         "code": "AW",
-        "name": "AW",
+        "name": "Aruba",
         "total_eur": 10360341.06,
         "grant_count": 9
       },
       {
         "code": "EC",
-        "name": "EC",
+        "name": "Ecuador",
         "total_eur": 10225069.82,
         "grant_count": 81
       },
       {
         "code": "PE",
-        "name": "PE",
+        "name": "Peru",
         "total_eur": 9640361.83,
         "grant_count": 95
       },
       {
         "code": "CV",
-        "name": "CV",
+        "name": "Cabo Verde",
         "total_eur": 8966126.87,
         "grant_count": 52
       },
       {
         "code": "MR",
-        "name": "MR",
+        "name": "Mauritania",
         "total_eur": 8697643.06,
         "grant_count": 13
       },
       {
         "code": "KZ",
-        "name": "KZ",
+        "name": "Kazakhstan",
         "total_eur": 8423124.37,
         "grant_count": 84
       },
       {
         "code": "DZ",
-        "name": "DZ",
+        "name": "Algeria",
         "total_eur": 8054511.44,
         "grant_count": 81
       },
       {
         "code": "MY",
-        "name": "MY",
+        "name": "Malaysia",
         "total_eur": 8027155.1,
         "grant_count": 111
       },
       {
         "code": "BB",
-        "name": "BB",
+        "name": "Barbados",
         "total_eur": 7174491.64,
         "grant_count": 4
       },
       {
         "code": "BW",
-        "name": "BW",
+        "name": "Botswana",
         "total_eur": 7097075.31,
         "grant_count": 43
       },
       {
         "code": "BY",
-        "name": "BY",
+        "name": "Belarus",
         "total_eur": 6925972.47,
         "grant_count": 98
       },
       {
         "code": "SG",
-        "name": "SG",
+        "name": "Singapore",
         "total_eur": 6749512.48,
         "grant_count": 103
       },
       {
         "code": "NP",
-        "name": "NP",
+        "name": "Nepal",
         "total_eur": 6607383.44,
         "grant_count": 29
       },
       {
         "code": "KG",
-        "name": "KG",
+        "name": "Kyrgyzstan",
         "total_eur": 6574440.79,
         "grant_count": 39
       },
       {
         "code": "LS",
-        "name": "LS",
+        "name": "Lesotho",
         "total_eur": 6227672.34,
         "grant_count": 11
       },
       {
         "code": "LK",
-        "name": "LK",
+        "name": "Sri Lanka",
         "total_eur": 6170358.93,
         "grant_count": 29
       },
       {
         "code": "MM",
-        "name": "MM",
+        "name": "Myanmar",
         "total_eur": 6044347.96,
         "grant_count": 5
       },
       {
         "code": "NE",
-        "name": "NE",
+        "name": "Niger",
         "total_eur": 5749779.96,
         "grant_count": 22
       },
       {
         "code": "VU",
-        "name": "VU",
+        "name": "Vanuatu",
         "total_eur": 5197672.5,
         "grant_count": 4
       },
       {
         "code": "GI",
-        "name": "GI",
+        "name": "Gibraltar",
         "total_eur": 5042410.38,
         "grant_count": 14
       },
       {
         "code": "MH",
-        "name": "MH",
+        "name": "Marshall Islands",
         "total_eur": 4956290.63,
         "grant_count": 5
       },
       {
         "code": "JM",
-        "name": "JM",
+        "name": "Jamaica",
         "total_eur": 4615415.1,
         "grant_count": 20
       },
       {
         "code": "TL",
-        "name": "TL",
+        "name": "Timor-Leste",
         "total_eur": 4152871.75,
         "grant_count": 4
       },
       {
         "code": "PY",
-        "name": "PY",
+        "name": "Paraguay",
         "total_eur": 4088409.84,
         "grant_count": 14
       },
       {
         "code": "KH",
-        "name": "KH",
+        "name": "Cambodia",
         "total_eur": 4078789.69,
         "grant_count": 21
       },
       {
         "code": "HK",
-        "name": "HK",
+        "name": "Hong Kong",
         "total_eur": 3644932.58,
         "grant_count": 57
       },
       {
         "code": "UZ",
-        "name": "UZ",
+        "name": "Uzbekistan",
         "total_eur": 3619046.66,
         "grant_count": 46
       },
       {
         "code": "BO",
-        "name": "BO",
+        "name": "Bolivia",
         "total_eur": 3510592.04,
         "grant_count": 38
       },
       {
         "code": "TG",
-        "name": "TG",
+        "name": "Togo",
         "total_eur": 3502657.1,
         "grant_count": 16
       },
       {
         "code": "SS",
-        "name": "SS",
+        "name": "South Sudan",
         "total_eur": 3283726.27,
         "grant_count": 11
       },
       {
         "code": "FJ",
-        "name": "FJ",
+        "name": "Fiji",
         "total_eur": 3232532.74,
         "grant_count": 14
       },
       {
         "code": "AZ",
-        "name": "AZ",
+        "name": "Azerbaijan",
         "total_eur": 3182431.28,
         "grant_count": 62
       },
       {
         "code": "SZ",
-        "name": "SZ",
+        "name": "Eswatini",
         "total_eur": 3156268.18,
         "grant_count": 14
       },
       {
         "code": "GW",
-        "name": "GW",
+        "name": "Guinea-Bissau",
         "total_eur": 3078513.13,
         "grant_count": 7
       },
       {
         "code": "GN",
-        "name": "GN",
+        "name": "Guinea",
         "total_eur": 3072725.67,
         "grant_count": 10
       },
       {
         "code": "TD",
-        "name": "TD",
+        "name": "Chad",
         "total_eur": 3066019.22,
         "grant_count": 4
       },
       {
         "code": "BI",
-        "name": "BI",
+        "name": "Burundi",
         "total_eur": 2998265.94,
         "grant_count": 20
       },
       {
         "code": "MU",
-        "name": "MU",
+        "name": "Mauritius",
         "total_eur": 2969826.23,
         "grant_count": 28
       },
       {
         "code": "PF",
-        "name": "PF",
+        "name": "French Polynesia",
         "total_eur": 2778555.98,
         "grant_count": 13
       },
       {
         "code": "PG",
-        "name": "PG",
+        "name": "Papua New Guinea",
         "total_eur": 2669622.75,
         "grant_count": 13
       },
       {
         "code": "TW",
-        "name": "TW",
+        "name": "Taiwan",
         "total_eur": 2439706.05,
         "grant_count": 126
       },
       {
         "code": "BQ",
-        "name": "BQ",
+        "name": "Caribbean Netherlands",
         "total_eur": 2428257.95,
         "grant_count": 11
       },
       {
         "code": "GT",
-        "name": "GT",
+        "name": "Guatemala",
         "total_eur": 2358793.41,
         "grant_count": 18
       },
       {
         "code": "PA",
-        "name": "PA",
+        "name": "Panama",
         "total_eur": 2338341.65,
         "grant_count": 16
       },
       {
         "code": "NI",
-        "name": "NI",
+        "name": "Nicaragua",
         "total_eur": 2313700.34,
         "grant_count": 8
       },
       {
         "code": "SD",
-        "name": "SD",
+        "name": "Sudan",
         "total_eur": 2268389.92,
         "grant_count": 13
       },
       {
         "code": "MN",
-        "name": "MN",
+        "name": "Mongolia",
         "total_eur": 2234512.67,
         "grant_count": 13
       },
       {
         "code": "AE",
-        "name": "AE",
+        "name": "United Arab Emirates",
         "total_eur": 2144031.78,
         "grant_count": 28
       },
       {
         "code": "WS",
-        "name": "WS",
+        "name": "Samoa",
         "total_eur": 2142720.0,
         "grant_count": 3
       },
       {
         "code": "DJ",
-        "name": "DJ",
+        "name": "Djibouti",
         "total_eur": 1887742.63,
         "grant_count": 8
       },
       {
         "code": "VE",
-        "name": "VE",
+        "name": "Venezuela",
         "total_eur": 1867461.02,
         "grant_count": 18
       },
       {
         "code": "SO",
-        "name": "SO",
+        "name": "Somalia",
         "total_eur": 1793143.59,
         "grant_count": 9
       },
       {
         "code": "CU",
-        "name": "CU",
+        "name": "Cuba",
         "total_eur": 1787916.07,
         "grant_count": 45
       },
       {
         "code": "TJ",
-        "name": "TJ",
+        "name": "Tajikistan",
         "total_eur": 1668361.06,
         "grant_count": 21
       },
       {
         "code": "IR",
-        "name": "IR",
+        "name": "Iran",
         "total_eur": 1557254.53,
         "grant_count": 26
       },
       {
         "code": "SY",
-        "name": "SY",
+        "name": "Syria",
         "total_eur": 1432582.21,
         "grant_count": 13
       },
       {
         "code": "DO",
-        "name": "DO",
+        "name": "Dominican Republic",
         "total_eur": 1335712.15,
         "grant_count": 16
       },
       {
         "code": "GM",
-        "name": "GM",
+        "name": "Gambia",
         "total_eur": 1279989.08,
         "grant_count": 6
       },
       {
         "code": "AI",
-        "name": "AI",
+        "name": "Anguilla",
         "total_eur": 1253137.26,
         "grant_count": 6
       },
       {
         "code": "GY",
-        "name": "GY",
+        "name": "Guyana",
         "total_eur": 1151187.15,
         "grant_count": 5
       },
       {
         "code": "LA",
-        "name": "LA",
+        "name": "Laos",
         "total_eur": 1150405.07,
         "grant_count": 13
       },
       {
         "code": "MV",
-        "name": "MV",
+        "name": "Maldives",
         "total_eur": 1006010.64,
         "grant_count": 10
       },
       {
         "code": "SA",
-        "name": "SA",
+        "name": "Saudi Arabia",
         "total_eur": 937615.03,
         "grant_count": 31
       },
       {
         "code": "FM",
-        "name": "FM",
+        "name": "Micronesia",
         "total_eur": 887331.02,
         "grant_count": 2
       },
       {
         "code": "KW",
-        "name": "KW",
+        "name": "Kuwait",
         "total_eur": 829574.89,
         "grant_count": 5
       },
       {
         "code": "BT",
-        "name": "BT",
+        "name": "Bhutan",
         "total_eur": 778649.72,
         "grant_count": 7
       },
       {
         "code": "HN",
-        "name": "HN",
+        "name": "Honduras",
         "total_eur": 711923.49,
         "grant_count": 7
       },
       {
         "code": "AO",
-        "name": "AO",
+        "name": "Angola",
         "total_eur": 690807.58,
         "grant_count": 12
       },
       {
         "code": "AF",
-        "name": "AF",
+        "name": "Afghanistan",
         "total_eur": 662558.02,
         "grant_count": 5
       },
       {
         "code": "MC",
-        "name": "MC",
+        "name": "Monaco",
         "total_eur": 631876.85,
         "grant_count": 11
       },
       {
         "code": "SC",
-        "name": "SC",
+        "name": "Seychelles",
         "total_eur": 571921.67,
         "grant_count": 6
       },
       {
         "code": "CF",
-        "name": "CF",
+        "name": "Central African Republic",
         "total_eur": 510009.96,
         "grant_count": 12
       },
       {
         "code": "SV",
-        "name": "SV",
+        "name": "El Salvador",
         "total_eur": 493989.73,
         "grant_count": 4
       },
       {
         "code": "SR",
-        "name": "SR",
+        "name": "Suriname",
         "total_eur": 492510.0,
         "grant_count": 3
       },
       {
         "code": "CW",
-        "name": "CW",
+        "name": "Curaçao",
         "total_eur": 470008.0,
         "grant_count": 3
       },
       {
         "code": "OM",
-        "name": "OM",
+        "name": "Oman",
         "total_eur": 448822.34,
         "grant_count": 5
       },
       {
         "code": "ER",
-        "name": "ER",
+        "name": "Eritrea",
         "total_eur": 446734.8,
         "grant_count": 1
       },
       {
         "code": "YE",
-        "name": "YE",
+        "name": "Yemen",
         "total_eur": 335542.31,
         "grant_count": 5
       },
       {
         "code": "BZ",
-        "name": "BZ",
+        "name": "Belize",
         "total_eur": 318312.5,
         "grant_count": 2
       },
       {
         "code": "SX",
-        "name": "SX",
+        "name": "Sint Maarten",
         "total_eur": 306875.0,
         "grant_count": 1
       },
       {
         "code": "VG",
-        "name": "VG",
+        "name": "British Virgin Islands",
         "total_eur": 304625.13,
         "grant_count": 3
       },
       {
         "code": "TT",
-        "name": "TT",
+        "name": "Trinidad and Tobago",
         "total_eur": 296425.51,
         "grant_count": 4
       },
       {
         "code": "ST",
-        "name": "ST",
+        "name": "São Tomé and Príncipe",
         "total_eur": 239734.28,
         "grant_count": 10
       },
       {
         "code": "QA",
-        "name": "QA",
+        "name": "Qatar",
         "total_eur": 224699.89,
         "grant_count": 6
       },
       {
         "code": "TM",
-        "name": "TM",
+        "name": "Turkmenistan",
         "total_eur": 162346.7,
         "grant_count": 11
       },
       {
         "code": "SB",
-        "name": "SB",
+        "name": "Solomon Islands",
         "total_eur": 140850.0,
         "grant_count": 3
       },
       {
         "code": "LC",
-        "name": "LC",
+        "name": "Saint Lucia",
         "total_eur": 134691.57,
         "grant_count": 1
       },
       {
         "code": "KM",
-        "name": "KM",
+        "name": "Comoros",
         "total_eur": 127682.0,
         "grant_count": 3
       },
       {
         "code": "MO",
-        "name": "MO",
+        "name": "Macao",
         "total_eur": 111761.0,
         "grant_count": 4
       },
       {
         "code": "BH",
-        "name": "BH",
+        "name": "Bahrain",
         "total_eur": 89782.72,
         "grant_count": 4
       },
       {
         "code": "BN",
-        "name": "BN",
+        "name": "Brunei",
         "total_eur": 31000.0,
         "grant_count": 1
       },
       {
         "code": "GD",
-        "name": "GD",
+        "name": "Grenada",
         "total_eur": 28132.5,
         "grant_count": 1
       },
       {
         "code": "AD",
-        "name": "AD",
+        "name": "Andorra",
         "total_eur": 15523.55,
         "grant_count": 2
       },
       {
         "code": "GF",
-        "name": "GF",
+        "name": "French Guiana",
         "total_eur": 11111.95,
         "grant_count": 1
       },
       {
         "code": "NU",
-        "name": "NU",
+        "name": "Niue",
         "total_eur": 0.0,
         "grant_count": 1
       },
       {
         "code": "VA",
-        "name": "VA",
+        "name": "Vatican City",
         "total_eur": 0.0,
         "grant_count": 3
       },
       {
         "code": "PR",
-        "name": "PR",
+        "name": "Puerto Rico",
         "total_eur": 0.0,
         "grant_count": 1
       },
       {
         "code": "GU",
-        "name": "GU",
+        "name": "Guam",
         "total_eur": 0.0,
         "grant_count": 2
       },
       {
         "code": "IM",
-        "name": "IM",
+        "name": "Isle of Man",
         "total_eur": 0.0,
         "grant_count": 1
       },
       {
         "code": "MP",
-        "name": "MP",
+        "name": "Northern Mariana Islands",
         "total_eur": 0.0,
         "grant_count": 1
       },
       {
         "code": "WF",
-        "name": "WF",
+        "name": "Wallis and Futuna",
         "total_eur": 0.0,
         "grant_count": 1
       },
       {
         "code": "JE",
-        "name": "JE",
+        "name": "Jersey",
         "total_eur": 0.0,
         "grant_count": 1
       },
       {
         "code": "UM",
-        "name": "UM",
+        "name": "U.S. Outlying Islands",
         "total_eur": 0.0,
         "grant_count": 1
       },
       {
         "code": "SM",
-        "name": "SM",
+        "name": "San Marino",
         "total_eur": 0.0,
         "grant_count": 1
       }
